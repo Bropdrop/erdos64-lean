@@ -14,9 +14,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
     with:
       repository: Bropdrop/erdos64-lean
-      commit: 658a733a9167d4664de208894cc6029ba2983e13
+      commit: b9cd2c3f525621d7a85912bdac338dfb61ca242c
       pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
-      request_id: erdos6400001
+      request_id: erdos6400002
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
