@@ -15,6 +15,14 @@ URL = f"https://github.com/leanprover/lean4/releases/download/v{VERSION}/{ARCHIV
 SHA256 = "7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d"
 
 
+def digest(path):
+    value = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            value.update(chunk)
+    return value.hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path,
@@ -25,11 +33,10 @@ def main():
     directory = args.directory.resolve()
     directory.mkdir(parents=True, exist_ok=True)
     archive = directory / ARCHIVE
-    if not archive.exists() or hashlib.file_digest(archive.open("rb"), "sha256").hexdigest() != SHA256:
+    if not archive.exists() or digest(archive) != SHA256:
         subprocess.run(["curl", "--fail", "--location", "--silent", "--show-error",
                         "--retry", "2", URL, "--output", str(archive)], check=True)
-    with archive.open("rb") as stream:
-        actual = hashlib.file_digest(stream, "sha256").hexdigest()
+    actual = digest(archive)
     if actual != SHA256:
         raise SystemExit(f"Lean archive digest mismatch: {actual}")
     installation = directory / f"lean-{VERSION}-linux"
