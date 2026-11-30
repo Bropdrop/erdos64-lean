@@ -52,6 +52,15 @@
     "local_status": "environment_blocked_before_comparison",
     "local_record": "verification/local-comparator/comparator-result.json",
     "reason": "Host denies sandbox network-namespace NETLINK_ROUTE socket creation.",
-    "hosted_check": "GitHub Actions runs the standard sandbox and both bundled external kernels."
+    "hosted_check": "GitHub Actions runs the standard sandbox and both bundled external kernels.",
+    "hosted_status": "passed",
+    "verified_commit": "6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e",
+    "hosted_record": "verification/hosted-6f1caf9/RECORD.json",
+    "workflow_url": "https://github.com/Bropdrop/erdos64-lean/actions/runs/46481178857",
+    "accepted_by": [
+      "Lean default",
+      "NanoDa",
+      "con-ron"
+    ]
   }
 }

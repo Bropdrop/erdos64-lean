@@ -162,7 +162,7 @@ comparison. The report records the pinned independent-kernel executable hashes,
 but this attempt did not reach or establish acceptance by those kernels. The
 27 input hashes match the frozen source/configuration, and the report records
 no input changes during the attempt. See `docs/PALOMAR_READINESS.md` for the
-configuration and remaining check.
+configuration and subsequent successful hosted check.
 
 The following SHA-256 digests identify the final persisted evidence:
 
@@ -175,10 +175,45 @@ The following SHA-256 digests identify the final persisted evidence:
 | `verification/local-comparator/comparator-result.json` | `70c271c42017b999047831d7a85636e60a64101a6a1d251f4538e0920500ae26` |
 | `verification/local-comparator/comparator.log` | `dac558dee2d209fbd7a6cef2892ebc94f82ead94b67290fa052138b2dbbf1e03` |
 
-These records establish their stated local outcomes. They do not assert a
-hosted CI result, external registration, historical novelty, or human peer
-review. Absolute execution paths in the logs identify this run and are not
-required installation paths for reproducing the checks.
+These records establish their stated local outcomes. The hosted result has
+separate evidence below. Absolute execution paths in the logs identify each
+run and are not required installation paths for reproducing the checks.
+
+## Successful hosted checkpoint
+
+Both jobs in [workflow run 46481178857](https://github.com/Bropdrop/erdos64-lean/actions/runs/46481178857)
+passed at commit `6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e`: the evidence replay
+and the Lean verification job. The hosted build and axiom audit again record
+740 declarations across the 18 owned proof modules, with only the three
+standard axioms. The sandboxed Comparator also passed for
+`Erdos64.K4Cover.exists_short_cycle_of_abelian`, with the independent Challenge
+statement and concrete definitions checked against the Solution.
+
+The Comparator log records acceptance by con-ron in `--verified` mode,
+NanoDa, and Lean's default kernel, followed by `Your solution is okay!`.
+Con-ron checked 6,656 exported dependency declarations; that dependency count
+is distinct from the 740 declarations owned by this project's mathematical
+modules. The successful report records no input changes during checking.
+
+Artifact **15407601917** is preserved byte for byte as
+`verification/hosted-6f1caf9/original-artifact.zip`, together with its seven
+extracted report/log files. `verification/hosted-6f1caf9/RECORD.json` records
+the commit, workflow, artifact identity, outcomes, and each retained file's
+digest. Source and command-log hashes were checked against the recorded
+mathematical source. The principal evidence hashes are:
+
+| Hosted record | SHA-256 |
+| --- | --- |
+| `verification/hosted-6f1caf9/original-artifact.zip` | `f8d060278f45481e9949370d8e76bbd76a52b40e1969c3f7a5e52adbed97b9b6` |
+| `verification/hosted-6f1caf9/result.json` | `e84497d672d61494bb17bc32c5bc5af5a82a0cdb570628a41844c9f895bfa845` |
+| `verification/hosted-6f1caf9/comparator-result.json` | `0edcc1cebc788f89ce0a4e827759cddebedd33009ecf9bfcda21332c7b86398f` |
+| `verification/hosted-6f1caf9/comparator.log` | `7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526` |
+
+This successful hosted checkpoint does not replace the historical blocked
+local attempt. It establishes the checks for the cited commit, not for
+arbitrary future source changes. It is not a Palomar submission or registration,
+an upstream Formal Conjectures submission, human peer review, a novelty claim,
+or a solution of the full Erdős–Gyárfás conjecture.
 
 ## Reproduction without altering archival evidence
 

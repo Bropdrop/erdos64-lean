@@ -1,0 +1,30 @@
+{
+  "commit": "6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e",
+  "workflow_run": 46481178857,
+  "workflow_url": "https://github.com/Bropdrop/erdos64-lean/actions/runs/46481178857",
+  "overall_conclusion": "success",
+  "evidence_replay": "success",
+  "lean_build_and_axiom_audit": "success",
+  "audited_owned_declarations": 740,
+  "owned_proof_modules": 18,
+  "sandboxed_comparator": "success",
+  "kernels": [
+    "Lean default",
+    "NanoDa",
+    "con-ron"
+  ],
+  "con_ron_checked_dependency_declarations": 6656,
+  "artifact_id": 15407601917,
+  "artifact_sha256": "f8d060278f45481e9949370d8e76bbd76a52b40e1969c3f7a5e52adbed97b9b6",
+  "files": {
+    "axiom-audit.log": "dbe768ce45b68e9706cb41d570644ddecc839481b5309f6f65b1f85de5c2c585",
+    "comparator-result.json": "0edcc1cebc788f89ce0a4e827759cddebedd33009ecf9bfcda21332c7b86398f",
+    "comparator.log": "7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526",
+    "lake-build.log": "777305c867e38086dc02df797adf3dd2bcfacaae631dd5967f446d0bd180417c",
+    "lean-version.log": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+    "mathlib-cache.log": "21ce886287684e1290ae9d946ed2b09e22e79265384ec26ecc961a3ad3afcc22",
+    "original-artifact.zip": "f8d060278f45481e9949370d8e76bbd76a52b40e1969c3f7a5e52adbed97b9b6",
+    "result.json": "e84497d672d61494bb17bc32c5bc5af5a82a0cdb570628a41844c9f895bfa845"
+  },
+  "scope": "Exact hosted checkpoint. Source and log hashes checked against the current mathematical source. No claim of external registration, human peer review, historical priority, or full Erdős–Gyárfás solution."
+}

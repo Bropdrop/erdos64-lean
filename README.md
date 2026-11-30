@@ -46,6 +46,15 @@ are recorded in [the release verification](verification/release005/result.json).
 Hosted checks are recorded in the repository's Actions history. Historical
 priority and external peer review are not asserted.
 
+**Hosted verification passed** for commit
+[`6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e`](https://github.com/Bropdrop/erdos64-lean/commit/6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e).
+The [successful run](https://github.com/Bropdrop/erdos64-lean/actions/runs/46481178857)
+rebuilt the project, audited all 740 declarations, replayed the finite
+certificates, and completed the sandboxed independent-statement comparison.
+**Lean's default kernel, NanoDa, and con-ron accepted the solution.** The exact
+hosted [records and original artifact](verification/hosted-6f1caf9/RECORD.json)
+are preserved separately from earlier local checks.
+
 ## Other results and their status
 
 | Result | Status in this repository |

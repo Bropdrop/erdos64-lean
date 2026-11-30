@@ -1,8 +1,10 @@
 # Palomar submission scaffold
 
-The repository contains a concrete, locally compiled statement-and-proof
-scaffold for **`Erdos64.K4Cover.exists_short_cycle_of_abelian`**. No submission
-to Palomar, registration, acceptance, or third-party pull request is claimed.
+The repository contains a concrete statement-and-proof scaffold for
+**`Erdos64.K4Cover.exists_short_cycle_of_abelian`** that passed the hosted
+sandboxed Comparator and all three kernels at the checkpoint below. No
+submission to Palomar, registration, Palomar acceptance, or third-party pull
+request is claimed.
 The full Erdős–Gyárfás conjecture remains outside this result.
 
 ## Exact claim and files
@@ -32,16 +34,36 @@ supplied by the solution. The concrete graph and monodromy definitions are
 not holes: the comparison recursively checks their bodies through the
 theorem statement. Listing them as holes would weaken that comparison.
 
-## Checks observed locally
+## Verification status
 
 | Check | Observed result |
 | --- | --- |
 | `lake build Challenge Solution` | **PASS.** The only warning is the intentional Challenge theorem placeholder. |
-| Compiled substantive proof and declaration audit | **PASS.** See `verification/release005/`; the abelian theorem uses only the three listed standard axioms. |
+| Compiled substantive proof and declaration audit | **PASS locally and in hosted CI.** The audit checks 740 declarations in 18 proof modules with only the three listed standard axioms. |
 | Independent AI review of statement and definitions | **PASS.** No independent human peer review is asserted. |
 | `formalization.yaml` against the pinned v0.4 schema | **PASS.** Validated with Python `yaml` and `jsonschema`. |
-| Sandboxed Comparator with bundled NanoDa and con-ron | **BLOCKED by this execution environment before theorem comparison.** No Comparator or external-kernel acceptance is claimed by this local run. |
+| Hosted sandboxed Comparator and Lean, NanoDa, con-ron kernels | **PASS at commit `6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e`.** Exact statement and concrete-definition comparison succeeded; all three kernels accepted. |
+| Earlier local sandboxed Comparator attempt | **BLOCKED before theorem comparison.** Preserved as historical environment evidence; that local run did not check the proof. |
 | External Palomar submission | **NOT SUBMITTED.** |
+
+## Successful hosted checkpoint
+
+Both jobs in [workflow run 46481178857](https://github.com/Bropdrop/erdos64-lean/actions/runs/46481178857)
+passed for commit **`6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e`**. The hosted
+Comparator report has `passed: true`, exit code zero, sandboxing enabled,
+and no source changes during checking. Its log records con-ron accepting
+6,656 dependency declarations in `--verified` mode, then acceptance by NanoDa
+and Lean's default kernel, ending with `Your solution is okay!`. The dependency
+count is separate from the 740 owned declarations in the project audit.
+
+The exact downloaded artifact, **15407601917**, and all seven extracted files
+are retained in `verification/hosted-6f1caf9/`. The original ZIP has SHA-256
+`f8d060278f45481e9949370d8e76bbd76a52b40e1969c3f7a5e52adbed97b9b6`.
+`RECORD.json` records the workflow and file identities; the provenance document
+also lists the principal report/log hashes. This verifies the cited commit
+without asserting an external submission, human review, or historical priority.
+
+## Historical local sandbox limitation
 
 The exact local Comparator invocation was:
 
@@ -65,9 +87,11 @@ Creating those empty directories let the standard sandbox reach the error
 above. No sandbox option, namespace protection, or home-directory setting
 was weakened or overridden. The latter failure prevents this host from
 completing the standard isolated build; it is not a theorem-comparison
-verdict.
+verdict. The wrapper's persisted record and identical blocker log are under
+`verification/local-comparator/`. The later hosted pass does not relabel that
+earlier attempt as successful.
 
-## Reproduce the remaining check
+## Reproduce the verification
 
 Use a Linux host with `bubblewrap`, working user and network namespaces,
 and the toolchain pinned by `lean-toolchain`. The repository wrapper runs
@@ -79,10 +103,9 @@ lake build Challenge Solution
 python3 scripts/verify_comparator.py
 ```
 
-The Ubuntu CI workflow runs this check. A CI result must be inspected for
-the exact published commit before changing the blocked local status into
-a verified comparison claim. A GitHub workflow being configured does not
-itself establish that the comparison passed.
+The Ubuntu CI workflow completed this check successfully at the cited commit.
+For later source revisions, inspect the corresponding CI result; the successful
+checkpoint does not establish verification of arbitrary future changes.
 
 The committed `comparator.json` must not contain `external_kernels`:
 Palomar registers its own bundled checkers and rejects that submitter
@@ -118,10 +141,12 @@ entry. Historical novelty has not been established.
 The intended repository is
 [`Bropdrop/erdos64-lean`](https://github.com/Bropdrop/erdos64-lean), using
 `Challenge`, `Solution`, and `comparator.json` at one immutable published
-commit. Before an external submission, record that commit and its successful
-CI run, review the mathematical statement and attribution metadata, and
-confirm the external submission action with the repository owner. The
-current scaffold is prepared for that review; it has not been submitted.
+commit. The verified checkpoint is
+`6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e`, with the successful workflow linked
+above. Before an external submission, review the mathematical statement and
+attribution metadata and confirm that external action with the repository
+owner. The checked scaffold is prepared for that review; it has not been
+submitted.
 
 The metadata credits David Boyd's research direction and ownership and
 explicitly records AI-generated implementation and AI review. It does not

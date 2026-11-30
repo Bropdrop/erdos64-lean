@@ -20,10 +20,17 @@ The final combined Lean 4.35.0 build and dependency audit **passed**, checking
 final source/configuration hashes and their logs. The report and log digests
 are recorded in [the provenance document](PROVENANCE.md#release-005-verification-records).
 
-The separate sandboxed Comparator check was blocked by the host before theorem
-comparison, as detailed below. This semantic review does not imply a
-Comparator pass or hosted CI success. The archived packet 003 audit, fresh
-legacy port build, and final release checks are separate verification records.
+The subsequent [hosted workflow](https://github.com/Bropdrop/erdos64-lean/actions/runs/46481178857)
+**passed both jobs** at commit
+`6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e`. Its sandboxed Comparator accepted the
+independent statement and solution, and Lean's default kernel, NanoDa, and
+con-ron accepted the proof. The con-ron log records 6,656 dependency declarations;
+that is a different scope from the 740 owned declarations in the project audit.
+The exact hosted evidence is preserved under `verification/hosted-6f1caf9/`.
+
+The earlier local sandbox failure remains recorded separately below. Historical
+audits, the local release build, the hosted verification, and this AI semantic
+review are distinct records. No external submission or human review is implied.
 
 ## Statement fidelity
 
@@ -150,9 +157,13 @@ run was blocked before theorem comparison by the host error
 The actual failed attempt is preserved in
 `verification/local-comparator/comparator-result.json` and `comparator.log`,
 with `passed: false`, exit code 1, and no input changes during the attempt.
-No Comparator match or independent-kernel pass is claimed. The configuration
-and statement review establish their intended scope; a successful Comparator
-execution is still required to establish that separate verification result.
+That local failure remains an accurate historical outcome. The later hosted
+run at commit `6f1caf9a55637e175c66ab4a9fcdcd1e025ca14e` completed the same
+sandboxed check with `passed: true`, exit code zero, and no input changes.
+Its log records acceptance by con-ron, NanoDa, and Lean's default kernel,
+followed by `Your solution is okay!`. The successful comparison is scoped to
+`Erdos64.K4Cover.exists_short_cycle_of_abelian`; the subdivision consequences
+are covered by the separate 740-declaration project audit.
 
 ## Documentation review
 
