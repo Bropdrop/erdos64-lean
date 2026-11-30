@@ -1,0 +1,58 @@
+{
+  "source_url": "https://zenodo.org/records/21981786",
+  "archive_sha256": "b522b84b2b3326d156e2f00238f4f1f6290ff87102c419f1399684cd948603de",
+  "verifier_source_sha256": "d4ffc5905d3907e6a34f0ea346ec4d06d60bc814e8785bf3d2ca74a5d5e667c2",
+  "build_command": [
+    "c++",
+    "-O3",
+    "-std=c++17",
+    "/workspace/scratch/bd20799d3f82/research/erdos64-rule30-transfer/external/cap34_source/erdos-gyarfas-cubic-bipartite-70-bound-1.0.0/artifact/cap34_static_certificate_v1/src/verify_triangle_certificate_v34.cpp",
+    "-o",
+    "/workspace/scratch/bd20799d3f82/research/erdos64-rule30-transfer/cap34_replay/verify_cap34"
+  ],
+  "build_returncode": 0,
+  "passed": true,
+  "results": [
+    {
+      "orbit": 1,
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 1.988,
+      "compressed_sha256": "dbc3b405bff9cadbaf5687e2eb8b6ba033255fc99d23b4bf7f49efc4d6e8b79a",
+      "uncompressed_bytes": 17825650,
+      "counts": {
+        "states": 23143,
+        "attempted": 2972750,
+        "structural": 180011,
+        "C8": 1424785,
+        "C16": 1344812,
+        "expanded": 23142,
+        "solutions": 0
+      }
+    },
+    {
+      "orbit": 2,
+      "passed": true,
+      "returncode": 0,
+      "elapsed_seconds": 13.957,
+      "compressed_sha256": "f8cd411dc6b26b5a703df811ad53c055d1e7ea75dbca2704a52bf0bbea911bd0",
+      "uncompressed_bytes": 136492549,
+      "counts": {
+        "states": 202602,
+        "attempted": 25227209,
+        "structural": 1432521,
+        "C8": 15207779,
+        "C16": 8384308,
+        "expanded": 202601,
+        "solutions": 0
+      }
+    }
+  ],
+  "scope": "Rebuilt supplied independent verifier and replayed both complete streams.",
+  "not_kernel_checked": true,
+  "external_mathematical_dependencies": [
+    "Root normalization and restricted-growth coverage in the supplied manuscript.",
+    "Cubic girth-10 graphs have at least 70 vertices (O\u2019Keefe and Wong, 1980).",
+    "Cubic Moore bound for girth at least 12."
+  ]
+}

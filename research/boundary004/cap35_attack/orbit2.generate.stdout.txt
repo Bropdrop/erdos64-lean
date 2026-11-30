@@ -1,0 +1,1 @@
+CERT EG70TRI1 side=35 orbit=2 flags=3 states=353357 attempted=47941559 structural=2696312 c8=27114667 c16=17777224 completions=0 bytes=268807100 seconds=67.7808

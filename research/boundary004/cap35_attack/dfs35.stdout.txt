@@ -1,0 +1,5 @@
+ORBIT 1 states=51974 attempted=7282166 pair=441386 c8=3199099 c16=3589708 completions=0
+TRANSCRIPT orbit=1 states=51974 candidates=7282166 sha256=0edb1fc4152ac64df243f319ae0792dd498a8ad87764509d2b05a32abec020cf
+ORBIT 2 states=353357 attempted=47941559 pair=2696312 c8=27114667 c16=17777224 completions=0
+TRANSCRIPT orbit=2 states=353357 candidates=47941559 sha256=b372e68f14270eb26f1d3e08b8dc458bfeab4c5ae71bfd48f276ec1c3bb1ec59
+TOTAL V=35 states=405331 attempted=55223725 pair=3137698 c8=30313766 c16=21366932 completions=0 seconds=67.980170

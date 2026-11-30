@@ -1,0 +1,288 @@
+PORT-PATH INTERVAL CERTIFICATES FOR CUBIC GRAPH SUBSTITUTIONS
+Research note, 30 November 2026
+
+Status
+------
+This note proves sufficient conditions for specified graph-construction
+families. It does not prove the full Erdos--Gyarfas conjecture. The universal
+H7/H15 mixture conclusion was already supplied by the user; the contribution
+here is an abstract interval-slack criterion, an extension to partial
+substitutions, and an explicit constructive matching certificate. No claim
+of literature priority is made. This argument has been independently
+reviewed in this session but is not a Lean formalization.
+
+1. Definitions and hypotheses
+-----------------------------
+Let B be a finite, nonempty, simple cubic graph. A cubic graph has degree
+exactly three at every vertex. B need not be connected. At each vertex v,
+substitute a disjoint three-port gadget Hv: three distinct vertices have
+degree two internally, every other vertex has degree three internally, and
+the three base edges are attached bijectively to the three ports. The port
+assignment can be arbitrary and can vary independently from vertex to vertex.
+
+Alternatively, a vertex may be left unchanged. This is handled separately
+as a single vertex with three distinct incident-edge labels and an internal
+path of length zero between every two labels. It is not asserted to have
+three distinct port vertices.
+
+For each unordered pair of incident-edge labels i,j at v, assume there is
+a nonempty full INTEGER interval [a(v,ij),b(v,ij)] of available simple
+internal path lengths, measured in edges. For an unchanged vertex, take
+[a,b]=[0,0]. The actual path spectrum may be larger than the chosen interval.
+Neither a minimum-to-maximum bound with gaps nor a collection of arbitrary
+walks is enough. Paths must be simple; every integer in the stated interval
+must have a path witness. Paths are allowed to pass through the unused third
+port without taking its external edge.
+
+For each turn ij define
+
+    delta(v,ij) = b(v,ij) - 2*a(v,ij) - 1.
+
+Write s(v) for the sum of the three turn values at v. These are sufficient
+certificates, not invariants that characterize all power-of-two cycles.
+
+2. The interval composition lemma
+---------------------------------
+For a simple base cycle C, let av,bv,delta_v refer to its particular turn
+at vertex v. Choose one internal simple path independently in each visited
+gadget, and join adjacent paths by the external edges of C. The resulting
+cycle is simple: different base vertices use disjoint gadgets, each chosen
+internal path is simple, and C visits each base vertex once. An unchanged
+vertex contributes one cycle vertex and no internal edge.
+
+There is one external edge per vertex of C. Consequently every integer in
+
+    [ L(C), U(C) ] = [ sum_v(av+1), sum_v(bv+1) ]
+
+is realized as a simple cycle length in the expanded graph. This follows
+from the elementary sum-of-integer-intervals identity, or constructively by
+distributing any required excess above L among capacities bv-av.
+
+The exact relation is
+
+    U(C) - 2*L(C) = sum_v delta_v.
+
+If this sum is nonnegative then U(C)>=2*L(C). Let P be the least power of two
+greater than or equal to L(C). Then L(C)<=P<2*L(C), unless equality occurs at
+the lower endpoint, and in all cases P<=U(C). As a simple base cycle has at
+least three vertices, L(C)>=3 and P>=4. Thus this is a cycle of a length
+relevant to the Erdos--Gyarfas conjecture.
+
+3. Bridgeless-base theorem
+--------------------------
+THEOREM A. If B is bridgeless and
+
+    sum_{v in V(B)} s(v) >= 0,
+
+then every expansion satisfying the interval data above has a simple
+power-of-two cycle. This holds for every port assignment, provided s(v) is
+computed from that gadget's three available pair intervals; permuting ports
+does not change s(v).
+
+Proof. We use the following consequence of Edmonds's matching-polytope
+theorem: in a bridgeless cubic graph, there is a probability distribution
+on perfect matchings for which each edge is chosen with probability 1/3.
+
+Here is the hypothesis check. Assign x_e=1/3 to every edge. At every vertex,
+incident x-values sum to one. For any odd vertex set S, the identity
+3|S|=2|E(S)|+|cut(S)| shows that |cut(S)| is odd. It cannot be one in a
+bridgeless graph, so it is at least three. (An odd S cannot be a union of
+whole cubic connected components, each of which has even order.) Thus
+x(cut(S))>=1. These nonnegativity, vertex equality and odd-cut inequalities
+describe the perfect matching polytope by Edmonds's theorem. Therefore x
+is a convex combination of perfect matching incidence vectors, as claimed.
+
+Take the complementary spanning 2-factor F. At v, the omitted edge determines
+one of the three turns. Each turn has probability 1/3, so
+
+    E[ total turn slack of F ] = (1/3) sum_v s(v) >= 0.
+
+Some F therefore has nonnegative total slack. F is a disjoint union of
+simple cycles. At least one of its cycles has nonnegative slack. Apply the
+interval composition lemma. QED.
+
+4. Terminal bridge certificate
+------------------------------
+If a connected cubic graph B has bridges, delete every bridge and contract
+each remaining connected component to a vertex. This gives a finite tree.
+Choose a leaf component T. There is exactly one bridge from T to the rest
+of B. Its endpoint z in T has internal degree two; every other vertex of T
+has internal degree three. Every internal edge of T belongs to a cycle,
+since a nonbridge belongs to a cycle and no bridge belongs to any cycle.
+Hence T itself has no bridge.
+
+Let u and w be the two distinct neighbors of z inside T, and let delta_z be
+the slack of that particular turn. Suppress z: replace u-z-w by an edge uw.
+The resulting T' is a loopless cubic multigraph, possibly with parallel
+edges, and is bridgeless. A cycle through either edge at z necessarily uses
+both, so suppression preserves membership of edges in cycles.
+
+The perfect-matching marginal statement also holds for loopless cubic
+multigraphs. One may either use the multigraph form of Edmonds's theorem
+directly, or project parallel edges to one simple edge, apply the matching
+polytope theorem there, and conditionally select the particular parallel
+edge in proportion to its original fractional weight. The vertex and
+odd-cut inequalities survive this projection, and the conditional choice
+recovers the original edge marginals.
+
+A complementary 2-factor of T' lifts to a disjoint union of simple cycles
+in T. All vertices other than z are used. The new edge occurs with
+probability 2/3, and exactly then z is used. A parallel-edge 2-cycle in T'
+cannot create a nonsimple cycle in B: because B was simple, such a pair
+must consist of the newly inserted edge and the original uw edge, and its
+lift is the triangle u-z-w-u.
+
+THEOREM B. If some terminal bridge component satisfies
+
+    sum_{v in V(T), v != z} s(v) + 2*delta_z >= 0,
+
+then the expansion has a simple power-of-two cycle.
+
+Proof. The expectation of the lifted total turn slack is exactly one third
+of the displayed expression. Choose a nonnegative outcome and one of its
+nonnegative component cycles; apply the interval composition lemma. QED.
+
+This is a local, placement-sensitive certificate. A nonnegative sum over
+the entire bridged base is not a substitute for this condition.
+
+5. A uniform theorem allowing all simple cubic bases
+---------------------------------------------------
+THEOREM C. Suppose every gadget has
+
+    min_{ij} delta(v,ij) >= -2,
+    s(v) >= 1.
+
+Then its expansion over every finite nonempty simple cubic base has a
+simple power-of-two cycle, allowing arbitrary mixtures and orientations.
+
+Proof. If a connected component of B is bridgeless, Theorem A applies.
+Otherwise take a terminal bridge component T as above, of order n. Its
+degree sum is 3n-1, so n is odd. Simplicity and the degree pattern rule out
+n=1 and n=3, hence n>=5. Its Theorem B numerator is at least
+
+    (n-1)*1 + 2*(-2) = n-5 >= 0.
+
+Apply Theorem B. QED.
+
+More generally, for any real q>=0, the uniform hypotheses s(v)>=q and
+min delta(v,ij)>=-2q give the same result, using (n-5)q. The integer q=1
+form above is convenient for the gadgets in the next section.
+
+6. Application and concrete extension beyond complete H7/H15 mixtures
+----------------------------------------------------------------------
+Garcia's 2026 paper explicitly gives the H7 and H15 graphs and their exact
+simple port-to-port path spectra. The supplied checker independently
+enumerates all simple paths from these edge lists, not just endpoints of
+the claimed ranges. The table is:
+
+Type        port intervals (uv,uw,vw)     turn deltas       sum s
+H7          [2,6], [2,6], [3,6]           1, 1, -1          1
+H15         [3,14],[3,14],[5,14]          7, 7, 3           17
+triangle    [1,2], [1,2], [1,2]          -1,-1,-1          -3
+unchanged   [0,0], [0,0], [0,0]          -1,-1,-1          -3
+
+H7 and H15 satisfy Theorem C. This gives a portable proof framework for
+the user's ALREADY KNOWN complete-mixture conclusion; it is not presented
+as a new conclusion in itself.
+
+Theorem A additionally proves the following partial-substitution result.
+
+COROLLARY. Over any finite bridgeless simple cubic base, choose arbitrary
+vertices to leave unchanged or replace by H7, H15 or triangles, in arbitrary
+port orientations. If their counts satisfy
+
+    n7 + 17*n15 >= 3*(n_triangle + n_unchanged),
+
+the resulting cubic graph contains a simple power-of-two cycle.
+
+For only H15 and unchanged vertices, it is sufficient to replace at least
+15 percent of the base vertices: 17*n15>=3*(n-n15) is 20*n15>=3*n.
+For only H7 and unchanged vertices, 75 percent suffices. These statements
+are independent of the locations of the substituted vertices. They concern
+the proportion of BASE vertices, not vertices of the expanded graph.
+
+For a bridged base, Theorem B can still certify partial substitutions even
+when the entire-graph sum is negative. The checker gives an explicit
+example with one H15 and nine unchanged base vertices.
+
+7. Constructive extraction by weighted perfect matching
+-------------------------------------------------------
+The convex combination is used only for existence; it need not be computed.
+For a vertex with incident labels 1,2,3, give the first half-edge weight
+
+    h1=(delta12+delta13-delta23)/2,
+
+and give h2,h3 the analogous weights. Then hi+hj=delta_ij. Give an edge uv
+the sum of its endpoint half-edge weights. The edge-weight sum of any
+2-factor is exactly its total turn slack. Consequently a minimum-weight
+perfect matching leaves a complementary 2-factor of maximum total slack.
+
+For a terminal bridge component, retain the original half-edge weights at
+all nonsuppressed vertices. Give the new edge uw weight h(u,uz)+h(w,wz)
+plus delta_z. This equals the correct weight of using u-z-w in the lifted
+2-factor. Parallel edges must retain distinct identities. Multiplying all
+weights by two makes all calculations integral.
+
+After extracting a cycle C of nonnegative slack, set P to the least power
+of two >=L(C), distribute P-L(C) greedily over the capacities bv-av, and
+select the corresponding precomputed path witness in each gadget. The
+certificate consists of the actual cycle vertex list and the graph edge
+list, so its validity does not depend on trusting a matching implementation.
+
+The supplied Python program uses exact perfect-matching enumeration on
+small examples rather than an external optimization library, and verifies
+the half-edge-weight identity, cubic degrees, distinct cycle vertices,
+every cycle edge, and the power-of-two length directly.
+
+8. What is verified, and what remains open
+-----------------------------------------
+interval_certificate.py produces interval_results.json with full edge lists,
+port assignments, all local path-length witnesses, and seven expanded-cycle
+certificates. These include equality-budget cases with exactly 15 percent
+H15 and 75 percent H7 on a 20-vertex base. The results establish concrete
+examples and check arithmetic/implementation; they are not substitutes for
+the universal proofs in sections 2--5.
+
+The bridge hypothesis has a simple negative control at the level of turn
+weights. Join two copies of subdivided K4 by their subdivision vertices.
+At each subdivision vertex give the internal turn score -1 and the two
+bridge-containing turns score 8 each. At every other vertex give all turns
+score -1. The global sum is +6, but every actual simple cycle has exclusively
+score -1 turns, because no cycle uses the bridge. This refutes the naive
+global-score extension to bridged graphs; it is NOT a graph counterexample
+to Erdos--Gyarfas and makes no gadget-realizability claim for those weights.
+
+The transfer from the Rule 30 work is methodological and exact: compose
+local certificates only after proving that their choices are globally
+compatible. Here compatibility is supplied by simple base cycles,
+integer-interval sums, and matching marginals. Finite checks by themselves
+do not establish the needed statement for an arbitrary graph.
+
+The full conjecture would still require an argument covering arbitrary
+minimum-degree-three graphs, including graphs with no suitable three-port
+decomposition and decompositions whose available intervals fail every
+nonnegative-slack certificate. No such decomposition or global covering
+lemma is proved here. Negative slack only means this sufficient criterion
+does not apply; it does not imply absence of a power-of-two cycle.
+
+Within a fixed bridgeless three-port construction search, a counterexample
+must defeat every available interval choice: for every selection of full
+integer intervals in its actual pair spectra, the sum of all their turn
+slacks must be negative. This gives a rigorous pruning rule for that search.
+
+Primary references
+------------------
+[1] Jack Edmonds, Maximum Matching and a Polyhedron With 0,1-Vertices,
+    Journal of Research of the National Bureau of Standards, 69B (1965),
+    125--130. Theorem (P) characterizes the matching polytope.
+    https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn1-2p125_A1b.pdf
+
+[2] Daniel Garcia, Small graphs without power-of-two cycles: a lower bound
+    of 24, a correction to a construction of Exoo, and explicit bounds
+    for f(k), arXiv:2609.04686v1 (September 2026), especially section 3.
+    https://arxiv.org/html/2609.04686v1
+
+[3] Geoffrey Exoo, Three Graphs and the Erdos--Gyarfas Conjecture,
+    arXiv:1403.5636 (2014). Historical gadget source; the erroneous original
+    450-vertex orientation claim is not used in any proof above.
+    https://arxiv.org/pdf/1403.5636

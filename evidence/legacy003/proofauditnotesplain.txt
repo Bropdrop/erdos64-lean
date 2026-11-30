@@ -1,0 +1,198 @@
+SEMANTIC AUDIT: FOUR CENSUS BASES, ARBITRARY PERMUTATION COVERS
+Date: 2026-11-30
+Auditor: separate proof-development agent, with source-level inspection and
+independent input decoding in addition to Lean compilation.
+
+OVERALL FINDING
+
+The formal statements match the structural cover argument. No mathematical
+defect was found in GraphCover, FiniteModel, CycleTransfer, K4Cover, K4Lift,
+ThetaCover, ThetaLift, ThetaParallel, or the completed Main module. The main
+theorem is explicitly conditional on CubicBound48. That condition is a
+separate published finite-graph claim, not the cover conclusion in disguise.
+The package does not contain a Lean proof of CubicBound48 and must not be
+described as an unconditional, fully replayed proof of the main cover result.
+
+1. EXACT EXTERNAL HYPOTHESIS
+
+Primary source consulted:
+Guillaume Ducoffe and Bogdan Dumitru, Towards a more structured search for
+Erdos-Gyarfas counter-examples, arXiv:2609.28594v1, Theorem 5.1(3).
+https://arxiv.org/html/2609.28594v1
+Companion repository: https://github.com/bogdan27182/eg-paper
+
+The paper works with finite undirected simple graphs. Its cubic clause applies
+to graphs of order at most 48 and asserts a power-of-two cycle. It does not
+require the input graph to be connected: its coverage proof explains that a
+disconnected cubic counterexample would have a smaller connected cubic
+counterexample as a component. The definition CubicBound48 therefore matches
+the needed clause. Its Nonempty requirement correctly excludes the empty
+vacuously regular graph. Degree exactly three implies minimum degree three.
+Requiring exponent at least two is appropriate for cycles in simple graphs.
+
+Section 5.7 says the solver did not produce a resolution proof and that
+verification requires rerunning the searches. The present Lean package does
+neither. CubicBound48 remains a visible function argument. The primary source
+is an arXiv preprint; this audit does not establish peer-review status.
+
+2. ARBITRARY EDGE PERMUTATIONS REALLY ARE ARBITRARY
+
+GraphCover.graph has vertex type V x S and adjacency precisely when the base
+vertices are adjacent and the assigned edge permutation sends the first sheet
+to the second. Each permutation may be chosen independently on an increasing
+unordered base edge. The reverse orientation necessarily carries its inverse.
+There are no conditions on commutation, transitivity, connectedness,
+generation of a particular monodromy group, affine structure, or regularity of
+the action.
+
+GraphCoverExamples.lean now proves this scope explicitly:
+
+* PermutationCover.ofForward accepts an entirely unrestricted function
+  V -> V -> Equiv.Perm S on a linearly ordered vertex type.
+* PermutationCover.ofEdgeLabels accepts an entirely unrestricted function on
+  increasing representatives of actual base edges. Nonedge labels need not be
+  supplied.
+* ofEdgeLabels_transport proves every supplied edge label is preserved.
+* ofForward_graph_eq proves that reconstructing any existing PermutationCover
+  from its forward transports gives exactly the same graph.
+
+The structure's reverse condition also mentions diagonals and nonedges. This
+is harmless: the constructor uses identity permutations there, and the graph
+equality theorem proves that its diagonal convention loses no cover graphs.
+Base simplicity makes diagonal transports irrelevant to adjacency.
+
+The formal scope is the standard labelled permutation model of a finite graph
+cover. A theorem converting an externally supplied abstract covering map and
+arbitrary fiber labellings into this model is not included. This does not
+restrict the requested arbitrary-edge-permutation statement.
+
+3. THE MODEL HAS THE ACTUAL GRAPH-COVER PROPERTY
+
+PermutationCover.neighborEquiv in GraphCoverExamples constructs a bijection
+between neighbors of a lifted vertex (v,s) and neighbors of its base vertex v.
+Its inverse sends a base neighbor w to (w, transport(v,w)(s)). Thus there is
+exactly one neighbor over every base neighbor. degree_eq_base proves degrees
+are preserved. fiberEquiv and fiber_card identify each fiber with the sheet
+type and prove its cardinality.
+
+The total vertex type is the complete product, without deleting unused sheets
+or components. card_vertices proves |Fin n x Fin d| = n*d. eight_sheet_order
+proves the original eight-sheet graphs have exactly 192 vertices; the analogous
+twelve-sheet count is 288. The contracted graphs have 4*d or 2*d vertices, not
+24*d vertices. The external theorem is applied only after this contraction.
+
+4. INPUT IDENTITY AND CENSUS PROVENANCE
+
+The four Lean edge lists were independently compared with both the JSON edge
+lists and a fresh, separate decoding of each stored graph6 string. All three
+representations agree exactly, with 24 vertices and 36 unordered edges each.
+The raw file named_target_scan/markstrom_bases.g6 contains exactly those four
+strings, in the same order. Its 192 bytes have these checksums:
+
+Git blob SHA1: f528bda5c32d624450f9423250438fbb037dd007
+SHA256: ce744beeed503233766e67d798bfd28ad4bb44e05e5c16d190c83a712bbd046b
+
+The Git blob SHA1 exactly matches the recorded source pin in every JSON file.
+Recorded upstream file:
+https://github.com/chriss1245/erdos-gyarfas-cubic-frontier/blob/master/data/markstrom-class/n24_no-c4c8_survivors.g6
+
+The audit's web fetch of that raw census file was unavailable. The independent
+comparison therefore establishes identity with the stored, pinned census
+bytes; it does not claim a fresh remote download. The mathematical Lean
+statements are about the four explicit edge lists and do not depend on the
+truth of their provenance labels or on completeness of an external census.
+
+Input JSON SHA256 values, also matched against the comments in Certificates:
+base0: f25a1ccabd9237a2941d737e219fefb27c514793add307d4ed92c8ca4f383750
+base1: 7b68f0a5b61af35b0a86daaece850058bb236324cd3756bce6882341ca1a36ed
+base2: 68197a77a0d13906215722aa262c33f1e0c198c69d5bc19ee9dcc867e159b91f
+base3: cb80bd0c2474089b7f1585d485187c1bf382c387ea58269204ea3c8826e82a25
+
+5. FINITE CERTIFICATES AND DEFAULT PATH VALUES
+
+Certificates checks cubicity and the concrete subdivision paths by ordinary
+kernel decide. FiniteModel independently checks the actual SimpleGraph path
+interface: endpoints, every edge, local vertex injectivity, separation of
+interiors from branches, and pairwise interior separation. The conversion to
+Nat-indexed paths derives all bounded positions from finite indices.
+
+readPath has defaults for out-of-range indices, and k4PathIndex has a default
+for noncanonical pairs. Neither is used by the proof at a relevant position.
+K4Lift first proves low < high, so the pair is one of the six canonical pairs.
+Forward positions lie in 0..L; reverse positions are L-j with j in 0..L.
+Interior arguments explicitly establish 0 < position < L. Every recursive
+prefix transport is evaluated at a position at most L. The final expansion
+uses quotient and remainder only for x < m*L, proving quotient < m and
+remainder < L. Default values outside those ranges do not support any edge or
+injectivity assertion used in the resulting cycle.
+
+The subdivisions are not assumed to be induced. Additional base edges and
+unused base vertices do not invalidate a simple cycle in the indicated
+subgraph. Base0's theta uses 23 vertices, and each K4 subdivision uses 22;
+the full cover still contains all 24*d vertices.
+
+6. CONTRACTION AND EXPANSION
+
+K4Cover proves its contracted graph is simple and every vertex has exactly
+three neighbors, using a neighbor bijection with the other three branch
+colors. The labels are exact compositions along the checked base paths.
+
+K4Lift handles the important case in which two cycle edges project to the
+same base path. Equality of an interior lifted vertex gives the canonical
+base path and position from the finite certificate, and then the starting
+sheet from injectivity of the prefix permutation. The entire unordered pair
+of lifted endpoints is therefore equal. CycleSequence.edge_index_unique
+proves that a simple contracted cycle of length at least three cannot repeat
+that unordered edge. No mistaken assumption that distinct lifted edges have
+distinct base projections is made.
+
+ThetaCover keeps all three matching labels. If matching edges collide,
+ThetaParallel produces an actual simple cycle of length 2*L from distinct
+internally disjoint lifted paths; this case uses no external finite bound.
+Otherwise Separated implies all three neighbors are distinct on both sides,
+so the simple contracted graph is cubic. Main performs this exhaustive
+case split; separation is not an extra hypothesis of the final theorem.
+ThetaLift uses the same prefix-injectivity and unordered-edge argument.
+
+UniformPathRing does not assume the desired expanded cycle is simple. Its
+halfOpen_injective theorem proves simplicity from the path hypotheses, and
+expandedVertex_adjacent checks both internal edges and every junction,
+including the final wraparound. The enumeration has exactly m*L vertices.
+
+7. STANDARD CYCLE SEMANTICS AND LENGTHS
+
+CycleSequence.toCopy constructs an injective graph homomorphism from Mathlib's
+ordinary cycleGraph n. CycleSequence.exists_isCycle then uses the proved
+cycleGraph_isContained_iff theorem to obtain a genuine G.Walk v v with
+Walk.IsCycle and length exactly n. The reverse bridge uses an actual cycle's
+ordered vertices and its proved injectivity. This is not a private predicate
+that could accept a repeated-vertex walk or an edge traversed twice.
+
+For K4, d <= 12 gives contracted order at most 48. A dyadic cycle there has
+length 4, 8, 16, or 32, and expansion by four gives 16, 32, 64, or 128. For
+theta, d <= 12 gives contracted order at most 24. Its simple-cycle case has
+length 4, 8, or 16 and expansion by eight gives 32, 64, or 128; the parallel
+case gives 16. The exact target-length disjunction is thus justified in all
+four bases. Main specializes this theorem to d=8.
+
+8. RULE30 REUSE AND CLAIM BOUNDARIES
+
+Rule30RelationalCore rechecks the pinned repository's generic relation
+calculus. Rule30Bridge applies its path, append, and blocks theorems to the
+actual lifted graph relation and exact composed sheet transports. This is
+valid reuse of generic theorems; it does not infer a graph-cycle result from a
+cellular-automaton-specific claim. The relation theorem records walks, and
+the separate path-separation proof supplies simplicity.
+
+The main restricted theorem is not a proof of Erdos Problem 64 for all cubic
+graphs, all bases, or all sheet numbers. It also does not formalize the earlier
+sharper five-sheet C16/C32 statement, the seven-sheet subgroup results, or the
+separate sharper base0 eight-sheet finite-permutation certificate. It proves
+the stated structural C16/C32/C64/C128 cover guarantee conditional on the
+explicit finite cubic theorem.
+
+The source audit found no conclusion embedded in a new hypothesis, no
+unproved axiom, no proof placeholder, and no native_decide call in the proof
+modules. Principal theorem axiom reports contain only Lean/Mathlib's standard
+propext, Classical.choice, and Quot.sound. Final full-build and environment-wide
+constant audits are recorded separately by the integration agent.

@@ -1,0 +1,69 @@
+CONNECTED PRIME-DEGREE COVERS WITH SOLVABLE MONODROMY
+===================================================
+
+Corollary
+---------
+Let p be prime. Every connected p-sheet cover of K4 with solvable monodromy
+group contains a simple C4, C8, or C16.
+
+Proof of the group-theoretic input
+---------------------------------
+Let G be a transitive solvable permutation group on p points. Choose a
+minimal nontrivial normal subgroup N of G. It is abelian: since N is solvable,
+its commutator subgroup N' is a proper characteristic subgroup of N and is
+therefore normal in G; minimality of N implies N'=1.
+
+Normality implies that G permutes the N-orbits. Transitivity of G implies
+all these orbits have the same size, which divides p. An orbit cannot have
+size one: if all orbits were singletons, every element of N would fix all
+points, contradicting that N is a nontrivial subgroup of a permutation group.
+Thus N is transitive.
+
+An abelian transitive permutation group acts regularly. Indeed, if n in N
+fixes a point x, then for any other point y choose h in N with h(x)=y. Since
+N is abelian, n(y)=n(h(x))=h(n(x))=h(x)=y. Thus n fixes every point and is
+the identity permutation. Every point stabilizer is trivial, so |N|=p.
+
+Hence N is cyclic of order p. Pick a generator tau and label the points by
+F_p so that tau acts as x -> x+1. Because N is normal in G, any g in G
+satisfies g*tau*g^{-1}=tau^a for some nonzero a in F_p. Therefore
+
+ g(x+1)=g(x)+a.
+
+Induction through the p residues gives g(x)=a*x+g(0). Thus every element of
+G is affine in this labeling: G is conjugate to a subgroup of AGL(1,F_p).
+No classification of finite simple groups or of transitive groups is used.
+
+Application to graph covers
+---------------------------
+A graph cover of a connected base is connected exactly when its monodromy
+action on a sheet fiber is transitive. One direction follows by lifting
+paths; for the other, a path between two vertices of the same fiber projects
+to a closed base walk whose monodromy carries one to the other. Every cover
+component meets every base fiber, because paths in the connected base lift.
+
+The monodromy group of a connected prime-degree cover with solvable monodromy
+therefore satisfies the group lemma. Apply AFFINE_ALL_FIELDS_PROOF.txt with
+F=F_p to obtain a simple C4,C8,orC16. This proves the corollary.
+
+The remaining thirteen-sheet target
+-----------------------------------
+For an arbitrary 13-sheet K4 cover, a connected component meets each base
+fiber in some constant number r of vertices and is itself an r-sheet K4
+cover, hence a simple cubic graph on 4r vertices. The component degrees sum
+to 13. If the cover is disconnected, every component has r<=12.
+
+The previously cited Ducoffe--Dumitru Theorem 5.1 states that every simple
+cubic graph on at most 48 vertices has a power-of-two cycle:
+https://arxiv.org/html/2609.28594v1
+
+Thus a disconnected 13-sheet K4 cover cannot avoid all power-of-two cycles.
+Combining that published bound with the corollary above, any power-of-two-
+cycle-free 13-sheet K4 cover would have to be connected and have NONSOLVABLE
+monodromy. The affine family is now excluded by an explicit all-field proof,
+but arbitrary nonsolvable monodromy is not excluded here.
+
+For the original 24-vertex bases 1,2,3, the relevant object is the K4 cover
+obtained by restricting to a chosen uniform length-four K4 subdivision and
+suppressing its path interiors. These conclusions apply to that induced
+cover. A C4,C8,orC16 there expands to C16,C32,orC64 in the original graph.

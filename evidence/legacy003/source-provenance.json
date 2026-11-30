@@ -1,0 +1,28 @@
+{
+  "census": {
+    "url": "https://raw.githubusercontent.com/chriss1245/erdos-gyarfas-cubic-frontier/master/data/markstrom-class/n24_no-c4c8_survivors.g6",
+    "local_file": "data/four_24_vertex_bases.g6",
+    "sha256": "ce744beeed503233766e67d798bfd28ad4bb44e05e5c16d190c83a712bbd046b",
+    "git_blob_sha1": "f528bda5c32d624450f9423250438fbb037dd007",
+    "size_bytes": 192,
+    "graph_order": "base0 through base3 are the four lines in order",
+    "validation": "Stored pinned census bytes independently decoded and compared with all four JSON and Lean edge lists; no fresh remote download claimed."
+  },
+  "external_bound": {
+    "title": "Towards a more structured search for Erdos-Gyarfas counter-examples",
+    "authors": [
+      "Guillaume Ducoffe",
+      "Bogdan Dumitru"
+    ],
+    "arxiv": "2609.28594v1",
+    "theorem": "5.1(3)",
+    "url": "https://arxiv.org/html/2609.28594v1",
+    "lean_proposition": "Erdos64.CubicBound48",
+    "proved_in_this_package": false,
+    "role": "Explicit parameter of bounded-sheet existence theorems"
+  },
+  "rule30": {
+    "metadata": "rule30-provenance.json",
+    "role": "Rechecked original generic relation proofs, applied in supporting walk-composition certificates. The main cycle-existence proof uses the separate covering and simplicity lemmas."
+  }
+}

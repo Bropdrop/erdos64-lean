@@ -1,0 +1,81 @@
+{
+  "result": "checked_structural_formalization_with_explicit_finite_bound",
+  "date": "2026-11-30",
+  "lean_version": "4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "kernel_audit": {
+    "status": "passed",
+    "proof_modules": 14,
+    "audited_kernel_declarations": 614,
+    "allowed_foundations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_placeholders": false,
+    "custom_axioms": false,
+    "verification_mode": "existing_runner",
+    "record": "audit.json"
+  },
+  "conditional_results": [
+    {
+      "theorem": "Erdos64.eight_sheet_census_covers",
+      "sheets": 8,
+      "bases": "four literal 24-vertex census graphs",
+      "cycle_lengths": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "assumption": "Erdos64.CubicBound48"
+    },
+    {
+      "theorem": "Erdos64.up_to_twelve_sheet_census_covers",
+      "sheets_inclusive": [
+        1,
+        12
+      ],
+      "bases": "same four census graphs",
+      "cycle_lengths": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "assumption": "Erdos64.CubicBound48"
+    }
+  ],
+  "unconditional_results": [
+    {
+      "theorem": "Erdos64.census_cover_not_counterexample_order_minimal",
+      "scope": "Every positive sheet count. If a cover of one of the four census bases has no simple dyadic cycle, it is not globally order-minimal among min-degree-at-least-three counterexamples.",
+      "external_finite_bound_used": false
+    },
+    {
+      "theorem": "Erdos64.UniformTheta.cycle_of_not_separated",
+      "scope": "Colliding contracted matching edges from two length-eight theta paths give an actual simple 16-cycle.",
+      "external_finite_bound_used": false
+    },
+    {
+      "scope": "All finite base-subdivision certificates, arbitrary edge-label cover construction, cycle lifting, disjointness, exact length multiplication, and supporting Rule30 relation bridges."
+    }
+  ],
+  "remaining_formal_obligation": {
+    "proposition": "Erdos64.CubicBound48",
+    "lean_proof_included": false,
+    "source": "https://arxiv.org/html/2609.28594v1",
+    "source_theorem": "5.1(3)",
+    "note": "This is an explicit parameter, not an axiom assertion. The paper finite computation was not formally replayed."
+  },
+  "rule30_reuse": {
+    "source_commit": "e57295288aedc6f7c39af23c80a5246b61cd1dc7",
+    "lemmas": [
+      "Rule30Submission.ClockMonoid.path",
+      "Rule30Submission.ClockMonoid.append",
+      "Rule30Submission.ClockMonoid.blocks"
+    ],
+    "role": "Supporting exact walk-composition certificates; simple-cycle proof uses separate covering and disjointness lemmas."
+  },
+  "full_erdos64_solution": false
+}

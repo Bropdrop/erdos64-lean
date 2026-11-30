@@ -1,0 +1,5 @@
+'Erdos64.Cert.base0_theta8' depends on axioms: [propext, Quot.sound]
+'Erdos64.Cert.base1_k4_length4' depends on axioms: [propext, Quot.sound]
+'Erdos64.Cert.base2_k4_length4' depends on axioms: [propext, Quot.sound]
+'Erdos64.Cert.base3_k4_length4' depends on axioms: [propext, Quot.sound]
+'Erdos64.Cert.four_simple_cubic_bases' depends on axioms: [propext, Quot.sound]

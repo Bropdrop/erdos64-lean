@@ -1,0 +1,123 @@
+SHORT POWER-OF-TWO CYCLES IN ALL ABELIAN K4 COVERS
+================================================
+
+Theorem
+-------
+Every finite graph cover of K4 with a positive number of sheets and abelian
+monodromy contains a simple cycle of length 4, 8, or 16. The positive sheet
+number is arbitrary, and connectedness is not assumed.
+
+This is a purely algebraic consequence of the explicit translation words in
+AFFINE_ALL_FIELDS_PROOF.txt. It covers even-order abelian groups and arbitrary
+composite sheet numbers as well as odd-order groups. No enumeration or finite
+cubic bound is used. Historical novelty has not been established.
+
+1. Reduction to a regular abelian action
+---------------------------------------
+Restrict the monodromy action to any one of its nonempty sheet orbits. This
+orbit corresponds to a connected component of the cover. Let G be the
+abelian monodromy group and H the stabilizer of one sheet in that orbit.
+Because G is abelian, all point stabilizers on the orbit equal H. Moreover,
+an element fixing one point fixes every point: for y=g(x) and h(x)=x,
+h(y)=h(g(x))=g(h(x))=g(x)=y. Thus H is exactly the kernel of this orbit
+action, and G/H acts faithfully, transitively, and regularly on the orbit.
+
+Identify the sheets in this component with the finite abelian group
+Q=G/H, written additively. Gauge the star edges 01,02,03 to identity by
+transporting sheet labels from the fiber at 0. The remaining directed edge
+maps are translations
+
+ 12: x -> x+a;   13: x -> x+b;   23: x -> x+c
+
+for a,b,c in Q. Their reverse maps subtract the corresponding shifts.
+The three simple base 4-cycles 01230,01320,02130 have shifts
+
+ a+c, b-c, b-a.
+
+A base square with translation t lifts to cycles of length 4*ord(t), where
+ord(0)=1. Indeed, each traversal adds t, and regular translation returns
+after exactly ord(t) traversals; the lifted vertices remain distinct before
+that return. Consequently, if 2t=0, the cover contains a simple C4 or C8.
+
+2. Choose two shifts not killed by two
+--------------------------------------
+We may assume that the component has no C4 or C8, since either would prove
+the theorem. Then none of the three square shifts is killed by two:
+
+ 2(a+c) != 0,   2(b-c) != 0,   2(b-a) != 0.
+
+At most one of a,b,c can be killed by two. If both a and c were, then a+c
+would be; if both b and c were, then b-c would be; if both a and b were,
+then b-a would be. Each possibility contradicts the preceding display.
+
+Permute the base labels 1,2,3 so that
+
+ 2a != 0 and 2b != 0.
+
+This is possible: the pair a,c can be changed to -a,c by swapping labels
+1 and 2; the pair b,c can be changed to -b,-c by taking new labels (1,2,3)
+to mean old labels (3,1,2). Changing a sign preserves being killed by two.
+In particular, a and b are nonzero. Absence of C4 also gives b-a != 0
+and a+c != 0 in the new labeling.
+
+3. The same explicit eight- and sixteen-cycle words
+--------------------------------------------------
+If b=-a, the eight-edge closed word
+
+ (0,1,2,3,0,1,3,2,0)
+
+starting at sheet 0 has vertices
+
+ (0,0),(1,0),(2,a),(3,a+c),(0,a+c),(1,a+c),(3,c),(2,0).
+
+Only equalities a=0 or a+c=0 could repeat a vertex within one color.
+Both are excluded, so this is a simple C8. We may therefore assume that
+a+b is nonzero, in addition to a,b,a-b being nonzero.
+
+The sixteen-edge word
+
+ (0,1,2,0,1,2,0,3,1,0,2,1,0,2,1,3,0)
+
+starting at sheet 0 closes because its total translation is zero. Its
+sixteen vertices are
+
+ (0,0),     (1,0),     (2,a),     (0,a),
+ (1,a),     (2,2a),    (0,2a),    (3,2a),
+ (1,2a-b),  (0,2a-b),  (2,2a-b),  (1,a-b),
+ (0,a-b),   (2,a-b),   (1,-b),    (3,0).
+
+Differences between same-color vertices, up to sign, belong to
+
+ {a,2a,b,a-b,a+b,2a-b}.
+
+All are nonzero if b != 2a. Then this is a simple C16. If b=2a, exchange
+base labels 2 and 3; this swaps a,b and replaces c by -c. The swapped word
+has the corresponding difference list
+
+ {b,2b,a,b-a,b+a,2b-a}.
+
+Every entry is nonzero unless a=2b. If b=2a and a=2b both hold, subtraction
+gives 3a=0, hence a+b=3a=0, contrary to the eight-cycle case already handled.
+Therefore one of the two sixteen-edge words is simple. The theorem follows.
+
+4. Transfer to the recorded 24-vertex bases
+-----------------------------------------
+For each recorded base 1,2,or3, take a uniform length-four K4 subdivision.
+Restrict any finite-sheet cover to its preimage and suppress lifted path
+interiors. If the induced K4 cover has abelian monodromy, the theorem gives
+a C4,C8,orC16 that expands to a simple C16,C32,orC64 in the original cover.
+There is no restriction on the sheet number. Only monodromy of this induced
+K4 cover needs to be abelian; the full original cover need not be abelian.
+
+5. Verification and limits
+-------------------------
+The integer symbolic identities and collision lists used above are the same
+translation identities already checked by verify_affine_all_fields.py.
+The additional argument is the regular-action reduction and the elementary
+observation that two shifts killed by two force a base-square lift of length
+4 or 8. No further enumeration or testing is needed.
+
+This theorem excludes all abelian-monodromy K4 covers. It does not exclude
+all solvable groups at composite degree, higher-dimensional affine groups,
+or arbitrary nonabelian monodromy. It does not settle Erdős Problem 64 and
+has not been formalized in Lean.

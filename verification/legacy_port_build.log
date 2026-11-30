@@ -1,0 +1,689 @@
+ℹ [1/179] Replayed Certificates
+info: Certificates.lean:209:0: 'Erdos64.Cert.base0_theta8' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:210:0: 'Erdos64.Cert.base1_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:211:0: 'Erdos64.Cert.base2_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:212:0: 'Erdos64.Cert.base3_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:213:0: 'Erdos64.Cert.four_simple_cubic_bases' depends on axioms: [propext, Quot.sound]
+ℹ [3172/3184] Replayed FiniteModel
+info: FiniteModel.lean:280:0: 'Erdos64.base0Theta8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteModel.lean:281:0: 'Erdos64.base1K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteModel.lean:282:0: 'Erdos64.base2K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteModel.lean:283:0: 'Erdos64.base3K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3178/3184] Replayed Rule30RelationalCore
+info: Rule30RelationalCore.lean:111:0: 'Rule30Submission.ClockMonoid.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30RelationalCore.lean:112:0: 'Rule30Submission.ClockMonoid.append' depends on axioms: [propext, Quot.sound]
+info: Rule30RelationalCore.lean:113:0: 'Rule30Submission.ClockMonoid.blocks' depends on axioms: [propext, Quot.sound]
+ℹ [3179/3184] Replayed Rule30Bridge
+info: Rule30Bridge.lean:131:0: 'Erdos64.PermutationCover.liftPath_relation_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:132:0: 'Erdos64.PermutationCover.concatenate_relation_certificates' depends on axioms: [propext, Quot.sound]
+info: Rule30Bridge.lean:133:0: 'Erdos64.PermutationCover.repeated_word_relation' depends on axioms: [propext, Quot.sound]
+info: Rule30Bridge.lean:134:0: 'Erdos64.base0_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:135:0: 'Erdos64.base1_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:136:0: 'Erdos64.base2_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:137:0: 'Erdos64.base3_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3183/3184] Built Audit (62s)
+info: Audit.lean:34:0: def Erdos64.CubicBound48 : Prop :=
+∀ (V : Type) [inst : Fintype V] [Nonempty V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],
+  Fintype.card V ≤ 48 → (∀ (v : V), G.degree v = 3) → Erdos64.HasDyadicCycle G
+info: Audit.lean:35:0: Erdos64.HasTargetCycle.{u_1} {V : Type u_1} (G : SimpleGraph V) : Prop
+info: Audit.lean:36:0: Erdos64.up_to_twelve_sheet_census_covers (bound : Erdos64.CubicBound48) {d : ℕ} (hd : 1 ≤ d) (hd12 : d ≤ 12) (i : Fin 4)
+  (C : Erdos64.PermutationCover (Erdos64.censusBase i) (Fin d)) : Erdos64.HasTargetCycle C.graph
+info: Audit.lean:37:0: Erdos64.eight_sheet_census_covers (bound : Erdos64.CubicBound48) (i : Fin 4)
+  (C : Erdos64.PermutationCover (Erdos64.censusBase i) (Fin 8)) : Erdos64.HasTargetCycle C.graph
+info: Audit.lean:38:0: Erdos64.base0_cover_target (bound : Erdos64.CubicBound48) {d : ℕ} (hd : 1 ≤ d) (hd12 : d ≤ 12)
+  (C : Erdos64.PermutationCover Erdos64.baseGraph0 (Fin d)) : Erdos64.HasTargetCycle C.graph
+info: Audit.lean:39:0: Erdos64.base1_cover_target (bound : Erdos64.CubicBound48) {d : ℕ} (hd : 1 ≤ d) (hd12 : d ≤ 12)
+  (C : Erdos64.PermutationCover Erdos64.baseGraph1 (Fin d)) : Erdos64.HasTargetCycle C.graph
+info: Audit.lean:40:0: Erdos64.base2_cover_target (bound : Erdos64.CubicBound48) {d : ℕ} (hd : 1 ≤ d) (hd12 : d ≤ 12)
+  (C : Erdos64.PermutationCover Erdos64.baseGraph2 (Fin d)) : Erdos64.HasTargetCycle C.graph
+info: Audit.lean:41:0: Erdos64.base3_cover_target (bound : Erdos64.CubicBound48) {d : ℕ} (hd : 1 ≤ d) (hd12 : d ≤ 12)
+  (C : Erdos64.PermutationCover Erdos64.baseGraph3 (Fin d)) : Erdos64.HasTargetCycle C.graph
+info: Audit.lean:42:0: Erdos64.census_cover_not_cubic_order_minimal {d : ℕ} (hd : 1 ≤ d) (i : Fin 4)
+  (C : Erdos64.PermutationCover (Erdos64.censusBase i) (Fin d)) (hfree : ¬Erdos64.HasDyadicCycle C.graph) :
+  ¬Erdos64.CubicOrderMinimal C.graph
+info: Audit.lean:43:0: Erdos64.census_cover_not_counterexample_order_minimal {d : ℕ} (hd : 1 ≤ d) (i : Fin 4)
+  (C : Erdos64.PermutationCover (Erdos64.censusBase i) (Fin d)) (hfree : ¬Erdos64.HasDyadicCycle C.graph) :
+  ¬Erdos64.CounterexampleOrderMinimal C.graph
+info: Audit.lean:45:0: 'Erdos64.up_to_twelve_sheet_census_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:46:0: 'Erdos64.eight_sheet_census_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:47:0: 'Erdos64.base0_cover_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:48:0: 'Erdos64.base1_cover_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:49:0: 'Erdos64.base2_cover_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:50:0: 'Erdos64.base3_cover_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:51:0: 'Erdos64.UniformK4.hasTargetCycle_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:52:0: 'Erdos64.UniformTheta.cycle_of_not_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:53:0: 'Erdos64.census_cover_not_cubic_order_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:54:0: 'Erdos64.CounterexampleOrderMinimal.cubicOrderMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:55:0: 'Erdos64.census_cover_not_counterexample_order_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:56:0: 'Erdos64.Cert.base0_theta8' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:57:0: 'Erdos64.Cert.base1_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:58:0: 'Erdos64.Cert.base2_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:59:0: 'Erdos64.Cert.base3_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:60:0: 'Erdos64.base0Theta8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:61:0: 'Erdos64.base1K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:62:0: 'Erdos64.base2K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:63:0: 'Erdos64.base3K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:64:0: 'Erdos64.PermutationCover.ofForward_graph_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:65:0: 'Erdos64.PermutationCover.eight_sheet_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:66:0: 'Erdos64.PermutationCover.liftPath_relation_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:67:0: 'Erdos64.PermutationCover.concatenate_relation_certificates' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:68:0: 'Erdos64.PermutationCover.repeated_word_relation' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.toUniform._proof_2|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.graphOfEdges._proof_3|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.PermutationCover.liftPath.eq_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformK4.not_cubic_order_minimal._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformK4.smaller_cubic_reduction._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.mk.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base0Paths|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base0Branch|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_4|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.eight_sheet_hasDyadicCycle|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.halfOpen_injective._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.mk._flat_ctor|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graphDecidable._proof_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.mk.injEq|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.k4PathIndex.match_1|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_3|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.baseGraph0|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.rec|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_6|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.cycleEdge._proof_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph1._aux_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.low_lt_high|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.canonical_transport|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.finish|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.ofWalk._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step._proof_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.branch|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.exists_isCycle|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.mk|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.noConfusionType|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base3_k4_dimensions|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward_transport_agrees|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformK4.not_cubic_order_minimal._proof_1_2|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.base3_rule30_path_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.ThetaCover.chooseEdge.congr_simp|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.mk|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graphDecidableAdj._proof_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.adjacent|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_3|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.completePairs._sunfold|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.cycleEdge_spec|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|_private.FiniteModel.0.Erdos64.FiniteThetaCertificate.toUniform._proof_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.instDecidableSimpleCubic24|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.edge_index_unique._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word.match_1|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base2K4Finite|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.ValidPath|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.recOn|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.concatenate_relation_certificates|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base0ThetaFinite|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base3Branches|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.adjacent|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.word.match_1.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.recOn|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.liftCycleSequence|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.rec|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.casesOn|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step_left|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base3Branch|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.labels|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base0|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.boundedSequence_of_cubic_bound|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.dyadic_mul|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.noConfusionType|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.mk.sizeOf_spec|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base2Paths|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.embed_injective|propext
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base2_k4_dimensions|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph0|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.mk._flat_ctor|
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4._sizeOf_1|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.interior|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.path_adj|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.base0_cover_target|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|_private.FiniteModel.0.Erdos64.FiniteK4Certificate.toUniform._proof_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base1K4|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformTheta.no_dyadic_contracted._proof_1_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.power.match_1.eq_2|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels._sizeOf_1|
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.eight_sheet_census_covers|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.CubicBound48|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.edgeAlphabet|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_adj._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph0._aux_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|_private.ThetaLift.0.Erdos64.UniformTheta.edgePath_adj._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.recOn|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.mk.injEq|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.power._sunfold|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step_right|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.neighborEquiv._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.neighborEquiv|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph._proof_3|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.mk.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.toUniform|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformTheta.not_cubic_order_minimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.fiber_card|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base1Path|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|_private.FiniteModel.0.Erdos64.FiniteK4Certificate.toUniform._proof_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.branch|propext
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformTheta.not_cubic_order_minimal._proof_1_2|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.fiberEquiv._proof_3|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.baseGraph3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph._proof_4|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.ctorIdx|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.interior_separation|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_7|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.branch|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.casesOn|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.cubic|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing._sizeOf_inst|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath_adj|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.ofWalk|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.length_pos|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.word.match_1.eq_2|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgeIndex|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.low|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.start|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk._flat_ctor|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.branch_injective|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.mk._flat_ctor|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.toCopy|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.recOn|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.inverse|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.completePairs.match_1|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.completePairs|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.seed._proof_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.ofForward|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformTheta.smaller_cubic_reduction._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.ctorIdx|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.labels.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_injective._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base0Theta8|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels._sizeOf_inst|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.mk.inj|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgeIndex.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.graphOfEdges._proof_1|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.Rel|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.length_pos|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward_graph_eq|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath_finish|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.baseGraph2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.halfOpen_injective|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graphDecidable|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.chooseEdge_spec|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.start|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.path_inj|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.card_vertices|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.power._unsafe_rec|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graph|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along._f|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base3Path|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.position|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath_injective|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.recOn|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along_zero|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.start|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies.eq_def|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.mk.congr_simp|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.branch_injective|propext
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.ofForward.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step_injective|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base2_simple_cubic|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|_private.ThetaLift.0.Erdos64.UniformTheta.position_le._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.mk.inj|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.recOn|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.mk.sizeOf_spec|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_adj._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.cycle_lifts|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.contracted.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.low_lt_high._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.labels|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.finish|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk.inj|
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformTheta.not_cubic_order_minimal._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.degree_eq_base|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.ctorIdx|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.Labels|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.seed.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.graphOfEdges._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.instDecidableValidPath|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.path_inj|propext
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformTheta.smaller_cubic_reduction|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.copies_length._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_7|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.expandedVertex_at|propext
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.instDecidableAdj|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.casesOn|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.toUniform._proof_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph._proof_2|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base1_simple_cubic|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.interior_separation|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath_adj|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath_zero|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base1Paths|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.cycleEdge._proof_2|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.neighborEquiv._proof_4|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta._sizeOf_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.path_inj|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.mk._flat_ctor|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base0Path|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.boundedCycleSequence_of_small|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.canonical_transport._proof_1_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.path|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.recOn|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|_private.K4Cover.0.Erdos64.K4Cover.hasDyadicCycle_of_small._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.ctorIdx|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.finish|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base3K4Finite|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.toUniform._proof_7|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|_private.ThetaCover.0.Erdos64.ThetaCover.boundedCycleSequence_of_small._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.rec|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.length_pos|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.cubic|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base2|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along_succ_apply|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.HasTargetCycle.hasDyadicCycle|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies_length|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.interior_separation|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base1Branch|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.neighborEquiv._proof_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.chooseEdge|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along._sunfold|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.mk._flat_ctor|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward_transport_of_lt|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along._unsafe_rec|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.HasTargetCycle|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.card_vertices|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.endpoints|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.transport|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.mk|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk.sizeOf_spec|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.power.match_1.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath_interior_eq_endpoints|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.ofWalk._proof_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjGraphOfEdges|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph_adj._simp_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.toUniform|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base0_simple_cubic|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.edge_index_unique._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.cycle_of_not_separated|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.length_pos|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.position_le|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk.injEq|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.mk.inj|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.interior_avoids|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.word.match_1.splitter|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.power.match_1|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.compose.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.cycleEdge|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.recOn|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.twelve_sheet_order|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.baseGraph1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.expandedVertex_injective|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base2K4|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformTheta.no_dyadic_contracted|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.mk|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.length_pos|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.liftCycleSequence._proof_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath_start|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.instDecidableAdj._proof_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.perm|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.mk.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.branch_injective|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graph._proof_2|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasDyadicCycle_of_small._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.copies_at._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_injective._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base2Branches|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.mk.sizeOf_spec|propext
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformK4.smaller_cubic_reduction|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.comp_end|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.CubicOrderMinimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|_private.ThetaLift.0.Erdos64.UniformTheta.edgePath_adj._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.blocks|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofEdgeLabels.eq_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies._unsafe_rec|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.start|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_7|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.power.match_1.splitter|
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.base1_cover_target|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base2Path|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.position.eq_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base1Branches|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.branchLift_injective|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_adj._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies._sunfold|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath_sheet_injective|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies._f|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph_adj._simp_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.same_seed_endpoints|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.path_inj|
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.CounterexampleOrderMinimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.k4PathIndex|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.four_simple_cubic_bases|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graph._proof_3|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_7|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base0_theta8|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.halfOpen_injective._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.base2_cover_target|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.comp_start|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.toUniform._proof_7|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.high|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.hasTargetCycle_of_small|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.vertex_injective|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.edge_index_unique._proof_1_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graph._proof_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.toCopy._proof_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_7|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base1_k4_length4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath_avoids|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step_involutive|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.neighborEquiv._proof_3|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.repeated_word_relation|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph._proof_3|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.start|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph_adj|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.canonical_finish|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath_finish|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.exists_dyadicCycle|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.casesOn|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.rec|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_of_lt|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word._f|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.censusBase.match_1|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph._proof_2|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.uniformTheta_relation_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.casesOn|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.ctorIdx|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.path|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.noConfusionType|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.graphOfEdges|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.mk._flat_ctor|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.neighborEquiv._proof_2|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|_private.FiniteModel.0.Erdos64.FiniteThetaCertificate.toUniform._proof_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.fiberEquiv._proof_2|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ForwardEdge|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta._sizeOf_inst|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word.eq_2|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.instDecidableAdj._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.ctorIdx|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.hasDyadicCycle_of_small|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.position_interior|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.fiberEquiv|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base2_k4_length4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.edge_index_unique._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base3|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.finish|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.toCopy._proof_2|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.neighborEquiv._proof_4|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.ofWalk._proof_6|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.mk.sizeOf_spec|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.mk.inj|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.toUniform._proof_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|_private.ThetaCover.0.Erdos64.ThetaCover.boundedCycleSequence_of_small._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|_private.FiniteModel.0.Erdos64.FiniteThetaCertificate.toUniform._proof_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.mk.injEq|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward_transport_of_gt|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.neighborEquiv._proof_2|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.neighborEquiv|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph._proof_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.compose|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.Adj|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.rec|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.graph._proof_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath_snd|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base1|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.path_injective|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.relation_word_iff_walk|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base0Branches|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath_interior_avoids|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.collision_of_not_separated|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath.eq_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graphDecidable._proof_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.interior_endpoints|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath_injective_of_base|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.ofForward._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.path|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing._sizeOf_1|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.HasDyadicCycle|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.branch_injective|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.append|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover._sizeOf_inst|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base3K4|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.hasCycleSequence_of_small|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.hasDyadicCycle_of_small|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjGraphOfEdges._proof_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_of_not_lt|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.branchLift|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_interior_avoids._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.censusBase|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.path_adj|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.toUniform._proof_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.edge_index_unique|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.casesOn|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base1K4Finite|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|_private.K4Cover.0.Erdos64.K4Cover.Labels.ofForward_perm_of_gt._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.ofWalk._proof_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graph._proof_4|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteThetaCertificate.toUniform._proof_2|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.path_adj|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.mk.injEq|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.fiberEquiv._proof_1|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.halfOpen_injective._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.base3_cover_target|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies.eq_2|
+info: Audit.lean:71:0: AUDIT_DECL|Main|_private.Main.0.Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.mk.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.edge_index_unique._proof_1_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.rec|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.finish|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.branch_injective|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward.eq_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.copies_at|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformK4.not_cubic_order_minimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|_private.ThetaLift.0.Erdos64.UniformTheta.position_interior._proof_1_2|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.mk|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.noConfusion|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence._sizeOf_1|
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.census_cover_not_counterexample_order_minimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofEdgeLabels_transport|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.comp_assoc|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.edge_index_unique._proof_1_6|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.mk.inj|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.length_ge|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath_start|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.toUniform._proof_1|
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|_private.Minimality.0.Erdos64.UniformK4.no_dyadic_contracted._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.readPath|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.base0_rule30_path_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base1_k4_dimensions|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.cycle_lifts|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.along.match_1|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.expandedVertex|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word._sunfold|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath_fst|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.embed.eq_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.low.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.degree_eq_three|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graphDecidable|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.edgeAlphabet.eq_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_8|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.UniformTheta.hasTargetCycle_of_small|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|_private.FiniteModel.0.Erdos64.FiniteK4Certificate.toUniform._proof_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.neighborEquiv._proof_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.ofForward_perm_of_gt|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4._sizeOf_inst|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.SimpleCubic24|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_5|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.casesOn|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_2|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.EdgeList|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.sequence_of_cubic_bound|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.census_cover_not_cubic_order_minimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.interior_avoids_branch|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.high.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.graphOfEdges._proof_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformTheta.separated_of_no_dyadic|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph3._aux_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.bases|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.completePairs._unsafe_rec|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.mk.sizeOf_spec|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing._proof_3|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.neighborEquiv._proof_3|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.pathRing._proof_4|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.Separated.eq_1|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.interior_avoids|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.embed|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.rec|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base3_k4_length4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.noConfusion|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.contracted|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallelRing._proof_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|_private.ThetaLift.0.Erdos64.UniformTheta.position_interior._proof_1_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_injective._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.canonical_start|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.interior_separation|propext
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.uniformK4_relation_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.interiors_disjoint|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaParallel|Erdos64.UniformTheta.parallel_hasCycle|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.labels.eq_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph2._aux_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base3Paths|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.noConfusionType|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word._unsafe_rec|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.degree_eq_three|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|_private.K4Cover.0.Erdos64.K4Cover.Labels.ofForward._proof_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.base1_rule30_path_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_injective._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover._sizeOf_1|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.ofWalk._proof_3|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.rec|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.vertex|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.neighborEquiv._proof_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.noConfusionType|propext
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.seed|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.base2_rule30_path_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Main|Erdos64.up_to_twelve_sheet_census_covers|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.mk._flat_ctor|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.ValidSubdivision|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.expandedVertex_adjacent|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofForward._proof_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|_private.K4Lift.0.Erdos64.UniformK4.edgePath_interior_avoids._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.ofForward_perm_of_lt|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.mk|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.liftPath_adj|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.instDecidableValidSubdivision|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.sequence_length_le_card|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.power._f|
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.step_ne_self|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph_adj|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.ofEdgeLabels|propext
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.casesOn|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base0_theta_dimensions|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.mk|
+info: Audit.lean:71:0: AUDIT_DECL|GraphCoverExamples|Erdos64.PermutationCover.eight_sheet_order|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.neighborEquiv|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformK4.contractedDecidable|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.edgePath|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph._proof_4|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.CounterexampleOrderMinimal.cubicOrderMinimal|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.graphDecidableAdj|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.base2Branch|propext
+info: Audit.lean:71:0: AUDIT_DECL|GraphCover|Erdos64.PermutationCover.reverse|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|_private.K4Cover.0.Erdos64.K4Cover.hasDyadicCycle_of_small._proof_1_2|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.pathRing|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|_private.ThetaLift.0.Erdos64.UniformTheta.edgePath_injective._proof_1_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.interior_avoids|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4.interior_avoids|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence.exists_isCycle|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.FiniteK4Certificate.path_adj|
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.noConfusionType|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word.eq_1|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word.eq_def|
+info: Audit.lean:71:0: AUDIT_DECL|K4Lift|Erdos64.UniformK4.edgePath_injective|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.path|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.CycleSequence._sizeOf_inst|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.mk.noConfusion|propext
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.Labels.mk.congr_simp|
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.readPath._proof_1|propext
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.word|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.base3_simple_cubic|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaCover|Erdos64.ThetaCover.Separated|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformK4|
+info: Audit.lean:71:0: AUDIT_DECL|Certificates|Erdos64.Cert.completePairs._f|
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.copies_at._proof_1_5|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.graph|Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|ThetaLift|Erdos64.UniformTheta.cycleEdge.eq_1|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|FiniteModel|Erdos64.UniformTheta.mk.injEq|propext
+info: Audit.lean:71:0: AUDIT_DECL|Minimality|Erdos64.UniformK4.no_dyadic_contracted|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|Erdos64.UniformPathRing.expand|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30Bridge|Erdos64.PermutationCover.liftPath_relation_certificate|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|Rule30RelationalCore|Rule30Submission.ClockMonoid.power|
+info: Audit.lean:71:0: AUDIT_DECL|K4Cover|Erdos64.K4Cover.card_vertices|propext,Classical.choice,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.CycleSequence.ofWalk._proof_1|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECL|CycleTransfer|_private.CycleTransfer.0.Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_4|propext,Quot.sound
+info: Audit.lean:71:0: AUDIT_DECLARATIONS|617
+Build completed successfully (3184 jobs).

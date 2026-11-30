@@ -1,0 +1,62 @@
+name = "erdos64lean"
+version = "0.2.0"
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Certificates"
+
+[[lean_lib]]
+name = "CycleTransfer"
+
+[[lean_lib]]
+name = "GraphCover"
+
+[[lean_lib]]
+name = "FiniteModel"
+
+[[lean_lib]]
+name = "K4Cover"
+
+[[lean_lib]]
+name = "ThetaCover"
+
+[[lean_lib]]
+name = "K4Lift"
+
+[[lean_lib]]
+name = "ThetaLift"
+
+[[lean_lib]]
+name = "ThetaParallel"
+
+[[lean_lib]]
+name = "Rule30RelationalCore"
+
+[[lean_lib]]
+name = "Rule30Bridge"
+
+[[lean_lib]]
+name = "GraphCoverExamples"
+
+[[lean_lib]]
+name = "Main"
+
+[[lean_lib]]
+name = "Minimality"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "Erdos64"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

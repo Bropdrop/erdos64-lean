@@ -1,0 +1,117 @@
+module
+
+import all Certificates
+import all CycleTransfer
+import all GraphCover
+import all FiniteModel
+import all K4Cover
+import all ThetaCover
+import all K4Lift
+import all ThetaLift
+import all ThetaParallel
+import all Rule30RelationalCore
+import all Rule30Bridge
+import all GraphCoverExamples
+import all Main
+import all Minimality
+import all Erdos64.Translation
+import all Erdos64.AbelianGauge
+import all Erdos64.AbelianCover
+import all Erdos64.AbelianSubdivision
+public import Lean.Util.CollectAxioms
+
+@[expose] public section
+
+/-!
+# Reproducible assumption audit
+
+The finite-sheet existence theorems take `CubicBound48` as an explicit
+parameter. It is deliberately printed below: an axiom dependency list does
+not list theorem parameters, so that list alone is not a completeness claim.
+
+The command at the end audits every kernel declaration belonging to every
+project proof module, including private helpers and generated declarations.
+Only Lean's three standard foundational axioms are permitted. No new axiom
+is introduced by this audit or by the mathematical modules.
+-/
+
+#print Erdos64.CubicBound48
+#check Erdos64.HasTargetCycle
+#check Erdos64.up_to_twelve_sheet_census_covers
+#check Erdos64.eight_sheet_census_covers
+#check Erdos64.base0_cover_target
+#check Erdos64.base1_cover_target
+#check Erdos64.base2_cover_target
+#check Erdos64.base3_cover_target
+#check Erdos64.census_cover_not_cubic_order_minimal
+#check Erdos64.census_cover_not_counterexample_order_minimal
+#check Erdos64.Translation.exists_short_cycle
+#check Erdos64.K4Cover.AbelianMonodromy
+#check Erdos64.K4Cover.exists_short_cycle_of_abelian
+#check Erdos64.K4Cover.hasDyadicCycle_of_abelian
+#check Erdos64.UniformK4.exists_scaled_cycle_of_abelian
+#check Erdos64.UniformK4.hasTargetCycle_of_abelian
+#check Erdos64.base1_cover_abelian
+#check Erdos64.base2_cover_abelian
+#check Erdos64.base3_cover_abelian
+
+#print axioms Erdos64.up_to_twelve_sheet_census_covers
+#print axioms Erdos64.eight_sheet_census_covers
+#print axioms Erdos64.base0_cover_target
+#print axioms Erdos64.base1_cover_target
+#print axioms Erdos64.base2_cover_target
+#print axioms Erdos64.base3_cover_target
+#print axioms Erdos64.UniformK4.hasTargetCycle_of_small
+#print axioms Erdos64.UniformTheta.cycle_of_not_separated
+#print axioms Erdos64.census_cover_not_cubic_order_minimal
+#print axioms Erdos64.CounterexampleOrderMinimal.cubicOrderMinimal
+#print axioms Erdos64.census_cover_not_counterexample_order_minimal
+#print axioms Erdos64.Cert.base0_theta8
+#print axioms Erdos64.Cert.base1_k4_length4
+#print axioms Erdos64.Cert.base2_k4_length4
+#print axioms Erdos64.Cert.base3_k4_length4
+#print axioms Erdos64.base0Theta8
+#print axioms Erdos64.base1K4
+#print axioms Erdos64.base2K4
+#print axioms Erdos64.base3K4
+#print axioms Erdos64.PermutationCover.ofForward_graph_eq
+#print axioms Erdos64.PermutationCover.eight_sheet_order
+#print axioms Erdos64.PermutationCover.liftPath_relation_certificate
+#print axioms Erdos64.PermutationCover.concatenate_relation_certificates
+#print axioms Erdos64.PermutationCover.repeated_word_relation
+#print axioms Erdos64.Translation.exists_short_cycle
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_abelian
+#print axioms Erdos64.K4Cover.hasDyadicCycle_of_abelian
+#print axioms Erdos64.UniformK4.exists_scaled_cycle_of_abelian
+#print axioms Erdos64.UniformK4.hasDyadicCycle_of_abelian
+#print axioms Erdos64.UniformK4.hasTargetCycle_of_abelian
+#print axioms Erdos64.base1_cover_abelian
+#print axioms Erdos64.base2_cover_abelian
+#print axioms Erdos64.base3_cover_abelian
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let owned : Array Name := #[`Certificates, `CycleTransfer, `GraphCover,
+    `FiniteModel, `K4Cover, `ThetaCover, `K4Lift, `ThetaLift, `ThetaParallel,
+    `Rule30RelationalCore, `Rule30Bridge, `GraphCoverExamples, `Main, `Minimality,
+    `Erdos64.Translation, `Erdos64.AbelianGauge, `Erdos64.AbelianCover,
+    `Erdos64.AbelianSubdivision]
+  let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
+  for modName in owned do
+    unless env.header.moduleNames.contains modName do
+      throwError "Audit module was not imported: {modName}"
+  let mut decls : Array (Name × Name) := #[]
+  for (name, _) in env.constants do
+    if let some idx := env.getModuleIdxFor? name then
+      let modName := env.header.moduleNames[idx.toNat]!
+      if owned.contains modName then
+        decls := decls.push (modName, name)
+  decls := decls.qsort fun a b => Name.quickLt a.2 b.2
+  for (modName, name) in decls do
+    let axs ← Lean.collectAxioms name
+    if axs.any (fun ax => !(allowed.contains ax)) then
+      throwError "Disallowed axioms in {name}: {axs}"
+    let axText := String.intercalate "," (axs.toList.map Name.toString)
+    logInfo m!"AUDIT_DECL|{modName}|{name}|{axText}"
+  logInfo m!"AUDIT_DECLARATIONS|{decls.size}"

@@ -1,0 +1,296 @@
+--- packet003/Audit.lean
++++ active/Audit.lean
+@@ -1,8 +1,26 @@
+-import Main
+-import Minimality
+-import GraphCoverExamples
+-import Rule30Bridge
+-import Lean.Util.CollectAxioms
++module
++
++import all Certificates
++import all CycleTransfer
++import all GraphCover
++import all FiniteModel
++import all K4Cover
++import all ThetaCover
++import all K4Lift
++import all ThetaLift
++import all ThetaParallel
++import all Rule30RelationalCore
++import all Rule30Bridge
++import all GraphCoverExamples
++import all Main
++import all Minimality
++import all Erdos64.Translation
++import all Erdos64.AbelianGauge
++import all Erdos64.AbelianCover
++import all Erdos64.AbelianSubdivision
++public import Lean.Util.CollectAxioms
++
++@[expose] public section
+ 
+ /-!
+ # Reproducible assumption audit
+@@ -27,6 +45,15 @@
+ #check Erdos64.base3_cover_target
+ #check Erdos64.census_cover_not_cubic_order_minimal
+ #check Erdos64.census_cover_not_counterexample_order_minimal
++#check Erdos64.Translation.exists_short_cycle
++#check Erdos64.K4Cover.AbelianMonodromy
++#check Erdos64.K4Cover.exists_short_cycle_of_abelian
++#check Erdos64.K4Cover.hasDyadicCycle_of_abelian
++#check Erdos64.UniformK4.exists_scaled_cycle_of_abelian
++#check Erdos64.UniformK4.hasTargetCycle_of_abelian
++#check Erdos64.base1_cover_abelian
++#check Erdos64.base2_cover_abelian
++#check Erdos64.base3_cover_abelian
+ 
+ #print axioms Erdos64.up_to_twelve_sheet_census_covers
+ #print axioms Erdos64.eight_sheet_census_covers
+@@ -52,13 +79,24 @@
+ #print axioms Erdos64.PermutationCover.liftPath_relation_certificate
+ #print axioms Erdos64.PermutationCover.concatenate_relation_certificates
+ #print axioms Erdos64.PermutationCover.repeated_word_relation
++#print axioms Erdos64.Translation.exists_short_cycle
++#print axioms Erdos64.K4Cover.exists_short_cycle_of_abelian
++#print axioms Erdos64.K4Cover.hasDyadicCycle_of_abelian
++#print axioms Erdos64.UniformK4.exists_scaled_cycle_of_abelian
++#print axioms Erdos64.UniformK4.hasDyadicCycle_of_abelian
++#print axioms Erdos64.UniformK4.hasTargetCycle_of_abelian
++#print axioms Erdos64.base1_cover_abelian
++#print axioms Erdos64.base2_cover_abelian
++#print axioms Erdos64.base3_cover_abelian
+ 
+ open Lean Elab Command in
+ run_cmd do
+   let env ← getEnv
+   let owned : Array Name := #[`Certificates, `CycleTransfer, `GraphCover,
+     `FiniteModel, `K4Cover, `ThetaCover, `K4Lift, `ThetaLift, `ThetaParallel,
+-    `Rule30RelationalCore, `Rule30Bridge, `GraphCoverExamples, `Main, `Minimality]
++    `Rule30RelationalCore, `Rule30Bridge, `GraphCoverExamples, `Main, `Minimality,
++    `Erdos64.Translation, `Erdos64.AbelianGauge, `Erdos64.AbelianCover,
++    `Erdos64.AbelianSubdivision]
+   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
+   for modName in owned do
+     unless env.header.moduleNames.contains modName do
+--- packet003/Certificates.lean
++++ active/Certificates.lean
+@@ -1,4 +1,8 @@
+-import Std
++module
++
++public import Std
++
++@[expose] public section
+ 
+ /-!
+ # Exact subdivision certificates for four 24-vertex Erdős 64 bases
+--- packet003/CycleTransfer.lean
++++ active/CycleTransfer.lean
+@@ -1,4 +1,8 @@
+-import Mathlib.Combinatorics.SimpleGraph.CycleGraph
++module
++
++public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
++
++@[expose] public section
+ 
+ /-!
+ # Exact cycle expansion through a uniform subdivision
+--- packet003/FiniteModel.lean
++++ active/FiniteModel.lean
+@@ -1,5 +1,9 @@
+-import Certificates
+-import Mathlib.Combinatorics.SimpleGraph.Finite
++module
++
++public import Certificates
++public import Mathlib.Combinatorics.SimpleGraph.Finite
++
++@[expose] public section
+ 
+ /-!
+ # Finite graph models and indexed uniform subdivisions
+--- packet003/GraphCover.lean
++++ active/GraphCover.lean
+@@ -1,5 +1,9 @@
+-import Mathlib.Combinatorics.SimpleGraph.Finite
+-import Mathlib.Tactic
++module
++
++public import Mathlib.Combinatorics.SimpleGraph.Finite
++public import Mathlib.Tactic
++
++@[expose] public section
+ 
+ /-!+# Arbitrary permutation covers and path lifting
+ 
+--- packet003/GraphCoverExamples.lean
++++ active/GraphCoverExamples.lean
+@@ -1,4 +1,8 @@
+-import GraphCover
++module
++
++public import GraphCover
++
++@[expose] public section
+ 
+ /-!
+ # Scope of the arbitrary-permutation cover model
+--- packet003/K4Cover.lean
++++ active/K4Cover.lean
+@@ -1,7 +1,11 @@
+-import Mathlib.Combinatorics.SimpleGraph.Finite
+-import Mathlib.Combinatorics.SimpleGraph.Paths
+-import Mathlib.Tactic
+-import CycleTransfer
++module
++
++public import Mathlib.Combinatorics.SimpleGraph.Finite
++public import Mathlib.Combinatorics.SimpleGraph.Paths
++public import Mathlib.Tactic
++public import CycleTransfer
++
++@[expose] public section
+ 
+ /-!
+ # Arbitrary permutation covers of K₄ and the external finite cubic bound
+@@ -25,8 +29,8 @@
+ 
+ Published source: Guillaume Ducoffe and Bogdan Dumitru, "Towards a more structured
+ search for Erdős-Gyárfás counter-examples", arXiv:2609.28594v1, Theorem 5.1,
+-https://arxiv.org/html/2609.28594v1.  This specializes its minimum-degree-three
+-statement to nonempty cubic graphs of order at most 48.  The external finite
++https://arxiv.org/html/2609.28594v1.  This records the published cubic-graph
++clause for nonempty graphs of order at most 48.  The external finite
+ computation has not been translated into a Lean proof in this project. -/
+ def CubicBound48 : Prop :=
+   ∀ (V : Type) [Fintype V] [Nonempty V] (G : SimpleGraph V)
+--- packet003/K4Lift.lean
++++ active/K4Lift.lean
+@@ -1,6 +1,10 @@
+-import FiniteModel
+-import GraphCover
+-import K4Cover
++module
++
++public import FiniteModel
++public import GraphCover
++public import K4Cover
++
++@[expose] public section
+ 
+ /-!
+ # Lifting a uniform K₄ subdivision through arbitrary permutation covers
+@@ -35,9 +39,9 @@
+   exact Prod.ext (U.branch_injective (congrArg (fun p : V × Fin d => p.1) h))
+     (congrArg (fun p : V × Fin d => p.2) h)
+ 
+-private def low (x y : Fin 4 × Fin d) := if x.1 < y.1 then x else y
+-private def high (x y : Fin 4 × Fin d) := if x.1 < y.1 then y else x
+-private def edgeIndex (x y : Fin 4 × Fin d) (j : Nat) :=
++def low (x y : Fin 4 × Fin d) := if x.1 < y.1 then x else y
++def high (x y : Fin 4 × Fin d) := if x.1 < y.1 then y else x
++def edgeIndex (x y : Fin 4 × Fin d) (j : Nat) :=
+   if x.1 < y.1 then j else L - j
+ 
+ private theorem low_lt_high (U : UniformK4 B L) (C : PermutationCover B (Fin d))
+--- packet003/Main.lean
++++ active/Main.lean
+@@ -1,6 +1,10 @@
+-import K4Lift
+-import ThetaParallel
+-import Rule30Bridge
++module
++
++public import K4Lift
++public import ThetaParallel
++public import Rule30Bridge
++
++@[expose] public section
+ 
+ /-!+# Four census bases: arbitrary covers on at most twelve sheets
+ 
+--- packet003/Minimality.lean
++++ active/Minimality.lean
+@@ -1,4 +1,8 @@
+-import Main
++module
++
++public import Main
++
++@[expose] public section
+ 
+ /-!
+ # Unconditional compression of a hypothetical counterexample
+--- packet003/Rule30Bridge.lean
++++ active/Rule30Bridge.lean
+@@ -1,6 +1,10 @@
+-import Rule30RelationalCore
+-import GraphCover
+-import FiniteModel
++module
++
++public import Rule30RelationalCore
++public import GraphCover
++public import FiniteModel
++
++@[expose] public section
+ 
+ /-!
+ # Applying the Rule30 repository's exact relation calculus to graph covers
+--- packet003/Rule30RelationalCore.lean
++++ active/Rule30RelationalCore.lean
+@@ -1,4 +1,8 @@
+-import Mathlib.Tactic
++module
++
++public import Mathlib.Tactic
++
++@[expose] public section
+ 
+ /-!
+ # Generic relational calculus reused from the Rule30 repository
+--- packet003/ThetaCover.lean
++++ active/ThetaCover.lean
+@@ -1,4 +1,8 @@
+-import K4Cover
++module
++
++public import K4Cover
++
++@[expose] public section
+ 
+ /-!
+ # The contracted theta cover
+--- packet003/ThetaLift.lean
++++ active/ThetaLift.lean
+@@ -1,7 +1,11 @@
+-import GraphCover
+-import FiniteModel
+-import ThetaCover
+-import CycleTransfer
++module
++
++public import GraphCover
++public import FiniteModel
++public import ThetaCover
++public import CycleTransfer
++
++@[expose] public section
+ 
+ namespace Erdos64
+ namespace UniformTheta
+--- packet003/ThetaParallel.lean
++++ active/ThetaParallel.lean
+@@ -1,4 +1,8 @@
+-import ThetaLift
++module
++
++public import ThetaLift
++
++@[expose] public section
+ 
+ /-!
+ # Parallel contracted theta edges produce an actual simple cycle

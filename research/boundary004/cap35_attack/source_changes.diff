@@ -1,0 +1,22 @@
+--- upstream/generate_triangle_certificate_v34.cpp
++++ cap35/generate_triangle_certificate_cap35.cpp
+@@ -14,7 +14,7 @@
+ namespace {
+ 
+ constexpr int kSide = SIDE;
+-static_assert(kSide >= 7 && kSide <= 34, "SIDE must be between 7 and 34");
++static_assert(kSide >= 7 && kSide <= 35, "SIDE must be between 7 and 35");
+ 
+ constexpr std::array<char, 8> kMagic{{'E', 'G', '7', '0', 'T', 'R', 'I', '1'}};
+ constexpr std::uint8_t kFlagC8 = 1U;
+--- upstream/verify_triangle_certificate_v34.cpp
++++ cap35/verify_triangle_certificate_cap35.cpp
+@@ -10,7 +10,7 @@
+ #include <vector>
+ 
+ namespace {
+-constexpr int kMaximumSide = 34;
++constexpr int kMaximumSide = 35;
+ constexpr std::array<char, 8> kMagic{{'E', 'G', '7', '0', 'T', 'R', 'I', '1'}};
+ constexpr std::uint8_t kFlagC8 = 1U;
+ constexpr std::uint8_t kFlagC16 = 2U;

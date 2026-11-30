@@ -1,0 +1,3938 @@
+{
+  "allowed_foundational_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audited_declaration_count": 614,
+  "commands": [
+    {
+      "exit_code": 0,
+      "log": "verification/certificate-regeneration.log",
+      "log_sha256": "0cb6c425260f87dc2644acae7fd42467b4c340edda67b853acd2e9a2ae2dcf5a",
+      "step": "certificate-regeneration"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/lean-version.log",
+      "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+      "step": "lean-version"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-Certificates.log",
+      "log_sha256": "f102ef2ee667963c2a0441a7876cba1070bba463037dbc91e51021820f5f380c",
+      "step": "build-Certificates"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-CycleTransfer.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-CycleTransfer"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-GraphCover.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-GraphCover"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-FiniteModel.log",
+      "log_sha256": "ae54694b8b5db0515055b90966d3eedec82735aab044e5f04c152a0cce88c4dc",
+      "step": "build-FiniteModel"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-K4Cover.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-K4Cover"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-ThetaCover.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-ThetaCover"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-K4Lift.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-K4Lift"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-ThetaLift.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-ThetaLift"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-ThetaParallel.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-ThetaParallel"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-Rule30RelationalCore.log",
+      "log_sha256": "eb4b1c3f7095f025d4dab04ef2a5c7382da43214f4ab601d4336335111a11b11",
+      "step": "build-Rule30RelationalCore"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-Rule30Bridge.log",
+      "log_sha256": "9d8c6aa430a7bdebf46b1f34aa2a9a01b58571b13857d063783d0c45dea02e93",
+      "step": "build-Rule30Bridge"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-GraphCoverExamples.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-GraphCoverExamples"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-Main.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-Main"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/build-Minimality.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "step": "build-Minimality"
+    },
+    {
+      "exit_code": 0,
+      "log": "verification/axiom-audit.log",
+      "log_sha256": "59fa00645098d5ff78b39d0ab49fe87513c6a9392049b22adede242e328081bd",
+      "step": "axiom-audit"
+    }
+  ],
+  "declarations": {
+    "Erdos64.Cert.Adj": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.EdgeList": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.SimpleCubic24": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.ValidPath": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.ValidSubdivision": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base0": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base0Branches": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base0Paths": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base0_simple_cubic": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base0_theta8": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base0_theta_dimensions": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base1": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base1Branches": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base1Paths": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base1_k4_dimensions": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base1_k4_length4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base1_simple_cubic": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base2": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base2Branches": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base2Paths": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base2_k4_dimensions": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base2_k4_length4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base2_simple_cubic": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base3": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base3Branches": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base3Paths": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base3_k4_dimensions": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base3_k4_length4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.base3_simple_cubic": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.bases": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.completePairs": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.completePairs._f": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.completePairs._sunfold": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.completePairs._unsafe_rec": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.completePairs.match_1": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.endpoints": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.four_simple_cubic_bases": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.instDecidableAdj": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.instDecidableAdj._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.instDecidableAdj._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.instDecidableSimpleCubic24": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.instDecidableValidPath": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.instDecidableValidSubdivision": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Certificates"
+    },
+    "Erdos64.Cert.interior": {
+      "axioms": [],
+      "module": "Certificates"
+    },
+    "Erdos64.CounterexampleOrderMinimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.CounterexampleOrderMinimal.cubicOrderMinimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.CubicBound48": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.CubicOrderMinimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.CycleSequence": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence._sizeOf_1": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence._sizeOf_inst": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.adjacent": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.casesOn": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ctorIdx": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique._proof_1_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.edge_index_unique._proof_1_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.exists_isCycle": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.length_ge": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.mk": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.mk._flat_ctor": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.mk.inj": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.mk.injEq": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.mk.noConfusion": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.mk.sizeOf_spec": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.noConfusion": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.noConfusionType": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk._proof_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk._proof_4": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk._proof_5": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.ofWalk._proof_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.rec": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.recOn": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.toCopy": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.toCopy._proof_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.toCopy._proof_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.vertex": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.CycleSequence.vertex_injective": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.FiniteK4Certificate": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.branch_injective": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.casesOn": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.finish": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.interior_avoids": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.interior_separation": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.length_pos": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.mk": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.mk._flat_ctor": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.path_adj": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.path_inj": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.rec": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.recOn": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.start": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_4": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_5": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteK4Certificate.toUniform._proof_7": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.branch_injective": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.casesOn": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.finish": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.interior_avoids": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.interior_separation": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.length_pos": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.mk": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.mk._flat_ctor": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.path_adj": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.path_inj": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.rec": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.recOn": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.start": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_4": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_5": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.FiniteThetaCertificate.toUniform._proof_7": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.HasDyadicCycle": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.HasTargetCycle": {
+      "axioms": [],
+      "module": "Main"
+    },
+    "Erdos64.HasTargetCycle.hasDyadicCycle": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.K4Cover.Labels": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels._sizeOf_1": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels._sizeOf_inst": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.casesOn": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ctorIdx": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.inverse": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk._flat_ctor": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk.congr_simp": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk.inj": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk.injEq": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk.noConfusion": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.mk.sizeOf_spec": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.noConfusion": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.noConfusionType": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward_perm_of_gt": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward_perm_of_gt._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.ofForward_perm_of_lt": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.perm": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.rec": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.Labels.recOn": {
+      "axioms": [],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.card_vertices": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.cubic": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.degree_eq_three": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.eight_sheet_hasDyadicCycle": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graph": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graph._proof_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graph._proof_2": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graphDecidable": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graphDecidable._proof_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graph_adj": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.graph_adj._simp_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.hasCycleSequence_of_small": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.hasDyadicCycle_of_small": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.hasDyadicCycle_of_small._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.hasDyadicCycle_of_small._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv._proof_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv._proof_2": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv._proof_3": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv._proof_4": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv._proof_5": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.K4Cover.neighborEquiv._proof_6": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.PermutationCover": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.ForwardEdge": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover._sizeOf_1": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover._sizeOf_inst": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along._f": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along._sunfold": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along._unsafe_rec": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along.match_1": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along_succ_apply": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.along_zero": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.card_vertices": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.casesOn": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.concatenate_relation_certificates": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.ctorIdx": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.degree_eq_base": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.edgeAlphabet": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.edgeAlphabet.eq_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.eight_sheet_order": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.fiberEquiv": {
+      "axioms": [],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.fiberEquiv._proof_1": {
+      "axioms": [],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.fiberEquiv._proof_2": {
+      "axioms": [],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.fiberEquiv._proof_3": {
+      "axioms": [],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.fiberEquiv._proof_4": {
+      "axioms": [],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.fiber_card": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.graph": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.graph._proof_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.graph._proof_2": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.graphDecidableAdj": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.graphDecidableAdj._proof_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath.eq_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.PermutationCover.liftPath_adj": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath_fst": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath_injective_of_base": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath_relation_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.liftPath_sheet_injective": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath_snd": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.liftPath_zero": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.mk": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.mk._flat_ctor": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.mk.congr_simp": {
+      "axioms": [],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.mk.inj": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.mk.injEq": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.mk.noConfusion": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.mk.sizeOf_spec": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.neighborEquiv": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.neighborEquiv._proof_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.neighborEquiv._proof_2": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.neighborEquiv._proof_3": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.neighborEquiv._proof_4": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.neighborEquiv._proof_5": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.neighborEquiv._proof_6": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.noConfusion": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.noConfusionType": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.ofEdgeLabels": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofEdgeLabels.eq_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofEdgeLabels_transport": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward._proof_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward.eq_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward_graph_eq": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward_transport_agrees": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward_transport_of_gt": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.ofForward_transport_of_lt": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.rec": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.recOn": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.relation_word_iff_walk": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.repeated_word_relation": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.reverse": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.transport": {
+      "axioms": [],
+      "module": "GraphCover"
+    },
+    "Erdos64.PermutationCover.twelve_sheet_order": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "GraphCoverExamples"
+    },
+    "Erdos64.PermutationCover.uniformK4_relation_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.PermutationCover.uniformTheta_relation_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.ThetaCover.Labels": {
+      "axioms": [],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.Separated": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.Separated.eq_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.boundedCycleSequence_of_small": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.boundedCycleSequence_of_small._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.boundedCycleSequence_of_small._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.card_vertices": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.chooseEdge": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.chooseEdge.congr_simp": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.ThetaCover.chooseEdge_spec": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.collision_of_not_separated": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.cubic": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.degree_eq_three": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graph": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graph._proof_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graph._proof_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graphDecidable": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graphDecidable._proof_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graph_adj": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.graph_adj._simp_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.neighborEquiv": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.neighborEquiv._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.neighborEquiv._proof_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step._proof_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step_injective": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step_involutive": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step_left": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step_ne_self": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.ThetaCover.step_right": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaCover"
+    },
+    "Erdos64.UniformK4": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4._sizeOf_1": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4._sizeOf_inst": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.branch": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.branchLift": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.branchLift_injective": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.branch_injective": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.casesOn": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.contracted": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.contracted.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.contractedDecidable": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.ctorIdx": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.cycle_lifts": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath.eq_1": {
+      "axioms": [
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_adj": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_adj._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_adj._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_adj._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_finish": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_injective": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_injective._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_injective._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_injective._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_injective._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_interior_avoids": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_interior_avoids._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_interior_avoids._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_interior_eq_endpoints": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.edgePath_start": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.finish": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.hasDyadicCycle_of_small": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasDyadicCycle_of_small._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.hasTargetCycle_of_small._proof_1_7": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.interior_avoids": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.interior_separation": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.labels": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.labels.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.length_pos": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.liftCycleSequence": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.liftCycleSequence._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.mk": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.mk._flat_ctor": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.mk.inj": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.mk.injEq": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.mk.noConfusion": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.mk.sizeOf_spec": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.noConfusion": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.noConfusionType": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.no_dyadic_contracted": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.no_dyadic_contracted._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.not_cubic_order_minimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.not_cubic_order_minimal._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.not_cubic_order_minimal._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.path": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.pathRing": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.pathRing._proof_7": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "Erdos64.UniformK4.path_adj": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.path_inj": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.rec": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.recOn": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformK4.smaller_cubic_reduction": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.smaller_cubic_reduction._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformK4.start": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformPathRing": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing._sizeOf_1": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing._sizeOf_inst": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.adjacent": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.branch": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.branch_injective": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.casesOn": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.ctorIdx": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.exists_dyadicCycle": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.exists_isCycle": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expand": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_adjacent._proof_1_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_at": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.expandedVertex_injective": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.finish": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.halfOpen_injective": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.halfOpen_injective._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.halfOpen_injective._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.halfOpen_injective._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.interior_avoids_branch": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.interiors_disjoint": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.length_pos": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.mk": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.mk._flat_ctor": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.mk.inj": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.mk.injEq": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.mk.noConfusion": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.mk.sizeOf_spec": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.noConfusion": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.noConfusionType": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.path": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.path_injective": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.rec": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.recOn": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformPathRing.start": {
+      "axioms": [],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.UniformTheta": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta._sizeOf_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta._sizeOf_inst": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.branch": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.branch_injective": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.casesOn": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.ctorIdx": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.cycleEdge": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.cycleEdge._proof_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.cycleEdge._proof_2": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.cycleEdge.eq_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.cycleEdge_spec": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.cycle_lifts": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.cycle_of_not_separated": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.edgePath": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_adj": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_adj._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_adj._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_avoids": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_finish": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_injective": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_injective._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.edgePath_start": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.embed": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.embed.eq_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.embed_injective": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.finish": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.hasTargetCycle_of_small._proof_1_7": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.UniformTheta.interior_avoids": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.interior_endpoints": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.interior_separation": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.labels": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.labels.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.length_pos": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.mk": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.mk._flat_ctor": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.mk.inj": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.mk.injEq": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.mk.noConfusion": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.mk.sizeOf_spec": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.noConfusion": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.noConfusionType": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.no_dyadic_contracted": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.no_dyadic_contracted._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.not_cubic_order_minimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.not_cubic_order_minimal._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.not_cubic_order_minimal._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.parallelRing": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_3": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_4": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_6": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_7": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallelRing._proof_8": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.parallel_hasCycle": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaParallel"
+    },
+    "Erdos64.UniformTheta.path": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.pathRing": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_3": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_4": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_5": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_6": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.pathRing._proof_7": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.path_adj": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.path_inj": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.position": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.position.eq_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.position_interior": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.position_interior._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.position_interior._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.position_le": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.position_le._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.rec": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.recOn": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.UniformTheta.same_seed_endpoints": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.seed": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.seed._proof_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.seed.eq_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "ThetaLift"
+    },
+    "Erdos64.UniformTheta.separated_of_no_dyadic": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.smaller_cubic_reduction": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.smaller_cubic_reduction._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.UniformTheta.start": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base0Branch": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base0Path": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base0Theta8": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base0ThetaFinite": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base0_cover_target": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.base0_rule30_path_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.base1Branch": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base1K4": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base1K4Finite": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base1Path": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base1_cover_target": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.base1_rule30_path_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.base2Branch": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base2K4": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base2K4Finite": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base2Path": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base2_cover_target": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.base2_rule30_path_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.base3Branch": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base3K4": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base3K4Finite": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base3Path": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.base3_cover_target": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.base3_rule30_path_certificate": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30Bridge"
+    },
+    "Erdos64.baseGraph0": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.baseGraph1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.baseGraph2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.baseGraph3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.boundedSequence_of_cubic_bound": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.censusBase": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.censusBase.match_1": {
+      "axioms": [],
+      "module": "Main"
+    },
+    "Erdos64.census_cover_not_counterexample_order_minimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.census_cover_not_cubic_order_minimal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Minimality"
+    },
+    "Erdos64.dyadic_mul": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "CycleTransfer"
+    },
+    "Erdos64.eight_sheet_census_covers": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Erdos64.graphOfEdges": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.graphOfEdges._proof_1": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.graphOfEdges._proof_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph0": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph0._aux_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph1._aux_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph2._aux_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjBaseGraph3._aux_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjGraphOfEdges": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.instDecidableRelFinOfNatNatAdjGraphOfEdges._proof_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.k4PathIndex": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.k4PathIndex.match_1": {
+      "axioms": [],
+      "module": "FiniteModel"
+    },
+    "Erdos64.readPath": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.readPath._proof_1": {
+      "axioms": [
+        "propext"
+      ],
+      "module": "FiniteModel"
+    },
+    "Erdos64.sequence_length_le_card": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.sequence_of_cubic_bound": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "K4Cover"
+    },
+    "Erdos64.up_to_twelve_sheet_census_covers": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Main"
+    },
+    "Rule30Submission.ClockMonoid.Rel": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.append": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.blocks": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.compose": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.compose.eq_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies._f": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies._sunfold": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies._unsafe_rec": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies.eq_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies.eq_2": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies.eq_def": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies_at": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies_at._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies_at._proof_1_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies_length": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.copies_length._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.path": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.power": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.power._f": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.power._sunfold": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.power._unsafe_rec": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.power.match_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word._f": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word._sunfold": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word._unsafe_rec": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word.eq_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word.eq_2": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word.eq_def": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "Rule30Submission.ClockMonoid.word.match_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "_private.CycleTransfer.0.Erdos64.CycleSequence.successor_of_sub_val_one._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "CycleTransfer"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.canonical_finish": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.canonical_start": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.canonical_transport": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.canonical_transport._proof_1_5": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.edgeIndex": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.edgeIndex.eq_1": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.edgePath_of_lt": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.edgePath_of_not_lt": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.high": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.high.eq_1": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_1": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_2": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.interior_eq_canonical_endpoints._proof_1_4": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.low": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.low.eq_1": {
+      "axioms": [],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.low_lt_high": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.K4Lift.0.Erdos64.UniformK4.low_lt_high._proof_1_3": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "K4Lift"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.comp_assoc": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.comp_end": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.comp_start": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.power.match_1.eq_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.power.match_1.eq_2": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.power.match_1.splitter": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.word.match_1.eq_1": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.word.match_1.eq_2": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    },
+    "_private.Rule30RelationalCore.0.Rule30Submission.ClockMonoid.word.match_1.splitter": {
+      "axioms": [],
+      "module": "Rule30RelationalCore"
+    }
+  },
+  "declarations_by_module": {
+    "Certificates": 44,
+    "CycleTransfer": 84,
+    "FiniteModel": 131,
+    "GraphCover": 36,
+    "GraphCoverExamples": 29,
+    "K4Cover": 52,
+    "K4Lift": 63,
+    "Main": 18,
+    "Minimality": 21,
+    "Rule30Bridge": 12,
+    "Rule30RelationalCore": 40,
+    "ThetaCover": 30,
+    "ThetaLift": 43,
+    "ThetaParallel": 11
+  },
+  "dependency_acquisition": "Existing configured runner; dependency retrieval not performed by this audit.",
+  "dependency_pins": {
+    "Cli": {
+      "revision": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "url": "https://github.com/leanprover/lean4-cli"
+    },
+    "LeanSearchClient": {
+      "revision": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    "Qq": {
+      "revision": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    "aesop": {
+      "revision": "4a174c490d8707121c4a9290800489f105d85e07",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    "batteries": {
+      "revision": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    "importGraph": {
+      "revision": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    "mathlib": {
+      "revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    "plausible": {
+      "revision": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    "proofwidgets": {
+      "revision": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    }
+  },
+  "external_hypotheses": [
+    "Erdos64.CubicBound48 (explicit theorem parameter)"
+  ],
+  "external_hypothesis_scope": "The bounded-sheet cycle-existence theorems take this parameter; the minimality reduction does not.",
+  "finished_utc": "2026-11-30T04:19:50.697160+00:00",
+  "input_sha256": {
+    "data/base0.json": "f25a1ccabd9237a2941d737e219fefb27c514793add307d4ed92c8ca4f383750",
+    "data/base1.json": "7b68f0a5b61af35b0a86daaece850058bb236324cd3756bce6882341ca1a36ed",
+    "data/base2.json": "68197a77a0d13906215722aa262c33f1e0c198c69d5bc19ee9dcc867e159b91f",
+    "data/base3.json": "cb80bd0c2474089b7f1585d485187c1bf382c387ea58269204ea3c8826e82a25",
+    "data/theta8_base0_certificate.json": "c3f60ab7452a06bd7c36caf0541990a94f9fa02e539d5c5c42bf96a942f78998",
+    "data/uniform_k4_search.json": "8576934692b5db68fb039e044d954d2d063fccf504999febb41c47727353ffcb"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "lean_version_output": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "metadata_sha256": {
+    "generate_certificates.py": "dd64b3d340ad4e13a4864d4cf8ae33b6dc47f39a782d0f0d8a57a37f3f0a532e",
+    "lake-manifest.json": "922e6c2b1f9666a515c3a41fba55db146554fa09246d417c65d4ff20bad77c9c",
+    "lakefile.toml": "629a41b851ea8bbfa4deae4a2bf04dd2bf3866fb3d3636597343b2fe015b0722",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "verify.py": "46b38750a76bd84ad71d100f1ed6ce07c0723bc14c61764c2621083f4aaff607"
+  },
+  "mode": "existing_runner",
+  "module_order": [
+    "Certificates",
+    "CycleTransfer",
+    "GraphCover",
+    "FiniteModel",
+    "K4Cover",
+    "ThetaCover",
+    "K4Lift",
+    "ThetaLift",
+    "ThetaParallel",
+    "Rule30RelationalCore",
+    "Rule30Bridge",
+    "GraphCoverExamples",
+    "Main",
+    "Minimality",
+    "Audit"
+  ],
+  "source_sha256": {
+    "Audit.lean": "ea76e036ed06a8a67941e04f3345a4a662d6879ff17303ac7e64b099ac8360b2",
+    "Certificates.lean": "3f56e5fc8e68398a55a0b1ef213898e3b5cba48131760f0ae63213eed08982f5",
+    "CycleTransfer.lean": "b2c624e0bc08f84a6b7b0bc797be50184028b41a12749221feeb5c82c16dfc33",
+    "FiniteModel.lean": "f8d77b42da7056fbfce5ff947f58fe37cf2f0ddeceab80aa31da079a723ae9a3",
+    "GraphCover.lean": "2390fbe9e08572362e06f241f000015d334a66b9493ced9bd18fb7fa14eddaa9",
+    "GraphCoverExamples.lean": "701076d9efa7d7f662d8e79b49b6c007fab674f9d9914bc75f870eab981653fe",
+    "K4Cover.lean": "6a9ab29185edf1ed0532247c16655f26f8ec23c8ae924767c5e97cff87f5f3c1",
+    "K4Lift.lean": "0d36e90dca924076c3c1b750dc15a7b38d703ab9c13774afef73c19bbb580c3d",
+    "Main.lean": "2f1d3763d723052e8b0035913d7ff7e30213ddd33c94013f5a75c5d7536c7b26",
+    "Minimality.lean": "5061cd75926b76a78df001dd8c82609709843d76d798b918cdde2b78691c0ef1",
+    "Rule30Bridge.lean": "012832c2a9c986ecb0f7cea92642cd70a78e8c088931c9415455fcfe5a52226c",
+    "Rule30RelationalCore.lean": "3d4a8224d6bc7e2b89af9f006a1fad4e44e2baf1ad00912492fe43126227303f",
+    "ThetaCover.lean": "f2060d98011aef84ea39ad191306a3db63988ce6234372115529593ec9240462",
+    "ThetaLift.lean": "8050cc13e72ddccbc73da71669e399a64edf167e1fbd6ba20050e299cb17b485",
+    "ThetaParallel.lean": "071c72d588ff62b9bf06fe7781cae60e0471abe906c54ac693aec218a2a44c49"
+  },
+  "started_utc": "2026-11-30T04:18:05.826533+00:00",
+  "status": "passed"
+}

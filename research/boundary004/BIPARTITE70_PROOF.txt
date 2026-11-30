@@ -1,0 +1,209 @@
+EVERY SIMPLE CUBIC BIPARTITE GRAPH THROUGH ORDER 70 HAS A C4, C8 OR C16
+Research proof and computation record - 30 November 2026
+
+Statement and status
+--------------------
+Every finite, nonempty, simple cubic bipartite graph with at most 70 vertices
+contains a simple cycle of length 4, 8, or 16. Consequently a cubic bipartite
+counterexample to the Erdos-Gyarfas conjecture would have at least 72 vertices.
+
+This is a computer-assisted result from this research pass, not a solution of
+the full conjecture, not a Lean theorem, and not a claim of historical priority.
+The proof combines the complete cap-35 computation described below with the
+published girth-10 cage results of O'Keefe-Wong (1980) and Wong (1983). The
+enumeration framework and static witness format are due to Tranquilli (2026)
+and Zhuge (2026); their work is explicitly credited, rather than attributed to
+the present Rule30 transfer. Only the cap is extended here, from 34 to 35.
+
+1. The exhaustive computation actually checked
+----------------------------------------------
+Suppose a connected simple cubic bipartite graph has parts P and Q. Their
+sizes are equal, because counting edges gives 3|P|=3|Q|. Write v=|P|=|Q|.
+Regard each vertex in Q as a block consisting of its three neighbors in P.
+This gives v triples on v points, with every point in three blocks. If there
+is no C4, no two blocks share two points: the configuration is linear.
+Conversely such a linear symmetric configuration gives a simple cubic
+bipartite graph without a C4. Graph cycles of lengths 6, 8 and 16 become
+Berge cycles of lengths 3, 4 and 8 in the configuration.
+
+A Berge triangle can be relabeled with points 0,1,2 and blocks
+  {0,1,3}, {1,2,4}, {0,2,5}.
+Linearity ensures that the three extra points 3,4,5 are different from
+one another and from 0,1,2. The third block through point 0 cannot reuse
+1,2,3 or5. Among introduced points it may reuse only4. Therefore, up to
+first-occurrence labeling, its possibilities are exactly
+  R1: append {0,4,6};
+  R2: append {0,6,7}.
+These are the two roots of the search.
+
+The search has point and block cap35. At each state, process the least
+introduced point p of degree less than3. All smaller points are saturated.
+Any missing target block through p therefore has p as its least label.
+If m points have been introduced, possible new blocks have exactly one of
+the forms
+  {p,q,r} with q,r<m;
+  {p,q,m} with q<m;
+  {p,m,m+1}.
+Here p<q<r, and at fixed p the pairs(q,r) are inserted lexicographically.
+Repeated point pairs and degrees above3 are rejected.
+
+Coverage is an induction following the blocks of any target configuration.
+All missing blocks through a fixed p have disjoint pairs of other points,
+by linearity. Assigning first-occurrence labels to new points in one block
+cannot change the old/new status of a point in another missing block through
+p. Thus one can insert the target blocks in the prescribed lexicographic
+order, with new labels assigned at first occurrence. At the normalized root,
+{1,2,4} is already the earliest block with least point1: every missing block
+through1 avoids0,2,3,4 by the existing pair constraints. Hence the initial
+lexicographic condition is also valid.
+
+A target block cannot violate the structural filters. Sound cycle witnesses
+cannot reject a partial configuration contained in a C8/C16-free target.
+If all introduced points become saturated while an unseen target point
+remains, the introduced part is a union of connected components, contrary
+to connectedness of the target. A symmetric configuration with v<=35 has
+exactly v blocks. Completion is checked before the block-count cutoff, so
+even v=35 is covered. Consequently every connected target with v<=35 and
+a Berge triangle appears as a completion in one of the two trees.
+
+2. Independently checked local rejection witnesses
+--------------------------------------------------
+The generator emits an explicit certificate for every structurally admissible
+proposal. A separate C++ verifier reconstructs the entire proposal schedule.
+It does not trust a search oracle's statement that a forbidden cycle exists.
+
+For a C8 rejection, the stream supplies three distinct old block indices.
+Together with the proposed block, their successive intersections must be four
+distinct point vertices. These eight distinct alternating vertices form a
+simple C8 in the incidence graph.
+
+For a C16 rejection, the stream supplies an endpoint pair of the proposed
+block and seven distinct old block indices. The checker verifies that they
+form a length14 path with eight distinct point vertices. Adding the new
+block and its two endpoint edges gives a simple C16. The unused third point
+of the proposed block may lie on the path: that only gives a chord.
+
+Every accepted proposal is recursively expanded. Every completion makes the
+verifier fail. The verifier also checks header counts and exact end-of-file.
+Thus acceptance of each complete stream certifies exhaustive absence of a
+completion in that root's search tree, conditional on the coverage argument
+and ordinary correctness of the small checker and its compiler/runtime.
+
+The new cap35 runs returned:
+
+root  states   proposals   structural rejects   C8 rejects   C16 rejects   completions
+1      51,974   7,282,166      441,386             3,199,099     3,589,708       0
+2     353,357  47,941,559    2,696,312            27,114,667    17,777,224       0
+total 405,331  55,223,725    3,137,698            30,313,766    21,366,932       0
+
+For each root, proposals equal structural+C8+C16+(states-1). The unchanged
+DFS implementation, compiled with -DSIDE=35, independently produced exactly
+the same counts. Its decision-transcript SHA-256 values are:
+  root1: 0edb1fc4152ac64df243f319ae0792dd498a8ad87764509d2b05a32abec020cf
+  root2: b372e68f14270eb26f1d3e08b8dc458bfeab4c5ae71bfd48f276ec1c3bb1ec59
+
+Both static streams were generated and accepted by the rebuilt checker.
+Their gzip SHA-256 values are:
+  root1: d61fb7e43aed81396e775e6632dd395ccb52a2dceeafe673225c438622779c47
+  root2: e6a53f152b8330bed1e112be2fffd60ff1cdeae4f9ef8838ee203c781d972dbc
+
+The only edits to Zhuge's generator and checker are their declared maximum
+cap34 becoming35. The generator is compiled with -DSIDE=35. Its point and
+block masks use64 bits, safely above35; DFS arrays scale with SIDE. The
+unchanged EG70TRI1 identifier is the upstream file-format magic, not a claim
+that the upstream author ran cap35. source_changes.diff records every edit.
+
+3. The remaining graphs: no six-cycle
+-------------------------------------
+Let H be a connected cubic bipartite graph of order at most70 with no C4,C8
+or C16. If H has a C6, the preceding computation is a contradiction.
+Otherwise its girth is at least10, since all its cycles have even length.
+
+If its girth is at least12, grow the nonbacktracking cubic trees from the
+two endpoints of one edge, away from that edge, through depth5. Any repeated
+vertex on one side creates a cycle of length at most10. Any collision
+between the two sides creates a cycle of length at most11. Thus all
+  2*(1+2+4+8+16+32)=126
+vertices are distinct, impossible at order<=70.
+
+The remaining case is girth exactly10. O'Keefe and Wong prove that a cubic
+graph of girth10 has at least70 vertices. Wong proves that there are exactly
+three isomorphism classes at order70. We constructed three examples from the
+official Sage LCF data, without executing Sage source. Separate exact
+verification establishes that each is simple, connected, cubic, bipartite,
+has70 vertices and105 edges, and has girth exactly10.
+
+To ensure that these are three DIFFERENT classes without trusting their
+names, the checker independently enumerates every simple10-cycle, then
+counts unordered vertex pairs that lie on no common10-cycle. The counts
+are200,215,203. This is an isomorphism invariant, so the three graphs are
+pairwise nonisomorphic. Wong's classification therefore makes them an
+exhaustive list of the order70 case.
+
+All three have explicit simple16-cycles, in the supplied LCF numbering:
+
+Balaban:
+  0,1,2,3,4,5,6,7,8,9,34,33,66,67,68,69,0
+Harries:
+  0,1,2,3,4,5,6,7,8,9,10,11,12,13,42,41,0
+Harries-Wong:
+  0,1,2,3,4,5,6,7,8,63,62,41,42,43,44,69,0
+
+Each list has16 distinct vertices before returning to0, and every edge is
+checked directly against the reconstructed graph. Thus this final case is
+also impossible. For a disconnected graph, take any connected component:
+it remains cubic and bipartite and still has at most70 vertices. This proves
+the stated result.
+
+4. Consequence for the recorded theta base
+-------------------------------------------
+Base0 of the user's recorded24-vertex census has three internally disjoint
+paths of length8 between0 and19:
+  0,9,21,6,20,8,18,10,19
+  0,15,12,3,13,5,17,1,19
+  0,16,4,22,7,23,11,2,19
+
+In a d-sheet cover, lift these paths and suppress their interiors. This gives
+three perfect matchings between two d-vertex fibers. If two matching edges
+coincide, their distinct lifted paths already give a simple16-cycle.
+Otherwise the contracted graph is simple, cubic, bipartite, and has2d
+vertices. For d<=35 the new theorem gives C4,C8 or C16. Expansion multiplies
+length by8, giving C32,C64 or C128. Hence every cover of this base with
+1<=d<=35 contains a simple cycle in {16,32,64,128}. No commutativity,
+connectedness or restriction on edge permutations is required.
+
+This extends the prior recorded33-sheet consequence and sharpens the prior
+length set, which allowed256 and512. The next sheet count not addressed by
+this bound is36, with72 vertices in the contracted cubic bipartite graph.
+
+5. Dependencies, attribution and limits
+---------------------------------------
+The proof includes an ordinary mathematical coverage argument, finite
+certificate checks, and the two published cage theorems. The latter are not
+formalized or recomputed here. No new Lean kernel verification is claimed.
+The 1-12-sheet Lean package remains a separate prior artifact, with its
+explicit CubicBound48 hypothesis. Its audit does not automatically apply
+to any new code or theorem in this packet.
+
+The full conjecture concerns every finite graph of minimum degree at least3.
+Nothing above reduces that full class to cubic bipartite graphs. There is
+also no claim about all graphs of order71 or72, or all cubic graphs through70.
+
+Primary sources
+---------------
+Julius Tranquilli, A60-Vertex Lower Bound for Cubic Bipartite Counterexamples
+to the Erdos-Gyarfas Conjecture (2026), arXiv:2608.02675.
+  https://arxiv.org/abs/2608.02675
+  https://github.com/jtranq/erdos-gyarfas-cubic-bipartite
+Yihan Zhuge, Reproducibility Artifact for a70-Vertex Lower Bound (2026).
+  https://zenodo.org/records/21981786
+  Original archive SHA256:
+  b522b84b2b3326d156e2f00238f4f1f6290ff87102c419f1399684cd948603de
+M. O'Keefe and P.K. Wong, A smallest graph of girth10 and valency3,
+Journal of Combinatorial Theory B29(1980),91-105.
+  https://www.sciencedirect.com/science/article/pii/0095895680900465
+P.K. Wong, On the smallest graphs of girth10 and valency3,
+Discrete Mathematics43(1983),119-124.
+  https://www.sciencedirect.com/science/article/pii/0012365X83900298
+Sage Development Team, official small-graph definitions.
+  https://doc.sagemath.org/html/en/reference/graphs/sage/graphs/generators/smallgraphs.html

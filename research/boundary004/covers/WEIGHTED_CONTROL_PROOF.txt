@@ -1,0 +1,51 @@
+WHY THE UNIFORM PATH LENGTH HYPOTHESIS MATTERS
+============================================
+
+Take a K3,3 core with vertex classes {u0,u1,u2} and {v0,v1,v2}.
+Leave matching edges ui--vi at length 1. Replace each other edge by a path of
+length 2, using a new distinct internal vertex on each path.
+All replacement lengths are powers of two and all path interiors are disjoint.
+Nevertheless the resulting subdivision has no power-of-two cycle.
+
+Proof by a complete hand classification
+--------------------------------------
+Every simple K3,3 cycle has four or six edges. Let t be the number of
+matching edges on a cycle. Its expanded length is twice its edge count minus t.
+
+A four-cycle selects two rows and two columns of the 3-by-3 edge array.
+The chosen row-index and column-index sets intersect in either one or two
+indices, so t is 1 or 2. Expanded lengths are therefore 7 or 6. Of the nine
+four-cycles, three have t=2 and six have t=1.
+
+A six-cycle is the complement in K3,3 of a perfect matching N. It has
+t=3-|N intersect M|, where M is the distinguished diagonal matching.
+The possible overlap counts of two perfect matchings of K3,3 are 0,1,3:
+there are two derangements, three transpositions, and the identity.
+Thus t is 3,2,0, with expanded lengths 9,10,12 and respective counts 2,3,1.
+
+The complete expanded cycle spectrum is
+ length 6: 3 cycles;
+ length 7: 6 cycles;
+ length 9: 2 cycles;
+ length 10: 3 cycles;
+ length 12: 1 cycle.
+There are no other cycles: suppressing degree-two vertices maps every simple
+cycle of this subdivision to a simple cycle of the core, and expansion is
+its inverse.
+
+This is not a counterexample to Erdős--Gyárfás: the graph has six degree-three
+vertices and six degree-two vertices. It is an exact counterexample to a
+proposed transfer principle in which a common power-of-two replacement length
+is weakened to a separately power-of-two length on each path.
+
+The prior uniform subdivision-cover proof remains valid. For a common length
+L=2^s, all cycle lengths are multiplied by that same L. With mixed lengths,
+one must retain and add the exact edge weights. This is the relevant analogy
+with retaining the three-cell boundary data and exact timing in Rule30.
+
+Reproduction
+------------
+Run weighted_k33_control.py. It builds both the weighted six-vertex core and
+the twelve-vertex expanded graph, independently enumerates every simple cycle
+in each, checks the exact spectrum and minimum degree, and writes the complete
+edge list, replacement paths, and all fifteen expanded cycle witnesses.

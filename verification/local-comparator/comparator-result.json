@@ -1,0 +1,52 @@
+{
+  "passed": false,
+  "exit_code": 1,
+  "elapsed_seconds": 3.153,
+  "command": [
+    "/workspace/scratch/bd20799d3f82/toolchains/lean-4.35.0-linux/bin/lake",
+    "comparator",
+    "--config",
+    "/tmp/erdos64-comparator-8_kgejn9/comparator.json"
+  ],
+  "sandbox_enabled": true,
+  "external_kernel_sha256": {
+    "nanoda": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5",
+    "con-ron": "60f4ca9fb9436c323789fa49aae33af6dcd1b9b54b43a66b461779ce79fd8eec"
+  },
+  "theorem_names": [
+    "Erdos64.K4Cover.exists_short_cycle_of_abelian"
+  ],
+  "definition_names": [],
+  "source_hashes": {
+    "Audit.lean": "36c04f67a72ca9e8656833097cbff91001e3cf5ec48f98504d4d9c9e395af211",
+    "Certificates.lean": "be37431cd2e4847d7d7226f30ac1c04a8eb6ba46bad16a6ef9a0be54582e65ba",
+    "Challenge.lean": "544b185da498490aee2a8cd82eaafc99902dd4cc3c3e9f0bf589224df1330011",
+    "CycleTransfer.lean": "e214b916d384a2a86e6b9347f6aed850a5484d1b894418f6afa7e3454e45151a",
+    "Erdos64/AbelianCover.lean": "d5d656137d3be3dd227ce454e8245ca2bcfd25032d3c94446701694c39026c16",
+    "Erdos64/AbelianGauge.lean": "2628d3877d204fb57c84cef6ce215e74d649eed1dc51c1ad9ce738d07371df3f",
+    "Erdos64/AbelianSubdivision.lean": "da68c58103272ccd9f0b985908021bf9c9f375062bc0539f7a7ac3b61ca0a473",
+    "Erdos64/Translation.lean": "fafb92b8fdb8d33301ff6a80658dd7e7e953dc4fc6ffb291aeca86ec9d32517f",
+    "Erdos64.lean": "85d299a3db105482c4a702ace5bb15ca9240ddc392dc66ff3eaa1e2308f98aab",
+    "FiniteModel.lean": "b9acd1222be3acf1f9859202161271374d0a530cfb315b47e504ebe2349e43d8",
+    "GraphCover.lean": "0ad5d7dd86cd204b75b96d01921108a20925170d5411d34d65c7dc382b4bead1",
+    "GraphCoverExamples.lean": "f5b939fb62df6a54aaf3156208c495d2a9977e471fdf99b9d2b0f86d44a77992",
+    "K4Cover.lean": "857f0c4ecced8a0d07cd9cce846ef7d8f90c642ab360b37db51a443e9b1d83de",
+    "K4Lift.lean": "f4b64c2ba44f5d5a8b0693f9e40e2272b3e9c595828046ff9a9f897ae1c3f9d1",
+    "Main.lean": "1fc5b50f9234eef3c146a385d554fa743d04efaa63a80cee5bb24ea0a9e2b388",
+    "Minimality.lean": "95a8bb472009cf329ad68a440b48f995b4c327cefd6f79a20d0bac945c16b9f5",
+    "Rule30Bridge.lean": "6699e09b8da216fc2509ca0c70a2a5cfc1dba50bfaa50e7b381e9a4c32c567ca",
+    "Rule30RelationalCore.lean": "95e891e789253e702aa6defa2bd3a387aa95ab5b234ac071325aef342f14e51c",
+    "Solution.lean": "4bfff0f5ae903cac9cbf5abff5a4f3d48b523bb3eb26d3a260ecb94178c80a0d",
+    "ThetaCover.lean": "12411a3ab1647e19cbb693030d684b1033f723f3221e81f4765842ebd3ef9fcb",
+    "ThetaLift.lean": "efc3c91171ecd9a5dafaa4d6a02fa91477c14c569bf7c92f67de208893f79ffe",
+    "ThetaParallel.lean": "4aafb03218f5eb432a72ccd11d1d0e1d71b4936dc11cec232b591355a8d53620",
+    "comparator.json": "f07b8d2be1a91cde0081e598e8b8af85f4eff2ba915f1763cabda102a8ce7029",
+    "formalization.yaml": "52b753fbd580299568e95e79931af5c0df04bf31512eca053ade06f9099d9259",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "595ba85794c694be615b48ffcad85bf27a7d58cf791fe9dbd7f740af5d0f7c6e",
+    "lake-manifest.json": "23b5eb62ba7e8fadec55252cf9ce4efc2f7b23de7e6f3fa39d01ea53341ddf9a"
+  },
+  "sources_changed_during_check": [],
+  "log_sha256": "dac558dee2d209fbd7a6cef2892ebc94f82ead94b67290fa052138b2dbbf1e03",
+  "scope": "Exact independent statement, concrete definitions, allowed axioms, and proof checking; not a registration or mathematical novelty claim."
+}

@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Rebuild the active Lean project and replay its declaration dependency audit."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import time
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def sources():
+    files = list(ROOT.glob("*.lean"))
+    files += list((ROOT / "Erdos64").rglob("*.lean"))
+    return sorted(files)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--fetch-cache", action="store_true")
+    parser.add_argument("--output", type=Path, default=ROOT / "verification/current")
+    args = parser.parse_args()
+    lake = shutil.which("lake")
+    if not lake:
+        parser.error("lake is unavailable; install lean-toolchain with elan or use scripts/bootstrap_lean.py")
+    output = args.output.resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    source_files = sources()
+    for file in source_files:
+        text = file.read_text()
+        if not re.search(r"(?m)^module\s*$", text):
+            raise SystemExit(f"Missing module header: {file.relative_to(ROOT)}")
+        if len(text.splitlines()) > 10000:
+            raise SystemExit(f"Source exceeds 10,000 lines: {file.relative_to(ROOT)}")
+    source_hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
+                     for p in source_files + [ROOT / "lean-toolchain", ROOT / "lakefile.toml",
+                                             ROOT / "lake-manifest.json", ROOT / "comparator.json",
+                                             ROOT / "formalization.yaml"]}
+    commands = []
+
+    def run(label, command):
+        started = time.monotonic()
+        path = output / f"{label}.log"
+        with path.open("w") as log:
+            result = subprocess.run(command, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
+        text = path.read_text()
+        commands.append({"label": label, "command": command, "exit_code": result.returncode,
+                         "elapsed_seconds": round(time.monotonic() - started, 3),
+                         "log_sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
+        print(f"{label}: exit {result.returncode}", flush=True)
+        if result.returncode:
+            print(text[-20000:])
+            (output / "result.json").write_text(json.dumps({"passed": False,
+                "source_hashes": source_hashes, "commands": commands}, indent=2) + "\n")
+            raise SystemExit(result.returncode)
+        return text
+
+    if args.fetch_cache:
+        imports = set()
+        for file in source_files:
+            imports.update(re.findall(r"(?m)^(?:public )?import (Mathlib\.[A-Za-z0-9_.]+)\s*$",
+                                      file.read_text()))
+        run("mathlib-cache", [lake, "exe", "cache", "get", *sorted(imports)])
+    version = run("lean-version", [lake, "env", "lean", "--version"]).strip()
+    run("lake-build", [lake, "build"])
+    audit = run("axiom-audit", [lake, "env", "lean", "Audit.lean"])
+    match = re.search(r"AUDIT_DECLARATIONS\|(\d+)", audit)
+    if not match or int(match.group(1)) == 0:
+        raise SystemExit("Audit did not report its checked declarations")
+    for relative, digest in source_hashes.items():
+        if hashlib.sha256((ROOT / relative).read_bytes()).hexdigest() != digest:
+            raise SystemExit(f"Source changed during verification: {relative}")
+    result = {"passed": True, "lean_version": version,
+              "audited_declarations": int(match.group(1)),
+              "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+              "source_hashes": source_hashes, "commands": commands,
+              "scope": "Audit checks axiom dependencies; inspect theorem signatures for explicit assumptions.",
+              "full_erdos64_solution": False}
+    (output / "result.json").write_text(json.dumps(result, indent=2) + "\n")
+    print(json.dumps({k: v for k, v in result.items() if k not in {"source_hashes", "commands"}}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "symbolic_words_checked": 3,
+  "translation_C8_collision_forms": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "translation_C16_collision_forms": [
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      -1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0
+    ]
+  ],
+  "reflection_same_sign_forms": [
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ]
+  ],
+  "reflection_bad_2x_forms": [
+    [
+      1,
+      -2,
+      2
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      -2,
+      1
+    ],
+    [
+      2,
+      -1,
+      0
+    ]
+  ],
+  "small_reflection_cases_checked": 4,
+  "formalization": "Integer coefficient identities plus explicit small cases; see written proof"
+}

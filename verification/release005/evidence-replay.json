@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "cap35 orbit1",
+      "passed": true,
+      "counts": {
+        "states": 51974,
+        "attempted": 7282166,
+        "structural": 441386,
+        "C8": 3199099,
+        "C16": 3589708,
+        "expanded": 51973,
+        "solutions": 0
+      }
+    },
+    {
+      "check": "cap35 orbit2",
+      "passed": true,
+      "counts": {
+        "states": 353357,
+        "attempted": 47941559,
+        "structural": 2696312,
+        "C8": 27114667,
+        "C16": 17777224,
+        "expanded": 353356,
+        "solutions": 0
+      }
+    },
+    {
+      "check": "verify_subdivisions.py",
+      "passed": true,
+      "stdout": "{\n  \"passed\": true,\n  \"certificates\": [\n    {\n      \"base\": 0,\n      \"kernel\": \"theta\",\n      \"length\": 8,\n      \"passed\": true\n    },\n    {\n      \"base\": 1,\n      \"kernel\": \"K4\",\n      \"length\": 4,\n      \"passed\": true\n    },\n    {\n      \"base\": 2,\n      \"kernel\": \"K4\",\n      \"length\": 4,\n      \"passed\": true\n    },\n    {\n      \"base\": 3,\n      \"kernel\": \"K4\",\n      \"length\": 4,\n      \"passed\": true\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "cages/verify_cages.py",
+      "passed": true,
+      "stdout": "{\n  \"passed\": true,\n  \"pairwise_nonisomorphic\": true,\n  \"graphs\": [\n    {\n      \"name\": \"Balaban10Cage\",\n      \"vertices\": 70,\n      \"edges\": 105,\n      \"girth\": 10,\n      \"bipartite\": true,\n      \"connected\": true,\n      \"cycle16\": [\n        0,\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        9,\n        34,\n        33,\n        66,\n        67,\n        68,\n        69\n      ],\n      \"number_of_10cycles\": 264,\n      \"cycle10_vertex_histogram\": [\n        [\n          36,\n          30\n        ],\n        [\n          39,\n          40\n        ]\n      ],\n      \"zero_common_10cycle_pairs\": 200,\n      \"cycle10_pair_histogram\": [\n        [\n          0,\n          200\n        ],\n        [\n          1,\n          300\n        ],\n        [\n          2,\n          140\n        ],\n        [\n          3,\n          780\n        ],\n        [\n          4,\n          260\n        ],\n        [\n          5,\n          40\n        ],\n        [\n          6,\n          260\n        ],\n        [\n          7,\n          80\n        ],\n        [\n          8,\n          40\n        ],\n        [\n          12,\n          170\n        ],\n        [\n          15,\n          40\n        ],\n        [\n          24,\n          65\n        ],\n        [\n          27,\n          40\n        ]\n      ]\n    },\n    {\n      \"name\": \"HarriesGraph\",\n      \"vertices\": 70,\n      \"edges\": 105,\n      \"girth\": 10,\n      \"bipartite\": true,\n      \"connected\": true,\n      \"cycle16\": [\n        0,\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        9,\n        10,\n        11,\n        12,\n        13,\n        42,\n        41\n      ],\n      \"number_of_10cycles\": 264,\n      \"cycle10_vertex_histogram\": [\n        [\n          36,\n          20\n        ],\n        [\n          38,\n          30\n        ],\n        [\n          39,\n          20\n        ]\n      ],\n      \"zero_common_10cycle_pairs\": 215,\n      \"cycle10_pair_histogram\": [\n        [\n          0,\n          215\n        ],\n        [\n          1,\n          300\n        ],\n        [\n          2,\n          60\n        ],\n        [\n          3,\n          880\n        ],\n        [\n          4,\n          255\n        ],\n        [\n          6,\n          240\n        ],\n        [\n          7,\n          120\n        ],\n        [\n          8,\n          30\n        ],\n        [\n          12,\n          120\n        ],\n        [\n          13,\n          60\n        ],\n        [\n          14,\n          30\n        ],\n        [\n          24,\n          45\n        ],\n        [\n          26,\n          60\n        ]\n      ]\n    },\n    {\n      \"name\": \"HarriesWongGraph\",\n      \"vertices\": 70,\n      \"edges\": 105,\n      \"girth\": 10,\n      \"bipartite\": true,\n      \"connected\": true,\n      \"cycle16\": [\n        0,\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        63,\n        62,\n        41,\n        42,\n        43,\n        44,\n        69\n      ],\n      \"number_of_10cycles\": 264,\n      \"cycle10_vertex_histogram\": [\n        [\n          36,\n          20\n        ],\n        [\n          38,\n          30\n        ],\n        [\n          39,\n          20\n        ]\n      ],\n      \"zero_common_10cycle_pairs\": 203,\n      \"cycle10_pair_histogram\": [\n        [\n          0,\n          203\n        ],\n        [\n          1,\n          312\n        ],\n        [\n          2,\n          90\n        ],\n        [\n          3,\n          832\n        ],\n        [\n          4,\n          249\n        ],\n        [\n          5,\n          48\n        ],\n        [\n          6,\n          216\n        ],\n        [\n          7,\n          120\n        ],\n        [\n          8,\n          30\n        ],\n        [\n          12,\n          120\n        ],\n        [\n          13,\n          60\n        ],\n        [\n          14,\n          30\n        ],\n        [\n          24,\n          45\n        ],\n        [\n          26,\n          60\n        ]\n      ]\n    }\n  ],\n  \"external_dependency\": \"Wong1983: exactly three cubic girth-10 graphs on70vertices.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "covers/verify_affine_all_fields.py",
+      "passed": true,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"symbolic_words_checked\": 3,\n  \"translation_C8_collision_forms\": [\n    [\n      0,\n      1,\n      0,\n      0\n    ],\n    [\n      0,\n      1,\n      0,\n      1\n    ]\n  ],\n  \"translation_C16_collision_forms\": [\n    [\n      0,\n      0,\n      1,\n      0\n    ],\n    [\n      0,\n      1,\n      -1,\n      0\n    ],\n    [\n      0,\n      1,\n      0,\n      0\n    ],\n    [\n      0,\n      1,\n      1,\n      0\n    ],\n    [\n      0,\n      2,\n      -1,\n      0\n    ],\n    [\n      0,\n      2,\n      0,\n      0\n    ]\n  ],\n  \"reflection_same_sign_forms\": [\n    [\n      0,\n      1,\n      -1\n    ],\n    [\n      1,\n      -1,\n      0\n    ],\n    [\n      1,\n      0,\n      -1\n    ]\n  ],\n  \"reflection_bad_2x_forms\": [\n    [\n      1,\n      -2,\n      2\n    ],\n    [\n      1,\n      -1,\n      1\n    ],\n    [\n      1,\n      0,\n      0\n    ],\n    [\n      2,\n      -2,\n      1\n    ],\n    [\n      2,\n      -1,\n      0\n    ]\n  ],\n  \"small_reflection_cases_checked\": 4,\n  \"formalization\": \"Integer coefficient identities plus explicit small cases; see written proof\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "covers/verify_affine_k4_13.py",
+      "passed": true,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"cases\": 4394,\n  \"all_cycles_simple\": true,\n  \"cycle_lengths\": [\n    4,\n    8,\n    16\n  ],\n  \"coverage\": \"Every m in {1,-1} and every a,b,c in F13\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "covers/weighted_k33_control.py",
+      "passed": true,
+      "stdout": "{\n  \"claim\": \"Individual dyadic path lengths do not preserve existence of dyadic cycles\",\n  \"minimum_degree\": 2,\n  \"cycle_length_counts\": {\n    \"6\": 3,\n    \"7\": 6,\n    \"9\": 2,\n    \"10\": 3,\n    \"12\": 1\n  },\n  \"status\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "gadgets/interval_certificate.py",
+      "passed": true,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"gadget_count\": 4,\n  \"examples\": [\n    {\n      \"name\": \"K4_all_H7\",\n      \"order\": 28,\n      \"cycle_length\": 16,\n      \"interval\": [\n        13,\n        28\n      ],\n      \"mode\": \"bridgeless global sum\"\n    },\n    {\n      \"name\": \"Petersen_H7_H15_mixed\",\n      \"order\": 110,\n      \"cycle_length\": 32,\n      \"interval\": [\n        18,\n        59\n      ],\n      \"mode\": \"bridgeless global sum\"\n    },\n    {\n      \"name\": \"dodecahedron_15percent_H15\",\n      \"order\": 62,\n      \"cycle_length\": 32,\n      \"interval\": [\n        29,\n        62\n      ],\n      \"mode\": \"bridgeless global sum\"\n    },\n    {\n      \"name\": \"dodecahedron_75percent_H7\",\n      \"order\": 110,\n      \"cycle_length\": 64,\n      \"interval\": [\n        51,\n        110\n      ],\n      \"mode\": \"bridgeless global sum\"\n    },\n    {\n      \"name\": \"dodecahedron_H15_triangles\",\n      \"order\": 96,\n      \"cycle_length\": 64,\n      \"interval\": [\n        46,\n        96\n      ],\n      \"mode\": \"bridgeless global sum\"\n    },\n    {\n      \"name\": \"bridged_K4_all_H7\",\n      \"order\": 70,\n      \"cycle_length\": 16,\n      \"interval\": [\n        15,\n        35\n      ],\n      \"mode\": \"terminal bridge component\"\n    },\n    {\n      \"name\": \"bridged_K4_one_H15_nine_unchanged\",\n      \"order\": 24,\n      \"cycle_length\": 8,\n      \"interval\": [\n        8,\n        19\n      ],\n      \"mode\": \"terminal bridge component\"\n    }\n  ],\n  \"output\": \"/tmp/erdos64-boundary004-rg0uka83/packet/gadgets/interval_results.json\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "critique/cubic_cover_projection.py",
+      "passed": true,
+      "stdout": "{\n  \"status\": \"PASS_EXACT_CONNECTED_CUBIC_COVER_CONTROL\",\n  \"simple_cycle_counts_by_length\": {\n    \"3\": 3,\n    \"6\": 9,\n    \"7\": 18,\n    \"8\": 9,\n    \"9\": 6,\n    \"10\": 18,\n    \"11\": 18,\n    \"12\": 6\n  },\n  \"simple_eight_cycle\": [\n    [\n      0,\n      0\n    ],\n    [\n      1,\n      0\n    ],\n    [\n      2,\n      0\n    ],\n    [\n      3,\n      1\n    ],\n    [\n      0,\n      1\n    ],\n    [\n      2,\n      1\n    ],\n    [\n      1,\n      1\n    ],\n    [\n      3,\n      0\n    ]\n  ],\n  \"eight_cycle_projected_vertex_word\": [\n    0,\n    1,\n    2,\n    3,\n    0,\n    2,\n    1,\n    3\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "critique/eight_sheet_projection.py",
+      "passed": true,
+      "stdout": "{\n  \"status\": \"PASS_EXACT_A8_CUBIC_COVER_CONTROL\",\n  \"generated_group_size\": 20160,\n  \"found_power_of_two_cycle_length\": 8,\n  \"power_of_two_cycle\": [\n    [\n      0,\n      0\n    ],\n    [\n      1,\n      0\n    ],\n    [\n      2,\n      0\n    ],\n    [\n      3,\n      2\n    ],\n    [\n      0,\n      2\n    ],\n    [\n      2,\n      2\n    ],\n    [\n      1,\n      2\n    ],\n    [\n      3,\n      0\n    ]\n  ],\n  \"projected_vertex_word\": [\n    0,\n    1,\n    2,\n    3,\n    0,\n    2,\n    1,\n    3\n  ]\n}\n",
+      "stderr": ""
+    }
+  ],
+  "lean_checked": false,
+  "scope": "Finite and symbolic evidence replay; see complete written proofs for universal conclusions.",
+  "execution_note": "Executed in a disposable copy. Absolute paths in child output are temporary execution context; frozen source and historical records were not changed."
+}

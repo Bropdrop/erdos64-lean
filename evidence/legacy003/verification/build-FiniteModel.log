@@ -1,0 +1,4 @@
+'Erdos64.base0Theta8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.base1K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.base2K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.base3K4' depends on axioms: [propext, Classical.choice, Quot.sound]

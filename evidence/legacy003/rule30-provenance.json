@@ -1,0 +1,24 @@
+{
+  "source_repository_local": "/tmp/rule30-041-public-complete-dgeh_ag9/repo",
+  "source_commit": "e57295288aedc6f7c39af23c80a5246b61cd1dc7",
+  "source_path": "studies/rule30-039/MonoidCore.lean",
+  "source_git_blob": "86a18c4a5cbae7d76916e600164f38583aef2d3a",
+  "source_sha256": "0152ec91a4e512c5c924a0a34cb9deae6760326aba937b894aee9383d377d4c7",
+  "extracted_declarations_sha256": "b76a03419e0a6fab0e8e8f4a72fb4a1f295506cc6d96f6dff5cb58a2a00851ac",
+  "adaptation": "Declarations and proofs copied verbatim; unrelated imports replaced with Mathlib.Tactic; PairState/letter and automaton sections omitted.",
+  "declarations": [
+    "Rel",
+    "compose",
+    "word",
+    "power",
+    "copies",
+    "comp_assoc",
+    "comp_start",
+    "comp_end",
+    "append",
+    "blocks",
+    "copies_length",
+    "copies_at",
+    "path"
+  ]
+}

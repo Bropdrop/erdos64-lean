@@ -1,0 +1,384 @@
+INDEPENDENT AUDIT OF RULE 30 TO ERDOS 64 TRANSFERS
+================================================
+Date: 2026-11-30
+
+Scope
+-----
+These notes audit concrete graph statements and identify limitations of
+local-to-global transfers. They do not claim a proof or counterexample to
+the full Erdos-Gyarfas conjecture. No historical novelty claim is made.
+The interval argument is an ordinary mathematical proof using Edmonds'
+matching-polytope theorem; it has not been formalized in Lean here.
+
+1. A portable interval criterion: verified
+-----------------------------------------
+Let B be a finite simple cubic graph. At each vertex v, assign its three
+incident base edges to three ports of a gadget G_v. Gadget interiors and
+vertices at different base sites are disjoint; a base edge becomes one
+edge between its assigned ports. The unchanged-vertex option is handled
+as a single vertex with three virtual port labels at that same vertex.
+
+For each unordered port pair t at v, suppose that for every integer
+ell in [a(v,t),b(v,t)] there is a simple internal path of length ell
+between those ports. These are full integer intervals, not just minimum
+and maximum lengths of a possibly discontinuous spectrum. A path is
+allowed to pass through the unused third port. For an unchanged vertex
+use the trivial length-zero path, so a=b=0 for all three turns.
+
+Define
+
+  delta(v,t) = b(v,t) - 2*a(v,t) - 1.
+
+For any simple base cycle C, let t_v be the turn used by C at v. The
+expanded graph has a simple cycle of every length in the integer interval
+
+  L(C) = sum_{v in C} (a(v,t_v)+1),
+  U(C) = sum_{v in C} (b(v,t_v)+1).
+
+There is one external edge for each vertex of the base cycle. Sums of
+integer intervals are integer intervals. Simplicity holds because C
+visits each base vertex once, the chosen internal paths are simple, and
+different gadgets have disjoint vertices. The virtual ports of unchanged
+vertices cause no repetition: only that one vertex is visited there.
+
+Consequently
+
+  U(C)-2*L(C) = sum_{v in C} delta(v,t_v).
+
+If this sum is nonnegative, choose the smallest power of two at least
+L(C). It is at most 2*L(C), hence lies in [L(C),U(C)]. Since C has at
+least three vertices, L(C)>=3 and the resulting cycle length is at least
+four. This supplies an actual simple dyadic cycle.
+
+1a. Bridgeless case
+------------------
+If B is bridgeless and
+
+  sum_v sum_{three turns t at v} delta(v,t) >= 0,
+
+then the expanded graph contains a simple power-of-two cycle.
+
+Reason: the vector x_e=1/3 lies in the perfect matching polytope of B.
+Each vertex constraint sums to one. For any odd vertex subset S, the
+cut size |d(S)| is odd because 3|S|=2|E(S)|+|d(S)|. It cannot be zero:
+every component of a cubic graph has even order. It cannot be one in a
+bridgeless graph. Hence |d(S)|>=3 and x(d(S))>=1.
+
+Edmonds' theorem therefore expresses x as a convex combination of
+perfect matching indicators. Choose a perfect matching from this finite
+distribution, then take its complementary 2-factor. At every vertex,
+each of the three turns occurs with probability 1/3. The expected total
+cycle slack of the 2-factor is the displayed global sum divided by three.
+Some 2-factor thus has nonnegative total slack, and at least one of its
+cycles has nonnegative slack. The interval argument supplies the desired
+cycle in the expansion.
+
+This does not invoke the open Berge-Fulkerson conjecture about a bounded
+number of matchings. An arbitrary finite convex combination is enough.
+
+1b. Bases with bridges
+---------------------
+The following vertexwise hypotheses suffice on every finite simple cubic
+base, with no bridgelessness assumption:
+
+  delta(v,t) >= -2 for every turn;
+  sum_t delta(v,t) >= 1 for every vertex.
+
+The bridgeless case follows from 1a. For a connected base with a bridge,
+delete all bridges and take a leaf component T of the resulting bridge
+tree. It has exactly one vertex z incident with an outgoing bridge.
+Inside T, z has degree two and every other vertex has degree three.
+There is no bridge inside T. To see the last assertion, any internal
+edge that was not a bridge in the original graph lies on an original
+cycle; such a cycle cannot contain a bridge, so it is entirely in T.
+
+Write n=|V(T)|. The degree sum is 3n-1, so n is odd. The component cannot
+be a singleton, since a cubic singleton component would have three
+outgoing bridges, not one. It cannot have three vertices, since an
+ordinary simple graph on three vertices has maximum degree two. Thus
+n>=5.
+
+Let x,y be the distinct neighbors of z in T. Suppress z: delete xz,zy,z
+and insert a new edge e*=xy. The result J is a loopless bridgeless cubic
+multigraph. A parallel pair can occur if xy was already present; keeping
+the two edge identities distinct is essential. Suppression preserves
+bridgelessness because each original internal edge lay on a cycle, and
+the cycles through z become cycles through e* (possibly a 2-cycle).
+
+The matching-polytope argument from 1a applies to loopless multigraphs,
+with edge identities retained. The odd-cut argument is unchanged. Take
+a distribution of perfect matchings in which each edge has marginal
+probability 1/3, and complement them to obtain 2-factors of J.
+
+If e* lies in a 2-factor, subdivide it back through z. If e* is absent,
+leave z unused. Every other vertex of T remains degree two in the
+lifted subgraph. The resulting components are simple cycles of T:
+ordinary cycles lift directly, while a 2-cycle in J must consist of
+e* and the original xy edge, and lifts to the simple triangle x,z,y.
+There cannot be another parallel pair because T was simple.
+
+At each vertex other than z, the three turns still occur with equal
+probability 1/3. Their expected slack is therefore at least 1/3.
+Vertex z is used exactly when e* belongs to the 2-factor, which occurs
+with probability 2/3. Its single available internal turn has slack at
+least -2, so its expected contribution is at least -4/3. Hence
+
+  E(total slack) >= (n-1)/3 - 4/3 = (n-5)/3 >= 0.
+
+At least one lifted cycle has nonnegative slack in some outcome. Expand
+that simple cycle through the original gadgets as in Section 1.
+Disconnected bases are handled by choosing a connected component.
+
+1c. Exact gadget values and partial substitution
+----------------------------------------------
+The gadget agent's explicit graph and path enumeration give:
+
+  gadget        three path intervals           three deltas       sum
+  H7            [2,6], [2,6], [3,6]             1, 1, -1           1
+  H15           [3,14], [3,14], [5,14]           7, 7, 3           17
+  triangle      [1,2], [1,2], [1,2]            -1,-1,-1           -3
+  unchanged     [0,0], [0,0], [0,0]            -1,-1,-1           -3
+
+Changing port orientation merely permutes the three turns, so preserves
+the sum and the minimum. Thus every H7/H15 mixture satisfies 1b. More
+generally, on a bridgeless cubic base, partial replacement suffices when
+
+  n7 + 17*n15 >= 3*(n_triangle + n_unchanged).
+
+In particular H15 at at least 15% of the base sites suffices when all
+other sites are unchanged or triangles. With H7 alone the corresponding
+sufficient threshold is 75%. Locations and port orientations are
+arbitrary. These thresholds are not asserted to be necessary or optimal.
+
+2. Simple base-cycle tests are incomplete: two exact controls
+-----------------------------------------------------------
+The files cubic_cover_projection.py and cubic-cover-projection-results.json
+construct a connected simple cubic 3-sheet cover of K4. Vertices are
+(u,s), where u is a K4 vertex and s is modulo three. For base edges u<v,
+the edge joins (u,s) to (v,s+d_uv), with
+
+  d01=d02=d03=d12=0, d13=2, d23=1.
+
+All three simple 4-cycles in K4 have nonzero voltage, so each lifts only
+to a 12-cycle. Nevertheless the cover has the simple 8-cycle
+
+  (0,0),(1,0),(2,0),(3,1),(0,1),(2,1),(1,1),(3,0),
+
+closing to (0,0). Its projection 0,1,2,3,0,2,1,3 is not a simple base
+cycle. The script checks the graph's covering property and simplicity,
+connectivity, every base 4-cycle monodromy, and all simple cycle counts.
+
+A stronger control appears in eight_sheet_projection.py and
+eight-sheet-projection-results.json. Use eight sheets, identity maps on
+01,02,03,12, and the following zero-based image permutations on 13,23:
+
+  P=(1,2,0,4,5,6,7,3),
+  Q=(2,0,3,5,7,1,4,6).
+
+The generated group has exactly 20,160 elements, all even; hence it is
+A8 in its natural action. Every simple base 4-cycle monodromy has cycle
+type (3,5). Its simple-cycle lifts consequently have lengths 12 and 20.
+The cover still contains the simple 8-cycle
+
+  (0,0),(1,0),(2,0),(3,2),(0,2),(2,2),(1,2),(3,0).
+
+This demonstrates that even full A8 monodromy and the absence of
+power-of-two orbits for every simple dyadic base cycle do not eliminate
+dyadic cycles with nonsimple projections. Neither example is a
+counterexample to Erdos-Gyarfas: both contain the exhibited C8.
+
+3. General-scope cautions
+------------------------
+Minimum degree three does not automatically yield a cubic subgraph.
+For example, take the wheel consisting of C4 and a universal hub. Every
+rim vertex has degree three; including one in a cubic subgraph forces
+both neighboring rim vertices and its hub edge. Propagation around the
+rim forces all four hub edges, making the hub degree four. No cubic
+subgraph exists. The wheel itself has C4 and is not a conjecture
+counterexample. This only rules out the naive cubic-subgraph extraction;
+it does not rule out more sophisticated reductions.
+
+Every finite bipartite cubic graph can be decomposed into three perfect
+matchings and is therefore a cover of the two-vertex three-parallel-edge
+kernel. Thus a generic balanced-theta kernel of unrestricted degree has
+the full scope of bipartite cubic graphs. For example the 34-sheet
+frontier includes every bipartite cubic graph on 68 vertices. Additional
+ambient structure or a stronger general finite bound is needed to go
+beyond that frontier; the word 'theta' itself gives no extra restriction.
+
+4. Cap-35 / 70-vertex extension: verified, with stated dependencies
+----------------------------------------------------------------
+This section verifies the mathematical reduction. The separate finite
+cap-35 certificate report and explicit cage-cycle checks have now passed.
+The audit independently read the verifier source, compared the documented
+source edits, checked the report against the unchanged DFS counters, and
+reran the independent cage verifier. This is an ordinary computer-assisted
+proof using the external O'Keefe-Wong and Wong theorems, not a Lean proof.
+
+Suppose a connected simple cubic bipartite graph has at most 70 vertices
+and avoids C4 and C8. Its bipartition classes have equal size at most 35.
+If it contains C6, regard one bipartition class as points and the other
+as blocks given by their neighborhoods. The absence of C4 means the
+resulting symmetric cubic incidence structure is linear. The C6 gives
+a Berge triangle; C8 and C16 correspond to Berge cycles of lengths four
+and eight. The original cap-independent restricted-growth coverage
+proof applies with M=35. Exhausting both rooted trees with no completion
+therefore eliminates the C6-containing case.
+
+If there is no C6, girth is at least ten. Girth at least twelve requires
+at least 2*(1+2+4+8+16+32)=126 vertices, by the two disjoint depth-five
+cubic trees grown away from a central edge. So girth is exactly ten.
+O'Keefe and Wong's minimum-order theorem requires at least 70 vertices.
+At equality, Wong's 1983 classification states that there are exactly
+three cubic girth-ten cages. Checking a simple C16 in each of the three
+explicit representatives eliminates this final case.
+
+Disconnected cubic bipartite graphs reduce to one connected component,
+whose order is still at most 70. Both computational premises passed, so
+every simple cubic bipartite graph of order at most 70 has a cycle
+of length 4,8,or16, and a cubic bipartite counterexample has at least 72
+vertices. The conclusion does not apply to all bipartite graphs of
+minimum degree three, or to all cubic graphs.
+
+The cap-independent coverage argument, the correctness of branch
+rejection witnesses, and the actual exhaustion are separate obligations.
+Source inspection found no mathematical obstacle in replacing cap 34
+by 35: the DFS arrays depend on SIDE, the certificate generator's
+point/block masks use 64-bit integers, and the verifier's bound controls
+its array dimensions. The recorded diff changes only the generator's
+allowed maximum from 34 to 35 and the verifier's maximum from 34 to 35;
+the generator is built with -DSIDE=35. No pruning rule was changed.
+
+The two rooted certificate replays have these exact counts:
+
+  orbit 1:  51,974 states;  7,282,166 proposals; zero completions;
+  orbit 2: 353,357 states; 47,941,559 proposals; zero completions.
+  total:   405,331 states; 55,223,725 proposals; zero completions.
+
+These agree with the unchanged DFS compiled at SIDE=35. The C8 witness
+checker requires three distinct old block vertices and four distinct
+intersection points. The C16 checker requires seven distinct old blocks
+and eight distinct points in a length-14 incidence path, closed through
+the newly added block. Thus the rejection witnesses are simple cycles,
+not merely closed walks. The verifier reconstructs every admissible
+proposal, rejects a completed configuration, and rejects trailing bytes.
+
+The independent cage checker was rerun successfully. It reconstructs all
+three graphs from their LCF records and verifies simplicity, degree three,
+70 vertices, connectedness, bipartiteness, girth exactly ten, and an
+explicit simple C16 in each. It freshly enumerates their ten-cycles.
+The numbers of unordered vertex pairs lying on no common ten-cycle are
+200, 215, and 203, respectively. These unequal graph invariants prove
+pairwise nonisomorphism, so the coverage of Wong's three isomorphism
+classes does not depend only on graph names.
+
+Detailed artifacts are in ../cap35_attack/report.json,
+../cap35_attack/source_changes.diff, ../cages/cage_witnesses.json,
+../cages/verify_cages.py, and ../cages/verification.json.
+
+5. All finite-field affine K4 covers: independently verified
+-----------------------------------------------------------
+The cover agent's AFFINE_ALL_FIELDS_PROOF.txt establishes:
+
+  For every finite field F, every |F|-sheet cover of K4 whose monodromy
+  action is conjugate to a subgroup of AGL(1,F) has a simple C4,C8,orC16.
+
+This is the one-dimensional affine group over F, not the unrestricted
+higher-dimensional affine group AGL(k,p). Connectedness is unnecessary.
+The written proof and its symbolic verifier were independently read and
+the verifier was rerun successfully. The main algebra was also checked
+separately using direct symbolic transport of the sheet coordinate.
+
+In star-tree gauge, the three remaining maps are Ax+a, Bx+b, Cx+c. If a
+base-square monodromy has multiplier other than one, it has a fixed point
+and gives a C4. Otherwise CA=B/C=B/A=1, so A=B=C=m and m^2=1. In
+characteristic two this forces translations, whose orbits have length
+one or two; a base C4 thus lifts to a C4 or C8.
+
+In odd characteristic m is +1 or -1. For +1, C4 absence implies
+a+c,b-c,b-a are nonzero. At least two of a,b,c are nonzero, so a
+permutation of the three outer base vertices makes a,b both nonzero.
+If b=-a, the eight-edge word 012301320 gives a simple C8; its only
+possible collisions require a=0 or a+c=0, already excluded.
+
+Otherwise b is neither a nor -a. The sixteen-edge word
+01201203102102130 closes identically. Every repeated-color sheet
+difference, up to sign, is one of
+
+  a, 2a, b, a-b, a+b, 2a-b.
+
+It is a simple C16 unless b=2a. Swapping the outer labels 2 and 3 changes
+(a,b,c) to (b,a,-c), so the swapped word is simple unless a=2b. If both
+fail, a+b=0, a case already resolved by the C8 word. Thus the proof does
+not assume that a closed walk is simple: it exhausts its collision forms.
+
+For m=-1, C4 absence says a,b,c are pairwise distinct. The sixteen-edge
+word 01201302301201320 closes for every starting sheet x. Same-sign
+sheet comparisons have differences among a-b,a-c,b-c, all nonzero.
+Opposite-sign collisions require 2x to be one of
+
+  a, 2a-b, a-b+c, 2a-2b+c, a-2b+2c.
+
+For |F|>=7 there are at most five bad starting sheets and hence a good
+one. The remaining odd fields are F3 and F5. Simultaneous affine sheet
+conjugacy normalizes the pairwise-distinct shifts to (0,1,t). There are
+four cases: F3,t=2 and F5,t=2,3,4. All four supplied eight-cycle lists
+were independently checked against the direct edge rule and have eight
+distinct vertices.
+
+The proof is uniform in field size. It does not depend on the external
+cubic order bound or the degree-13 exhaustion; the latter provides an
+additional finite cross-check only. It is not a proof about arbitrary
+K4 covers or all cubic graphs, and it has not been formalized in Lean.
+No historical priority claim has been established.
+
+Artifacts: ../covers/AFFINE_ALL_FIELDS_PROOF.txt,
+../covers/verify_affine_all_fields.py, and
+../covers/affine_all_fields_symbolic_audit.json.
+
+5a. A further corollary: every finite abelian monodromy action
+------------------------------------------------------------
+The translation argument actually proves that every finite K4 cover with
+abelian monodromy has a simple C4,C8,orC16. No prime-power restriction on
+the sheet number is needed.
+
+First consider a regular action by a finite abelian group A, written
+additively. In star gauge the three non-star edges translate by a,b,c.
+The base-square translations are a+c,b-c,b-a. If any of these shifts
+has order one or two, its lifted base square supplies a C4 or C8.
+
+Otherwise at most one of a,b,c can satisfy 2d=0. Indeed, two such shifts
+would make their corresponding base-square shift one of a+c,b-c,b-a
+also satisfy 2d=0. Relabel the three outer vertices so that 2a and 2b
+are both nonzero. The translations a and b themselves are then nonzero.
+The rest of the translation proof in Section 5 works verbatim: b=a
+would give C4; b=-a gives the displayed simple C8; the sixteen-edge
+word gives C16 unless b=2a; the swapped word handles this unless a=2b;
+and the two last equalities together imply a+b=0, already resolved.
+
+For an arbitrary finite abelian monodromy action, choose one sheet
+orbit. A transitive abelian group action is regular after quotienting
+by a point stabilizer, since that stabilizer is the same at every point
+and is the kernel of the action on the orbit. The corresponding connected
+cover component therefore has the regular abelian form just handled.
+
+This corollary uses the same checked integer transport identities. The
+group-theoretic scope extension is a direct written proof, not a further
+finite search or a historical novelty claim.
+
+Primary references
+------------------
+Jack Edmonds (1965), Maximum Matching and a Polyhedron With 0,1-Vertices,
+Journal of Research of the National Bureau of Standards 69B, 125-130.
+Official source:
+https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn1-2p125_A1b.pdf
+
+P. K. Wong (1983), On the smallest graphs of girth 10 and valency 3.
+The publisher's abstract explicitly states the completeness of the
+three-cage classification and attributes the minimum order 70 to
+O'Keefe and Wong. DOI: 10.1016/0012-365X(83)90029-8.
+https://www.sciencedirect.com/science/article/pii/0012365X83900298
+
+The supplied cap-34 source archive contains the original coverage,
+oracle, and finite certificate proofs. Its cap-34 result and replay
+are prior work, not results newly claimed by this audit.

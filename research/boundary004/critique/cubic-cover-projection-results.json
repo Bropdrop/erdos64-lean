@@ -1,0 +1,529 @@
+{
+  "status": "PASS_EXACT_CONNECTED_CUBIC_COVER_CONTROL",
+  "construction": "Cyclic3-cover ofK4 with the listed oriented edge voltages",
+  "vertices": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "edges": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ]
+  ],
+  "order": 12,
+  "degree": 3,
+  "connected": true,
+  "cover_degree": 3,
+  "oriented_base_voltages": [
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "voltage_mod3": 0
+    },
+    {
+      "edge": [
+        0,
+        2
+      ],
+      "voltage_mod3": 0
+    },
+    {
+      "edge": [
+        0,
+        3
+      ],
+      "voltage_mod3": 0
+    },
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "voltage_mod3": 0
+    },
+    {
+      "edge": [
+        1,
+        3
+      ],
+      "voltage_mod3": 2
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "voltage_mod3": 1
+    }
+  ],
+  "base_power_of_two_cycles": [
+    {
+      "base_cycle": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "voltage_mod3": 1,
+      "sheet_orbit_length": 3,
+      "only_lifted_cycle_length": 12,
+      "lifted_cycle": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "base_cycle": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "voltage_mod3": 1,
+      "sheet_orbit_length": 3,
+      "only_lifted_cycle_length": 12,
+      "lifted_cycle": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "base_cycle": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "voltage_mod3": 2,
+      "sheet_orbit_length": 3,
+      "only_lifted_cycle_length": 12,
+      "lifted_cycle": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  ],
+  "all_base_power_of_two_cycles_lift_only_to_length12": true,
+  "simple_cycle_counts_by_length": {
+    "3": 3,
+    "6": 9,
+    "7": 18,
+    "8": 9,
+    "9": 6,
+    "10": 18,
+    "11": 18,
+    "12": 6
+  },
+  "simple_eight_cycle": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "eight_cycle_projected_vertex_word": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    2,
+    1,
+    3
+  ],
+  "projection_is_simple_base_cycle": false,
+  "projection_is_cyclically_nonbacktracking": true,
+  "trace_A_power8": 8676,
+  "scope": "Refutes completeness of testing lifts of simple base power-of-two cycles; not an Erdos-Gyarfas counterexample",
+  "original_conjecture_refuted": false
+}

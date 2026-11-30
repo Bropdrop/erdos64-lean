@@ -1,0 +1,13 @@
+.lake/
+.lake-build/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.c
+*.o
+*.a
+*.so
+.toolchains/
+verification/current/
+verification/evidence-replay.json

@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-30",
+  "full_erdos64_solution": false,
+  "lean_version": "4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "new_formal_results": [
+    {
+      "declaration": "Erdos64.Translation.exists_short_cycle",
+      "scope": "Arbitrary additive commutative group; normalized K4 translation graph; simple cycle length 4, 8, or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_abelian",
+      "scope": "Every positive finite-sheet permutation K4 cover with abelian generated monodromy; simple cycle length 4, 8, or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.UniformK4.exists_scaled_cycle_of_abelian",
+      "scope": "Uniform length L K4 subdivision and positive-sheet ambient cover with abelian induced monodromy; simple cycle length 4L, 8L, or 16L.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declarations": [
+        "Erdos64.base1_cover_abelian",
+        "Erdos64.base2_cover_abelian",
+        "Erdos64.base3_cover_abelian"
+      ],
+      "scope": "Three recorded 24-vertex bases, every positive sheet count, abelian induced monodromy; simple cycle length 16, 32, or 64.",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "legacy_conditional_results": {
+    "declaration": "Erdos64.up_to_twelve_sheet_census_covers",
+    "explicit_assumption": "Erdos64.CubicBound48",
+    "assumption_proved_here": false
+  },
+  "not_yet_formalized": [
+    "affine cover theorem",
+    "cubic bipartite bound through 70",
+    "partial gadget replacement criterion"
+  ],
+  "combined_audit": {
+    "passed": true,
+    "audited_declarations": 740,
+    "mathematical_proof_modules": 18,
+    "report": "verification/release005/result.json"
+  },
+  "palomar_registration": "not_submitted",
+  "formal_conjectures_submission": "not_submitted",
+  "review": "AI-assisted internal semantic review; external human peer review not claimed",
+  "submission_comparator": {
+    "local_status": "environment_blocked_before_comparison",
+    "local_record": "verification/local-comparator/comparator-result.json",
+    "reason": "Host denies sandbox network-namespace NETLINK_ROUTE socket creation.",
+    "hosted_check": "GitHub Actions runs the standard sandbox and both bundled external kernels."
+  }
+}

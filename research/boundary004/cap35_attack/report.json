@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "cap": 35,
+  "source_archive_sha256": "b522b84b2b3326d156e2f00238f4f1f6290ff87102c419f1399684cd948603de",
+  "source_identities": [
+    {
+      "original": "generate_triangle_certificate_v34.cpp",
+      "original_sha256": "e03b9d79731013f04074e7a81c6418ec7982d81d09f6ddb58414c52659fde88f",
+      "modified": "generate_triangle_certificate_cap35.cpp",
+      "modified_sha256": "5c0ae34ad4568c12085ba40f418c404f12242a3c7848136c14f58266fa2bb6a6"
+    },
+    {
+      "original": "verify_triangle_certificate_v34.cpp",
+      "original_sha256": "d4ffc5905d3907e6a34f0ea346ec4d06d60bc814e8785bf3d2ca74a5d5e667c2",
+      "modified": "verify_triangle_certificate_cap35.cpp",
+      "modified_sha256": "e25b161d93a4a3890e4515a5c03a5697f0bc803819fbd0cc068eac676e588071"
+    }
+  ],
+  "build_commands": [
+    [
+      "c++",
+      "-O3",
+      "-std=c++17",
+      "-DSIDE=35",
+      "/workspace/scratch/bd20799d3f82/research/erdos64-rule30-transfer/cap35_attack/src/generate_triangle_certificate_cap35.cpp",
+      "-o",
+      "/workspace/scratch/bd20799d3f82/research/erdos64-rule30-transfer/cap35_attack/generate_cap35"
+    ],
+    [
+      "c++",
+      "-O3",
+      "-std=c++17",
+      "/workspace/scratch/bd20799d3f82/research/erdos64-rule30-transfer/cap35_attack/src/verify_triangle_certificate_cap35.cpp",
+      "-o",
+      "/workspace/scratch/bd20799d3f82/research/erdos64-rule30-transfer/cap35_attack/verify_cap35"
+    ]
+  ],
+  "results": [
+    {
+      "orbit": 1,
+      "passed": true,
+      "generator_returncode": 0,
+      "verifier_returncode": 0,
+      "counts": {
+        "states": 51974,
+        "attempted": 7282166,
+        "structural": 441386,
+        "C8": 3199099,
+        "C16": 3589708,
+        "expanded": 51973,
+        "solutions": 0
+      },
+      "uncompressed_bytes": 45155801,
+      "uncompressed_sha256": "0450cae5eb52f4f5df80ed2ec2108269380da516308bcd0324f48e14ec5f723e",
+      "compressed_bytes": 1079450,
+      "compressed_sha256": "d61fb7e43aed81396e775e6632dd395ccb52a2dceeafe673225c438622779c47",
+      "elapsed_seconds": 15.045
+    },
+    {
+      "orbit": 2,
+      "passed": true,
+      "generator_returncode": 0,
+      "verifier_returncode": 0,
+      "counts": {
+        "states": 353357,
+        "attempted": 47941559,
+        "structural": 2696312,
+        "C8": 27114667,
+        "C16": 17777224,
+        "expanded": 353356,
+        "solutions": 0
+      },
+      "uncompressed_bytes": 268807100,
+      "uncompressed_sha256": "35e57282d54742a5262cab1fea4f8b948b55697c5f76e5caff2ed1d5000d2db3",
+      "compressed_bytes": 6140093,
+      "compressed_sha256": "e6a53f152b8330bed1e112be2fffd60ff1cdeae4f9ef8838ee203c781d972dbc",
+      "elapsed_seconds": 104.958
+    }
+  ],
+  "scope": "Complete triangle-rooted cap-35 enumeration and checked local witnesses.",
+  "coverage_proof_required": true,
+  "cage_classification_required": true,
+  "lean_checked": false
+}

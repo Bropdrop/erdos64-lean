@@ -1,0 +1,85 @@
+AFFINE-MONODROMY K4 COVERS AT DEGREE 13
+======================================
+
+Statement
+---------
+Every 13-sheet graph cover of K4 whose monodromy group is conjugate to a
+subgroup of AGL(1,13) contains a simple cycle of length 4, 8, or 16.
+Connectedness is not assumed. This is a finite, independently replayable
+certificate result. It does not exclude arbitrary 13-sheet K4 covers.
+Historical novelty has not been established.
+
+Gauge normalization
+-------------------
+Number K4 vertices 0,1,2,3 and identify one sheet fiber with F13.
+Transport that labeling along the star tree 01,02,03. These three edge
+permutations become identity. The three remaining edge permutations then
+belong to the monodromy group in this labeling, so write them as
+ p: 12, p(x)=A*x+a;
+ q: 13, q(x)=B*x+b;
+ r: 23, r(x)=C*x+c,
+where A,B,C are nonzero elements of F13. If affine containment initially
+holds only up to conjugacy, first choose the conjugating labeling at 0.
+
+Multiplier reduction
+--------------------
+A fixed point of the monodromy around a simple base 4-cycle lifts it to a
+simple 4-cycle. The three base 4-cycles 01230, 01320, and 02130 have maps
+r o p, r^{-1} o q, and q o p^{-1}, with multipliers CA, B/C, B/A.
+
+An affine map x -> D*x+e over F13 with D != 1 has the fixed point
+e/(1-D). Consequently, a cover without a C4 must satisfy
+ CA=1, B/C=1, B/A=1.
+It follows that A=B=C=m and m^2=1. In F13, m is 1 or -1.
+If any equation fails, the fixed point already supplies a C4; no finite
+search is required in that case.
+
+This leaves exactly 2*13^3=4,394 labeled assignments. The certificate
+contains every such (m,a,b,c), including those with a base-cycle fixed point.
+For m=1, the three translations are a+c, b-c, and b-a. Exactly 1,728
+assignments avoid all three zero translations. For m=-1 they are c-a,
+c-b, and b-a, giving 1,716 assignments with pairwise distinct a,b,c.
+These counts are consistency checks; the verifier enumerates all 4,394
+assignments and does not rely on pruning by the checks.
+
+Finite certificate
+------------------
+Vertices are encoded by 13*color+sheet, with color=0,1,2,3 and sheet in F13.
+The graph has the edges
+ (0,x)--(i,x) for i=1,2,3;
+ (1,x)--(2,m*x+a);
+ (1,x)--(3,m*x+b);
+ (2,x)--(3,m*x+c).
+It is simple and cubic for every assignment because each base pair has
+exactly one matching between two distinct fibers.
+
+affine_k4_13.py deterministically finds one simple C4, C8, or C16 in each
+assignment. affine_k4_13_witnesses.json records all witnesses. The independent
+verify_affine_k4_13.py uses a direct edge predicate, checks all vertices are
+distinct, checks every cycle edge including closure, and compares the case
+keys with the exact Cartesian product {1,-1} x F13^3. It does not import the
+generator, repeat the search, or trust a solver's infeasibility assertion.
+
+Counts by first witness length in increasing order:
+ m= 1: C4=469, C8=768, C16=960; total=2,197.
+ m=-1: C4=481, C8=468, C16=1,248; total=2,197.
+These are counts of labeled assignments, not isomorphism classes or numbers
+of cycles. The presence of a supplied witness is what the proof requires.
+
+Transfer back to the existing 24-vertex bases
+-------------------------------------------
+For bases 1,2,3 in the prior census, each recorded equal-length-4 K4
+subdivision turns an arbitrary d-sheet cover into a K4 cover by restricting
+to the subdivision and suppressing the lifted path interiors. If at d=13
+that induced K4 cover has affine monodromy as above, this result supplies a
+C4, C8, or C16 in the contracted graph, which expands to C16, C32, or C64
+in the original 312-vertex cover. The original cover's full monodromy need
+not be affine; only that of this selected K4 restriction is required.
+
+Limits
+------
+The proof does not cover general transitive subgroups of S13, does not close
+the full 13-sheet frontier, and does not solve Erdős Problem 64. It does not
+use the external 48-vertex cubic bound: the 52-vertex affine class is checked
+directly. This is a computational certificate in ordinary Python, not a Lean
+formalization or a claim about the existing Lean package's axiom audit.

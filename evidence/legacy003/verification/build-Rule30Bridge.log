@@ -1,0 +1,7 @@
+'Erdos64.PermutationCover.liftPath_relation_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.PermutationCover.concatenate_relation_certificates' depends on axioms: [propext, Quot.sound]
+'Erdos64.PermutationCover.repeated_word_relation' depends on axioms: [propext, Quot.sound]
+'Erdos64.base0_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.base1_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.base2_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.base3_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

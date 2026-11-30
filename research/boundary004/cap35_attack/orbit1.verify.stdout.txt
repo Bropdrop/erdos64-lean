@@ -1,0 +1,8 @@
+VERIFIED EG70TRI1-UNIVERSAL side=35 orbit=1
+states 51974
+attempted 7282166
+structural 441386
+C8 3199099
+C16 3589708
+expanded 51973
+solutions 0

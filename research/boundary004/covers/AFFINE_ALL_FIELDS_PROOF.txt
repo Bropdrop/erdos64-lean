@@ -1,0 +1,168 @@
+SHORT POWER-OF-TWO CYCLES IN AFFINE K4 COVERS
+============================================
+
+Theorem
+-------
+Let F be any finite field. Every |F|-sheet graph cover of K4 whose monodromy
+group, in its action on a sheet fiber, is conjugate to a subgroup of AGL(1,F)
+contains a simple cycle of length 4, 8, or 16.
+
+Neither connectedness nor commutativity of the monodromy group is assumed.
+The conclusion is independent of the field size. The proof below is explicit
+and does not depend on a finite-order Erdős--Gyárfás enumeration. Historical
+novelty has not been established. This does not cover arbitrary K4 covers.
+
+1. Gauge and multiplier reduction
+---------------------------------
+Number the base vertices 0,1,2,3. Label the sheet fiber at 0 by F so that the
+monodromy group is affine, and transport this labeling along the star edges
+01,02,03. These edge maps are now identity. Write the remaining directed maps
+
+ p: 12, p(x)=A*x+a;
+ q: 13, q(x)=B*x+b;
+ r: 23, r(x)=C*x+c,
+
+with nonzero A,B,C. The base 4-cycles 01230,01320,02130 have monodromies
+r o p, r^{-1} o q, q o p^{-1}; their multipliers are CA,B/C,B/A.
+
+An affine map x -> D*x+e with D != 1 has the fixed point e/(1-D). A fixed
+point on a simple base 4-cycle lifts to a simple C4. Hence, unless a C4 is
+already present, CA=B/C=B/A=1, which implies A=B=C=m and m^2=1.
+
+In characteristic two, m=1. Every translation has order at most two, so the
+preimage of any simple base 4-cycle contains a simple C4 or C8. This completes
+the characteristic-two case.
+
+For the remainder, F has odd characteristic and m is 1 or -1. A vertex is
+written (color,sheet). The star edges preserve the sheet. A non-star edge in
+the positive direction applies x -> m*x+its_shift. Its reverse applies the
+inverse map. A listed closed walk below omits its repeated final vertex 0.
+
+2. Translation case m=1
+----------------------
+Suppose there is no C4. The three base-square translations a+c,b-c,b-a are
+all nonzero. At least two of a,b,c are nonzero: if two were zero, one of those
+three square translations would be zero. By permuting base labels 1,2,3,
+we may assume a and b are nonzero. To see this explicitly, a,c become the
+two desired shifts -a,c after swapping labels 1 and 2; b,c become -b,-c
+after taking the new labels (1,2,3) to be the old (3,1,2).
+
+We have b != a. If b=-a, lift the eight-edge closed word
+
+ W8 = (0,1,2,3,0,1,3,2,0)
+
+from sheet 0. Its eight (color,sheet) vertices are
+
+ (0,0), (1,0), (2,a), (3,a+c),
+ (0,a+c), (1,a+c), (3,c), (2,0).
+
+Closure uses a+b=0. The only possible equalities between vertices of the
+same color would require a=0 or a+c=0. Both are excluded. Thus this is a
+simple C8. We may therefore assume b is neither a nor -a.
+
+Consider the sixteen-edge closed word
+
+ W16 = (0,1,2,0,1,2,0,3,1,0,2,1,0,2,1,3,0).
+
+Its sixteen vertices, starting at sheet 0, are
+
+ (0,0),     (1,0),     (2,a),     (0,a),
+ (1,a),     (2,2a),    (0,2a),    (3,2a),
+ (1,2a-b),  (0,2a-b),  (2,2a-b),  (1,a-b),
+ (0,a-b),   (2,a-b),   (1,-b),    (3,0).
+
+The closing edge 30 preserves sheet 0. A comparison within each color
+shows that every nonzero difference, up to sign, belongs to
+
+ {a, 2a, b, a-b, a+b, 2a-b}.
+
+Consequently, if b != 2a, every vertex is distinct: a,b,a-b,a+b are nonzero,
+and 2a is nonzero in odd characteristic. This produces a simple C16.
+
+If b=2a, exchange labels 2 and 3, which swaps a and b in this word. The
+swapped word is simple provided a != 2b. If also a=2b, then a+b=0 follows
+from b=2a and a=2b (indeed, 3a=0 and a+b=3a), contrary to the already
+excluded b=-a case. Thus one of the two words produces a simple C16.
+
+This proves the translation case for every finite field of odd characteristic.
+In fact, the same argument works for shifts in any abelian group of odd order.
+
+3. Reflection case m=-1 with |F|>=7
+-----------------------------------
+The three base-square translations are c-a,c-b,b-a. If one is zero, there
+is a C4. We therefore assume a,b,c are pairwise distinct.
+
+Lift the sixteen-edge closed word
+
+ R16 = (0,1,2,0,1,3,0,2,3,0,1,2,0,1,3,2,0)
+
+starting at sheet x. Its sixteen vertices are
+
+ (0,x),        (1,x),        (2,-x+a),       (0,-x+a),
+ (1,-x+a),     (3,x-a+b),    (0,x-a+b),     (2,x-a+b),
+ (3,-x+a-b+c), (0,-x+a-b+c), (1,-x+a-b+c),  (2,x+b-c),
+ (0,x+b-c),    (1,x+b-c),    (3,-x+c),       (2,x).
+
+The closing edge 20 preserves sheet x, so the walk always closes.
+
+Compare only vertices with the same color. If their x-coefficients have
+the same sign, their differences, up to sign, belong to
+
+ {a-b, a-c, b-c}.
+
+These are nonzero. If their x-coefficients have opposite signs, equality
+requires 2x to equal one of the following five values:
+
+ a, 2a-b, a-b+c, 2a-2b+c, a-2b+2c.
+
+Since two is invertible, at most five starting sheets are bad. If |F|>=7,
+choose any other x. All sixteen vertices are then distinct, giving a C16.
+
+4. Reflection case over F3 and F5
+--------------------------------
+These are the only remaining odd finite fields. Pairwise distinct a,b,c
+can be normalized to a=0,b=1,c=t by conjugating all sheet coordinates with
+x -> u*x+v, where u=(b-a)^{-1} and v=-u*a/2. Conjugation sends a shift d
+of the reflection x -> -x+d to u*d+2v. Thus t is neither 0 nor 1.
+
+The four remaining cases have these explicit simple C8 witnesses. Every
+listed pair is (color,sheet), and the last vertex is adjacent to the first.
+
+ F3, t=2:
+ (0,0),(1,0),(2,0),(3,2),(0,2),(2,2),(1,1),(3,0).
+
+ F5, t=2:
+ (0,0),(1,0),(3,1),(0,1),(2,1),(1,4),(3,2),(2,0).
+
+ F5, t=3:
+ (0,0),(1,0),(2,0),(3,3),(1,3),(0,3),(2,3),(3,0).
+
+ F5, t=4:
+ (0,0),(1,0),(2,0),(3,4),(0,4),(2,4),(1,1),(3,0).
+
+The direct edge rule is: 0i preserves the sheet; 12 maps x to -x; 13 maps
+x to -x+1; 23 maps x to -x+t. These reflections are their own inverses.
+Checking the eight edges and eight distinct vertices verifies each case.
+This completes the theorem.
+
+5. Consequence for the existing 24-vertex base families
+-----------------------------------------------------
+For any field size q, restrict a q-sheet cover of base 1,2,or3 to a recorded
+uniform length-four K4 subdivision. Suppress its lifted path interiors. If
+the resulting K4 cover has affine monodromy over F_q, the theorem supplies a
+simple C4,C8,orC16, which expands to a simple C16,C32,orC64 in the original
+24q-vertex graph. The full cover's monodromy need not be affine; affine
+containment only for this selected K4 restriction is sufficient.
+
+6. Verification and scope
+------------------------
+verify_affine_all_fields.py checks the integer symbolic transport along all
+three displayed words, the exact collision-form lists, and all four small
+field witnesses. These are algebraic identity checks, not a substitute for
+the written argument about invertibility and the five excluded start values.
+affine_k4_13_witnesses.json and verify_affine_k4_13.py supply an independent
+complete finite cross-check of all 4,394 reduced degree-13 cases.
+
+No claim is made here about arbitrary S_q monodromy, a complete classification
+of transitive groups, or all cubic graphs. The Erdős--Gyárfás conjecture remains
+unresolved by this theorem. This proof has not been formalized in Lean.

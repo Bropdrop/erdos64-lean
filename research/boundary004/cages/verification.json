@@ -1,0 +1,295 @@
+{
+  "passed": true,
+  "pairwise_nonisomorphic": true,
+  "graphs": [
+    {
+      "name": "Balaban10Cage",
+      "vertices": 70,
+      "edges": 105,
+      "girth": 10,
+      "bipartite": true,
+      "connected": true,
+      "cycle16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        34,
+        33,
+        66,
+        67,
+        68,
+        69
+      ],
+      "number_of_10cycles": 264,
+      "cycle10_vertex_histogram": [
+        [
+          36,
+          30
+        ],
+        [
+          39,
+          40
+        ]
+      ],
+      "zero_common_10cycle_pairs": 200,
+      "cycle10_pair_histogram": [
+        [
+          0,
+          200
+        ],
+        [
+          1,
+          300
+        ],
+        [
+          2,
+          140
+        ],
+        [
+          3,
+          780
+        ],
+        [
+          4,
+          260
+        ],
+        [
+          5,
+          40
+        ],
+        [
+          6,
+          260
+        ],
+        [
+          7,
+          80
+        ],
+        [
+          8,
+          40
+        ],
+        [
+          12,
+          170
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          24,
+          65
+        ],
+        [
+          27,
+          40
+        ]
+      ]
+    },
+    {
+      "name": "HarriesGraph",
+      "vertices": 70,
+      "edges": 105,
+      "girth": 10,
+      "bipartite": true,
+      "connected": true,
+      "cycle16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        42,
+        41
+      ],
+      "number_of_10cycles": 264,
+      "cycle10_vertex_histogram": [
+        [
+          36,
+          20
+        ],
+        [
+          38,
+          30
+        ],
+        [
+          39,
+          20
+        ]
+      ],
+      "zero_common_10cycle_pairs": 215,
+      "cycle10_pair_histogram": [
+        [
+          0,
+          215
+        ],
+        [
+          1,
+          300
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          3,
+          880
+        ],
+        [
+          4,
+          255
+        ],
+        [
+          6,
+          240
+        ],
+        [
+          7,
+          120
+        ],
+        [
+          8,
+          30
+        ],
+        [
+          12,
+          120
+        ],
+        [
+          13,
+          60
+        ],
+        [
+          14,
+          30
+        ],
+        [
+          24,
+          45
+        ],
+        [
+          26,
+          60
+        ]
+      ]
+    },
+    {
+      "name": "HarriesWongGraph",
+      "vertices": 70,
+      "edges": 105,
+      "girth": 10,
+      "bipartite": true,
+      "connected": true,
+      "cycle16": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        63,
+        62,
+        41,
+        42,
+        43,
+        44,
+        69
+      ],
+      "number_of_10cycles": 264,
+      "cycle10_vertex_histogram": [
+        [
+          36,
+          20
+        ],
+        [
+          38,
+          30
+        ],
+        [
+          39,
+          20
+        ]
+      ],
+      "zero_common_10cycle_pairs": 203,
+      "cycle10_pair_histogram": [
+        [
+          0,
+          203
+        ],
+        [
+          1,
+          312
+        ],
+        [
+          2,
+          90
+        ],
+        [
+          3,
+          832
+        ],
+        [
+          4,
+          249
+        ],
+        [
+          5,
+          48
+        ],
+        [
+          6,
+          216
+        ],
+        [
+          7,
+          120
+        ],
+        [
+          8,
+          30
+        ],
+        [
+          12,
+          120
+        ],
+        [
+          13,
+          60
+        ],
+        [
+          14,
+          30
+        ],
+        [
+          24,
+          45
+        ],
+        [
+          26,
+          60
+        ]
+      ]
+    }
+  ],
+  "external_dependency": "Wong1983: exactly three cubic girth-10 graphs on70vertices."
+}

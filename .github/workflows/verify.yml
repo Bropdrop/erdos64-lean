@@ -1,0 +1,50 @@
+name: Verify mathematical evidence
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    name: Lean build, axiom audit, and statement comparison
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out the exact source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Install the digest-checked Lean release
+        run: python3 scripts/bootstrap_lean.py --directory "$RUNNER_TEMP/erdos64-toolchains"
+      - name: Install the comparator sandbox
+        run: sudo apt-get update && sudo apt-get install --yes bubblewrap
+      - name: Build and audit
+        run: python3 scripts/verify_lean.py --fetch-cache
+      - name: Compare the independent statement and check both external kernels
+        run: python3 scripts/verify_comparator.py
+      - name: Preserve verification records
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lean-verification-${{ github.sha }}
+          path: verification/current/
+          if-no-files-found: error
+
+  evidence:
+    name: Frozen evidence and independent replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out the exact source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Check preservation and replay all finite certificates
+        run: python3 evidence/replay_boundary004.py --output verification/evidence-replay.json
+      - name: Preserve replay record
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: evidence-replay-${{ github.sha }}
+          path: verification/evidence-replay.json
+          if-no-files-found: error

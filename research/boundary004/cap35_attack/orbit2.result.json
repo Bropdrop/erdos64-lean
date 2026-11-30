@@ -1,0 +1,20 @@
+{
+  "orbit": 2,
+  "passed": true,
+  "generator_returncode": 0,
+  "verifier_returncode": 0,
+  "counts": {
+    "states": 353357,
+    "attempted": 47941559,
+    "structural": 2696312,
+    "C8": 27114667,
+    "C16": 17777224,
+    "expanded": 353356,
+    "solutions": 0
+  },
+  "uncompressed_bytes": 268807100,
+  "uncompressed_sha256": "35e57282d54742a5262cab1fea4f8b948b55697c5f76e5caff2ed1d5000d2db3",
+  "compressed_bytes": 6140093,
+  "compressed_sha256": "e6a53f152b8330bed1e112be2fffd60ff1cdeae4f9ef8838ee203c781d972dbc",
+  "elapsed_seconds": 104.958
+}
