@@ -35,6 +35,18 @@ import all Erdos64.EvenCover
 import all Erdos64.EvenOrbit
 import all Erdos64.CentralSquare
 import all Erdos64.DyadicLift
+import all Erdos64.CycleCut
+import all Erdos64.PairRing
+import all Erdos64.MatchingQuotient
+import all Erdos64.MatchingLift
+import all Erdos64.MatchingObstruction
+import all Erdos64.MatchingBoundary
+import all Erdos64.StarContraction
+import all Erdos64.PairIdentification
+import all Erdos64.CutPacking
+import all Erdos64.LayerSelection
+import all Erdos64.SimultaneousCuts
+import all Erdos64.Contraction
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -171,6 +183,63 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.PermutationCover.hasDyadicCycle_of_order
 #print axioms Erdos64.PermutationCover.hasDyadicCycle_double
 #print axioms Erdos64.PermutationCover.not_counterexampleOrderMinimal
+
+#print Erdos64.CounterexampleOrderMinimal
+#print Erdos64.AdmissibleMatching
+#print Erdos64.dyadicGap
+#print Erdos64.matchedEdges
+#print Erdos64.GapWitness
+#print Erdos64.NoMatchingChord
+#print Erdos64.HasEscapingMatching
+#print Erdos64.CutFamily
+#print Erdos64.CutFamily.Realized
+#check Erdos64.commonNeighbor_unique_of_no_dyadic
+#check Erdos64.AdmissibleMatching.quotient_cycle
+#check Erdos64.PairRing.count
+#check Erdos64.PairRing.noChord
+#check Erdos64.selectedSteps_even
+#check Erdos64.selectedSteps_all
+#check Erdos64.AdmissibleMatching.gap
+#check Erdos64.AdmissibleMatching.cycle_gap
+#check Erdos64.AdmissibleMatching.even_gap
+#check Erdos64.no_escapingMatching
+#check Erdos64.AdmissibleMatching.exists_of_cycle
+#check Erdos64.cubic_even_witness
+#check Erdos64.CounterexampleOrderMinimal.clean_cycle_through_add_two
+#check Erdos64.CounterexampleOrderMinimal.dyadic_path
+#check Erdos64.CounterexampleOrderMinimal.dyadic_path_between_neighbors
+#check Erdos64.affine_cover_card
+#check Erdos64.layer_bound
+#check Erdos64.layer_escape
+#check Erdos64.layer_representatives
+#check Erdos64.CutFamily.union_matching
+#check Erdos64.CutFamily.escape
+#check Erdos64.CutFamily.representatives
+#check Erdos64.contraction_invariants
+#print axioms Erdos64.commonNeighbor_unique_of_no_dyadic
+#print axioms Erdos64.AdmissibleMatching.quotient_cycle
+#print axioms Erdos64.PairRing.count
+#print axioms Erdos64.PairRing.noChord
+#print axioms Erdos64.selectedSteps_even
+#print axioms Erdos64.selectedSteps_all
+#print axioms Erdos64.AdmissibleMatching.gap
+#print axioms Erdos64.AdmissibleMatching.cycle_gap
+#print axioms Erdos64.AdmissibleMatching.even_gap
+#print axioms Erdos64.no_escapingMatching
+#print axioms Erdos64.AdmissibleMatching.exists_of_cycle
+#print axioms Erdos64.cubic_even_witness
+#print axioms Erdos64.CounterexampleOrderMinimal.clean_cycle_through_add_two
+#print axioms Erdos64.CounterexampleOrderMinimal.dyadic_path
+#print axioms Erdos64.CounterexampleOrderMinimal.dyadic_path_between_neighbors
+#print axioms Erdos64.affine_cover_card
+#print axioms Erdos64.layer_bound
+#print axioms Erdos64.layer_escape
+#print axioms Erdos64.layer_representatives
+#print axioms Erdos64.CutFamily.union_matching
+#print axioms Erdos64.CutFamily.escape
+#print axioms Erdos64.CutFamily.representatives
+#print axioms Erdos64.contraction_invariants
+
 open Lean Elab Command in
 run_cmd do
   let env ← getEnv
@@ -195,7 +264,19 @@ run_cmd do
     `Erdos64.EvenCover,
     `Erdos64.EvenOrbit,
     `Erdos64.CentralSquare,
-    `Erdos64.DyadicLift]
+    `Erdos64.DyadicLift,
+    `Erdos64.CycleCut,
+    `Erdos64.PairRing,
+    `Erdos64.MatchingQuotient,
+    `Erdos64.MatchingLift,
+    `Erdos64.MatchingObstruction,
+    `Erdos64.MatchingBoundary,
+    `Erdos64.StarContraction,
+    `Erdos64.PairIdentification,
+    `Erdos64.CutPacking,
+    `Erdos64.LayerSelection,
+    `Erdos64.SimultaneousCuts,
+    `Erdos64.Contraction]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

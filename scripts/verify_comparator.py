@@ -40,7 +40,7 @@ def mountpoint_fixture():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--target", choices=("abelian", "affine"), default="abelian",
+    parser.add_argument("--target", choices=("abelian", "affine", "contraction"), default="abelian",
                         help="independent statement and solution to compare (default: abelian)")
     parser.add_argument("--output", type=Path, default=ROOT / "verification/current")
     args = parser.parse_args()
@@ -54,14 +54,15 @@ def main():
     for name, path in kernels.items():
         if not path.is_file():
             parser.error(f"Missing bundled {name} executable: {path}")
-    stem = "affine-comparator" if args.target == "affine" else "comparator"
+    stem = "comparator" if args.target == "abelian" else f"{args.target}-comparator"
     config_path = ROOT / f"{stem}.json"
     config = json.loads(config_path.read_text())
     if "external_kernels" in config:
         parser.error(f"Portable {config_path.name} must not specify machine-local external kernels.")
     source_files = sorted(list(ROOT.glob("*.lean")) + list((ROOT / "Erdos64").rglob("*.lean")))
     source_files += [ROOT / name for name in
-                     ["comparator.json", "affine-comparator.json", "formalization.yaml", "lean-toolchain",
+                     ["comparator.json", "affine-comparator.json", "contraction-comparator.json",
+                      "formalization.yaml", "lean-toolchain",
                       "lakefile.toml", "lake-manifest.json"]]
     source_hashes = {str(p.relative_to(ROOT)): digest(p) for p in source_files}
     config["external_kernels"] = {name: [str(path)] for name, path in kernels.items()}

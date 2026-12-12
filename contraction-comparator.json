@@ -1,0 +1,7 @@
+{
+  "challenge_module": "ContractionChallenge",
+  "solution_module": "ContractionSolution",
+  "theorem_names": ["Erdos64.contraction_invariants"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
