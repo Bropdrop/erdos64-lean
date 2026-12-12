@@ -52,3 +52,8 @@ public import Erdos64.ResidualCapture
 public import Erdos64.TerminalCapture
 public import Erdos64.ResidualInvariants
 public import Erdos64.EvenDeletion
+public import Erdos64.TurnExpansion
+public import Erdos64.DetourExpansion
+public import Erdos64.TriangleDegree
+public import Erdos64.TerminalOpening
+public import Erdos64.TriangleReduction

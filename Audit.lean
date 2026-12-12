@@ -66,6 +66,11 @@ import all Erdos64.ResidualCapture
 import all Erdos64.TerminalCapture
 import all Erdos64.ResidualInvariants
 import all Erdos64.EvenDeletion
+import all Erdos64.TurnExpansion
+import all Erdos64.DetourExpansion
+import all Erdos64.TriangleDegree
+import all Erdos64.TerminalOpening
+import all Erdos64.TriangleReduction
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -284,6 +289,31 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.Separator.terminals_separated
 #print axioms Erdos64.Separator.complete_connected
 #check Erdos64.path_invariants
+#print Erdos64.TurnExpansion
+#print Erdos64.DetourExpansion
+#print Erdos64.TriangleFibers
+#print Erdos64.branchesAt
+#print Erdos64.separatedBranches
+#check Erdos64.TurnExpansion.exists_isCycle
+#print axioms Erdos64.TurnExpansion.exists_isCycle
+#check Erdos64.TurnExpansion.dyadic
+#print axioms Erdos64.TurnExpansion.dyadic
+#check Erdos64.DetourExpansion.exists_isCycle
+#print axioms Erdos64.DetourExpansion.exists_isCycle
+#check Erdos64.DetourExpansion.dyadic
+#print axioms Erdos64.DetourExpansion.dyadic
+#check Erdos64.small_fiber_deficit
+#print axioms Erdos64.small_fiber_deficit
+#check Erdos64.TriangleFibers.unique
+#print axioms Erdos64.TriangleFibers.unique
+#check Erdos64.triangle_transfer
+#print axioms Erdos64.triangle_transfer
+#check Erdos64.triangle_reduction
+#print axioms Erdos64.triangle_reduction
+#check Erdos64.terminal_opening
+#print axioms Erdos64.terminal_opening
+#check Erdos64.triangle_terminal_path
+#print axioms Erdos64.triangle_terminal_path
 #print Erdos64.degreeDeficit
 #print Erdos64.terminalEdges
 #print Erdos64.OneDeficitBound
@@ -416,7 +446,12 @@ run_cmd do
     `Erdos64.ResidualCapture,
     `Erdos64.TerminalCapture,
     `Erdos64.ResidualInvariants,
-    `Erdos64.EvenDeletion]
+    `Erdos64.EvenDeletion,
+    `Erdos64.TurnExpansion,
+    `Erdos64.DetourExpansion,
+    `Erdos64.TriangleDegree,
+    `Erdos64.TerminalOpening,
+    `Erdos64.TriangleReduction]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

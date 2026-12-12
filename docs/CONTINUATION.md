@@ -6,6 +6,36 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Continuation after terminal transfer
+
+This branch starts at [3bb8f9c](https://github.com/Bropdrop/erdos64-lean/commit/3bb8f9ca73dd979917e512544d21da951228d294)
+on `research/residual-selection`. The latest step uses structural
+minimality directly. The [terminal theorem](../Erdos64/TriangleReduction.lean)
+rules out a proper partition into triangles and singletons where
+no interclass edge joins vertices that each branch to two other
+classes. In that setting the simple $2^k-2$ path is forced in the
+induced graph, regardless of coverage. [Packet 009](../research/boundary009/README.md)
+distinguishes the formal proof from the written extensions.
+
+**Remaining target.** For the two minimum cases in the
+[terminal formulation](TERMINAL_SELECTION.md), force the path even
+when every proper partition has adjacent branching vertices or no
+triangle exists. No other hypothesis has replaced the missing-path
+condition. The path must connect distinct terminals, be simple and
+have length two less than a power of two at least four.
+
+**Next test.** On a chosen quotient cycle, the losses from coincident
+contacts can be compensated anywhere on the cycle. It suffices to
+find a dyadic quotient cycle with at least as many visits admitting
+a detour as visits with coincident contacts. The [signed edge
+inequality](../research/boundary009/global/README.md) gives another
+test after contracting a matching and deleting spare edges. A
+triangle-free graph has no triangle detours. The [hexagon restrictions](../research/boundary009/hexagon/README.md)
+give a concrete next case there, including simultaneous tests on
+disjoint exterior paths. The case of an arbitrary nonbipartite
+exterior is still open. The two controls in packet 008 continue to
+rule out relying on incidence counts or local degree data alone.
+
 ## Continuation after residual selection
 
 This work started on `research/residual-selection` from the clean
