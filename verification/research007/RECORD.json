@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-12",
+  "branch": "research/contraction-obstruction",
+  "baseline": "e7881308bf74d375198f9098f63f085a9deff232",
+  "proof_sources": "29cc37dcc7c0efb46cec27e18b53bc88cdba823d",
+  "packet_sources": "91ce6cf480fb010d339628c74ad5ce8ff9afc5a0",
+  "full_erdos64_solution": false,
+  "hosted_proof_ci": "https://github.com/Bropdrop/erdos64-lean/actions/runs/49032539456",
+  "commands": [
+    {
+      "command": "python3 scripts/verify_lean.py --fetch-cache --output /tmp/ct-final",
+      "exit_code": 0,
+      "source_commit": "29cc37dcc7c0efb46cec27e18b53bc88cdba823d"
+    },
+    {
+      "command": "python3 scripts/verify_comparator.py",
+      "exit_code": 0,
+      "source_commit": "29cc37dcc7c0efb46cec27e18b53bc88cdba823d"
+    },
+    {
+      "command": "python3 scripts/verify_comparator.py --target affine",
+      "exit_code": 0,
+      "source_commit": "29cc37dcc7c0efb46cec27e18b53bc88cdba823d"
+    },
+    {
+      "command": "python3 scripts/verify_comparator.py --target contraction",
+      "exit_code": 0,
+      "source_commit": "29cc37dcc7c0efb46cec27e18b53bc88cdba823d"
+    },
+    {
+      "command": "python3 evidence/verify_preservation.py",
+      "exit_code": 0,
+      "source_commit": "91ce6cf480fb010d339628c74ad5ce8ff9afc5a0"
+    },
+    {
+      "command": "python3 evidence/replay_boundary004.py --output /tmp/ct-replay004.json",
+      "exit_code": 0,
+      "source_commit": "91ce6cf480fb010d339628c74ad5ce8ff9afc5a0"
+    },
+    {
+      "command": "python3 evidence/replay_boundary005.py --full --k4-cache /tmp/thirteen-certs --bipartite-checkpoint /tmp/erdos-packing --output /tmp/ct-005.json",
+      "exit_code": 0,
+      "source_commit": "91ce6cf480fb010d339628c74ad5ce8ff9afc5a0"
+    },
+    {
+      "command": "python3 evidence/replay_boundary006.py --rebuild --output /tmp/ct-006.json",
+      "exit_code": 0,
+      "source_commit": "91ce6cf480fb010d339628c74ad5ce8ff9afc5a0"
+    }
+  ],
+  "log_and_report_sha256": {
+    "affine-comparator-result.json": "274a5f450e8b41e78910365030073476672328454c5f49b9aa385747c8071b41",
+    "affine-comparator.log": "340f7921ce6391c48fc2290bf17611bd6cb4808ec5440a4b1373f7f5a4fc589f",
+    "axiom-audit.log": "78c41dcf84ce79144a88e0068fe1ef23186c23d64bf3aa66c33a8c0f5c3e415e",
+    "boundary005.json": "ebbbac65dfe0293c37aafb2fc205430f75c5846e94705a753528750edcf9ce74",
+    "boundary006.json": "01f69873ad9d34aca87845aa4e2620f188af6ea584d88a39155c7ef8eef240b4",
+    "comparator-result.json": "cdf8a0ccc8ead0ec9db28314c160a63bb76b54671495851588b8ac9a467f30be",
+    "comparator.log": "7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526",
+    "contraction-comparator-result.json": "bc2c8b4464ab22bf30450f38cfe2ad015a0a8be5893089a90207aaae50c39074",
+    "contraction-comparator.log": "ad796663b9b63f2e987a9174015f81061bf045c8e682276321637d49bbe5b5d1",
+    "lake-build.log": "20286692255d8250bcc7e3a03a05749ff5db2aa006e692a094d208b2df572b8d",
+    "lean-version.log": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+    "mathlib-cache.log": "16d44e52d3d0ee887253173e153f547b4ece70ac24a6365842bc9aa75bb12704",
+    "preservation.log": "c616f07c22847468f50b2080e7b2748a7ede525da47c377b3ecd4e587f56fcb4",
+    "replay004.json": "c26e39c07cd4e217974e4cd7704d76d8e3f790d9b2fe68a0a54a3af8cab1543b",
+    "result.json": "5e161e85ed9403c057b43c8a6400f973f1ac75adb9cd129909060e0b55279076"
+  },
+  "additional_source_sha256": {
+    ".github/workflows/verify.yml": "75b0bb51c2e52ef3a6e790c8865f21748492338a9e8fc5b74747ed0d7721ac53",
+    "docs/CONTRACTION.md": "3f7867102c5ef0b2a3a508d915f782425400a4750efaf86b39333c04b774b286",
+    "scripts/verify_lean.py": "5b158f8c5b1649043f983d9717d1fa3ca28f23f68555664a09810cdc8fec5c5e",
+    "scripts/verify_comparator.py": "3de334ef365902c7656de01b9216a1eeaff125ff8d8ac42e8f4b053298d4760e",
+    "evidence/verify_preservation.py": "f78ace66c9e21243a879c76caa68dbd5c9c3a69ebe419e14192a5bddb9d3c8f1",
+    "evidence/replay_boundary004.py": "f4695355263bb0f000d9c36384785f3c2de169b8244b7e8bc4cacb8887ce0fd8"
+  }
+}

@@ -9,7 +9,38 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
-## December 2026 results
+## General contraction results, 12 December 2026
+
+[The Lean theorem](Erdos64/Contraction.lean) establishes five necessary
+conditions on a **globally smallest counterexample**, allowing arbitrary
+degrees above three. The [proof guide](docs/CONTRACTION.md) gives the
+argument. For every nonempty matching of edges outside triangles there
+must be a simple cycle meeting it in exactly the positive difference
+between its length and its lower power of two.
+
+With $d$ vertex-disjoint matching cuts, the graph must supply $d$
+**different even-cycle rows**, one for each number of selected cuts.
+A row consists of the gap and all the cut intersection counts. A
+[shortage on any collection of sizes](Erdos64/SimultaneousCuts.lean)
+gives one matching that defeats every witness. Establishing a shortage
+or another contradiction for all minimal counterexamples is open.
+
+The [new packet](research/boundary006/README.md) includes a packing
+theorem, two-terminal restrictions and [examples](research/boundary006/matching/README.md)
+showing why any fixed finite cutoff can fail. A separate
+[computer-assisted proof](research/boundary006/density/README.md)
+gives $n-3h\ge10$ for a counterexample minimal by order and then size
+with $h\ge11$ vertices of degree at least four. The published
+order bound through 40 extends this inequality to all $h$.
+
+[Verification](verification/research007/README.md) passed for **1,492
+declarations across 47 proof modules**, including private declarations.
+The three sandboxed comparisons cover the abelian theorem, the affine
+theorem and the contraction invariants. The only permitted axioms are
+`propext`, `Classical.choice` and `Quot.sound`. See
+[continuation](docs/CONTINUATION.md) for the unresolved selection problem.
+
+## Finite fields and graph covers
 
 **Every reversible K₄ cover with affine monodromy over any finite field
 has a simple cycle of length 4, 8 or 16.** This is a new Lean proof of the
@@ -45,15 +76,10 @@ eight, with parallel theta paths already giving a C16. These numerical
 extensions are computer-assisted. The earlier bounded Lean implications
 still take `CubicBound48` explicitly.
 
-The current [source and verification record](verification/research006/README.md)
-includes **1,119 declarations in 35 proof modules**, including private
-declarations, and successful sandboxed comparisons for **both** the affine
-and abelian targets. The only permitted axioms are `propext`,
-`Classical.choice` and `Quot.sound`. Neither comparison covers the finite
-searches or the full conjecture. See [the continuation record](docs/CONTINUATION.md)
-for exact limits, failed transfers and related literature, including the
-external cubic bipartite result through 162 that allows C32. No priority
-claim is made.
+The [earlier verification record](verification/research006/README.md)
+documents that checkpoint. The [literature notes](docs/CONTINUATION.md)
+include the external cubic bipartite result through 162 allowing C32.
+No priority claim is made.
 
 ## Earlier Lean theorem on all finite abelian covers of K₄
 
@@ -123,6 +149,7 @@ Install the exact release in `lean-toolchain`, then run:
 python3 scripts/verify_lean.py --fetch-cache
 python3 scripts/verify_comparator.py
 python3 scripts/verify_comparator.py --target affine
+python3 scripts/verify_comparator.py --target contraction
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -132,7 +159,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last two commands run Lean's sandboxed comparator with the release's bundled
+The last three commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -147,8 +174,10 @@ the audit are separate from the mathematical review of what a theorem states.
 `Challenge.lean` is an independent statement for the submission comparator.
 Its single intentional `sorry` marks the problem to be solved; the actual
 proof modules and `Solution.lean` do not import it. The analogous pair for the field theorem is
-`AffineChallenge.lean` and `AffineSolution.lean`. The proof audit excludes
-both independent challenges. Neither is imported by a proof module. The
+`AffineChallenge.lean` and `AffineSolution.lean`. The third pair is
+`ContractionChallenge.lean` and `ContractionSolution.lean`.
+The proof audit excludes all three independent challenges.
+No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
 
@@ -159,6 +188,8 @@ python3 evidence/verify_preservation.py
 python3 evidence/replay_boundary004.py
 python3 evidence/replay_boundary005.py
 python3 evidence/replay_boundary005.py --full
+python3 evidence/replay_boundary006.py --rebuild
+python3 verification/research007/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -166,7 +197,8 @@ stored certificates and regression cases by default. The full invocation
 also regenerates and verifies larger streams through degree 20 and side
 64, taking several minutes and temporary disk space. The two invocations
 are alternatives. See the [verification notes](verification/research006/README.md)
-for checkpoint options. Python 3 and a C++17 compiler are required.
+for checkpoint options. Packet 006 regenerates the new matching and
+density certificates and checks their bytes. Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
 
