@@ -3,6 +3,8 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Finite
 public import Mathlib.Combinatorics.SimpleGraph.Paths
 public import Mathlib.Data.Set.Card
+public import Mathlib.Combinatorics.SimpleGraph.Operations
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-! Independent statement in Mathlib. This file is never a proof input. -/
 
@@ -65,4 +67,21 @@ theorem path_invariants {V : Type} {G : SimpleGraph V} [Fintype V] [Nonempty V]
           ∃ e : ℕ, 2 ≤ e ∧ z.1 + z.2 = 2^e) → F.card ≤ 2)) := by
   sorry
 
+namespace Separator
+
+def insideDegree {V : Type} (H : SimpleGraph V) [DecidableRel H.Adj] (W : Finset V) (x : V) : ℕ :=
+  (W.filter (H.Adj x)).card
+
+def inducedDeficit {V : Type} (H : SimpleGraph V) [DecidableRel H.Adj] (W : Finset V) : ℕ :=
+  ∑ x ∈ W, (3 - insideDegree H W x)
+
+theorem complete_connected {V : Type} [Fintype V] [DecidableEq V]
+    {H : SimpleGraph V} [DecidableRel H.Adj] {a b : V}
+    (proper : ∀ S : Finset V, S.Nonempty → S ≠ Finset.univ → 3 ≤ inducedDeficit H S)
+    (degree : ∀ u, u ≠ a → u ≠ b → 3 ≤ H.degree u) (distinct : a ≠ b)
+    (order : 4 ≤ Fintype.card V) (D : Finset V) (small : D.card ≤ 2) :
+    ((H ⊔ SimpleGraph.edge a b).induce {u | u ∉ D}).Connected := by
+  sorry
+
+end Separator
 end Erdos64

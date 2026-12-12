@@ -42,3 +42,5 @@ public import Erdos64.RunBound
 public import Erdos64.BoundaryPath
 public import Erdos64.TerminalEdge
 public import Erdos64.PathInvariants
+public import Erdos64.Separator
+public import Erdos64.SeparatorPair

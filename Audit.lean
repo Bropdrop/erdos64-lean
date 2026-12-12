@@ -56,6 +56,8 @@ import all Erdos64.RunBound
 import all Erdos64.BoundaryPath
 import all Erdos64.TerminalEdge
 import all Erdos64.PathInvariants
+import all Erdos64.Separator
+import all Erdos64.SeparatorPair
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -264,6 +266,15 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.CounterexampleOrderMinimal.terminal_path_add_one
 #check Erdos64.CounterexampleOrderMinimal.no_bipartite_two_terminals
 #print axioms Erdos64.CounterexampleOrderMinimal.no_bipartite_two_terminals
+#print Erdos64.Separator.insideDegree
+#print Erdos64.Separator.inducedDeficit
+#check Erdos64.Separator.separator_deficit
+#check Erdos64.Separator.separator_count
+#check Erdos64.Separator.component_hits_terminal
+#check Erdos64.Separator.complete_connected
+#check Erdos64.Separator.three_connected
+#check Erdos64.Separator.terminals_separated
+#print axioms Erdos64.Separator.complete_connected
 #check Erdos64.path_invariants
 #print axioms Erdos64.path_invariants
 #print axioms Erdos64.commonNeighbor_unique_of_no_dyadic
@@ -335,7 +346,9 @@ run_cmd do
     `Erdos64.RunBound,
     `Erdos64.BoundaryPath,
     `Erdos64.TerminalEdge,
-    `Erdos64.PathInvariants]
+    `Erdos64.PathInvariants,
+    `Erdos64.Separator,
+    `Erdos64.SeparatorPair]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
