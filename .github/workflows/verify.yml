@@ -49,6 +49,8 @@ jobs:
         run: python3 evidence/replay_boundary004.py --output verification/evidence-replay.json
       - name: Check stored packet 005 certificates and regression cases
         run: python3 evidence/replay_boundary005.py --output verification/boundary005.json
+      - name: Regenerate and verify packet 006
+        run: python3 evidence/replay_boundary006.py --rebuild --output verification/boundary006.json
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -57,4 +59,5 @@ jobs:
           path: |
             verification/evidence-replay.json
             verification/boundary005.json
+            verification/boundary006.json
           if-no-files-found: error
