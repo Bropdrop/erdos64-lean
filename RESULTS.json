@@ -19,7 +19,9 @@
     "degree-count refinement and matching certificates",
     "Deficit-minimal choice and prescribed-edge reduction",
     "Three-edge selection and six rewirings",
-    "Three-terminal finite and spectral arguments"
+    "Three-terminal finite and spectral arguments",
+    "Full terminal equivalence and minimal graph selection",
+    "Marking at hexagons, block shortening, residual row and matching identities"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -168,13 +170,34 @@
     {
       "declaration": "Erdos64.TwoCut.escape",
       "scope": "If the shore sumset for two independent crossing edges contains no power of two at least four, that one matching defeats all positive gap witnesses."
+    },
+    {
+      "declaration": "Erdos64.AdmissibleMatching.ordinary_capture",
+      "scope": "For every nonempty pool inside an admissible matching in an ordinary order-minimum counterexample, a single nonempty selection has witnesses collectively touching the whole pool."
+    },
+    {
+      "declaration": "Erdos64.AdmissibleMatching.escape_of_not_joint",
+      "scope": "If the joint condition fails for a nonempty preselection in an admissible matching, an admissible extension inside the pool has no gap witness at any length."
+    },
+    {
+      "declaration": "Erdos64.cubic_residual",
+      "scope": "For a nonempty dyadic-free finite cubic graph with OneDeficitBound at its order, deleting a suitable vertex yields ResidualSelection."
+    },
+    {
+      "declaration": "Erdos64.two_terminal_residual",
+      "scope": "For a dyadic-free graph with two specified degree-two vertices with no common neighbor, all others of degree at least three, and OneDeficitBound at its order, ResidualSelection holds in the graph when the first terminal is clear or in its deletion when blocked."
+    },
+    {
+      "declaration": "Erdos64.AdmissibleMatching.even_after_deletion",
+      "scope": "For an admissible matching cut in a dyadic-free graph with OneDeficitBound at its order, any spanning subgraph retaining the matching with exact pair quotient of deficit at most one has an even gap witness of gap at least two."
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 1713,
-    "mathematical_proof_modules": 58,
-    "report": "verification/research008/result.json"
+    "audited_declarations": 1834,
+    "mathematical_proof_modules": 66,
+    "report": "verification/research009/result.json",
+    "private_declarations": 783
   },
   "independent_comparisons": [
     {
@@ -185,7 +208,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research008/comparator-result.json"
+      "report": "verification/research009/comparator-result.json"
     },
     {
       "target": "affine",
@@ -195,7 +218,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research008/affine-comparator-result.json"
+      "report": "verification/research009/affine-comparator-result.json"
     },
     {
       "target": "contraction",
@@ -205,7 +228,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research008/contraction-comparator-result.json"
+      "report": "verification/research009/contraction-comparator-result.json"
     },
     {
       "target": "paths",
@@ -215,12 +238,22 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research008/paths-comparator-result.json"
+      "report": "verification/research009/paths-comparator-result.json"
+    },
+    {
+      "target": "residual",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research009/residual-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research008/boundary005.json",
+    "report": "verification/research009/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -240,7 +273,7 @@
       16
     ],
     "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
-    "matching_and_density": "verification/research008/boundary006.json",
+    "matching_and_density": "verification/research009/boundary006.json",
     "subcubic_bipartite_deficit_at_most_three": {
       "order": [
         2,
@@ -253,10 +286,20 @@
       ],
       "cap44_states": 6110318,
       "paths_checked": 231149764,
-      "report": "verification/research008/boundary007.json"
+      "report": "verification/research009/boundary007.json"
+    },
+    "residual_controls": {
+      "report": "verification/research009/boundary008.json",
+      "graphs": [
+        15,
+        53
+      ],
+      "synthetic_equation_systems": 77824,
+      "graph_classification": false
     }
   },
   "continuation": "docs/CONTINUATION.md",
   "contraction_baseline": "e7881308bf74d375198f9098f63f085a9deff232",
-  "paths_baseline": "990a179cec0950ed605397e30ba26405d921ecf4"
+  "paths_baseline": "990a179cec0950ed605397e30ba26405d921ecf4",
+  "residual_baseline": "1a73b028732da0409b1cf7c3541fbcebd7db024a"
 }

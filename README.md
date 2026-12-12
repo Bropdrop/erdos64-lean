@@ -9,9 +9,33 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## One selection against all witnesses
+
+[Packet 008](research/boundary008/README.md) gives a new test in both
+terminal cases, including arbitrarily high degrees in the two-terminal
+case. At most two fixed edges suffice to force cycle witnesses for
+**every** admissible extension in a hypothetical minimum. In the
+blocked case one further vertex is deleted first.
+
+The [joint condition](Erdos64/TerminalCapture.lean) uses the alternating
+sum over subsets. After a maximal extension with no new witness, each
+remaining nonempty pool must admit **one choice** at which new witnesses
+collectively contain both ends of every edge in that pool. If the
+condition fails, one matching defeats every witness simultaneously.
+At a matching cut [even witnesses must survive](Erdos64/EvenDeletion.lean)
+even after any deletion of nonmatching edges that leaves the quotient
+with total degree deficit at most one.
+
+The [written proof and controls](research/boundary008/README.md) separate
+these conditions from rank and layer counts. The degree pattern alone
+still allows all matchings to be blocked. The open step is to combine
+coverage with the exclusion of all $2^k-2$ terminal paths.
+See [the continuation record](docs/CONTINUATION.md#continuation-after-residual-selection)
+and [the current verification archive](verification/research009/README.md).
+
 ## Paths, small cuts and three-vertex connectivity
 
-The [new Lean results](Erdos64/PathInvariants.lean) constrain all
+The [path results](Erdos64/PathInvariants.lean) constrain all
 witnesses for one matching at the same time. At a two-edge matching
 cut, let $S$ be the sums of simple terminal path lengths on the two
 sides. In a globally smallest counterexample some $s$ is a power
@@ -45,7 +69,7 @@ a simple cycle of length 4, 8 or 16. A separate spectral proof treats
 the no-six-cycle case through 234 with minimum degree two, at most
 three degree-two vertices and no upper degree bound.
 
-The [verification record](verification/research008/README.md) covers
+The [earlier verification record](verification/research008/README.md) covers
 **1,713 declarations in 58 proof modules** and four independent
 comparisons with three kernels. See [packet 007](research/boundary007/README.md)
 for the written proofs, counterexamples to intermediate claims and
@@ -193,6 +217,7 @@ python3 scripts/verify_comparator.py
 python3 scripts/verify_comparator.py --target affine
 python3 scripts/verify_comparator.py --target contraction
 python3 scripts/verify_comparator.py --target paths
+python3 scripts/verify_comparator.py --target residual
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -202,7 +227,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last four commands run Lean's sandboxed comparator with the release's bundled
+The last five commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -220,8 +245,10 @@ proof modules and `Solution.lean` do not import it. The analogous pair for the f
 `AffineChallenge.lean` and `AffineSolution.lean`. The third pair is
 `ContractionChallenge.lean` and `ContractionSolution.lean`.
 The fourth pair is `PathChallenge.lean` and `PathSolution.lean`, covering
-both path invariants and terminal completion. The proof audit excludes
-all four independent challenges.
+both path invariants and terminal completion. The fifth pair is
+`ResidualChallenge.lean` and `ResidualSolution.lean`, covering five
+selection and deletion results. The proof audit excludes all five
+independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -235,7 +262,8 @@ python3 evidence/replay_boundary005.py
 python3 evidence/replay_boundary005.py --full
 python3 evidence/replay_boundary006.py --rebuild
 python3 evidence/replay_boundary007.py --full
-python3 verification/research008/check_records.py
+python3 evidence/replay_boundary008.py
+python3 verification/research009/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -246,6 +274,7 @@ are alternatives. See the [verification notes](verification/research006/README.m
 for checkpoint options. Packet 006 regenerates the new matching and
 density certificates and checks their bytes. Packet 007 checks the
 path controls and generates and verifies both cap-44 proof streams.
+Packet 008 checks two specific graphs and 77,824 small systems of equations.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

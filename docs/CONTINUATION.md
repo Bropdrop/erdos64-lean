@@ -6,6 +6,60 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Continuation after residual selection
+
+This work started on `research/residual-selection` from the clean
+`research/path-intersections` checkpoint
+[1a73b02](https://github.com/Bropdrop/erdos64-lean/commit/1a73b028732da0409b1cf7c3541fbcebd7db024a).
+[Packet 008](../research/boundary008/README.md) and the independent
+[residual comparison](../residual-comparator.json) are the next
+results. They preserve both degree cases. No global solution or
+mathematical priority claim is made.
+
+The preselection question below is settled in the needed form.
+Two fixed edges suffice in the worst case. The original count can
+fail when both terminals are on triangles, but deleting a blocked
+terminal first still forces cycles at every extension. The written
+argument for restriction to this deletion is in [the construction](../research/boundary008/ports/README.md).
+
+**Exact remaining proposition.** In a connected dyadic-free graph
+with either two degree-two vertices and all others of degree at least
+three, or three degree-two vertices and all others of degree three,
+some two of the degree-two vertices admit a simple path of length
+$2^k-2$, $k\ge2$. The [equivalence](TERMINAL_SELECTION.md) explains
+why this would settle the general problem.
+
+**Next sufficient step.** In both minimum cases, choose a qualifying
+preselection $A$ and a containing admissible matching $U$. For every
+$X$ between them with an old survivor and no new witness, find a
+nonempty $T\subseteq U\setminus X$ for which every nonempty
+$Y\subseteq T$ leaves some switch of $T$ untouched by all new
+witnesses at $X\cup Y$. The escape theorem would then supply **one**
+matching with no witness at any power. Do not allow $X=U$ to pass
+silently. First show every initial witness has a mark in $U\setminus A$.
+
+The [hexagon and terminal path cases](../research/boundary008/ports/MARKING.md)
+give this first step. A concrete next test is to use both alternating
+pairings on an induced hexagon at girth six. Each requires disjoint
+exterior paths on $j$ pairs of ports with total length $P-j$,
+$1\le j\le3$, $2j<P$. A full-cut witness can also be found missing
+any prescribed hexagon vertex. Use the missing $P-2$ terminal paths
+to try to rule out their coexistence, or find **one** allowed set of
+edge deletions hitting all full-cut witnesses. The
+[deletion theorem](../Erdos64/EvenDeletion.lean) makes the latter
+sufficient even without an escaping matching. This is a restricted
+case. In R the [large-block bound](../research/boundary008/routes/BLOCKS.md)
+still permits a single large 2-connected block of unbounded degree.
+
+**Failed shortcuts.** The [15-vertex graph](../research/boundary008/controls/README.md)
+has all matching witnesses and the desired terminal paths. The
+degree pattern and cycle exclusion inside the terminal graph alone
+cannot contradict coverage. The [53-vertex graph](../research/boundary008/capture_example/README.md)
+shows that rank and layer counts together can miss one escaping
+choice. A clear terminal need not stay clear under arbitrary changes
+of graph, and triangle compression can create 4-cycles. None of
+these examples is a minimum counterexample.
+
 ## Starting point and attribution
 
 The checkout was newly cloned from Bropdrop/erdos64-lean. The only
@@ -224,7 +278,7 @@ For a connected dyadic-free graph in either class, force a simple
 $2^k-2$ path between two terminals for some $k\ge2$. Failure in
 either class constructs an ordinary counterexample.
 
-A more specific next step is to preselect $t-1$ admissible, disjoint
+The original proposal was to preselect $t-1$ admissible, disjoint
 edges incident to terminals in a minimum failure, with $t$ the terminal
 count. Each such **edge** saves one unit of deficit on contraction,
 even one joining two terminals. This rules out path-only witnesses for
@@ -232,6 +286,5 @@ all extensions of the preselection. For a family of auxiliary blocks,
 bound the number of surviving positive residual vectors on the top
 $h$ layers strictly below $h$, where every original cycle witness meets
 at least $h$ blocks in an edge or chord. The final section proves
-why this would give one simultaneous escape. Existence of the requisite
-edges and the shortfall both remain to be proved. If no such preselection
-exists, retain the two types of witnesses in the note.
+why this would give one simultaneous escape. The universal construction in packet 008 addresses preselection.
+The general shortfall remains open.
