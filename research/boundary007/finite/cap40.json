@@ -1,0 +1,81 @@
+{
+  "cap": 40,
+  "lean_checked": false,
+  "commands": [
+    {
+      "argv": [
+        "c++",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "c++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/workspace/erdos64-lean/research/boundary007/finite/generate.cpp",
+        "-o",
+        "/tmp/tmprjh4mxj2/generate"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/workspace/erdos64-lean/research/boundary007/finite/verify.cpp",
+        "-o",
+        "/tmp/tmprjh4mxj2/verify"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "/tmp/tmprjh4mxj2/verify",
+        "40",
+        "1",
+        "/tmp/termpack/p40r1"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 40 root 1 states 174718 cuts 81170 paths 5697950\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmprjh4mxj2/verify",
+        "40",
+        "2",
+        "/tmp/termpack/p40r2"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 40 root 2 states 1375630 cuts 704479 paths 47257354\n"
+    }
+  ],
+  "roots": {
+    "1": {
+      "sha256": "3264d2e61039a28579904b16961639182e28d7043886a1569e52b0e6432289f8",
+      "bytes": 12638560,
+      "checked": "VERIFIED cap 40 root 1 states 174718 cuts 81170 paths 5697950"
+    },
+    "2": {
+      "sha256": "6bc88ca4019c8f7c188bc7cd76280370bad6262046836543b2ccbfda6e700342",
+      "bytes": 104101140,
+      "checked": "VERIFIED cap 40 root 2 states 1375630 cuts 704479 paths 47257354"
+    }
+  },
+  "sha256": {
+    "generate.cpp": "25a5a03db3021830f4ebfe08c32cd8d6697c3beb369dc7f05a0ab491f74ecaee",
+    "verify.cpp": "b52f2f09a6f93bf3f8494aece491e4c7137c29f7316f41b51aae907724a38510",
+    "replay.py": "eb72f67f59f3c6c2772b6c838882ffd04585442aebb51ab4c9da2067d4fa3b16",
+    "p40r1.xz": "039f422dbd88775a653cd6ff4d56a373370ac2e5687a4e60ec9fe9bfe7f46e16",
+    "p40r2.xz": "eb20123cb0be36f4ce3662fe461cfdcd08d862f0275ab1ab769cc162d616d153"
+  }
+}
