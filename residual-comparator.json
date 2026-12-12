@@ -1,0 +1,12 @@
+{
+  "challenge_module": "ResidualChallenge",
+  "solution_module": "ResidualSolution",
+  "theorem_names": [
+    "Erdos64.AdmissibleMatching.ordinary_capture",
+    "Erdos64.AdmissibleMatching.escape_of_not_joint",
+    "Erdos64.cubic_residual",
+    "Erdos64.two_terminal_residual"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
