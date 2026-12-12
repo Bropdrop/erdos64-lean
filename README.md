@@ -9,6 +9,40 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Paths, small cuts and three-vertex connectivity
+
+The [new Lean results](Erdos64/PathInvariants.lean) constrain all
+witnesses for one matching at the same time. At a two-edge matching
+cut, let $S$ be the sums of simple terminal path lengths on the two
+sides. In a globally smallest counterexample some $s$ is a power
+of two, some $s+1$ is a power of two, and **no** $s+2$ is a power
+of two, taking powers at least four. Across all scales at most two
+ordered length pairs per pair of consecutive intervals can witness
+the full cut. The [three-edge test](research/boundary007/cuts/THREE.md)
+is a written proof covering every nonempty selection.
+
+There is a sufficient route through **3-vertex-connected graphs**
+with arbitrary degrees above three. Every ordinary counterexample
+would contain a subgraph $H$ with two degree-two terminals $x,y$.
+The [deficit argument](research/boundary007/rooted/README.md) chooses
+$H$ so that [adding their edge](Erdos64/SeparatorPair.lean) gives a
+3-vertex-connected graph in which **every dyadic cycle uses that edge**.
+It remains to prove a cycle can avoid the prescribed edge, or find a
+different contradiction. The new edge can create dyadic cycles.
+
+A [computer-assisted theorem](research/boundary007/finite/README.md)
+covers simple bipartite graphs on 2 through 88 vertices of maximum
+degree three or less with total degree deficit at most three. Each has
+a simple cycle of length 4, 8 or 16. A separate spectral proof treats
+the no-six-cycle case through 234 with minimum degree two, at most
+three degree-two vertices and no upper degree bound.
+
+The [verification record](verification/research008/README.md) covers
+**1,713 declarations in 58 proof modules** and four independent
+comparisons with three kernels. See [packet 007](research/boundary007/README.md)
+for the written proofs, counterexamples to intermediate claims and
+certificate coverage, and [the next target](docs/CONTINUATION.md#continuation-after-the-path-and-separator-results).
+
 ## General contraction results, 12 December 2026
 
 [The Lean theorem](Erdos64/Contraction.lean) establishes five necessary
@@ -25,7 +59,7 @@ A row consists of the gap and all the cut intersection counts. A
 gives one matching that defeats every witness. Establishing a shortage
 or another contradiction for all minimal counterexamples is open.
 
-The [new packet](research/boundary006/README.md) includes a packing
+[Packet 006](research/boundary006/README.md) includes a packing
 theorem, two-terminal restrictions and [examples](research/boundary006/matching/README.md)
 showing why any fixed finite cutoff can fail. A separate
 [computer-assisted proof](research/boundary006/density/README.md)
@@ -33,7 +67,7 @@ gives $n-3h\ge10$ for a counterexample minimal by order and then size
 with $h\ge11$ vertices of degree at least four. The published
 order bound through 40 extends this inequality to all $h$.
 
-[Verification](verification/research007/README.md) passed for **1,492
+[Earlier verification](verification/research007/README.md) passed for **1,492
 declarations across 47 proof modules**, including private declarations.
 The three sandboxed comparisons cover the abelian theorem, the affine
 theorem and the contraction invariants. The only permitted axioms are
@@ -150,6 +184,7 @@ python3 scripts/verify_lean.py --fetch-cache
 python3 scripts/verify_comparator.py
 python3 scripts/verify_comparator.py --target affine
 python3 scripts/verify_comparator.py --target contraction
+python3 scripts/verify_comparator.py --target paths
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -159,7 +194,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last three commands run Lean's sandboxed comparator with the release's bundled
+The last four commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -176,7 +211,9 @@ Its single intentional `sorry` marks the problem to be solved; the actual
 proof modules and `Solution.lean` do not import it. The analogous pair for the field theorem is
 `AffineChallenge.lean` and `AffineSolution.lean`. The third pair is
 `ContractionChallenge.lean` and `ContractionSolution.lean`.
-The proof audit excludes all three independent challenges.
+The fourth pair is `PathChallenge.lean` and `PathSolution.lean`, covering
+both path invariants and terminal completion. The proof audit excludes
+all four independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -189,7 +226,8 @@ python3 evidence/replay_boundary004.py
 python3 evidence/replay_boundary005.py
 python3 evidence/replay_boundary005.py --full
 python3 evidence/replay_boundary006.py --rebuild
-python3 verification/research007/check_records.py
+python3 evidence/replay_boundary007.py --full
+python3 verification/research008/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -198,7 +236,9 @@ also regenerates and verifies larger streams through degree 20 and side
 64, taking several minutes and temporary disk space. The two invocations
 are alternatives. See the [verification notes](verification/research006/README.md)
 for checkpoint options. Packet 006 regenerates the new matching and
-density certificates and checks their bytes. Python 3 and a C++17 compiler are required.
+density certificates and checks their bytes. Packet 007 checks the
+path controls and generates and verifies both cap-44 proof streams.
+Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
 
