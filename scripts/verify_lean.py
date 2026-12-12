@@ -38,7 +38,7 @@ def main():
     source_hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                      for p in source_files + [ROOT / "lean-toolchain", ROOT / "lakefile.toml",
                                              ROOT / "lake-manifest.json", ROOT / "comparator.json",
-                                             ROOT / "formalization.yaml"]}
+                                             ROOT / "affine-comparator.json", ROOT / "formalization.yaml"]}
     commands = []
 
     def run(label, command):

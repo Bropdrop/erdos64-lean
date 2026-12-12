@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 import time
 
@@ -20,8 +21,27 @@ def digest(path):
     return value.hexdigest()
 
 
+def mountpoint_fixture():
+    """Supply /run/user on minimal Linux hosts without changing the host."""
+    bwrap = shutil.which("bwrap")
+    if sys.platform != "linux" or not bwrap or Path("/run/user").exists():
+        return []
+    # Lean mounts tmpfs on /run/user after making the root read-only. Give
+    # it the missing mount point in an outer namespace. Lake still invokes
+    # its own sandbox as usual for resolution, builds, exports and kernels.
+    lake_dir = ROOT / ".lake"
+    lake_dir.mkdir(exist_ok=True)
+    tmp = tempfile.gettempdir()
+    return [bwrap, "--ro-bind", "/", "/", "--dev", "/dev", "--proc", "/proc",
+            "--bind", str(lake_dir), str(lake_dir), "--bind", tmp, tmp,
+            "--tmpfs", "/run", "--dir", "/run/user", "--unshare-user",
+            "--die-with-parent", "--new-session", "--"]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--target", choices=("abelian", "affine"), default="abelian",
+                        help="independent statement and solution to compare (default: abelian)")
     parser.add_argument("--output", type=Path, default=ROOT / "verification/current")
     args = parser.parse_args()
     lake, lean = shutil.which("lake"), shutil.which("lean")
@@ -34,26 +54,33 @@ def main():
     for name, path in kernels.items():
         if not path.is_file():
             parser.error(f"Missing bundled {name} executable: {path}")
-    config = json.loads((ROOT / "comparator.json").read_text())
+    stem = "affine-comparator" if args.target == "affine" else "comparator"
+    config_path = ROOT / f"{stem}.json"
+    config = json.loads(config_path.read_text())
     if "external_kernels" in config:
-        parser.error("Portable comparator.json must not specify machine-local external kernels.")
+        parser.error(f"Portable {config_path.name} must not specify machine-local external kernels.")
     source_files = sorted(list(ROOT.glob("*.lean")) + list((ROOT / "Erdos64").rglob("*.lean")))
     source_files += [ROOT / name for name in
-                     ["comparator.json", "formalization.yaml", "lean-toolchain",
+                     ["comparator.json", "affine-comparator.json", "formalization.yaml", "lean-toolchain",
                       "lakefile.toml", "lake-manifest.json"]]
     source_hashes = {str(p.relative_to(ROOT)): digest(p) for p in source_files}
     config["external_kernels"] = {name: [str(path)] for name, path in kernels.items()}
     started = time.monotonic()
-    log_path = output / "comparator.log"
+    log_path = output / f"{stem}.log"
     with tempfile.TemporaryDirectory(prefix="erdos64-comparator-") as directory:
         runtime_config = Path(directory) / "comparator.json"
         runtime_config.write_text(json.dumps(config, indent=2) + "\n")
-        command = [lake, "comparator", "--config", str(runtime_config)]
+        command = mountpoint_fixture() + [lake, "comparator", "--config", str(runtime_config)]
         with log_path.open("w") as log:
             completed = subprocess.run(command, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
     changed = [str(p.relative_to(ROOT)) for p in source_files
                if digest(p) != source_hashes[str(p.relative_to(ROOT))]]
     report = {
+        "target": args.target,
+        "configuration": config_path.name,
+        "challenge_module": config["challenge_module"],
+        "solution_module": config["solution_module"],
+        "permitted_axioms": config["permitted_axioms"],
         "passed": completed.returncode == 0 and not changed,
         "exit_code": completed.returncode,
         "elapsed_seconds": round(time.monotonic() - started, 3),
@@ -67,7 +94,7 @@ def main():
         "log_sha256": digest(log_path),
         "scope": "Exact independent statement, concrete definitions, allowed axioms, and proof checking; not a registration or mathematical novelty claim.",
     }
-    (output / "comparator-result.json").write_text(json.dumps(report, indent=2) + "\n")
+    (output / f"{stem}-result.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps({k: v for k, v in report.items()
                       if k not in {"source_hashes", "external_kernel_sha256"}}, indent=2))
     if not report["passed"]:

@@ -24,8 +24,10 @@ jobs:
         run: sudo apt-get update && sudo apt-get install --yes bubblewrap
       - name: Build and audit
         run: python3 scripts/verify_lean.py --fetch-cache
-      - name: Compare the independent statement and check both external kernels
+      - name: Compare the abelian statement and check both external kernels
         run: python3 scripts/verify_comparator.py
+      - name: Compare the affine statement and check both external kernels
+        run: python3 scripts/verify_comparator.py --target affine
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

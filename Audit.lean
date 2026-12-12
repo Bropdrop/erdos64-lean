@@ -18,6 +18,13 @@ import all Erdos64.Translation
 import all Erdos64.AbelianGauge
 import all Erdos64.AbelianCover
 import all Erdos64.AbelianSubdivision
+import all Erdos64.Reflection
+import all Erdos64.ReflectionCycles
+import all Erdos64.StarEmbedding
+import all Erdos64.AffineCover
+import all Erdos64.AffineSubdivision
+import all Erdos64.SolvablePrime
+import all Erdos64.PrimeCover
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -55,6 +62,20 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.base2_cover_abelian
 #check Erdos64.base3_cover_abelian
 
+#print Erdos64.K4Cover.AffineMonodromy
+#check Erdos64.Reflection.word_nodup_iff
+#check Erdos64.Reflection.bad_starts
+#check Erdos64.StarEmbedding.square_multipliers
+#check Erdos64.K4Cover.exists_short_cycle_of_affine_subset
+#check Erdos64.K4Cover.exists_short_cycle_of_affine
+#check Erdos64.UniformK4.exists_scaled_cycle_of_affine
+#check Erdos64.UniformK4.hasTargetCycle_of_affine
+#check Erdos64.base1_cover_affine
+#check Erdos64.base2_cover_affine
+#check Erdos64.base3_cover_affine
+#check Erdos64.SolvablePrime.exists_affine
+#check Erdos64.K4Cover.connected_iff_transitive
+#check Erdos64.K4Cover.exists_short_cycle_of_solvable_prime
 #print axioms Erdos64.up_to_twelve_sheet_census_covers
 #print axioms Erdos64.eight_sheet_census_covers
 #print axioms Erdos64.base0_cover_target
@@ -89,6 +110,19 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.base2_cover_abelian
 #print axioms Erdos64.base3_cover_abelian
 
+#print axioms Erdos64.Reflection.word_nodup_iff
+#print axioms Erdos64.Reflection.bad_starts
+#print axioms Erdos64.StarEmbedding.square_multipliers
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_affine_subset
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_affine
+#print axioms Erdos64.UniformK4.exists_scaled_cycle_of_affine
+#print axioms Erdos64.UniformK4.hasTargetCycle_of_affine
+#print axioms Erdos64.base1_cover_affine
+#print axioms Erdos64.base2_cover_affine
+#print axioms Erdos64.base3_cover_affine
+#print axioms Erdos64.SolvablePrime.exists_affine
+#print axioms Erdos64.K4Cover.connected_iff_transitive
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_solvable_prime
 open Lean Elab Command in
 run_cmd do
   let env ← getEnv
@@ -96,7 +130,14 @@ run_cmd do
     `FiniteModel, `K4Cover, `ThetaCover, `K4Lift, `ThetaLift, `ThetaParallel,
     `Rule30RelationalCore, `Rule30Bridge, `GraphCoverExamples, `Main, `Minimality,
     `Erdos64.Translation, `Erdos64.AbelianGauge, `Erdos64.AbelianCover,
-    `Erdos64.AbelianSubdivision]
+    `Erdos64.AbelianSubdivision,
+    `Erdos64.Reflection,
+    `Erdos64.ReflectionCycles,
+    `Erdos64.StarEmbedding,
+    `Erdos64.AffineCover,
+    `Erdos64.AffineSubdivision,
+    `Erdos64.SolvablePrime,
+    `Erdos64.PrimeCover]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

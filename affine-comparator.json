@@ -1,0 +1,13 @@
+{
+  "challenge_module": "AffineChallenge",
+  "solution_module": "AffineSolution",
+  "theorem_names": [
+    "Erdos64.K4Cover.exists_short_cycle_of_affine"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
