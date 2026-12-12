@@ -214,3 +214,24 @@ three, with both roots checked. The first possible reduced order is
 six-cycle is not covered by that enumeration. The separate no-six-cycle
 proof allows arbitrary degrees above three and at most three degree-two
 vertices through order 234, with minimum degree at least two.
+
+## Exact target after separating the two choices of minimum
+
+[Terminal selection](TERMINAL_SELECTION.md) is a written equivalence
+using the minimum with deficit **at most one**. It preserves both
+the two-terminal irregular case and the three-terminal subcubic case.
+For a connected dyadic-free graph in either class, force a simple
+$2^k-2$ path between two terminals for some $k\ge2$. Failure in
+either class constructs an ordinary counterexample.
+
+A more specific next step is to preselect $t-1$ admissible, disjoint
+edges incident to terminals in a minimum failure, with $t$ the terminal
+count. Each such **edge** saves one unit of deficit on contraction,
+even one joining two terminals. This rules out path-only witnesses for
+all extensions of the preselection. For a family of auxiliary blocks,
+bound the number of surviving positive residual vectors on the top
+$h$ layers strictly below $h$, where every original cycle witness meets
+at least $h$ blocks in an edge or chord. The final section proves
+why this would give one simultaneous escape. Existence of the requisite
+edges and the shortfall both remain to be proved. If no such preselection
+exists, retain the two types of witnesses in the note.

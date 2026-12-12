@@ -21,6 +21,14 @@ ordered length pairs per pair of consecutive intervals can witness
 the full cut. The [three-edge test](research/boundary007/cuts/THREE.md)
 is a written proof covering every nonempty selection.
 
+The [exact terminal formulation](docs/TERMINAL_SELECTION.md) shows
+that two path problems together are equivalent to Erdős 64. In a
+connected dyadic-free graph, require a path of length $2^k-2$, $k\ge2$,
+between two degree-two terminals. The two cases are exactly two terminals
+with all other degrees at least three, and exactly three terminals with
+all other degrees three. The proof includes a matching test that removes
+all path witnesses when sufficiently many terminal edges are selected.
+
 There is a sufficient route through **3-vertex-connected graphs**
 with arbitrary degrees above three. Every ordinary counterexample
 would contain a subgraph $H$ with two degree-two terminals $x,y$.
