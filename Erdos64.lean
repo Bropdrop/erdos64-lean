@@ -19,3 +19,5 @@ public import Erdos64.CommonInvolution
 public import Erdos64.EvenAction
 public import Erdos64.EvenCover
 public import Erdos64.EvenOrbit
+public import Erdos64.CentralSquare
+public import Erdos64.DyadicLift

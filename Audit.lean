@@ -33,6 +33,8 @@ import all Erdos64.CommonInvolution
 import all Erdos64.EvenAction
 import all Erdos64.EvenCover
 import all Erdos64.EvenOrbit
+import all Erdos64.CentralSquare
+import all Erdos64.DyadicLift
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -97,6 +99,15 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.StarEmbedding.common_involution
 #check Erdos64.EvenAction.short_orbit
 #check Erdos64.K4Cover.exists_short_cycle_of_even
+#check Erdos64.K4Cover.exists_short_cycle_of_central_square
+#check Erdos64.StarEmbedding.central_square
+#print Erdos64.PermutationCover.DyadicReturns
+#check Erdos64.PermutationCover.cycle_of_period
+#check Erdos64.PermutationCover.cycle_lifts
+#check Erdos64.PermutationCover.hasDyadicCycle_of_dyadicReturns
+#check Erdos64.PermutationCover.hasDyadicCycle_of_order
+#check Erdos64.PermutationCover.hasDyadicCycle_double
+#check Erdos64.PermutationCover.not_counterexampleOrderMinimal
 #print axioms Erdos64.up_to_twelve_sheet_census_covers
 #print axioms Erdos64.eight_sheet_census_covers
 #print axioms Erdos64.base0_cover_target
@@ -152,6 +163,14 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.StarEmbedding.common_involution
 #print axioms Erdos64.EvenAction.short_orbit
 #print axioms Erdos64.K4Cover.exists_short_cycle_of_even
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_central_square
+#print axioms Erdos64.StarEmbedding.central_square
+#print axioms Erdos64.PermutationCover.cycle_of_period
+#print axioms Erdos64.PermutationCover.cycle_lifts
+#print axioms Erdos64.PermutationCover.hasDyadicCycle_of_dyadicReturns
+#print axioms Erdos64.PermutationCover.hasDyadicCycle_of_order
+#print axioms Erdos64.PermutationCover.hasDyadicCycle_double
+#print axioms Erdos64.PermutationCover.not_counterexampleOrderMinimal
 open Lean Elab Command in
 run_cmd do
   let env ← getEnv
@@ -174,7 +193,9 @@ run_cmd do
     `Erdos64.CommonInvolution,
     `Erdos64.EvenAction,
     `Erdos64.EvenCover,
-    `Erdos64.EvenOrbit]
+    `Erdos64.EvenOrbit,
+    `Erdos64.CentralSquare,
+    `Erdos64.DyadicLift]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
