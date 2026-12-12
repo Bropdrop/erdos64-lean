@@ -65,6 +65,7 @@ import all Erdos64.TerminalCut
 import all Erdos64.ResidualCapture
 import all Erdos64.TerminalCapture
 import all Erdos64.ResidualInvariants
+import all Erdos64.EvenDeletion
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -295,6 +296,10 @@ is introduced by this audit or by the mathematical modules.
 #print Erdos64.AdmissibleMatching.captures
 #print Erdos64.AdmissibleMatching.jointCondition
 #print Erdos64.ResidualSelection
+#check Erdos64.AdmissibleMatching.retained_gap
+#print axioms Erdos64.AdmissibleMatching.retained_gap
+#check Erdos64.AdmissibleMatching.even_after_deletion
+#print axioms Erdos64.AdmissibleMatching.even_after_deletion
 #check Erdos64.joint_witness
 #print axioms Erdos64.joint_witness
 #check Erdos64.AdmissibleMatching.quotient_deficit
@@ -410,7 +415,8 @@ run_cmd do
     `Erdos64.TerminalCut,
     `Erdos64.ResidualCapture,
     `Erdos64.TerminalCapture,
-    `Erdos64.ResidualInvariants]
+    `Erdos64.ResidualInvariants,
+    `Erdos64.EvenDeletion]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

@@ -107,6 +107,17 @@ theorem escape_of_not_joint {H : SimpleGraph V} {m : V → V} [DecidableEq V]
       ∀ n, ∀ C : CycleSequence H.Adj n, ¬GapWitness (restrict m X) C := by
   sorry
 
+theorem even_after_deletion {W : Type} [Fintype V] [Fintype W] [Nonempty V]
+    {G H : SimpleGraph V} {m : V → V} {q : V → W} (M : AdmissibleMatching G m)
+    (free : ¬HasDyadicCycle G) (bound : OneDeficitBound (Fintype.card V))
+    (sub : H ≤ G) (retain : ∀ v, m v ≠ v → H.Adj v (m v))
+    (onto : Function.Surjective q) (classes : ∀ x y, q x = q y ↔ x = y ∨ m x = y)
+    [DecidableRel (H.map q).Adj] (small : degreeDeficit (H.map q) ≤ 1)
+    (color : V → Bool) (cut : ∀ x y, G.Adj x y → (m x = y ↔ color x ≠ color y)) :
+    ∃ n, ∃ C : CycleSequence H.Adj n,
+      GapWitness m C ∧ Even n ∧ Even (dyadicGap n) ∧ 2 ≤ dyadicGap n := by
+  sorry
+
 end AdmissibleMatching
 
 def TerminalChoice.clearAt (G : SimpleGraph V) (a : V) : Prop :=

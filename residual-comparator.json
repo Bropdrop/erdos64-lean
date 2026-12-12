@@ -5,7 +5,8 @@
     "Erdos64.AdmissibleMatching.ordinary_capture",
     "Erdos64.AdmissibleMatching.escape_of_not_joint",
     "Erdos64.cubic_residual",
-    "Erdos64.two_terminal_residual"
+    "Erdos64.two_terminal_residual",
+    "Erdos64.AdmissibleMatching.even_after_deletion"
   ],
   "definition_names": [],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]

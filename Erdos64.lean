@@ -51,3 +51,4 @@ public import Erdos64.TerminalCut
 public import Erdos64.ResidualCapture
 public import Erdos64.TerminalCapture
 public import Erdos64.ResidualInvariants
+public import Erdos64.EvenDeletion
