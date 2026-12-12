@@ -16,7 +16,10 @@
     "partial gadget replacement criterion",
     "matching-cut packing and high-girth obstruction families",
     "small bipartite region bounds and terminal spectrum tests",
-    "degree-count refinement and matching certificates"
+    "degree-count refinement and matching certificates",
+    "Deficit-minimal choice and prescribed-edge reduction",
+    "Three-edge selection and six rewirings",
+    "Three-terminal finite and spectral arguments"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -143,13 +146,35 @@
     {
       "declaration": "Erdos64.CutFamily.escape",
       "scope": "A row shortage on any collection of layers yields one matching without a gap witness. The shortage hypothesis remains open in general."
+    },
+    {
+      "declaration": "Erdos64.path_invariants",
+      "scope": "Path fan, prescribed boundary links, bipartite exclusion and mandatory and forbidden two-cut sums with at most two splits per interval pair.",
+      "hypotheses": [
+        "3 ≤ G.minDegree",
+        "¬ HasDyadicCycle G",
+        "CounterexampleOrderMinimal G"
+      ]
+    },
+    {
+      "declaration": "Erdos64.Separator.complete_connected",
+      "scope": "After adjoining the edge xy, deletion of at most two vertices leaves a connected graph.",
+      "hypotheses": [
+        "Order at least four, distinct x and y",
+        "Degree at least three outside x,y",
+        "Every nonempty proper induced subgraph has total deficit at least three"
+      ]
+    },
+    {
+      "declaration": "Erdos64.TwoCut.escape",
+      "scope": "If the shore sumset for two independent crossing edges contains no power of two at least four, that one matching defeats all positive gap witnesses."
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 1492,
-    "mathematical_proof_modules": 47,
-    "report": "verification/research007/result.json"
+    "audited_declarations": 1713,
+    "mathematical_proof_modules": 58,
+    "report": "verification/research008/result.json"
   },
   "independent_comparisons": [
     {
@@ -160,7 +185,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research007/comparator-result.json"
+      "report": "verification/research008/comparator-result.json"
     },
     {
       "target": "affine",
@@ -170,7 +195,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research007/affine-comparator-result.json"
+      "report": "verification/research008/affine-comparator-result.json"
     },
     {
       "target": "contraction",
@@ -180,12 +205,22 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research007/contraction-comparator-result.json"
+      "report": "verification/research008/contraction-comparator-result.json"
+    },
+    {
+      "target": "paths",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research008/paths-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research007/boundary005.json",
+    "report": "verification/research008/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -205,8 +240,23 @@
       16
     ],
     "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
-    "matching_and_density": "verification/research007/boundary006.json"
+    "matching_and_density": "verification/research008/boundary006.json",
+    "subcubic_bipartite_deficit_at_most_three": {
+      "order": [
+        2,
+        88
+      ],
+      "cycle_lengths": [
+        4,
+        8,
+        16
+      ],
+      "cap44_states": 6110318,
+      "paths_checked": 231149764,
+      "report": "verification/research008/boundary007.json"
+    }
   },
   "continuation": "docs/CONTINUATION.md",
-  "contraction_baseline": "e7881308bf74d375198f9098f63f085a9deff232"
+  "contraction_baseline": "e7881308bf74d375198f9098f63f085a9deff232",
+  "paths_baseline": "990a179cec0950ed605397e30ba26405d921ecf4"
 }

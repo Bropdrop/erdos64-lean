@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution"]
 
 [[require]]
 name = "mathlib"
@@ -72,3 +72,9 @@ name = "ContractionChallenge"
 
 [[lean_lib]]
 name = "ContractionSolution"
+
+[[lean_lib]]
+name = "PathChallenge"
+
+[[lean_lib]]
+name = "PathSolution"

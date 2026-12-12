@@ -33,7 +33,7 @@ def main():
     # its private declarations. The root index and solution files only import
     # other modules, and the independent challenges are never proof inputs.
     wrappers = {"Audit", "Erdos64", "Challenge", "Solution", "AffineChallenge", "AffineSolution",
-                "ContractionChallenge", "ContractionSolution"}
+                "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution"}
     audit_text = (ROOT / "Audit.lean").read_text()
     owned = set(re.findall(r"`([A-Za-z0-9_.]+)", audit_text.split("let owned :")[1].split("let allowed")[0]))
     imports_all = set(re.findall(r"(?m)^import all ([A-Za-z0-9_.]+)$", audit_text))
@@ -51,7 +51,7 @@ def main():
                      for p in source_files + [ROOT / "lean-toolchain", ROOT / "lakefile.toml",
                                              ROOT / "lake-manifest.json", ROOT / "comparator.json",
                                              ROOT / "affine-comparator.json", ROOT / "contraction-comparator.json",
-                                             ROOT / "formalization.yaml"]}
+                                             ROOT / "paths-comparator.json", ROOT / "formalization.yaml"]}
     commands = []
 
     def run(label, command):

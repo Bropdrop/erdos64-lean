@@ -12,3 +12,4 @@ __pycache__/
 verification/current/
 verification/evidence-replay.json
 verification/boundary006.json
+verification/boundary007.json

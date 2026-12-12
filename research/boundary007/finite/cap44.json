@@ -1,0 +1,79 @@
+{
+  "cap": 44,
+  "lean_checked": false,
+  "commands": [
+    {
+      "argv": [
+        "c++",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "c++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/workspace/erdos64-lean/research/boundary007/finite/generate.cpp",
+        "-o",
+        "/tmp/tmpt1wsrg7k/generate"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/workspace/erdos64-lean/research/boundary007/finite/verify.cpp",
+        "-o",
+        "/tmp/tmpt1wsrg7k/verify"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "/tmp/tmpt1wsrg7k/verify",
+        "44",
+        "1",
+        "/tmp/termpack/p44r1"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 44 root 1 states 712147 cuts 364480 paths 26073542\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpt1wsrg7k/verify",
+        "44",
+        "2",
+        "/tmp/termpack/p44r2"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 44 root 2 states 5398171 cuts 2764471 paths 205076222\n"
+    }
+  ],
+  "roots": {
+    "1": {
+      "sha256": "5cdd44a50bebd818ee3d50aaf32f433b70a3a50beeb13e232135aa059a3f27c6",
+      "bytes": 57286783,
+      "checked": "VERIFIED cap 44 root 1 states 712147 cuts 364480 paths 26073542"
+    },
+    "2": {
+      "sha256": "bc2650a7cde0f2a8071870ffc0038075073eca0415726fdfe090689e60667b89",
+      "bytes": 447552354,
+      "checked": "VERIFIED cap 44 root 2 states 5398171 cuts 2764471 paths 205076222"
+    }
+  },
+  "sha256": {
+    "generate.cpp": "25a5a03db3021830f4ebfe08c32cd8d6697c3beb369dc7f05a0ab491f74ecaee",
+    "verify.cpp": "b52f2f09a6f93bf3f8494aece491e4c7137c29f7316f41b51aae907724a38510",
+    "replay.py": "eb72f67f59f3c6c2772b6c838882ffd04585442aebb51ab4c9da2067d4fa3b16"
+  }
+}

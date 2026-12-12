@@ -160,3 +160,78 @@ The latter imply odd cycles on both sides of every two-edge cut. The
 permits stronger statements under a different minimization. No argument
 here excludes every graph with many high vertices or proves the
 existence of a matching cut in that regime.
+
+## Continuation after the path and separator results
+
+Branch `research/path-intersections` started at
+`990a179cec0950ed605397e30ba26405d921ecf4`. See the
+[dated proof and packet record](../verification/research008/README.md).
+This work further constrains simultaneous witnesses. It leaves both
+general selection and the original conjecture unresolved.
+
+**A sufficient target with arbitrary degrees.** Let $H$ be finite,
+simple, with exactly two nonadjacent degree-two vertices $x,y$,
+all other degrees at least three, and all neighbors of $x,y$ cubic.
+Suppose every nonempty proper induced subgraph has total deficit at
+least three. Prove that $J=H+xy$ has a simple dyadic cycle avoiding
+$xy$. The [selection of such an open graph](../research/boundary007/rooted/README.md)
+from any ordinary counterexample uses only deletion, so such a cycle
+would contradict the original assumption. The completion is
+[3-vertex-connected](../Erdos64/SeparatorPair.lean) even at high
+degrees. A counterexample to this stronger problem alone would leave
+the ordinary problem open if its completion had dyadic cycles.
+
+**What to try next.** In a minimum by order and then size among
+dyadic-free graphs of deficit at most two, delete both terminals.
+The four lost incidences let us [prescribe every simple three-edge
+path](../research/boundary007/rooted/ROUTES.md) centered at $xy$ in a
+cycle of length four or $P+2$. Also each first edge separately is
+available on a dyadic path between the terminals. Find a contradiction
+from these constraints on the same graph, especially when $J$ has no
+nontrivial three-edge cut. One concrete sufficient step is to find
+one matching of edges outside triangles in **$H$** such that for every
+simple cycle of length $L$ in $H$ the number of selected edges differs
+from $L-2^{\lfloor\log_2 L\rfloor}$ or a selected edge is a chord.
+The open graph still obeys the matching obstruction by the deficit
+calculation in the same note. If a matching cut with three links exists,
+the [exact seven-selection test](../research/boundary007/cuts/THREE.md)
+includes even witnesses and selected chords. At two links, apply the
+[all-scale length bound](../Erdos64/RunBound.lean).
+
+**What fails.** The [degree-two controls](../research/boundary007/controls/README.md)
+block every admissible matching while avoiding all dyadic cycles. Even
+the [minimum-degree-three controls](../research/boundary007/cuts/BARRIER.md)
+attain the layer lower bound with interval spectra while all their
+dyadic cycles stay inside attached blocks. The latter violate criticality,
+and the former have too many deficient vertices. The separator theorem
+explains why the block construction cannot itself be a critical completion.
+Neither control rules out selection under all the required hypotheses.
+
+**Finite frontier.** The [three-terminal result](../research/boundary007/finite/README.md)
+reaches order 88 for subcubic bipartite graphs with deficit at most
+three, with both roots checked. The first possible reduced order is
+89. A cap-48 pilot checked only one root. The irregular case with a
+six-cycle is not covered by that enumeration. The separate no-six-cycle
+proof allows arbitrary degrees above three and at most three degree-two
+vertices through order 234, with minimum degree at least two.
+
+## Exact target after separating the two choices of minimum
+
+[Terminal selection](TERMINAL_SELECTION.md) is a written equivalence
+using the minimum with deficit **at most one**. It preserves both
+the two-terminal irregular case and the three-terminal subcubic case.
+For a connected dyadic-free graph in either class, force a simple
+$2^k-2$ path between two terminals for some $k\ge2$. Failure in
+either class constructs an ordinary counterexample.
+
+A more specific next step is to preselect $t-1$ admissible, disjoint
+edges incident to terminals in a minimum failure, with $t$ the terminal
+count. Each such **edge** saves one unit of deficit on contraction,
+even one joining two terminals. This rules out path-only witnesses for
+all extensions of the preselection. For a family of auxiliary blocks,
+bound the number of surviving positive residual vectors on the top
+$h$ layers strictly below $h$, where every original cycle witness meets
+at least $h$ blocks in an edge or chord. The final section proves
+why this would give one simultaneous escape. Existence of the requisite
+edges and the shortfall both remain to be proved. If no such preselection
+exists, retain the two types of witnesses in the note.

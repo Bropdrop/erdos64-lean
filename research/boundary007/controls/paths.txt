@@ -1,0 +1,1008 @@
+H15 Aa Ac Au Ad Ab
+H15 Aa Ab Ad Au Ac
+H15 Aa Av Ac Au Ad
+H15 Aa Ab Aw Ad Au
+H15 Aa Ab Aw Z Bw Bb Ba Bv Av
+H15 Aa Ac Au Ad Aw
+H15 Aa Ac Av Bv Ba
+H15 Aa Av Bv Ba Bb
+H15 Aa Ac Av Bv Bc
+H15 Aa Ac Au Ad Ab Aw Z Bw Bd
+H15 Aa Av Bv Bc Bu
+H15 Aa Ab Ad Aw Z Bw Bb Ba Bv
+H15 Aa Ab Aw Z Bw
+H15 Aa Ab Ad Aw Z
+H15 Ab Aw Ad Au Ac
+H15 Ab Aa Ac Au Ad
+H15 Ab Aa Av Ac Au
+H15 Ab Ad Au Ac Av
+H15 Ab Aa Av Bv Ba Bb Bw Z Aw
+H15 Ab Aa Av Bv Ba
+H15 Ab Aw Z Bw Bb
+H15 Ab Aa Av Bv Bc
+H15 Ab Aw Z Bw Bd
+H15 Ab Aa Ac Av Bv Ba Bb Bd Bu
+H15 Ab Aa Ac Av Bv
+H15 Ab Ad Aw Z Bw
+H15 Ab Aa Ac Av Bv Ba Bb Bw Z
+H15 Ac Aa Ab Aw Ad
+H15 Ac Aa Ab Ad Au
+H15 Ac Aa Av
+H15 Ac Aa Ab Ad Aw
+H15 Ac Aa Av Bv Ba
+H15 Ac Av Bv Ba Bb
+H15 Ac Aa Av Bv Bc
+H15 Ac Aa Ab Ad Aw Z Bw Bb Bd
+H15 Ac Av Bv Bc Bu
+H15 Ac Aa Ab Aw Z Bw Bb Ba Bv
+H15 Ac Aa Av Bv Ba Bc Bu Bd Bw
+H15 Ac Aa Ab Aw Z
+H15 Ad Ab Aa Ac Au
+H15 Ad Ab Aa Ac Av
+H15 Ad Ab Aw
+H15 Ad Ab Aw Z Bw Bd Bu Bc Ba
+H15 Ad Aw Z Bw Bb
+H15 Ad Ab Aw Z Bw Bb Ba Bv Bc
+H15 Ad Aw Z Bw Bd
+H15 Ad Ab Aa Ac Av Bv Ba Bc Bu
+H15 Ad Ab Aa Av Bv
+H15 Ad Ab Aw Z Bw
+H15 Ad Ab Aa Av Bv Ba Bb Bw Z
+H15 Au Ad Ab Aa Av
+H15 Au Ac Aa Ab Aw
+H15 Au Ac Av Bv Ba
+H15 Au Ac Aa Ab Ad Aw Z Bw Bb
+H15 Au Ac Av Bv Bc
+H15 Au Ac Aa Ab Ad Aw Z Bw Bd
+H15 Au Ac Aa Ab Aw Z Bw Bd Bu
+H15 Au Ac Aa Av Bv
+H15 Au Ad Aw Z Bw
+H15 Au Ad Ab Aw Z
+H15 Av Aa Ab Ad Aw
+H15 Av Aa Ab Ad Aw Z Bw Bb Ba
+H15 Av Bv Bc Ba Bb
+H15 Av Aa Ab Aw Z Bw Bb Ba Bc
+H15 Av Bv Ba Bb Bd
+H15 Av Bv Ba Bc Bu
+H15 Av Aa Ab Aw Z Bw Bb Ba Bv
+H15 Av Bv Ba Bb Bw
+H15 Av Aa Ab Aw Z
+H15 Aw Z Bw Bb Ba
+H15 Aw Z Bw Bd Bb
+H15 Aw Ab Ad Au Ac Aa Av Bv Bc
+H15 Aw Z Bw Bb Bd
+H15 Aw Z Bw Bd Bu
+H15 Aw Ab Aa Av Bv
+H15 Aw Ab Aa Ac Av Bv Ba Bb Bw
+H15 Aw Ab Aa Av Bv Ba Bb Bw Z
+H15 Ba Bc Bu Bd Bb
+H15 Ba Bb Bd Bu Bc
+H15 Ba Bv Bc Bu Bd
+H15 Ba Bb Bw Bd Bu
+H15 Ba Bb Bw Z Aw Ab Aa Av Bv
+H15 Ba Bc Bu Bd Bw
+H15 Ba Bb Bd Bw Z
+H15 Bb Bw Bd Bu Bc
+H15 Bb Ba Bc Bu Bd
+H15 Bb Ba Bv Bc Bu
+H15 Bb Bd Bu Bc Bv
+H15 Bb Ba Bv Av Aa Ab Aw Z Bw
+H15 Bb Ba Bc Bv Av Aa Ab Aw Z
+H15 Bc Ba Bb Bw Bd
+H15 Bc Ba Bb Bd Bu
+H15 Bc Ba Bv
+H15 Bc Ba Bb Bd Bw
+H15 Bc Ba Bb Bw Z
+H15 Bd Bb Ba Bc Bu
+H15 Bd Bb Ba Bc Bv
+H15 Bd Bb Bw
+H15 Bd Bb Ba Bv Av Aa Ab Aw Z
+H15 Bu Bd Bb Ba Bv
+H15 Bu Bc Ba Bb Bw
+H15 Bu Bd Bb Bw Z
+H15 Bv Ba Bb Bd Bw
+H15 Bv Ba Bb Bw Z
+H15 Bw Bb Ba Bv Av Aa Ab Aw Z
+F3 00a 00c 00u 00d 00b
+F3 00a 00b 00d 00u 00c
+F3 00a X 00c 00u 00d
+F3 00a 00b 00w 00d 00u
+F3 00a 00c 00u 00d 00w
+F3 00a 00b 00w 01v 01a
+F3 00a 00b 00d 00w 01v 01c 01u 01d 01b
+F3 00a 00b 00w 01v 01c
+F3 00a 00b 00d 00w 01v 01a 01b 01w 01d
+F3 00a 00b 00d 00w 01v 01a 01b 01d 01u
+F3 00a 00b 00d 00w 01v
+F3 00a 00b 00d 00w 01v 01a 01b 01d 01w
+F3 00a 00c X 10v 10a
+F3 00a X 10v 10a 10b
+F3 00a 00c X 10v 10c
+F3 00a 00c X 10v 10c 10a 10b 10w 10d
+F3 00a X 10v 10c 10u
+F3 00a 00b 00d 00w 01v 01a 01b 01w Y 11w 11b 11a 11v 10w 10b 10a 10v
+F3 00a 00c X 10v 10a 10c 10u 10d 10w
+F3 00a 00c X 10v 10a 10b 10w 11v 11a
+F3 00a X 10v 10a 10b 10w 11v 11a 11b
+F3 00a 00c X 10v 10a 10b 10w 11v 11c
+F3 00a 00b 00d 00u 00c X 10v 10a 10b 10d 10w 11v 11c 11a 11b 11w 11d
+F3 00a X 10v 10a 10b 10w 11v 11c 11u
+F3 00a 00c X 10v 10a 10b 10d 10w 11v
+F3 00a 00b 00w 01v 01a 01b 01w Y 11w
+F3 00a 00c X 20v 20a
+F3 00a X 20v 20a 20b
+F3 00a 00c X 20v 20c
+F3 00a 00c X 20v 20c 20a 20b 20w 20d
+F3 00a X 20v 20c 20u
+F3 00a 00b 00d 00w 01v 01a 01b 01w Y 21w 21b 21a 21v 20w 20b 20a 20v
+F3 00a 00c X 20v 20a 20c 20u 20d 20w
+F3 00a 00c X 20v 20a 20b 20w 21v 21a
+F3 00a X 20v 20a 20b 20w 21v 21a 21b
+F3 00a 00c X 20v 20a 20b 20w 21v 21c
+F3 00a 00b 00d 00u 00c X 10v 10a 10b 10w 11v 11a 11b 11w Y 21w 21d
+F3 00a X 20v 20a 20b 20w 21v 21c 21u
+F3 00a 00c X 20v 20a 20b 20d 20w 21v
+F3 00a 00b 00w 01v 01a 01b 01w Y 21w
+F3 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11v 10w 10b 10a 10v X
+F3 00a 00b 00d 00w 01v 01a 01b 01w Y
+F3 00b 00w 00d 00u 00c
+F3 00b 00a 00c 00u 00d
+F3 00b 00a X 00c 00u
+F3 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v 00w
+F3 00b 00d 00w 01v 01a
+F3 00b 00w 01v 01a 01b
+F3 00b 00d 00w 01v 01c
+F3 00b 00d 00w 01v 01c 01a 01b 01w 01d
+F3 00b 00w 01v 01c 01u
+F3 00b 00a 00c X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v
+F3 00b 00d 00w 01v 01a 01c 01u 01d 01w
+F3 00b 00a X 10v 10a
+F3 00b 00a 00c X 10v 10c 10u 10d 10b
+F3 00b 00a X 10v 10c
+F3 00b 00a 00c X 10v 10a 10b 10w 10d
+F3 00b 00a 00c X 10v 10a 10b 10d 10u
+F3 00b 00a 00c X 10v
+F3 00b 00a 00c X 10v 10a 10b 10d 10w
+F3 00b 00a X 10v 10a 10b 10w 11v 11a
+F3 00b 00w 01v 01a 01b 01w Y 11w 11b
+F3 00b 00a X 10v 10a 10b 10w 11v 11c
+F3 00b 00w 01v 01a 01b 01w Y 11w 11d
+F3 00b 00a 00c 00u 00d 00w 01v 01a 01b 01d 01w Y 11w 11b 11a 11c 11u
+F3 00b 00a 00c X 10v 10a 10b 10w 11v
+F3 00b 00d 00w 01v 01a 01b 01w Y 11w
+F3 00b 00a X 20v 20a
+F3 00b 00a 00c X 20v 20c 20u 20d 20b
+F3 00b 00a X 20v 20c
+F3 00b 00a 00c X 20v 20a 20b 20w 20d
+F3 00b 00a 00c X 20v 20a 20b 20d 20u
+F3 00b 00a 00c X 20v
+F3 00b 00a 00c X 20v 20a 20b 20d 20w
+F3 00b 00a X 20v 20a 20b 20w 21v 21a
+F3 00b 00w 01v 01a 01b 01w Y 21w 21b
+F3 00b 00a X 20v 20a 20b 20w 21v 21c
+F3 00b 00w 01v 01a 01b 01w Y 21w 21d
+F3 00b 00a 00c 00u 00d 00w 01v 01a 01b 01d 01w Y 21w 21b 21a 21c 21u
+F3 00b 00a 00c X 20v 20a 20b 20w 21v
+F3 00b 00d 00w 01v 01a 01b 01w Y 21w
+F3 00b 00d 00u 00c X
+F3 00b 00d 00w 01v 01a 01b 01d 01w Y
+F3 00c 00a 00b 00w 00d
+F3 00c 00a 00b 00d 00u
+F3 00c 00a 00b 00d 00w
+F3 00c X 00a 00b 00d 00w 01v 01c 01a
+F3 00c 00a 00b 00d 00w 01v 01c 01a 01b
+F3 00c X 00a 00b 00d 00w 01v 01a 01c
+F3 00c 00a 00b 00d 00w 01v 01a 01b 01d
+F3 00c 00a 00b 00d 00w 01v 01a 01c 01u
+F3 00c 00a 00b 00w 01v
+F3 00c 00a 00b 00d 00w 01v 01a 01b 01w
+F3 00c 00a X 10v 10a
+F3 00c X 10v 10a 10b
+F3 00c 00a X 10v 10c
+F3 00c 00a X 10v 10c 10a 10b 10w 10d
+F3 00c X 10v 10c 10u
+F3 00c 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11v 10w 10b 10a 10v
+F3 00c 00a X 10v 10a 10c 10u 10d 10w
+F3 00c 00a X 10v 10a 10b 10w 11v 11a
+F3 00c X 10v 10a 10b 10w 11v 11a 11b
+F3 00c 00a X 10v 10a 10b 10w 11v 11c
+F3 00c 00a 00b 00d 00w 01v 01a 01b 01d 01w Y 11w 11b 11a 11c 11u 11d
+F3 00c X 10v 10a 10b 10w 11v 11c 11u
+F3 00c 00a X 10v 10a 10b 10d 10w 11v
+F3 00c 00a X 10v 10a 10c 10u 10d 10b 10w 11v 11a 11c 11u 11d 11b 11w
+F3 00c 00a X 20v 20a
+F3 00c X 20v 20a 20b
+F3 00c 00a X 20v 20c
+F3 00c 00a X 20v 20c 20a 20b 20w 20d
+F3 00c X 20v 20c 20u
+F3 00c 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v 20w 20b 20a 20v
+F3 00c 00a X 20v 20a 20c 20u 20d 20w
+F3 00c 00a X 20v 20a 20b 20w 21v 21a
+F3 00c X 20v 20a 20b 20w 21v 21a 21b
+F3 00c 00a X 20v 20a 20b 20w 21v 21c
+F3 00c 00a 00b 00d 00w 01v 01a 01b 01d 01w Y 21w 21b 21a 21c 21u 21d
+F3 00c X 20v 20a 20b 20w 21v 21c 21u
+F3 00c 00a X 20v 20a 20b 20d 20w 21v
+F3 00c 00a X 10v 10a 10b 10d 10w 11v 11a 11c 11u 11d 11b 11w Y 21w
+F3 00c 00a X
+F3 00c 00a 00b 00w 01v 01a 01b 01w Y
+F3 00d 00b 00a 00c 00u
+F3 00d 00b 00w
+F3 00d 00b 00w 01v 01a
+F3 00d 00w 01v 01a 01b
+F3 00d 00b 00w 01v 01c
+F3 00d 00b 00w 01v 01c 01a 01b 01w 01d
+F3 00d 00w 01v 01c 01u
+F3 00d 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v
+F3 00d 00b 00w 01v 01a 01c 01u 01d 01w
+F3 00d 00w 00b 00a 00c X 10v 10c 10a
+F3 00d 00b 00a 00c X 10v 10c 10a 10b
+F3 00d 00w 00b 00a 00c X 10v 10a 10c
+F3 00d 00b 00a 00c X 10v 10a 10b 10d
+F3 00d 00b 00a 00c X 10v 10a 10c 10u
+F3 00d 00b 00a X 10v
+F3 00d 00b 00a 00c X 10v 10a 10b 10w
+F3 00d 00b 00a 00c X 10v 10a 10b 10d 10w 11v 11c 11u 11d 11w 11b 11a
+F3 00d 00w 01v 01a 01b 01w Y 11w 11b
+F3 00d 00b 00a 00c X 10v 10a 10b 10d 10w 11v 11a 11b 11w 11d 11u 11c
+F3 00d 00w 01v 01a 01b 01w Y 11w 11d
+F3 00d 00b 00a 00c X 10v 10a 10b 10d 10w 11v 11c 11a 11b 11w 11d 11u
+F3 00d 00b 00a X 10v 10a 10b 10w 11v
+F3 00d 00b 00w 01v 01a 01b 01w Y 11w
+F3 00d 00w 00b 00a 00c X 20v 20c 20a
+F3 00d 00b 00a 00c X 20v 20c 20a 20b
+F3 00d 00w 00b 00a 00c X 20v 20a 20c
+F3 00d 00b 00a 00c X 20v 20a 20b 20d
+F3 00d 00b 00a 00c X 20v 20a 20c 20u
+F3 00d 00b 00a X 20v
+F3 00d 00b 00a 00c X 20v 20a 20b 20w
+F3 00d 00b 00a 00c X 10v 10a 10b 10w 11v 11a 11b 11w Y 21w 21b 21a
+F3 00d 00w 01v 01a 01b 01w Y 21w 21b
+F3 00d 00b 00a 00c X 20v 20a 20b 20d 20w 21v 21a 21b 21w 21d 21u 21c
+F3 00d 00w 01v 01a 01b 01w Y 21w 21d
+F3 00d 00b 00a 00c X 10v 10a 10b 10w 11v 11a 11b 11w Y 21w 21d 21u
+F3 00d 00b 00a X 20v 20a 20b 20w 21v
+F3 00d 00b 00w 01v 01a 01b 01w Y 21w
+F3 00d 00b 00a 00c X
+F3 00d 00b 00w 01v 01a 01b 01d 01w Y
+F3 00u 00c 00a 00b 00w
+F3 00u 00d 00w 01v 01a
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b
+F3 00u 00d 00w 01v 01c
+F3 00u 00c 00a 00b 00w 01v 01a 01b 01d
+F3 00u 00c 00a 00b 00d 00w 01v 01c 01u
+F3 00u 00d 00b 00w 01v
+F3 00u 00c 00a 00b 00w 01v 01a 01b 01w
+F3 00u 00c X 10v 10a
+F3 00u 00c 00a X 10v 10c 10u 10d 10b
+F3 00u 00c X 10v 10c
+F3 00u 00c 00a X 10v 10a 10b 10w 10d
+F3 00u 00c 00a X 10v 10a 10b 10d 10u
+F3 00u 00c 00a X 10v
+F3 00u 00c 00a X 10v 10a 10b 10d 10w
+F3 00u 00c X 10v 10a 10b 10w 11v 11a
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b 01w Y 11w 11d 11u 11c 11a 11b
+F3 00u 00c X 10v 10a 10b 10w 11v 11c
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b 01w Y 11w 11b 11a 11c 11u 11d
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b 01d 01w Y 11w 11b 11a 11c 11u
+F3 00u 00c 00a X 10v 10a 10b 10w 11v
+F3 00u 00d 00w 01v 01a 01b 01w Y 11w
+F3 00u 00c X 20v 20a
+F3 00u 00c 00a X 20v 20c 20u 20d 20b
+F3 00u 00c X 20v 20c
+F3 00u 00c 00a X 20v 20a 20b 20w 20d
+F3 00u 00c 00a X 20v 20a 20b 20d 20u
+F3 00u 00c 00a X 20v
+F3 00u 00c 00a X 20v 20a 20b 20d 20w
+F3 00u 00c X 20v 20a 20b 20w 21v 21a
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b 01w Y 21w 21d 21u 21c 21a 21b
+F3 00u 00c X 20v 20a 20b 20w 21v 21c
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b 01w Y 21w 21b 21a 21c 21u 21d
+F3 00u 00c 00a 00b 00d 00w 01v 01a 01b 01d 01w Y 21w 21b 21a 21c 21u
+F3 00u 00c 00a X 20v 20a 20b 20w 21v
+F3 00u 00d 00w 01v 01a 01b 01w Y 21w
+F3 00u 00d 00b 00a X
+F3 00u 00d 00b 00w 01v 01a 01b 01w Y
+F3 00w 00b 00a 00c X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a
+F3 00w 01v 01c 01a 01b
+F3 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01c
+F3 00w 01v 01a 01b 01d
+F3 00w 01v 01a 01c 01u
+F3 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v
+F3 00w 01v 01a 01b 01w
+F3 00w 00b 00d 00u 00c 00a X 10v 10a
+F3 00w 00b 00a 00c X 10v 10c 10a 10b
+F3 00w 00b 00d 00u 00c 00a X 10v 10c
+F3 00w 00b 00a 00c X 10v 10a 10b 10d
+F3 00w 00b 00a 00c X 10v 10a 10c 10u
+F3 00w 00b 00a X 10v
+F3 00w 00b 00a 00c X 10v 10a 10b 10w
+F3 00w 01v 01a 01b 01w Y 11w 11b 11a
+F3 00w 01v 01a 01b 01d 01w Y 11w 11b
+F3 00w 00b 00a 00c X 10v 10a 10b 10d 10w 11v 11a 11b 11w 11d 11u 11c
+F3 00w 01v 01a 01b 01d 01w Y 11w 11d
+F3 00w 01v 01a 01b 01w Y 11w 11d 11u
+F3 00w 00b 00a X 10v 10a 10b 10w 11v
+F3 00w 01v 01a 01c 01u 01d 01w Y 11w
+F3 00w 00b 00d 00u 00c 00a X 20v 20a
+F3 00w 00b 00a 00c X 20v 20c 20a 20b
+F3 00w 00b 00d 00u 00c 00a X 20v 20c
+F3 00w 00b 00a 00c X 20v 20a 20b 20d
+F3 00w 00b 00a 00c X 20v 20a 20c 20u
+F3 00w 00b 00a X 20v
+F3 00w 00b 00a 00c X 20v 20a 20b 20w
+F3 00w 01v 01a 01b 01w Y 21w 21b 21a
+F3 00w 01v 01a 01b 01d 01w Y 21w 21b
+F3 00w 00b 00a 00c X 20v 20a 20b 20d 20w 21v 21a 21b 21w 21d 21u 21c
+F3 00w 01v 01a 01b 01d 01w Y 21w 21d
+F3 00w 01v 01a 01b 01w Y 21w 21d 21u
+F3 00w 00b 00a X 20v 20a 20b 20w 21v
+F3 00w 01v 01a 01c 01u 01d 01w Y 21w
+F3 00w 00b 00a 00c X
+F3 00w 01v 01a 01c 01u 01d 01b 01w Y
+F3 01a 01c 01u 01d 01b
+F3 01a 01b 01d 01u 01c
+F3 01a 01v 01c 01u 01d
+F3 01a 01b 01w 01d 01u
+F3 01a 01b 01w Y 11w 11b 11a 11v 10w 10b 10a 10v X 00a 00b 00w 01v
+F3 01a 01c 01u 01d 01w
+F3 01a 01c 01v 00w 00b 00a X 10v 10a
+F3 01a 01v 00w 00b 00a X 10v 10a 10b
+F3 01a 01c 01v 00w 00b 00a X 10v 10c
+F3 01a 01b 01d 01u 01c 01v 00w 00b 00a 00c X 10v 10c 10a 10b 10w 10d
+F3 01a 01v 00w 00b 00a X 10v 10c 10u
+F3 01a 01c 01v 00w 00b 00a 00c X 10v
+F3 01a 01b 01w Y 11w 11b 11a 11v 10w
+F3 01a 01b 01d 01w Y 11w 11d 11b 11a
+F3 01a 01c 01u 01d 01b 01w Y 11w 11b
+F3 01a 01b 01d 01w Y 11w 11b 11a 11c
+F3 01a 01c 01u 01d 01b 01w Y 11w 11d
+F3 01a 01b 01d 01w Y 11w 11b 11d 11u
+F3 01a 01b 01d 01w Y 11w 11b 11a 11v
+F3 01a 01b 01w Y 11w
+F3 01a 01c 01v 00w 00b 00a X 20v 20a
+F3 01a 01v 00w 00b 00a X 20v 20a 20b
+F3 01a 01c 01v 00w 00b 00a X 20v 20c
+F3 01a 01b 01d 01u 01c 01v 00w 00b 00a 00c X 20v 20c 20a 20b 20w 20d
+F3 01a 01v 00w 00b 00a X 20v 20c 20u
+F3 01a 01c 01v 00w 00b 00a 00c X 20v
+F3 01a 01b 01w Y 21w 21b 21a 21v 20w
+F3 01a 01b 01d 01w Y 21w 21d 21b 21a
+F3 01a 01c 01u 01d 01b 01w Y 21w 21b
+F3 01a 01b 01d 01w Y 21w 21b 21a 21c
+F3 01a 01c 01u 01d 01b 01w Y 21w 21d
+F3 01a 01b 01d 01w Y 21w 21b 21d 21u
+F3 01a 01b 01d 01w Y 21w 21b 21a 21v
+F3 01a 01b 01w Y 21w
+F3 01a 01c 01v 00w 00b 00d 00u 00c X
+F3 01a 01b 01d 01w Y
+F3 01b 01w 01d 01u 01c
+F3 01b 01a 01c 01u 01d
+F3 01b 01a 01v 01c 01u
+F3 01b 01d 01u 01c 01v
+F3 01b 01a 01v 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y 01w
+F3 01b 01a 01v 00w 00b 00a X 10v 10a
+F3 01b 01w Y 11w 11b 11a 11v 10w 10b
+F3 01b 01a 01v 00w 00b 00a X 10v 10c
+F3 01b 01w Y 11w 11b 11a 11v 10w 10d
+F3 01b 01a 01c 01u 01d 01w Y 11w 11b 11a 11c 11v 10w 10b 10a 10c 10u
+F3 01b 01a 01c 01v 00w 00b 00a X 10v
+F3 01b 01d 01w Y 11w 11b 11a 11v 10w
+F3 01b 01d 01w Y 11w 11d 11u 11c 11a
+F3 01b 01w Y 11w 11b
+F3 01b 01d 01w Y 11w 11b 11a 11v 11c
+F3 01b 01w Y 11w 11d
+F3 01b 01d 01w Y 11w 11b 11a 11c 11u
+F3 01b 01d 01w Y 11w 11b 11a 11c 11v
+F3 01b 01d 01w Y 11w
+F3 01b 01a 01v 00w 00b 00a X 20v 20a
+F3 01b 01w Y 21w 21b 21a 21v 20w 20b
+F3 01b 01a 01v 00w 00b 00a X 20v 20c
+F3 01b 01w Y 21w 21b 21a 21v 20w 20d
+F3 01b 01a 01c 01u 01d 01w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u
+F3 01b 01a 01c 01v 00w 00b 00a X 20v
+F3 01b 01d 01w Y 21w 21b 21a 21v 20w
+F3 01b 01d 01w Y 21w 21d 21u 21c 21a
+F3 01b 01w Y 21w 21b
+F3 01b 01d 01w Y 21w 21b 21a 21v 21c
+F3 01b 01w Y 21w 21d
+F3 01b 01d 01w Y 21w 21b 21a 21c 21u
+F3 01b 01d 01w Y 21w 21b 21a 21c 21v
+F3 01b 01d 01w Y 21w
+F3 01b 01a 01c 01v 00w 00b 00a 00c X
+F3 01b 01a 01c 01v 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y
+F3 01c 01a 01b 01w 01d
+F3 01c 01a 01b 01d 01u
+F3 01c 01a 01v
+F3 01c 01a 01b 01d 01w
+F3 01c 01a 01v 00w 00b 00a X 10v 10a
+F3 01c 01v 00w 00b 00a X 10v 10a 10b
+F3 01c 01a 01v 00w 00b 00a X 10v 10c
+F3 01c 01a 01b 01d 01w Y 11w 11b 11a 11c 11v 10w 10b 10a 10c 10u 10d
+F3 01c 01v 00w 00b 00a X 10v 10c 10u
+F3 01c 01a 01v 00w 00b 00a 00c X 10v
+F3 01c 01a 01v 00w 00b 00d 00u 00c 00a X 10v 10a 10c 10u 10d 10b 10w
+F3 01c 01a 01b 01d 01w Y 11w 11b 11a
+F3 01c 01a 01b 01d 01w Y 11w 11d 11b
+F3 01c 01a 01b 01w Y 11w 11b 11a 11c
+F3 01c 01a 01b 01d 01w Y 11w 11b 11d
+F3 01c 01a 01b 01d 01w Y 11w 11d 11u
+F3 01c 01a 01b 01w Y 11w 11b 11a 11v
+F3 01c 01a 01v 00w 00b 00a 00c X 10v 10a 10b 10d 10w 11v 11a 11b 11w
+F3 01c 01a 01v 00w 00b 00a X 20v 20a
+F3 01c 01v 00w 00b 00a X 20v 20a 20b
+F3 01c 01a 01v 00w 00b 00a X 20v 20c
+F3 01c 01a 01b 01d 01w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u 20d
+F3 01c 01v 00w 00b 00a X 20v 20c 20u
+F3 01c 01a 01v 00w 00b 00a 00c X 20v
+F3 01c 01a 01v 00w 00b 00d 00u 00c 00a X 20v 20a 20c 20u 20d 20b 20w
+F3 01c 01a 01b 01d 01w Y 21w 21b 21a
+F3 01c 01a 01b 01d 01w Y 21w 21d 21b
+F3 01c 01a 01b 01w Y 21w 21b 21a 21c
+F3 01c 01a 01b 01d 01w Y 21w 21b 21d
+F3 01c 01a 01b 01d 01w Y 21w 21d 21u
+F3 01c 01a 01b 01w Y 21w 21b 21a 21v
+F3 01c 01a 01v 00w 00b 00a 00c X 20v 20a 20b 20d 20w 21v 21a 21b 21w
+F3 01c 01a 01v 00w 00b 00d 00u 00c X
+F3 01c 01a 01b 01w Y
+F3 01d 01b 01a 01c 01u
+F3 01d 01b 01a 01c 01v
+F3 01d 01b 01w
+F3 01d 01b 01a 01c 01v 00w 00b 00a 00c X 10v 10c 10u 10d 10w 10b 10a
+F3 01d 01w Y 11w 11b 11a 11v 10w 10b
+F3 01d 01b 01a 01c 01v 00w 00b 00a 00c X 10v 10a 10b 10w 10d 10u 10c
+F3 01d 01w Y 11w 11b 11a 11v 10w 10d
+F3 01d 01b 01a 01c 01v 00w 00b 00a 00c X 10v 10c 10a 10b 10w 10d 10u
+F3 01d 01b 01a 01v 00w 00b 00a X 10v
+F3 01d 01b 01w Y 11w 11b 11a 11v 10w
+F3 01d 01b 01w Y 11w 11d 11u 11c 11a
+F3 01d 01w Y 11w 11b
+F3 01d 01b 01w Y 11w 11b 11a 11v 11c
+F3 01d 01w Y 11w 11d
+F3 01d 01b 01w Y 11w 11b 11a 11c 11u
+F3 01d 01b 01w Y 11w 11b 11a 11c 11v
+F3 01d 01b 01w Y 11w
+F3 01d 01b 01a 01c 01v 00w 00b 00a 00c X 20v 20c 20u 20d 20w 20b 20a
+F3 01d 01w Y 21w 21b 21a 21v 20w 20b
+F3 01d 01b 01a 01c 01v 00w 00b 00a 00c X 20v 20a 20b 20w 20d 20u 20c
+F3 01d 01w Y 21w 21b 21a 21v 20w 20d
+F3 01d 01b 01a 01c 01v 00w 00b 00a 00c X 20v 20c 20a 20b 20w 20d 20u
+F3 01d 01b 01a 01v 00w 00b 00a X 20v
+F3 01d 01b 01w Y 21w 21b 21a 21v 20w
+F3 01d 01b 01w Y 21w 21d 21u 21c 21a
+F3 01d 01w Y 21w 21b
+F3 01d 01b 01w Y 21w 21b 21a 21v 21c
+F3 01d 01w Y 21w 21d
+F3 01d 01b 01w Y 21w 21b 21a 21c 21u
+F3 01d 01b 01w Y 21w 21b 21a 21c 21v
+F3 01d 01b 01w Y 21w
+F3 01d 01b 01a 01c 01v 00w 00b 00a X
+F3 01d 01b 01a 01v 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y
+F3 01u 01d 01b 01a 01v
+F3 01u 01c 01a 01b 01w
+F3 01u 01c 01v 00w 00b 00a X 10v 10a
+F3 01u 01c 01a 01b 01d 01w Y 11w 11b 11a 11v 10w 10d 10u 10c 10a 10b
+F3 01u 01c 01v 00w 00b 00a X 10v 10c
+F3 01u 01c 01a 01b 01d 01w Y 11w 11b 11a 11v 10w 10b 10a 10c 10u 10d
+F3 01u 01c 01a 01b 01d 01w Y 11w 11b 11a 11c 11v 10w 10b 10a 10c 10u
+F3 01u 01c 01a 01v 00w 00b 00a X 10v
+F3 01u 01d 01w Y 11w 11b 11a 11v 10w
+F3 01u 01c 01a 01b 01w Y 11w 11b 11a
+F3 01u 01c 01a 01b 01d 01w Y 11w 11b
+F3 01u 01d 01b 01w Y 11w 11b 11a 11c
+F3 01u 01c 01a 01b 01d 01w Y 11w 11d
+F3 01u 01c 01a 01b 01w Y 11w 11d 11u
+F3 01u 01d 01b 01w Y 11w 11b 11a 11v
+F3 01u 01d 01w Y 11w
+F3 01u 01c 01v 00w 00b 00a X 20v 20a
+F3 01u 01c 01a 01b 01d 01w Y 21w 21b 21a 21v 20w 20d 20u 20c 20a 20b
+F3 01u 01c 01v 00w 00b 00a X 20v 20c
+F3 01u 01c 01a 01b 01d 01w Y 21w 21b 21a 21v 20w 20b 20a 20c 20u 20d
+F3 01u 01c 01a 01b 01d 01w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u
+F3 01u 01c 01a 01v 00w 00b 00a X 20v
+F3 01u 01d 01w Y 21w 21b 21a 21v 20w
+F3 01u 01c 01a 01b 01w Y 21w 21b 21a
+F3 01u 01c 01a 01b 01d 01w Y 21w 21b
+F3 01u 01d 01b 01w Y 21w 21b 21a 21c
+F3 01u 01c 01a 01b 01d 01w Y 21w 21d
+F3 01u 01c 01a 01b 01w Y 21w 21d 21u
+F3 01u 01d 01b 01w Y 21w 21b 21a 21v
+F3 01u 01d 01w Y 21w
+F3 01u 01c 01a 01v 00w 00b 00a 00c X
+F3 01u 01d 01b 01w Y
+F3 01v 01a 01b 01d 01w
+F3 01v 00w 00b 00a 00c X 10v 10c 10a
+F3 01v 00w 00b 00a 00c X 10v 10a 10b
+F3 01v 00w 00b 00a 00c X 10v 10a 10c
+F3 01v 00w 00b 00a X 10v 10a 10b 10d
+F3 01v 00w 00b 00a 00c X 10v 10c 10u
+F3 01v 00w 00b 00d 00u 00c 00a X 10v
+F3 01v 00w 00b 00a X 10v 10a 10b 10w
+F3 01v 01a 01b 01d 01w Y 11w 11b 11a
+F3 01v 01a 01b 01d 01w Y 11w 11d 11b
+F3 01v 01a 01b 01w Y 11w 11b 11a 11c
+F3 01v 01a 01b 01d 01w Y 11w 11b 11d
+F3 01v 01a 01b 01d 01w Y 11w 11d 11u
+F3 01v 01a 01b 01w Y 11w 11b 11a 11v
+F3 01v 01a 01c 01u 01d 01b 01w Y 11w
+F3 01v 00w 00b 00a 00c X 20v 20c 20a
+F3 01v 00w 00b 00a 00c X 20v 20a 20b
+F3 01v 00w 00b 00a 00c X 20v 20a 20c
+F3 01v 00w 00b 00a X 20v 20a 20b 20d
+F3 01v 00w 00b 00a 00c X 20v 20c 20u
+F3 01v 00w 00b 00d 00u 00c 00a X 20v
+F3 01v 00w 00b 00a X 20v 20a 20b 20w
+F3 01v 01a 01b 01d 01w Y 21w 21b 21a
+F3 01v 01a 01b 01d 01w Y 21w 21d 21b
+F3 01v 01a 01b 01w Y 21w 21b 21a 21c
+F3 01v 01a 01b 01d 01w Y 21w 21b 21d
+F3 01v 01a 01b 01d 01w Y 21w 21d 21u
+F3 01v 01a 01b 01w Y 21w 21b 21a 21v
+F3 01v 01a 01c 01u 01d 01b 01w Y 21w
+F3 01v 00w 00b 00a X
+F3 01v 01a 01b 01w Y
+F3 01w Y 11w 11b 11a 11v 10w 10b 10a
+F3 01w Y 11w 11b 11a 11c 11v 10w 10b
+F3 01w 01b 01a 01c 01v 00w 00b 00a 00c X 10v 10a 10b 10w 10d 10u 10c
+F3 01w Y 11w 11b 11a 11c 11v 10w 10d
+F3 01w Y 11w 11b 11a 11v 10w 10d 10u
+F3 01w 01b 01a 01v 00w 00b 00a X 10v
+F3 01w Y 11w 11b 11d 11u 11c 11v 10w
+F3 01w Y 11w 11b 11a
+F3 01w Y 11w 11d 11b
+F3 01w 01b 01a 01c 01v 00w 00b 00a 00c X 10v 10a 10b 10d 10w 11v 11c
+F3 01w Y 11w 11b 11d
+F3 01w Y 11w 11d 11u
+F3 01w Y 11w 11b 11d 11u 11c 11a 11v
+F3 01w 01b 01a 01c 01v 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w
+F3 01w Y 21w 21b 21a 21v 20w 20b 20a
+F3 01w Y 21w 21b 21a 21c 21v 20w 20b
+F3 01w 01b 01a 01c 01v 00w 00b 00a 00c X 20v 20a 20b 20w 20d 20u 20c
+F3 01w Y 21w 21b 21a 21c 21v 20w 20d
+F3 01w Y 21w 21b 21a 21v 20w 20d 20u
+F3 01w 01b 01a 01v 00w 00b 00a X 20v
+F3 01w Y 21w 21b 21d 21u 21c 21v 20w
+F3 01w Y 21w 21b 21a
+F3 01w Y 21w 21d 21b
+F3 01w 01b 01a 01c 01v 00w 00b 00a 00c X 20v 20a 20b 20d 20w 21v 21c
+F3 01w Y 21w 21b 21d
+F3 01w Y 21w 21d 21u
+F3 01w Y 21w 21b 21d 21u 21c 21a 21v
+F3 01w 01b 01a 01c 01v 00w 00b 00a X 20v 20a 20b 20w 21v 21a 21b 21w
+F3 01w 01b 01a 01c 01v 00w 00b 00a X
+F3 01w 01b 01a 01v 00w 00b 00a X 10v 10a 10b 10w 11v 11a 11b 11w Y
+F3 10a 10c 10u 10d 10b
+F3 10a 10b 10d 10u 10c
+F3 10a 10v 10c 10u 10d
+F3 10a 10b 10w 10d 10u
+F3 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X 10v
+F3 10a 10c 10u 10d 10w
+F3 10a 10b 10w 11v 11a
+F3 10a 10b 10d 10w 11v 11c 11u 11d 11b
+F3 10a 10b 10w 11v 11c
+F3 10a 10b 10d 10w 11v 11a 11b 11w 11d
+F3 10a 10b 10d 10w 11v 11a 11b 11d 11u
+F3 10a 10b 10d 10w 11v
+F3 10a 10b 10d 10w 11v 11a 11b 11d 11w
+F3 10a 10v X 20v 20a
+F3 10a 10c 10v X 20v 20c 20u 20d 20b
+F3 10a 10v X 20v 20c
+F3 10a 10c 10v X 20v 20a 20b 20w 20d
+F3 10a 10c 10v X 20v 20a 20b 20d 20u
+F3 10a 10c 10v X 20v
+F3 10a 10c 10v X 20v 20a 20b 20d 20w
+F3 10a 10v X 20v 20a 20b 20w 21v 21a
+F3 10a 10b 10d 10u 10c 10v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b
+F3 10a 10v X 20v 20a 20b 20w 21v 21c
+F3 10a 10b 10d 10u 10c 10v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21d
+F3 10a 10b 10d 10u 10c 10v X 20v 20a 20b 20d 20w 21v 21a 21b 21d 21u
+F3 10a 10c 10v X 20v 20a 20b 20w 21v
+F3 10a 10b 10w 11v 11a 11b 11w Y 21w
+F3 10a 10b 10d 10w 11v 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X
+F3 10a 10b 10d 10w 11v 11a 11b 11w Y
+F3 10b 10w 10d 10u 10c
+F3 10b 10a 10c 10u 10d
+F3 10b 10a 10v 10c 10u
+F3 10b 10d 10u 10c 10v
+F3 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11v 10w
+F3 10b 10d 10w 11v 11a
+F3 10b 10w 11v 11a 11b
+F3 10b 10d 10w 11v 11c
+F3 10b 10d 10w 11v 11c 11a 11b 11w 11d
+F3 10b 10w 11v 11c 11u
+F3 10b 10a 10c 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11v
+F3 10b 10d 10w 11v 11a 11c 11u 11d 11w
+F3 10b 10d 10u 10c 10a 10v X 20v 20a
+F3 10b 10a 10c 10v X 20v 20c 20a 20b
+F3 10b 10d 10u 10c 10a 10v X 20v 20c
+F3 10b 10a 10c 10v X 20v 20a 20b 20d
+F3 10b 10a 10c 10v X 20v 20a 20c 20u
+F3 10b 10a 10v X 20v
+F3 10b 10a 10c 10v X 20v 20a 20b 20w
+F3 10b 10a 10c 10u 10d 10w 11v 11a 11b 11d 11w Y 21w 21d 21u 21c 21a
+F3 10b 10w 11v 11a 11b 11w Y 21w 21b
+F3 10b 10a 10c 10u 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21v 21c
+F3 10b 10w 11v 11a 11b 11w Y 21w 21d
+F3 10b 10a 10c 10u 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21c 21u
+F3 10b 10a 10v X 20v 20a 20b 20w 21v
+F3 10b 10d 10w 11v 11a 11b 11w Y 21w
+F3 10b 10a 10c 10v X
+F3 10b 10d 10w 11v 11a 11b 11d 11w Y
+F3 10c 10a 10b 10w 10d
+F3 10c 10a 10b 10d 10u
+F3 10c 10a 10v
+F3 10c 10a 10b 10d 10w
+F3 10c 10v 10a 10b 10d 10w 11v 11c 11a
+F3 10c 10a 10b 10d 10w 11v 11c 11a 11b
+F3 10c 10v 10a 10b 10d 10w 11v 11a 11c
+F3 10c 10a 10b 10d 10w 11v 11a 11b 11d
+F3 10c 10a 10b 10d 10w 11v 11a 11c 11u
+F3 10c 10a 10b 10w 11v
+F3 10c 10a 10b 10d 10w 11v 11a 11b 11w
+F3 10c 10v X 20v 20a
+F3 10c 10a 10v X 20v 20c 20u 20d 20b
+F3 10c 10v X 20v 20c
+F3 10c 10a 10v X 20v 20a 20b 20w 20d
+F3 10c 10a 10v X 20v 20a 20b 20d 20u
+F3 10c 10a 10v X 20v
+F3 10c 10a 10v X 20v 20a 20b 20d 20w
+F3 10c 10v X 20v 20a 20b 20w 21v 21a
+F3 10c 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21d 21u 21c 21a 21b
+F3 10c 10v X 20v 20a 20b 20w 21v 21c
+F3 10c 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21c 21u 21d
+F3 10c 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21v 21c 21u
+F3 10c 10a 10v X 20v 20a 20b 20w 21v
+F3 10c 10a 10v X 00a 00b 00d 00w 01v 01a 01c 01u 01d 01b 01w Y 21w
+F3 10c 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X
+F3 10c 10a 10b 10w 11v 11a 11b 11w Y
+F3 10d 10b 10a 10c 10u
+F3 10d 10b 10a 10c 10v
+F3 10d 10b 10w
+F3 10d 10b 10w 11v 11a
+F3 10d 10w 11v 11a 11b
+F3 10d 10b 10w 11v 11c
+F3 10d 10b 10w 11v 11c 11a 11b 11w 11d
+F3 10d 10w 11v 11c 11u
+F3 10d 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11v
+F3 10d 10b 10w 11v 11a 11c 11u 11d 11w
+F3 10d 10b 10a 10c 10v X 20v 20c 20a
+F3 10d 10b 10a 10c 10v X 20v 20a 20b
+F3 10d 10b 10a 10c 10v X 20v 20a 20c
+F3 10d 10b 10a 10v X 20v 20a 20b 20d
+F3 10d 10b 10a 10c 10v X 20v 20c 20u
+F3 10d 10b 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21v 20w 20b 20a 20v
+F3 10d 10b 10a 10v X 20v 20a 20b 20w
+F3 10d 10b 10a 10c 10v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a
+F3 10d 10w 11v 11a 11b 11w Y 21w 21b
+F3 10d 10b 10a 10c 10v X 20v 20a 20b 20d 20w 21v 21a 21b 21d 21u 21c
+F3 10d 10w 11v 11a 11b 11w Y 21w 21d
+F3 10d 10b 10a 10c 10v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21d 21u
+F3 10d 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v
+F3 10d 10b 10w 11v 11a 11b 11w Y 21w
+F3 10d 10b 10a 10v X
+F3 10d 10b 10w 11v 11a 11b 11d 11w Y
+F3 10u 10d 10b 10a 10v
+F3 10u 10c 10a 10b 10w
+F3 10u 10d 10w 11v 11a
+F3 10u 10c 10a 10b 10d 10w 11v 11a 11b
+F3 10u 10d 10w 11v 11c
+F3 10u 10c 10a 10b 10w 11v 11a 11b 11d
+F3 10u 10c 10a 10b 10d 10w 11v 11c 11u
+F3 10u 10d 10b 10w 11v
+F3 10u 10c 10a 10b 10w 11v 11a 11b 11w
+F3 10u 10d 10b 10a 10c 10v X 20v 20a
+F3 10u 10c 10a 10v X 20v 20c 20a 20b
+F3 10u 10d 10b 10a 10c 10v X 20v 20c
+F3 10u 10c 10a 10v X 20v 20a 20b 20d
+F3 10u 10c 10a 10v X 20v 20a 20c 20u
+F3 10u 10c 10v X 20v
+F3 10u 10c 10a 10v X 20v 20a 20b 20w
+F3 10u 10c 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21d 21u 21c 21a
+F3 10u 10c 10a 10b 10d 10w 11v 11a 11b 11w Y 21w 21d 21u 21c 21a 21b
+F3 10u 10c 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21v 21c
+F3 10u 10c 10a 10b 10d 10w 11v 11a 11b 11w Y 21w 21b 21a 21c 21u 21d
+F3 10u 10c 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21c 21u
+F3 10u 10c 10v X 20v 20a 20b 20w 21v
+F3 10u 10d 10w 11v 11a 11b 11w Y 21w
+F3 10u 10c 10a 10v X
+F3 10u 10d 10b 10w 11v 11a 11b 11w Y
+F3 10v 10a 10b 10d 10w
+F3 10v 10a 10c 10u 10d 10b 10w 11v 11a
+F3 10v 10a 10b 10d 10w 11v 11c 11a 11b
+F3 10v 10a 10c 10u 10d 10b 10w 11v 11c
+F3 10v 10a 10b 10d 10w 11v 11a 11b 11d
+F3 10v 10a 10b 10d 10w 11v 11a 11c 11u
+F3 10v 10a 10b 10w 11v
+F3 10v 10a 10b 10d 10w 11v 11a 11b 11w
+F3 10v X 20v 20c 20a
+F3 10v X 20v 20a 20b
+F3 10v X 20v 20a 20c
+F3 10v 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21v 20w 20d
+F3 10v X 20v 20c 20u
+F3 10v 10a 10b 10w 11v 11a 11b 11w Y 21w 21b 21a 21v 20w 20b 20a 20v
+F3 10v X 20v 20a 20c 20u 20d 20b 20w
+F3 10v X 20v 20a 20b 20d 20w 21v 21a
+F3 10v X 20v 20a 20b 20w 21v 21a 21b
+F3 10v X 20v 20a 20b 20d 20w 21v 21c
+F3 10v 10a 10b 10d 10w 11v 11a 11b 11d 11w Y 21w 21b 21a 21c 21u 21d
+F3 10v X 20v 20a 20b 20w 21v 21c 21u
+F3 10v X 20v 20a 20c 20u 20d 20w 21v
+F3 10v X 00a 00c 00u 00d 00b 00w 01v 01a 01c 01u 01d 01b 01w Y 21w
+F3 10v 10a 10b 10w 11v 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X
+F3 10v 10a 10b 10w 11v 11a 11b 11w Y
+F3 10w 10b 10a 10c 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a
+F3 10w 11v 11c 11a 11b
+F3 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11c
+F3 10w 11v 11a 11b 11d
+F3 10w 11v 11a 11c 11u
+F3 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w 11b 11a 11v
+F3 10w 11v 11a 11b 11w
+F3 10w 10b 10a 10c 10v X 20v 20c 20a
+F3 10w 10b 10a 10c 10v X 20v 20a 20b
+F3 10w 10b 10a 10c 10v X 20v 20a 20c
+F3 10w 10b 10a 10v X 20v 20a 20b 20d
+F3 10w 10b 10a 10c 10v X 20v 20c 20u
+F3 10w 10b 10d 10u 10c 10a 10v X 20v
+F3 10w 10b 10a 10v X 20v 20a 20b 20w
+F3 10w 11v 11a 11b 11w Y 21w 21b 21a
+F3 10w 11v 11a 11b 11d 11w Y 21w 21b
+F3 10w 10b 10a 10c 10v X 20v 20a 20b 20d 20w 21v 21a 21b 21d 21u 21c
+F3 10w 11v 11a 11b 11d 11w Y 21w 21d
+F3 10w 11v 11a 11b 11w Y 21w 21d 21u
+F3 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v
+F3 10w 11v 11a 11c 11u 11d 11w Y 21w
+F3 10w 10b 10a 10v X
+F3 10w 11v 11a 11c 11u 11d 11b 11w Y
+F3 11a 11c 11u 11d 11b
+F3 11a 11b 11d 11u 11c
+F3 11a 11v 11c 11u 11d
+F3 11a 11b 11w 11d 11u
+F3 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X 10v 10a 10b 10w 11v
+F3 11a 11c 11u 11d 11w
+F3 11a 11v 10w 10b 10a 10v X 20v 20a
+F3 11a 11b 11d 11u 11c 11v 10w 10b 10a 10c 10v X 20v 20c 20u 20d 20b
+F3 11a 11v 10w 10b 10a 10v X 20v 20c
+F3 11a 11b 11d 11u 11c 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20w 20d
+F3 11a 11b 11d 11u 11c 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20d 20u
+F3 11a 11c 11v 10w 10b 10a 10v X 20v
+F3 11a 11b 11w Y 21w 21b 21a 21v 20w
+F3 11a 11b 11d 11w Y 21w 21d 21b 21a
+F3 11a 11c 11u 11d 11b 11w Y 21w 21b
+F3 11a 11b 11d 11w Y 21w 21b 21a 21c
+F3 11a 11c 11u 11d 11b 11w Y 21w 21d
+F3 11a 11b 11d 11w Y 21w 21b 21d 21u
+F3 11a 11b 11d 11w Y 21w 21b 21a 21v
+F3 11a 11b 11w Y 21w
+F3 11a 11c 11v 10w 10b 10a 10c 10v X
+F3 11a 11b 11d 11w Y
+F3 11b 11w 11d 11u 11c
+F3 11b 11a 11c 11u 11d
+F3 11b 11a 11v 11c 11u
+F3 11b 11d 11u 11c 11v
+F3 11b 11a 11v 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y 11w
+F3 11b 11a 11c 11u 11d 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20a
+F3 11b 11w Y 21w 21b 21a 21v 20w 20b
+F3 11b 11a 11c 11u 11d 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20c
+F3 11b 11w Y 21w 21b 21a 21v 20w 20d
+F3 11b 11a 11c 11u 11d 11w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u
+F3 11b 11a 11v 10w 10b 10a 10v X 20v
+F3 11b 11d 11w Y 21w 21b 21a 21v 20w
+F3 11b 11d 11w Y 21w 21d 21u 21c 21a
+F3 11b 11w Y 21w 21b
+F3 11b 11d 11w Y 21w 21b 21a 21v 21c
+F3 11b 11w Y 21w 21d
+F3 11b 11d 11w Y 21w 21b 21a 21c 21u
+F3 11b 11d 11w Y 21w 21b 21a 21c 21v
+F3 11b 11d 11w Y 21w
+F3 11b 11a 11c 11v 10w 10b 10a 10v X
+F3 11b 11a 11c 11v 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y
+F3 11c 11a 11b 11w 11d
+F3 11c 11a 11b 11d 11u
+F3 11c 11a 11v
+F3 11c 11a 11b 11d 11w
+F3 11c 11v 10w 10b 10a 10v X 20v 20a
+F3 11c 11a 11b 11d 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20a 20b
+F3 11c 11v 10w 10b 10a 10v X 20v 20c
+F3 11c 11a 11b 11d 11w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u 20d
+F3 11c 11a 11b 11d 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20c 20u
+F3 11c 11a 11v 10w 10b 10a 10v X 20v
+F3 11c 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20a 20b 20w
+F3 11c 11a 11b 11d 11w Y 21w 21b 21a
+F3 11c 11a 11b 11d 11w Y 21w 21d 21b
+F3 11c 11a 11b 11w Y 21w 21b 21a 21c
+F3 11c 11a 11b 11d 11w Y 21w 21b 21d
+F3 11c 11a 11b 11d 11w Y 21w 21d 21u
+F3 11c 11a 11b 11w Y 21w 21b 21a 21v
+F3 11c 11a 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20w 21v 21a 21b 21w
+F3 11c 11a 11v 10w 10b 10a 10c 10v X
+F3 11c 11a 11b 11w Y
+F3 11d 11b 11a 11c 11u
+F3 11d 11b 11a 11c 11v
+F3 11d 11b 11w
+F3 11d 11b 11a 11c 11v 10w 10b 10a 10c 10v X 20v 20c 20u 20d 20b 20a
+F3 11d 11w Y 21w 21b 21a 21v 20w 20b
+F3 11d 11b 11a 11c 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20d 20u 20c
+F3 11d 11w Y 21w 21b 21a 21v 20w 20d
+F3 11d 11b 11a 11c 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20w 20d 20u
+F3 11d 11b 11w Y 01w 01b 01a 01c 01v 00w 00b 00d 00u 00c 00a X 20v
+F3 11d 11b 11w Y 21w 21b 21a 21v 20w
+F3 11d 11b 11w Y 21w 21d 21u 21c 21a
+F3 11d 11w Y 21w 21b
+F3 11d 11b 11w Y 21w 21b 21a 21v 21c
+F3 11d 11w Y 21w 21d
+F3 11d 11b 11w Y 21w 21b 21a 21c 21u
+F3 11d 11b 11w Y 21w 21b 21a 21c 21v
+F3 11d 11b 11w Y 21w
+F3 11d 11b 11a 11v 10w 10b 10a 10v X
+F3 11d 11b 11a 11v 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y
+F3 11u 11d 11b 11a 11v
+F3 11u 11c 11a 11b 11w
+F3 11u 11c 11a 11b 11d 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20a
+F3 11u 11c 11a 11b 11d 11w Y 21w 21b 21a 21v 20w 20d 20u 20c 20a 20b
+F3 11u 11c 11a 11b 11d 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20c
+F3 11u 11c 11a 11b 11d 11w Y 21w 21b 21a 21v 20w 20b 20a 20c 20u 20d
+F3 11u 11c 11a 11b 11d 11w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u
+F3 11u 11c 11v 10w 10b 10a 10v X 20v
+F3 11u 11d 11w Y 21w 21b 21a 21v 20w
+F3 11u 11c 11a 11b 11w Y 21w 21b 21a
+F3 11u 11c 11a 11b 11d 11w Y 21w 21b
+F3 11u 11d 11b 11w Y 21w 21b 21a 21c
+F3 11u 11c 11a 11b 11d 11w Y 21w 21d
+F3 11u 11c 11a 11b 11w Y 21w 21d 21u
+F3 11u 11d 11b 11w Y 21w 21b 21a 21v
+F3 11u 11d 11w Y 21w
+F3 11u 11c 11a 11v 10w 10b 10a 10v X
+F3 11u 11d 11b 11w Y
+F3 11v 11a 11b 11d 11w
+F3 11v 10w 10b 10a 10c 10v X 20v 20a
+F3 11v 10w 10b 10a 10v X 20v 20a 20b
+F3 11v 10w 10b 10a 10c 10v X 20v 20c
+F3 11v 11a 11b 11d 11w Y 21w 21b 21a 21c 21v 20w 20b 20a 20c 20u 20d
+F3 11v 10w 10b 10a 10v X 20v 20c 20u
+F3 11v 10w 10b 10d 10u 10c 10v X 20v
+F3 11v 11a 11b 11w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20a 20b 20w
+F3 11v 11a 11b 11d 11w Y 21w 21b 21a
+F3 11v 11a 11b 11d 11w Y 21w 21d 21b
+F3 11v 11a 11b 11w Y 21w 21b 21a 21c
+F3 11v 11a 11b 11d 11w Y 21w 21b 21d
+F3 11v 11a 11b 11d 11w Y 21w 21d 21u
+F3 11v 11a 11b 11w Y 21w 21b 21a 21v
+F3 11v 11a 11c 11u 11d 11b 11w Y 21w
+F3 11v 10w 10b 10d 10u 10c 10a 10v X
+F3 11v 11a 11b 11w Y
+F3 11w Y 21w 21b 21a 21v 20w 20b 20a
+F3 11w Y 21w 21b 21a 21c 21v 20w 20b
+F3 11w 11b 11a 11c 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20d 20u 20c
+F3 11w Y 21w 21b 21a 21c 21v 20w 20d
+F3 11w Y 21w 21b 21a 21v 20w 20d 20u
+F3 11w Y 01w 01b 01d 01u 01c 01a 01v 00w 00b 00d 00u 00c 00a X 20v
+F3 11w Y 21w 21b 21d 21u 21c 21v 20w
+F3 11w Y 21w 21b 21a
+F3 11w Y 21w 21d 21b
+F3 11w 11b 11a 11c 11v 10w 10b 10a 10c 10v X 20v 20a 20b 20w 21v 21c
+F3 11w Y 21w 21b 21d
+F3 11w Y 21w 21d 21u
+F3 11w Y 21w 21b 21d 21u 21c 21a 21v
+F3 11w 11b 11a 11v 10w 10b 10a 10v X 20v 20a 20b 20w 21v 21a 21b 21w
+F3 11w 11b 11a 11v 10w 10b 10a 10v X
+F3 11w 11b 11a 11v 10w 10b 10a 10v X 00a 00b 00w 01v 01a 01b 01w Y
+F3 20a 20c 20u 20d 20b
+F3 20a 20b 20d 20u 20c
+F3 20a 20v 20c 20u 20d
+F3 20a 20b 20w 20d 20u
+F3 20a 20b 20w 21v 21a 21b 21w Y 01w 01b 01a 01v 00w 00b 00a X 20v
+F3 20a 20c 20u 20d 20w
+F3 20a 20b 20w 21v 21a
+F3 20a 20b 20d 20w 21v 21c 21u 21d 21b
+F3 20a 20b 20w 21v 21c
+F3 20a 20b 20d 20w 21v 21a 21b 21w 21d
+F3 20a 20b 20d 20w 21v 21a 21b 21d 21u
+F3 20a 20b 20d 20w 21v
+F3 20a 20b 20d 20w 21v 21a 21b 21d 21w
+F3 20a 20b 20d 20w 21v 21a 21b 21w Y 01w 01b 01a 01v 00w 00b 00a X
+F3 20a 20b 20d 20w 21v 21a 21b 21w Y
+F3 20b 20w 20d 20u 20c
+F3 20b 20a 20c 20u 20d
+F3 20b 20a 20v 20c 20u
+F3 20b 20d 20u 20c 20v
+F3 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v 20w
+F3 20b 20d 20w 21v 21a
+F3 20b 20w 21v 21a 21b
+F3 20b 20d 20w 21v 21c
+F3 20b 20d 20w 21v 21c 21a 21b 21w 21d
+F3 20b 20w 21v 21c 21u
+F3 20b 20a 20c 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v
+F3 20b 20d 20w 21v 21a 21c 21u 21d 21w
+F3 20b 20a 20c 20v X
+F3 20b 20d 20w 21v 21a 21b 21d 21w Y
+F3 20c 20a 20b 20w 20d
+F3 20c 20a 20b 20d 20u
+F3 20c 20a 20v
+F3 20c 20a 20b 20d 20w
+F3 20c 20v 20a 20b 20d 20w 21v 21c 21a
+F3 20c 20a 20b 20d 20w 21v 21c 21a 21b
+F3 20c 20v 20a 20b 20d 20w 21v 21a 21c
+F3 20c 20a 20b 20d 20w 21v 21a 21b 21d
+F3 20c 20a 20b 20d 20w 21v 21a 21c 21u
+F3 20c 20a 20b 20w 21v
+F3 20c 20a 20b 20d 20w 21v 21a 21b 21w
+F3 20c 20a 20b 20w 21v 21a 21b 21w Y 01w 01b 01a 01v 00w 00b 00a X
+F3 20c 20a 20b 20w 21v 21a 21b 21w Y
+F3 20d 20b 20a 20c 20u
+F3 20d 20b 20a 20c 20v
+F3 20d 20b 20w
+F3 20d 20b 20w 21v 21a
+F3 20d 20w 21v 21a 21b
+F3 20d 20b 20w 21v 21c
+F3 20d 20b 20w 21v 21c 21a 21b 21w 21d
+F3 20d 20w 21v 21c 21u
+F3 20d 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v
+F3 20d 20b 20w 21v 21a 21c 21u 21d 21w
+F3 20d 20b 20a 20v X
+F3 20d 20b 20w 21v 21a 21b 21d 21w Y
+F3 20u 20d 20b 20a 20v
+F3 20u 20c 20a 20b 20w
+F3 20u 20d 20w 21v 21a
+F3 20u 20c 20a 20b 20d 20w 21v 21a 21b
+F3 20u 20d 20w 21v 21c
+F3 20u 20c 20a 20b 20w 21v 21a 21b 21d
+F3 20u 20c 20a 20b 20d 20w 21v 21c 21u
+F3 20u 20d 20b 20w 21v
+F3 20u 20c 20a 20b 20w 21v 21a 21b 21w
+F3 20u 20c 20a 20v X
+F3 20u 20d 20b 20w 21v 21a 21b 21w Y
+F3 20v 20a 20b 20d 20w
+F3 20v 20a 20c 20u 20d 20b 20w 21v 21a
+F3 20v 20a 20b 20d 20w 21v 21c 21a 21b
+F3 20v 20a 20c 20u 20d 20b 20w 21v 21c
+F3 20v 20a 20b 20d 20w 21v 21a 21b 21d
+F3 20v 20a 20b 20d 20w 21v 21a 21c 21u
+F3 20v 20a 20b 20w 21v
+F3 20v 20a 20b 20d 20w 21v 21a 21b 21w
+F3 20v 20a 20b 20w 21v 21a 21b 21w Y 01w 01b 01a 01v 00w 00b 00a X
+F3 20v 20a 20b 20w 21v 21a 21b 21w Y
+F3 20w 20b 20a 20c 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a
+F3 20w 21v 21c 21a 21b
+F3 20w 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21c
+F3 20w 21v 21a 21b 21d
+F3 20w 21v 21a 21c 21u
+F3 20w 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w 21b 21a 21v
+F3 20w 21v 21a 21b 21w
+F3 20w 20b 20a 20v X
+F3 20w 21v 21a 21c 21u 21d 21b 21w Y
+F3 21a 21c 21u 21d 21b
+F3 21a 21b 21d 21u 21c
+F3 21a 21v 21c 21u 21d
+F3 21a 21b 21w 21d 21u
+F3 21a 21b 21w Y 01w 01b 01a 01v 00w 00b 00a X 20v 20a 20b 20w 21v
+F3 21a 21c 21u 21d 21w
+F3 21a 21c 21v 20w 20b 20a 20c 20v X
+F3 21a 21b 21d 21w Y
+F3 21b 21w 21d 21u 21c
+F3 21b 21a 21c 21u 21d
+F3 21b 21a 21v 21c 21u
+F3 21b 21d 21u 21c 21v
+F3 21b 21a 21v 20w 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y 21w
+F3 21b 21a 21c 21v 20w 20b 20a 20v X
+F3 21b 21a 21c 21v 20w 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y
+F3 21c 21a 21b 21w 21d
+F3 21c 21a 21b 21d 21u
+F3 21c 21a 21v
+F3 21c 21a 21b 21d 21w
+F3 21c 21a 21v 20w 20b 20a 20c 20v X
+F3 21c 21a 21b 21w Y
+F3 21d 21b 21a 21c 21u
+F3 21d 21b 21a 21c 21v
+F3 21d 21b 21w
+F3 21d 21b 21a 21v 20w 20b 20a 20v X
+F3 21d 21b 21a 21v 20w 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y
+F3 21u 21d 21b 21a 21v
+F3 21u 21c 21a 21b 21w
+F3 21u 21c 21a 21v 20w 20b 20a 20v X
+F3 21u 21d 21b 21w Y
+F3 21v 21a 21b 21d 21w
+F3 21v 20w 20b 20d 20u 20c 20a 20v X
+F3 21v 21a 21b 21w Y
+F3 21w 21b 21a 21v 20w 20b 20a 20v X
+F3 21w 21b 21a 21v 20w 20b 20a 20v X 00a 00b 00w 01v 01a 01b 01w Y
+F3 X 00a 00b 00w 01v 01a 01b 01w Y
