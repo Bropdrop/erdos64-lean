@@ -25,6 +25,14 @@ import all Erdos64.AffineCover
 import all Erdos64.AffineSubdivision
 import all Erdos64.SolvablePrime
 import all Erdos64.PrimeCover
+import all Erdos64.GroupReflection
+import all Erdos64.SignedCover
+import all Erdos64.DerangementCover
+import all Erdos64.InvolutionCover
+import all Erdos64.CommonInvolution
+import all Erdos64.EvenAction
+import all Erdos64.EvenCover
+import all Erdos64.EvenOrbit
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -76,6 +84,19 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.SolvablePrime.exists_affine
 #check Erdos64.K4Cover.connected_iff_transitive
 #check Erdos64.K4Cover.exists_short_cycle_of_solvable_prime
+#print Erdos64.K4Cover.SignedMonodromy
+#print Erdos64.K4Cover.CommutingDerangements
+#print Erdos64.K4Cover.EvenMonodromy
+#print Erdos64.K4Cover.nonStar
+#print Erdos64.EvenAction.pairs
+#check Erdos64.K4Cover.exists_short_cycle_of_signed
+#check Erdos64.K4Cover.exists_short_cycle_of_commuting_derangements
+#check Erdos64.StarHexagon.shortCycle
+#check Erdos64.K4Cover.exists_short_cycle_of_twoCycle
+#check Erdos64.K4Cover.exists_short_cycle_of_involutions
+#check Erdos64.StarEmbedding.common_involution
+#check Erdos64.EvenAction.short_orbit
+#check Erdos64.K4Cover.exists_short_cycle_of_even
 #print axioms Erdos64.up_to_twelve_sheet_census_covers
 #print axioms Erdos64.eight_sheet_census_covers
 #print axioms Erdos64.base0_cover_target
@@ -123,6 +144,14 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.SolvablePrime.exists_affine
 #print axioms Erdos64.K4Cover.connected_iff_transitive
 #print axioms Erdos64.K4Cover.exists_short_cycle_of_solvable_prime
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_signed
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_commuting_derangements
+#print axioms Erdos64.StarHexagon.shortCycle
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_twoCycle
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_involutions
+#print axioms Erdos64.StarEmbedding.common_involution
+#print axioms Erdos64.EvenAction.short_orbit
+#print axioms Erdos64.K4Cover.exists_short_cycle_of_even
 open Lean Elab Command in
 run_cmd do
   let env ← getEnv
@@ -137,7 +166,15 @@ run_cmd do
     `Erdos64.AffineCover,
     `Erdos64.AffineSubdivision,
     `Erdos64.SolvablePrime,
-    `Erdos64.PrimeCover]
+    `Erdos64.PrimeCover,
+    `Erdos64.GroupReflection,
+    `Erdos64.SignedCover,
+    `Erdos64.DerangementCover,
+    `Erdos64.InvolutionCover,
+    `Erdos64.CommonInvolution,
+    `Erdos64.EvenAction,
+    `Erdos64.EvenCover,
+    `Erdos64.EvenOrbit]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

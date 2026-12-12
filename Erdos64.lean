@@ -11,3 +11,11 @@ public import Erdos64.AffineCover
 public import Erdos64.AffineSubdivision
 public import Erdos64.SolvablePrime
 public import Erdos64.PrimeCover
+public import Erdos64.GroupReflection
+public import Erdos64.SignedCover
+public import Erdos64.DerangementCover
+public import Erdos64.InvolutionCover
+public import Erdos64.CommonInvolution
+public import Erdos64.EvenAction
+public import Erdos64.EvenCover
+public import Erdos64.EvenOrbit
