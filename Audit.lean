@@ -47,6 +47,15 @@ import all Erdos64.CutPacking
 import all Erdos64.LayerSelection
 import all Erdos64.SimultaneousCuts
 import all Erdos64.Contraction
+import all Erdos64.PathIntersection
+import all Erdos64.PathFan
+import all Erdos64.PathTurns
+import all Erdos64.TwoCut
+import all Erdos64.ShoreSpectrum
+import all Erdos64.RunBound
+import all Erdos64.BoundaryPath
+import all Erdos64.TerminalEdge
+import all Erdos64.PathInvariants
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -216,6 +225,47 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.CutFamily.escape
 #check Erdos64.CutFamily.representatives
 #check Erdos64.contraction_invariants
+#print Erdos64.TwoCut
+#print Erdos64.shoreLengths
+#print Erdos64.linkSums
+#print Erdos64.InRun
+#print Erdos64.endpointTurns
+#print Erdos64.SharedTurnCoordinate
+#print Erdos64.OppositeTurns
+#check Erdos64.path_conflict
+#print axioms Erdos64.path_conflict
+#check Erdos64.no_dyadic_iff_path_conflict
+#print axioms Erdos64.no_dyadic_iff_path_conflict
+#check Erdos64.dyadic_path_fan_pairwise
+#print axioms Erdos64.dyadic_path_fan_pairwise
+#check Erdos64.complementary_turns
+#print axioms Erdos64.complementary_turns
+#check Erdos64.complementary_turns_of_three
+#print axioms Erdos64.complementary_turns_of_three
+#check Erdos64.complementary_turns_of_no_double
+#print axioms Erdos64.complementary_turns_of_no_double
+#check Erdos64.OppositeTurns.short_cycle
+#print axioms Erdos64.OppositeTurns.short_cycle
+#check Erdos64.TwoCut.extract
+#print axioms Erdos64.TwoCut.extract
+#check Erdos64.TwoCut.spectrum
+#print axioms Erdos64.TwoCut.spectrum
+#check Erdos64.TwoCut.escape
+#print axioms Erdos64.TwoCut.escape
+#check Erdos64.InRun.one_power
+#print axioms Erdos64.InRun.one_power
+#check Erdos64.InRun.two_splits
+#print axioms Erdos64.InRun.two_splits
+#check Erdos64.CounterexampleOrderMinimal.prescribed_boundary_path
+#print axioms Erdos64.CounterexampleOrderMinimal.prescribed_boundary_path
+#check Erdos64.CounterexampleOrderMinimal.two_terminal_paths
+#print axioms Erdos64.CounterexampleOrderMinimal.two_terminal_paths
+#check Erdos64.CounterexampleOrderMinimal.terminal_path_add_one
+#print axioms Erdos64.CounterexampleOrderMinimal.terminal_path_add_one
+#check Erdos64.CounterexampleOrderMinimal.no_bipartite_two_terminals
+#print axioms Erdos64.CounterexampleOrderMinimal.no_bipartite_two_terminals
+#check Erdos64.path_invariants
+#print axioms Erdos64.path_invariants
 #print axioms Erdos64.commonNeighbor_unique_of_no_dyadic
 #print axioms Erdos64.AdmissibleMatching.quotient_cycle
 #print axioms Erdos64.PairRing.count
@@ -276,7 +326,16 @@ run_cmd do
     `Erdos64.CutPacking,
     `Erdos64.LayerSelection,
     `Erdos64.SimultaneousCuts,
-    `Erdos64.Contraction]
+    `Erdos64.Contraction,
+    `Erdos64.PathIntersection,
+    `Erdos64.PathFan,
+    `Erdos64.PathTurns,
+    `Erdos64.TwoCut,
+    `Erdos64.ShoreSpectrum,
+    `Erdos64.RunBound,
+    `Erdos64.BoundaryPath,
+    `Erdos64.TerminalEdge,
+    `Erdos64.PathInvariants]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

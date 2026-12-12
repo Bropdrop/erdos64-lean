@@ -1,0 +1,7 @@
+{
+  "challenge_module": "PathChallenge",
+  "solution_module": "PathSolution",
+  "theorem_names": ["Erdos64.path_invariants"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
