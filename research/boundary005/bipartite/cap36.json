@@ -1,0 +1,87 @@
+{
+  "cap": 36,
+  "lean_checked": false,
+  "commands": [
+    {
+      "argv": [
+        "c++",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "c++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-DSIDE=36",
+        "/tmp/tmpgj070aa6/generate.cpp",
+        "-o",
+        "/tmp/tmpgj070aa6/generate"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-DSIDE=36",
+        "/tmp/tmpgj070aa6/verify.cpp",
+        "-o",
+        "/tmp/tmpgj070aa6/verify"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "/tmp/tmpgj070aa6/generate",
+        "/tmp/tmpgj070aa6/cert",
+        "1"
+      ],
+      "exit_code": 0,
+      "stdout": "CERT TWINTRI1 side=36 orbit=1 flags=3 states=9305 attempted=829899 structural=44855 c8=338422 c16=437318 completions=0 bytes=5298914 seconds=1.33167\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpgj070aa6/verify",
+        "/tmp/tmpgj070aa6/cert"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED TWINTRI1-UNIVERSAL side=36 orbit=1\nstates 9305\nattempted 829899\nstructural 44855\nC8 338422\nC16 437318\nexpanded 9304\nsolutions 0\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpgj070aa6/generate",
+        "/tmp/tmpgj070aa6/cert",
+        "2"
+      ],
+      "exit_code": 0,
+      "stdout": "CERT TWINTRI1 side=36 orbit=2 flags=3 states=44446 attempted=3466734 structural=166378 c8=1889754 c16=1366157 completions=0 bytes=19898934 seconds=2.96108\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpgj070aa6/verify",
+        "/tmp/tmpgj070aa6/cert"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED TWINTRI1-UNIVERSAL side=36 orbit=2\nstates 44446\nattempted 3466734\nstructural 166378\nC8 1889754\nC16 1366157\nexpanded 44445\nsolutions 0\n"
+    }
+  ],
+  "raw_sha256": {
+    "1": "8985e3c4fe6908e7cc9d4b33bbcc2f8ba8373182680331ed31d99dd68382a1ef",
+    "2": "dae0bffd5cdbb86634f65f210df9b88a5c8d803e42ad1d4b3be8177acaadbcb4"
+  },
+  "sha256": {
+    "replay36.py": "3029447687772a35db7c35e69793065e29b958ee6b8aaa94d1fa04890d0e77c1",
+    "generate_triangle_certificate_cap35.cpp": "5c0ae34ad4568c12085ba40f418c404f12242a3c7848136c14f58266fa2bb6a6",
+    "generate.cpp": "7aeaf147a2a70787616a74ed376730ca51ffbc1897070c4b44ba395e6d701cd6",
+    "verify_triangle_certificate_cap35.cpp": "e25b161d93a4a3890e4515a5c03a5697f0bc803819fbd0cc068eac676e588071",
+    "verify.cpp": "003d7f30449425b412654c6acda8da7ffed6f31319936c5677953716a2667fc9",
+    "cap36-root1.gz": "817cfcace8c5dbb7f2dd0ba3ad638992b437841750086f2e0ea97a2b4e745008",
+    "cap36-root2.gz": "ca4d233bfbd5b249aa72ee27d946fb0f02d05055eedb6b438d7cfc2e646c1483"
+  }
+}
