@@ -65,10 +65,16 @@
       "command": "python3 evidence/replay_boundary008.py --output /tmp/b8-check/boundary008.json",
       "exit_code": 0,
       "source_commit": "ceba6db6548e1290e415ef01f074180e2742d8a7"
+    },
+    {
+      "command": "python3 verification/research009/check_quotients.py",
+      "exit_code": 0,
+      "input_commit": "ceba6db6548e1290e415ef01f074180e2742d8a7",
+      "checker_sha256": "f661984096414ef145f452e32d3f348f571b66d76616f1bd7035eb959bed7ab2"
     }
   ],
   "log_and_report_sha256": {
-    "README.md": "30cc8ef7ba634937fede4918c4ddd6d70ec106a1bbfc90438adb946af9cb8720",
+    "README.md": "3759f3889259909dc4f6025bb5d772a89abf4efd37582f8b3598f748729ef0c3",
     "affine-comparator-result.json": "8707c6ebf709e647271116a80879f8f617bd0fbf391f95916fab6690e0b99eda",
     "affine-comparator.log": "340f7921ce6391c48fc2290bf17611bd6cb4808ec5440a4b1373f7f5a4fc589f",
     "axiom-audit.log": "ebcecfc880ff6857754099321b85c802ce77d8340f6af44fda3fa9916448005a",
@@ -76,7 +82,8 @@
     "boundary006.json": "e35fb6fc7a973d8bc26499031d1f5fcefcccdfcc058812ea530b84c7c4709279",
     "boundary007.json": "47b42aeaee2c25e3c4c2e91df82c3f65712da780c42b2a33e07f83475c8b2463",
     "boundary008.json": "be8e71bac06a4046a5117fb698a306e4b41d2a127d46775bf069ada4fe3e0c4d",
-    "check_records.py": "e314ee881042d496ad275fe0c53921dd0e136f43716ec6a6ba943fb3baaa4eab",
+    "check_quotients.py": "f661984096414ef145f452e32d3f348f571b66d76616f1bd7035eb959bed7ab2",
+    "check_records.py": "5b1d8d4abec8dbfe7451f3625f4a502353b4800a8e86a7d5c888894a9da0f7e2",
     "comparator-result.json": "5f165f517d59a75f766cdc1cf4eaa7d139bb93a8301704584954ec6cb4c343c3",
     "comparator.log": "7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526",
     "contraction-comparator-result.json": "56e55035a39f8c7603de8be196c2c2b164d120800c250ed4d4f856397d543365",
@@ -87,6 +94,7 @@
     "paths-comparator-result.json": "66e705b75a488fa06e9764a06524d76fffc7fffbd9b965552a08d789e40850e1",
     "paths-comparator.log": "b3f5306f441c6c5fb541439336a3d0883875bf99fb763fff60c29d4d8ab03b40",
     "preservation.log": "c616f07c22847468f50b2080e7b2748a7ede525da47c377b3ecd4e587f56fcb4",
+    "quotients.log": "720d8e86c16e23d7a0ae31fe7712c8102adf6611925b9118717367b5922025b1",
     "replay004.json": "5e467692b4fde7991063412d087acc54b852bdfee18851075b2f5184b4e6b6b9",
     "residual-comparator-result.json": "716602ab8f08e55118e0bee334c621a58e256abb5a01c19fd5056eea9fa597e7",
     "residual-comparator.log": "103ce97d9dd51e95e3d5e4313f9660c2645140b42a908c2f0ee7486df6bbb868",

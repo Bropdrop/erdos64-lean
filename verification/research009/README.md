@@ -9,6 +9,8 @@ The packet, scripts and workflow are those of
 [ceba6db](https://github.com/Bropdrop/erdos64-lean/commit/ceba6db6548e1290e415ef01f074180e2742d8a7).
 These identify source bytes, including runs on the working tree.
 The status files and verification archive were added afterward.
+[GitHub Actions](https://github.com/Bropdrop/erdos64-lean/actions/runs/49040530973)
+passed on the complete proof and packet commit.
 
 ## Proofs and statements
 
@@ -74,6 +76,17 @@ and 77,824 tiny abstract systems. The universal claims in the
 [written arguments](../../research/boundary008/README.md), including
 the block bound, require separate mathematical review. Neither the
 finite checks nor the kernel results establish the full conjecture.
+
+The [additional checker](check_quotients.py) reuses only the input graphs
+and the four specified edges for the first example. It constructs each
+simple quotient and enumerates its cycle space. Choose every subset of
+the non-tree edges of a spanning tree. Working from the leaves to the
+root, the edge to each parent is forced by even degree. This enumerates
+every even edge set once. Retain exactly the nonempty sets connected
+and 2-regular on their incident vertices. These are all simple cycles.
+[The resulting counts](quotients.log) independently confirm which
+selections escape, without computing any gap rows. The archive checker
+reruns this small calculation and compares the output byte for byte.
 
 From the repository root, run `python3 verification/research009/check_records.py`
 to check the archived reports against these sources. The [README](../../README.md)

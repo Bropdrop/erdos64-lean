@@ -2,6 +2,7 @@
 """Verify that the archived reports match one another and the active proof sources."""
 import hashlib
 import json
+import subprocess
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -93,7 +94,10 @@ def main():
             ("controls/verify.py", "capture_example/verify.py", "layers/check.py")], "008 scripts")
     for cmd in packet["commands"]:
         expect(cmd["exit_code"] == 0, cmd["argv"])
-    expect(len(record["commands"]) == 12, "command count")
+    expect(len(record["commands"]) == 13, "command count")
+    run = subprocess.run(["python3", "verification/research009/check_quotients.py"],
+                         cwd=ROOT, check=True, stdout=subprocess.PIPE)
+    expect(run.stdout == (HERE / "quotients.log").read_bytes(), "direct quotient enumeration")
     expect(len(report["source_hashes"]) == 87, "shared Lean inputs")
     expect(len(report["proof_modules"]) == 66 and len(rows) == 1834, "final scope")
     print(f"Checked records for {len(rows)} declarations, five comparisons and packets 004–008.")
