@@ -1,0 +1,124 @@
+{
+  "cap": 64,
+  "lean_checked": false,
+  "commands": [
+    {
+      "argv": [
+        "c++",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "c++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/workspace/erdos64-lean/research/boundary005/bipartite/generate.cpp",
+        "-o",
+        "/tmp/tmpwcq6vgza/generate"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/workspace/erdos64-lean/research/boundary005/bipartite/verify.cpp",
+        "-o",
+        "/tmp/tmpwcq6vgza/verify"
+      ],
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "/tmp/tmpwcq6vgza/generate",
+        "64",
+        "1",
+        "/tmp/erdos-packing/packed64-root1.partial"
+      ],
+      "exit_code": 0,
+      "stdout": "cap 64 root 1 states 374169 cuts 172645\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpwcq6vgza/verify",
+        "64",
+        "1",
+        "/tmp/erdos-packing/packed64-root1.bin"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 64 root 1 states 374169 cuts 172645 paths 20524664\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpwcq6vgza/generate",
+        "64",
+        "2",
+        "/tmp/erdos-packing/packed64-root2.partial"
+      ],
+      "exit_code": 0,
+      "stdout": "cap 64 root 2 states 4116844 cuts 2039508\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpwcq6vgza/verify",
+        "64",
+        "2",
+        "/tmp/erdos-packing/packed64-root2.bin"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 64 root 2 states 4116844 cuts 2039508 paths 223144753\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpwcq6vgza/generate",
+        "64",
+        "3",
+        "/tmp/erdos-packing/packed64-root3.partial"
+      ],
+      "exit_code": 0,
+      "stdout": "cap 64 root 3 states 18089 cuts 7530\n"
+    },
+    {
+      "argv": [
+        "/tmp/tmpwcq6vgza/verify",
+        "64",
+        "3",
+        "/tmp/erdos-packing/packed64-root3.bin"
+      ],
+      "exit_code": 0,
+      "stdout": "VERIFIED cap 64 root 3 states 18089 cuts 7530 paths 1024575\n"
+    }
+  ],
+  "roots": {
+    "1": {
+      "sha256": "a575910c35ff27cc315edf5234e8c5d4a0480b96e2d697ae5c92f1409becbd70",
+      "bytes": 43640953,
+      "checked": "VERIFIED cap 64 root 1 states 374169 cuts 172645 paths 20524664"
+    },
+    "2": {
+      "sha256": "ecd4a0092f6f4267f29a03ae8cad690c569b3c65a1cdea2ee26acf015c2a043c",
+      "bytes": 473886123,
+      "checked": "VERIFIED cap 64 root 2 states 4116844 cuts 2039508 paths 223144753"
+    },
+    "3": {
+      "sha256": "822b5063c8d16412028d9844fbd52518efaa705388c090fa7c5c2e9cecd738e3",
+      "bytes": 2169330,
+      "checked": "VERIFIED cap 64 root 3 states 18089 cuts 7530 paths 1024575"
+    }
+  },
+  "sha256": {
+    "generate.cpp": "762ed13dad6a63faaffa5e6392b3ddec9b140688f5ddece071e94e0cbd5afb6c",
+    "verify.cpp": "5e593e6f8105409799b2b778e64273b9832927e9ae5872de4dbed10f10f36e7c",
+    "replay.py": "8d4873410c21d600f15655cd07c545a74f00ba77f511f02bd133c14b524920d2"
+  }
+}

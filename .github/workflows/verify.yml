@@ -24,8 +24,10 @@ jobs:
         run: sudo apt-get update && sudo apt-get install --yes bubblewrap
       - name: Build and audit
         run: python3 scripts/verify_lean.py --fetch-cache
-      - name: Compare the independent statement and check both external kernels
+      - name: Compare the abelian statement and check both external kernels
         run: python3 scripts/verify_comparator.py
+      - name: Compare the affine statement and check both external kernels
+        run: python3 scripts/verify_comparator.py --target affine
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -41,12 +43,16 @@ jobs:
     steps:
       - name: Check out the exact source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - name: Check preservation and replay all finite certificates
+      - name: Check preservation and replay packet 004
         run: python3 evidence/replay_boundary004.py --output verification/evidence-replay.json
+      - name: Check stored packet 005 certificates and regression cases
+        run: python3 evidence/replay_boundary005.py --output verification/boundary005.json
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: evidence-replay-${{ github.sha }}
-          path: verification/evidence-replay.json
+          path: |
+            verification/evidence-replay.json
+            verification/boundary005.json
           if-no-files-found: error

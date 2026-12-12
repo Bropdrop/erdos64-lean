@@ -29,6 +29,17 @@ def main():
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     source_files = sources()
+    # Every substantive proof file must be visible to the audit, including
+    # its private declarations. The root index and solution files only import
+    # other modules, and the independent challenges are never proof inputs.
+    wrappers = {"Audit", "Erdos64", "Challenge", "Solution", "AffineChallenge", "AffineSolution"}
+    audit_text = (ROOT / "Audit.lean").read_text()
+    owned = set(re.findall(r"`([A-Za-z0-9_.]+)", audit_text.split("let owned :")[1].split("let allowed")[0]))
+    imports_all = set(re.findall(r"(?m)^import all ([A-Za-z0-9_.]+)$", audit_text))
+    proof_modules = {".".join(p.relative_to(ROOT).with_suffix("").parts)
+                     for p in source_files} - wrappers
+    if proof_modules != owned or not owned <= imports_all:
+        raise SystemExit(f"Audit module mismatch: {sorted((proof_modules ^ owned) | (owned - imports_all))}")
     for file in source_files:
         text = file.read_text()
         if not re.search(r"(?m)^module\s*$", text):
@@ -38,7 +49,7 @@ def main():
     source_hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                      for p in source_files + [ROOT / "lean-toolchain", ROOT / "lakefile.toml",
                                              ROOT / "lake-manifest.json", ROOT / "comparator.json",
-                                             ROOT / "formalization.yaml"]}
+                                             ROOT / "affine-comparator.json", ROOT / "formalization.yaml"]}
     commands = []
 
     def run(label, command):
@@ -75,6 +86,7 @@ def main():
             raise SystemExit(f"Source changed during verification: {relative}")
     result = {"passed": True, "lean_version": version,
               "audited_declarations": int(match.group(1)),
+              "proof_modules": sorted(proof_modules),
               "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
               "source_hashes": source_hashes, "commands": commands,
               "scope": "Audit checks axiom dependencies; inspect theorem signatures for explicit assumptions.",

@@ -1,0 +1,202 @@
+{
+  "checked_degree": 20,
+  "scope": "Checker acceptance of all per-root certificates. Shards through 13 also regenerated from scratch here. Higher-degree streams replayed from previously generated checkpoints. Cache directory optional for reproduction.",
+  "source_sha256": {
+    "generator.cpp": "cce98efd9fe0bd22024bee34ad32e6511c69563b5822d18340fd5107c41bc2f1",
+    "checker.cpp": "ae4a14c211877e14561193c4a340d04d2f9604f530d760e0b791642530cbb540",
+    "replay.py": "9feb6b524ebbf03777356c695cc43969354a0718282134345b6b4f7331fdba21",
+    "test_checker.py": "8939c624bdb710b8a2b0618cbee3f0d04746a60e23e606d565b673b5e7d89f74",
+    "second_check.py": "c752437c35c56b404206e05c09be75ee561f8fb8954a443e9127758ddfa8bcaf",
+    "results.json": "bd487bb98b5e12164c5e20574f5be3555417406834815faf668f646a7884e904"
+  },
+  "static_gzip_sha256": {
+    "10_10_10.bin.gz": "077bb015c80a86ca3600a75a95b64d81dc5a3764bcc1647238c156a0fba5a7e5",
+    "10_14_10.bin.gz": "7c2f8e5ac7a663758b79276d2c529917e5600b24ffd5b401f26fcf0eb053f762",
+    "10_14_3_7.bin.gz": "3da30b0b9bbd14e27a43c77f6e55fe3af9c73cf7c59087ca31afd18ec56e627f",
+    "10_18_10.bin.gz": "dbae4dbd448dc481f9251bbd90a2c4d401fc9e6511dbfc18bf911e5b2ea14862",
+    "10_22_5_5.bin.gz": "2e0430302fd5fd01ec0d9bd093129b44f402ba538833d517f28dfa1c6d83b4f6",
+    "10_2_10.bin.gz": "127fe02dab5af3b15a5413140dc17bccd9ef59bd7ce3d89e60a85aa559bb9991",
+    "10_6_10.bin.gz": "9d6bc806b155a787669404e8e4866b38968b6401a2e7b67c52344de9aad6d0bb",
+    "11_10_11.bin.gz": "809862b68400405ec5f900a14e700ba2cb91ffa942f3b75df378c8fdff7a7786",
+    "11_14_11.bin.gz": "e205e3f1e69a13c558eeb6188755a92cf48dbf715bb745792eb1b8395a5d8c50",
+    "11_14_3_8.bin.gz": "528676d79a9d6198f2e92aab895b3c0726225f29fc3dce9f2add4436cd4c9ecf",
+    "11_18_11.bin.gz": "557fd8fa3acf79c4141ac694f027485fdb3ee7ea8fc1e6f2d5c6cea0aec75898",
+    "11_22_11.bin.gz": "b7875edefc90aab5466605727c4eed41e402134756075c5a5117bd0cef85541a",
+    "11_22_5_3_3.bin.gz": "8bf486ec3fb15349369c28a496a1b19fb7cc15933d36ed929ce7b71693a3cb46",
+    "11_22_5_6.bin.gz": "ccd013d28e2fc2cd04f4c094d7e4e79136f921aa10565d39364ec0e91ce02211",
+    "11_2_11.bin.gz": "1b7b5fe608aa623777b431f2ffd05061fb86629ac687ce5e59a4f91c9be8b4d1",
+    "11_6_11.bin.gz": "242f4338b841d7b1343f1f1eea72f2c6395bd4716280485b8d6fddd9f1f1f55a",
+    "12_10_12.bin.gz": "01b600542c63dba9b095536181b52548b7cf9084205ff8091a848c8d3a08248e",
+    "12_14_12.bin.gz": "0e5328836c8d28c005266ec0a248a58637e84379a3eff4b5ec12fd16e465c66b",
+    "12_14_3_3_3_3.bin.gz": "bcfa84fb34bf11964db5d58991d8b0b5de75f24680c3b7907bfa9e2bfcf1a400",
+    "12_14_3_9.bin.gz": "cec39281603c8e9168cf7b01e8d120701c15929ccc09ae140d3d7d43e313abd3",
+    "12_18_12.bin.gz": "5376c7ef8a1ff37d0ac85349e8d4ac28943174777ab35f98abc37b1a2d2b7dc6",
+    "12_22_12.bin.gz": "dbae4dbd448dc481f9251bbd90a2c4d401fc9e6511dbfc18bf911e5b2ea14862",
+    "12_22_5_7.bin.gz": "5c174a2b585918b99d3bc00b9c49994edd9c560629e3f6180f58eb58d0d42a59",
+    "12_26_6_3_3.bin.gz": "4201cb484fab43faec6f45dcda6f9e202737502dbccc82ce523bfe2022f314d4",
+    "12_26_6_6.bin.gz": "606f7ed8995e9851a66b6755c6d04e4457410988bf440db57c00d6faff254057",
+    "12_2_12.bin.gz": "61cc0fee4987bca19da18f518c32e0ee3833e09682109c875ce1372dbe262ed0",
+    "12_6_12.bin.gz": "2d56d66c7be7e877282bb9ab0964873124a0596e27797ec396bf23800018dbc5",
+    "13_10_13.bin.gz": "3d82a66df5db5c07788aa2acbbc6f92b0e606ad59030f6dd6d7c2e64f1910105",
+    "13_14_13.bin.gz": "99c39c608001e153f71cc70e1bd6dc79738959e6d34260d75a3c0a1d7379df5a",
+    "13_14_3_10.bin.gz": "f1f5e45a42dbc80b547dd82f8e294db53de126d7709afab179d1a29befde8b34",
+    "13_14_3_5_5.bin.gz": "72fb2f3441f059da9b9b5b3262575b14e57854e3e96a14b8e32a81ad2ec01ad0",
+    "13_18_13.bin.gz": "e803a9c5e10cd9e8c5065834248560f7ffd026c02c0c9de109584401b13408c1",
+    "13_22_13.bin.gz": "557fd8fa3acf79c4141ac694f027485fdb3ee7ea8fc1e6f2d5c6cea0aec75898",
+    "13_22_5_8.bin.gz": "14446f424db66d2d366860ba7f0085c1bca71a6575760de35acee8e90c6527a1",
+    "13_26_13.bin.gz": "b7875edefc90aab5466605727c4eed41e402134756075c5a5117bd0cef85541a",
+    "13_26_6_7.bin.gz": "ad3627bba2d4a16af8398e7533b823274466afd90188f69d98e7ef3be950e686",
+    "13_2_13.bin.gz": "fdee8d7a8220a898ae40fe049ead7a8e55a21773efd3b639744715ff5f6ea88d",
+    "13_30_7_3_3.bin.gz": "e6058b820ca9888aefbf9ee8706a20fd64c8456a511497443b842e88beab6a7a",
+    "13_6_13.bin.gz": "7aa5203f458ad08c085c1338c08eec64c558e0643cc9f4a07aec446632f9d11b",
+    "3_2_3.bin.gz": "ce390c3b216a85a4536eca28d452e9cbae5b20e3769b824717cc4333e3c63a04",
+    "3_6_3.bin.gz": "b7875edefc90aab5466605727c4eed41e402134756075c5a5117bd0cef85541a",
+    "5_10_5.bin.gz": "b7875edefc90aab5466605727c4eed41e402134756075c5a5117bd0cef85541a",
+    "5_2_5.bin.gz": "7ac630da925ef9241f6f72c08e7ed367b34646f724ce26f871b9eaa6888caee1",
+    "5_6_5.bin.gz": "15b3709af70a1dec95d2182c56f6aee34bb65d5c29fddb65b35ea30df76b894a",
+    "6_10_6.bin.gz": "dbae4dbd448dc481f9251bbd90a2c4d401fc9e6511dbfc18bf911e5b2ea14862",
+    "6_14_3_3.bin.gz": "c3b3113d98a5c5a3af687c4cb8547e4833a4cb7f6cd326fbdb7235196580b3e2",
+    "6_2_6.bin.gz": "25cdb190c165d2477b19b3f48c35283ac95f8b7cd6621209ee0ea3089c6ad9d3",
+    "6_6_6.bin.gz": "87474b712891bb85712c711cb79550a9aaf07b7e8f6b52003a80b9c0ffd12972",
+    "7_10_7.bin.gz": "0f12a894822673ec8b455c47e8299d715b49a964f7b1527e74bbfc191392c699",
+    "7_14_7.bin.gz": "b7875edefc90aab5466605727c4eed41e402134756075c5a5117bd0cef85541a",
+    "7_2_7.bin.gz": "e51ee52e514e0875674e4c6968e16c7c3572779f21fa44fef02e24f89a531ca3",
+    "7_6_7.bin.gz": "91726c2e5efaf131b888cb2a3d063cc068c1127cec6eb760a6e7916e5847cd77",
+    "8_10_8.bin.gz": "e6eff715cbdf00c53b60f8ec57f81579e2942023c089f69bedbd4c3131a62c78",
+    "8_14_3_5.bin.gz": "0e93c12662d5defc7cbc285efa4ca42bd37a8df245fdf06d09bb0273ff5f3f1f",
+    "8_14_8.bin.gz": "dbae4dbd448dc481f9251bbd90a2c4d401fc9e6511dbfc18bf911e5b2ea14862",
+    "8_2_8.bin.gz": "f94ee92ccefb1e526c94093f0607e5793e53a0ef0659bd4a08c55ac98dde8bda",
+    "8_6_8.bin.gz": "1056cc5063a963169a7f111fc17fc6397cd87434150b9d9eea246ca162004aab",
+    "9_10_9.bin.gz": "12b371ab78062d0bc4a99f907573e5b11125c2caa59e7fb04bf963d5c0f9c867",
+    "9_14_3_3_3.bin.gz": "7f40505f14a5af49baa813f94ae56338ae6194f6089689035d5aac1773f4b73d",
+    "9_14_3_6.bin.gz": "9e15ee1403d8829c3d318c8031737db3e92b65e4e21370328ba9823489645904",
+    "9_14_9.bin.gz": "557fd8fa3acf79c4141ac694f027485fdb3ee7ea8fc1e6f2d5c6cea0aec75898",
+    "9_18_9.bin.gz": "b7875edefc90aab5466605727c4eed41e402134756075c5a5117bd0cef85541a",
+    "9_2_9.bin.gz": "3f0823bbdde7a508fe0561721448314254d339898b5d86dbb61289550b2ac03b",
+    "9_6_9.bin.gz": "a1d0531c670597de19290feebcb59ea7e2d29ba04e0f89fe84c6f24b3f9bfc34"
+  },
+  "commands": [
+    {
+      "command": [
+        "c++",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": [
+        "c++ (Debian 14.2.0-19) 14.2.0"
+      ]
+    },
+    {
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Python 3.12.14"
+      ]
+    },
+    {
+      "command": [
+        "python3",
+        "test_checker.py"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Independent partition and root checks passed for 174 cases through d=20",
+        "Verified control tree and rejected all four corruptions"
+      ]
+    },
+    {
+      "command": [
+        "python3",
+        "second_check.py"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Verified 64 static roots through 13 sheets, {'nodes': 190275, 'c4': 82793, 'c8': 192745, 'c16': 1335642}"
+      ]
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py"
+      ],
+      "exit_code": 0,
+      "output": [
+        "d=1 {}",
+        "d=2 {}",
+        "d=3 {'nodes': 2, 'c4': 3, 'c8': 1, 'c16': 0, 'c32': 0, 'bytes': 10}",
+        "d=4 {}",
+        "d=5 {'nodes': 11, 'c4': 10, 'c8': 8, 'c16': 11, 'c32': 0, 'bytes': 85}",
+        "d=6 {'nodes': 17, 'c4': 16, 'c8': 19, 'c16': 31, 'c32': 0, 'bytes': 175}",
+        "d=7 {'nodes': 37, 'c4': 29, 'c8': 42, 'c16': 82, 'c32': 0, 'bytes': 409}",
+        "d=8 {'nodes': 113, 'c4': 87, 'c8': 143, 'c16': 355, 'c32': 0, 'bytes': 1499}",
+        "d=9 {'nodes': 840, 'c4': 460, 'c8': 922, 'c16': 3447, 'c32': 0, 'bytes': 12164}",
+        "d=10 {'nodes': 2268, 'c4': 1170, 'c8': 2393, 'c16': 11306, 'c32': 0, 'bytes': 36528}",
+        "d=11 {'nodes': 9000, 'c4': 4223, 'c8': 9371, 'c16': 51927, 'c32': 0, 'bytes': 158024}",
+        "d=12 {'nodes': 45429, 'c4': 20070, 'c8': 45291, 'c16': 299447, 'c32': 0, 'bytes': 865881}",
+        "d=13 {'nodes': 132558, 'c4': 56725, 'c8': 134555, 'c16': 969036, 'c32': 0, 'bytes': 2718282}",
+        "Verified 64 roots through degree 13"
+      ]
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "--fresh"
+      ],
+      "exit_code": 0,
+      "output": [
+        "d=1 {}",
+        "d=2 {}",
+        "d=3 {'nodes': 2, 'c4': 3, 'c8': 1, 'c16': 0, 'c32': 0, 'bytes': 10}",
+        "d=4 {}",
+        "d=5 {'nodes': 11, 'c4': 10, 'c8': 8, 'c16': 11, 'c32': 0, 'bytes': 85}",
+        "d=6 {'nodes': 17, 'c4': 16, 'c8': 19, 'c16': 31, 'c32': 0, 'bytes': 175}",
+        "d=7 {'nodes': 37, 'c4': 29, 'c8': 42, 'c16': 82, 'c32': 0, 'bytes': 409}",
+        "d=8 {'nodes': 113, 'c4': 87, 'c8': 143, 'c16': 355, 'c32': 0, 'bytes': 1499}",
+        "d=9 {'nodes': 840, 'c4': 460, 'c8': 922, 'c16': 3447, 'c32': 0, 'bytes': 12164}",
+        "d=10 {'nodes': 2268, 'c4': 1170, 'c8': 2393, 'c16': 11306, 'c32': 0, 'bytes': 36528}",
+        "d=11 {'nodes': 9000, 'c4': 4223, 'c8': 9371, 'c16': 51927, 'c32': 0, 'bytes': 158024}",
+        "d=12 {'nodes': 45429, 'c4': 20070, 'c8': 45291, 'c16': 299447, 'c32': 0, 'bytes': 865881}",
+        "d=13 {'nodes': 132558, 'c4': 56725, 'c8': 134555, 'c16': 969036, 'c32': 0, 'bytes': 2718282}",
+        "Verified 64 roots through degree 13"
+      ]
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "--through",
+        "20",
+        "--cache",
+        "/tmp/thirteen-certs"
+      ],
+      "exit_code": 0,
+      "output": [
+        "d=1 {}",
+        "d=2 {}",
+        "d=3 {'nodes': 2, 'c4': 3, 'c8': 1, 'c16': 0, 'c32': 0, 'bytes': 10}",
+        "d=4 {}",
+        "d=5 {'nodes': 11, 'c4': 10, 'c8': 8, 'c16': 11, 'c32': 0, 'bytes': 85}",
+        "d=6 {'nodes': 17, 'c4': 16, 'c8': 19, 'c16': 31, 'c32': 0, 'bytes': 175}",
+        "d=7 {'nodes': 37, 'c4': 29, 'c8': 42, 'c16': 82, 'c32': 0, 'bytes': 409}",
+        "d=8 {'nodes': 113, 'c4': 87, 'c8': 143, 'c16': 355, 'c32': 0, 'bytes': 1499}",
+        "d=9 {'nodes': 840, 'c4': 460, 'c8': 922, 'c16': 3447, 'c32': 0, 'bytes': 12164}",
+        "d=10 {'nodes': 2268, 'c4': 1170, 'c8': 2393, 'c16': 11306, 'c32': 0, 'bytes': 36528}",
+        "d=11 {'nodes': 9000, 'c4': 4223, 'c8': 9371, 'c16': 51927, 'c32': 0, 'bytes': 158024}",
+        "d=12 {'nodes': 45429, 'c4': 20070, 'c8': 45291, 'c16': 299447, 'c32': 0, 'bytes': 865881}",
+        "d=13 {'nodes': 132558, 'c4': 56725, 'c8': 134555, 'c16': 969036, 'c32': 0, 'bytes': 2718282}",
+        "d=14 {'nodes': 713448, 'c4': 299139, 'c8': 698323, 'c16': 5734820, 'c32': 0, 'bytes': 15604878}",
+        "d=15 {'nodes': 3820628, 'c4': 1534469, 'c8': 3641176, 'c16': 33484805, 'c32': 0, 'bytes': 88782746}",
+        "d=16 {'nodes': 8795980, 'c4': 3493012, 'c8': 8606920, 'c16': 82990138, 'c32': 0, 'bytes': 216568064}",
+        "d=17 {'nodes': 80565, 'c4': 36877, 'c8': 67266, 'c16': 322055, 'c32': 592334, 'bytes': 4476889}",
+        "d=18 {'nodes': 243046, 'c4': 110654, 'c8': 208423, 'c16': 975593, 'c32': 2063664, 'bytes': 14648518}",
+        "d=19 {'nodes': 404391, 'c4': 184171, 'c8': 325566, 'c16': 1670895, 'c32': 3606022, 'bytes': 25168479}",
+        "d=20 {'nodes': 1134839, 'c4': 493972, 'c8': 975186, 'c16': 4537190, 'c32': 11694924, 'bytes': 76479215}",
+        "Verified 174 roots through degree 20"
+      ]
+    }
+  ]
+}
