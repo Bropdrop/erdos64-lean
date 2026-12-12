@@ -6,6 +6,12 @@ The checked proof inputs equal [fa044f4](https://github.com/Bropdrop/erdos64-lea
 The complete packet and workflow equal [5c5d6aa](https://github.com/Bropdrop/erdos64-lean/commit/5c5d6aa576b23faaab96645b4e361d35a96f84f0).
 These identify the checked bytes including runs made in the working
 tree. Records and status files were added afterward.
+[Hosted verification](https://github.com/Bropdrop/erdos64-lean/actions/runs/49037166783)
+passed for the archived build and packet. The later
+[terminal formulation](../../docs/TERMINAL_SELECTION.md) at
+[b353342](https://github.com/Bropdrop/erdos64-lean/commit/b353342e1ccdede7ce4d817f42368896a642b7de)
+is a written argument. Its SHA-256 is included separately. No proof
+source, certificate or executable changed with that note.
 
 ## Proofs
 
