@@ -58,6 +58,14 @@ import all Erdos64.TerminalEdge
 import all Erdos64.PathInvariants
 import all Erdos64.Separator
 import all Erdos64.SeparatorPair
+import all Erdos64.JointWitness
+import all Erdos64.TerminalDeficit
+import all Erdos64.TerminalChoice
+import all Erdos64.TerminalCut
+import all Erdos64.ResidualCapture
+import all Erdos64.TerminalCapture
+import all Erdos64.ResidualInvariants
+import all Erdos64.EvenDeletion
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -276,6 +284,58 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.Separator.terminals_separated
 #print axioms Erdos64.Separator.complete_connected
 #check Erdos64.path_invariants
+#print Erdos64.degreeDeficit
+#print Erdos64.terminalEdges
+#print Erdos64.OneDeficitBound
+#print Erdos64.matchingPairs
+#print Erdos64.TerminalChoice.clearAt
+#print Erdos64.AdmissibleMatching.restrict
+#print Erdos64.AdmissibleMatching.inPool
+#print Erdos64.AdmissibleMatching.touches
+#print Erdos64.AdmissibleMatching.inherited
+#print Erdos64.AdmissibleMatching.captures
+#print Erdos64.AdmissibleMatching.jointCondition
+#print Erdos64.ResidualSelection
+#check Erdos64.AdmissibleMatching.retained_gap
+#print axioms Erdos64.AdmissibleMatching.retained_gap
+#check Erdos64.AdmissibleMatching.even_after_deletion
+#print axioms Erdos64.AdmissibleMatching.even_after_deletion
+#check Erdos64.joint_witness
+#print axioms Erdos64.joint_witness
+#check Erdos64.AdmissibleMatching.quotient_deficit
+#print axioms Erdos64.AdmissibleMatching.quotient_deficit
+#check Erdos64.AdmissibleMatching.quotient_deficit_of_unique
+#print axioms Erdos64.AdmissibleMatching.quotient_deficit_of_unique
+#check Erdos64.AdmissibleMatching.terminal_gap
+#print axioms Erdos64.AdmissibleMatching.terminal_gap
+#check Erdos64.AdmissibleMatching.terminal_cycle_gap
+#print axioms Erdos64.AdmissibleMatching.terminal_cycle_gap
+#check Erdos64.AdmissibleMatching.terminal_even_cycle_gap
+#print axioms Erdos64.AdmissibleMatching.terminal_even_cycle_gap
+#check Erdos64.TerminalChoice.preselection_iff
+#print axioms Erdos64.TerminalChoice.preselection_iff
+#check Erdos64.TerminalChoice.cubic_eligible
+#print axioms Erdos64.TerminalChoice.cubic_eligible
+#check Erdos64.TerminalChoice.two_terminal_eligible
+#print axioms Erdos64.TerminalChoice.two_terminal_eligible
+#check Erdos64.AdmissibleMatching.capture_cube
+#print axioms Erdos64.AdmissibleMatching.capture_cube
+#check Erdos64.AdmissibleMatching.maximal_inherited
+#print axioms Erdos64.AdmissibleMatching.maximal_inherited
+#check Erdos64.AdmissibleMatching.survivor_avoids
+#print axioms Erdos64.AdmissibleMatching.survivor_avoids
+#check Erdos64.AdmissibleMatching.ordinary_capture
+#print axioms Erdos64.AdmissibleMatching.ordinary_capture
+#check Erdos64.AdmissibleMatching.escape_of_not_joint
+#print axioms Erdos64.AdmissibleMatching.escape_of_not_joint
+#check Erdos64.AdmissibleMatching.terminal_capture
+#print axioms Erdos64.AdmissibleMatching.terminal_capture
+#check Erdos64.residual_selection
+#print axioms Erdos64.residual_selection
+#check Erdos64.cubic_residual
+#print axioms Erdos64.cubic_residual
+#check Erdos64.two_terminal_residual
+#print axioms Erdos64.two_terminal_residual
 #print axioms Erdos64.path_invariants
 #print axioms Erdos64.commonNeighbor_unique_of_no_dyadic
 #print axioms Erdos64.AdmissibleMatching.quotient_cycle
@@ -348,7 +408,15 @@ run_cmd do
     `Erdos64.TerminalEdge,
     `Erdos64.PathInvariants,
     `Erdos64.Separator,
-    `Erdos64.SeparatorPair]
+    `Erdos64.SeparatorPair,
+    `Erdos64.JointWitness,
+    `Erdos64.TerminalDeficit,
+    `Erdos64.TerminalChoice,
+    `Erdos64.TerminalCut,
+    `Erdos64.ResidualCapture,
+    `Erdos64.TerminalCapture,
+    `Erdos64.ResidualInvariants,
+    `Erdos64.EvenDeletion]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

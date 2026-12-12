@@ -179,8 +179,8 @@ are required on the top $h$ layers of auxiliary selections. They can
 be represented by distinct cycles, one for each size $q-h+1$ through
 $q$. More generally for any subset $L$ of these sizes, at least $|L|$
 distinct vectors must be realized there. If $R$ and every block are
-cuts, all the required cycles and all positive residuals $b(C)$ are
-even. This conclusion admits $h=0$, in which case it gives no gain.
+cuts, every realizable witness cycle and its residual $b(C)$ are
+even. An odd residual may occur on a cycle that can never be active. This conclusion admits $h=0$, in which case it gives no gain.
 
 Indeed every selection on those layers hits a marked block of every
 original witness. No other cycle with zero residual can contribute,
@@ -196,6 +196,7 @@ cut evenly and using an even lower power.
 
 Thus a shortage after preselection gives **one** matching defeating
 all witnesses. The remaining difficulty is to make $h$ large while
-bounding the number of different positive residual vectors. The proof
-neither assumes nor guarantees the existence of enough disjoint cuts
-or even of a qualifying $R$ in every graph.
+bounding the number of different positive residual vectors. [Packet 008](../research/boundary008/README.md) now supplies a
+preselection in each minimum case, passing to one further deletion
+when necessary. It proves a joint condition even for switches that
+are not cuts. Existence of enough disjoint cuts remains open.

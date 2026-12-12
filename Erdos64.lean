@@ -44,3 +44,11 @@ public import Erdos64.TerminalEdge
 public import Erdos64.PathInvariants
 public import Erdos64.Separator
 public import Erdos64.SeparatorPair
+public import Erdos64.JointWitness
+public import Erdos64.TerminalDeficit
+public import Erdos64.TerminalChoice
+public import Erdos64.TerminalCut
+public import Erdos64.ResidualCapture
+public import Erdos64.TerminalCapture
+public import Erdos64.ResidualInvariants
+public import Erdos64.EvenDeletion

@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "full": true,
+  "source_sha256": {
+    "evidence/replay_boundary007.py": "ec4b87822c525f8750eff10ac44b6d01757fbee6fb9b3fc57997b10dd82f53aa",
+    "research/boundary007/controls/README.md": "fe20670eac675e30fc9f2c911da49e54bcc8bac93fbaf92fc354178edc23a106",
+    "research/boundary007/controls/generate.py": "a782265e17ff066432aedcdacdf443f7210c34c284cc8aaa99b28c766e5b61af",
+    "research/boundary007/controls/paths.txt": "87d909190f14b46a56481f1421efa8be2d49006e8e31b4b0e7dc2e00503f437c",
+    "research/boundary007/controls/verify.py": "3a2691fa467445e2f2cf7f13e6b77d597b9ae2ae3042b8991d689c5b38e8fc8f",
+    "research/boundary007/finite/COVERAGE.md": "f190bd47bdddb763549dcd744f61a13652459bf9ef63dbe0a525c00b9a7637af",
+    "research/boundary007/finite/PATHS.md": "5bb7e7bdd5fa8728838dc1737cf6138d085322da1af22397b0712ec4c5e44382",
+    "research/boundary007/finite/README.md": "f31873657898a1ceaad9d02936509ef69e5aaaf47bd423f9c036f404e3d84ca4",
+    "research/boundary007/finite/SPECTRUM.md": "fed3df856005786bc12f5cb36449ab73b47b3200a70690a558ed52e8d1597d46",
+    "research/boundary007/finite/cap40.json": "78515702630216bbd3c263cb4abd03b41fe423398f4c08b985df58690de3e8b0",
+    "research/boundary007/finite/cap44.json": "e6f281260b58fc9d71698c9b640fb6e845bd42af353e28f15a4a6aa4ac9e4ed9",
+    "research/boundary007/finite/generate.cpp": "25a5a03db3021830f4ebfe08c32cd8d6697c3beb369dc7f05a0ab491f74ecaee",
+    "research/boundary007/finite/p40r1.xz": "039f422dbd88775a653cd6ff4d56a373370ac2e5687a4e60ec9fe9bfe7f46e16",
+    "research/boundary007/finite/p40r2.xz": "eb20123cb0be36f4ce3662fe461cfdcd08d862f0275ab1ab769cc162d616d153",
+    "research/boundary007/finite/replay.py": "eb72f67f59f3c6c2772b6c838882ffd04585442aebb51ab4c9da2067d4fa3b16",
+    "research/boundary007/finite/verify.cpp": "b52f2f09a6f93bf3f8494aece491e4c7137c29f7316f41b51aae907724a38510"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary007/controls/verify.py"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 0.05,
+      "log": "F3 pair counts by length [(2, 12), (4, 262), (8, 481), (16, 148)]\nH15 pair counts by length [(2, 4), (4, 74), (8, 27)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "generate.py"
+      ],
+      "exit_code": 0,
+      "cwd": "temporary copy of controls/",
+      "seconds": 0.384,
+      "log": ""
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary007/finite/replay.py"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 14.04,
+      "log": "c++ --version\nc++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\nc++ -std=c++17 -O3 -Wall -Wextra /workspace/erdos64-lean/research/boundary007/finite/generate.cpp -o /tmp/tmpk1ajbkd5/generate\nc++ -std=c++17 -O3 -Wall -Wextra /workspace/erdos64-lean/research/boundary007/finite/verify.cpp -o /tmp/tmpk1ajbkd5/verify\n/tmp/tmpk1ajbkd5/verify 40 1 /tmp/tmpk1ajbkd5/p40r1\nVERIFIED cap 40 root 1 states 174718 cuts 81170 paths 5697950\n/tmp/tmpk1ajbkd5/verify 40 2 /tmp/tmpk1ajbkd5/p40r2\nVERIFIED cap 40 root 2 states 1375630 cuts 704479 paths 47257354\nAll packing certificates verified at cap 40.\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary007/finite/replay.py",
+        "--cap",
+        "44",
+        "--checkpoint",
+        "/tmp/termpack"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 42.203,
+      "log": "c++ --version\nc++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\nc++ -std=c++17 -O3 -Wall -Wextra /workspace/erdos64-lean/research/boundary007/finite/generate.cpp -o /tmp/tmpxii0x84o/generate\nc++ -std=c++17 -O3 -Wall -Wextra /workspace/erdos64-lean/research/boundary007/finite/verify.cpp -o /tmp/tmpxii0x84o/verify\n/tmp/tmpxii0x84o/verify 44 1 /tmp/termpack/p44r1\nVERIFIED cap 44 root 1 states 712147 cuts 364480 paths 26073542\n/tmp/tmpxii0x84o/verify 44 2 /tmp/termpack/p44r2\nVERIFIED cap 44 root 2 states 5398171 cuts 2764471 paths 205076222\nAll packing certificates verified at cap 44.\n"
+    }
+  ],
+  "scope": "Pair paths on H15 and F3, packing roots and spectral integer bounds. Written reductions are separate."
+}

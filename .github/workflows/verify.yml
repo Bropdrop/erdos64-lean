@@ -32,6 +32,8 @@ jobs:
         run: python3 scripts/verify_comparator.py --target contraction
       - name: Compare path invariants and check both external kernels
         run: python3 scripts/verify_comparator.py --target paths
+      - name: Compare residual selection and check both external kernels
+        run: python3 scripts/verify_comparator.py --target residual
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -55,6 +57,8 @@ jobs:
         run: python3 evidence/replay_boundary006.py --rebuild --output verification/boundary006.json
       - name: Check packet 007 controls and regenerate both large packing trees
         run: python3 evidence/replay_boundary007.py --full --output verification/boundary007.json
+      - name: Check packet 008 matching controls and residual equations
+        run: python3 evidence/replay_boundary008.py --output verification/boundary008.json
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -65,4 +69,5 @@ jobs:
             verification/boundary005.json
             verification/boundary006.json
             verification/boundary007.json
+            verification/boundary008.json
           if-no-files-found: error
