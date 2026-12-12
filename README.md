@@ -6,10 +6,56 @@ Research directed by **David Boyd (Bropdrop)**, developed with AI assistance.
 This repository preserves the Erdős–Gyárfás research and its exact verification
 status. **The full conjecture remains open.**
 
-The conjecture asks whether every finite simple graph of minimum degree at
+The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
-## New Lean theorem: all finite abelian covers of K₄
+## December 2026 results
+
+**Every reversible K₄ cover with affine monodromy over any finite field
+has a simple cycle of length 4, 8 or 16.** This is a new Lean proof of the
+[packet 004 argument](research/boundary004/covers/AFFINE_ALL_FIELDS_PROOF.txt).
+The [proof notes](docs/AFFINE.md) explain the square multipliers, the
+five reflection collisions, the choice of start and all small-field
+witnesses. [The Lean theorem](Erdos64/AffineCover.lean) permits extension
+fields, disconnected covers and arbitrary initial labels. It needs no
+commutativity, classification or finite graph bound. The actual cycle is
+in the original graph and satisfies Mathlib's `Walk.IsCycle`.
+
+The [subdivision transfer](Erdos64/AffineSubdivision.lean) gives lengths
+16, 32 or 64 on recorded bases 1, 2 and 3 when the selected contracted
+labels have affine monodromy. The [connected prime-degree corollary](Erdos64/PrimeCover.lean)
+requires only solvability of monodromy. Its transitive-group input is
+[proved in Lean](Erdos64/SolvablePrime.lean).
+
+| Further result | Evidence |
+|---|---|
+| Simple C4, C8 or C16 when even words in the normalized non-star maps commute, when a moving squared generator is central, or in a connected action with commuting derangements | [Lean proofs and precise hypotheses](docs/EXTENSIONS.md) |
+| Exact cycle period in any finite permutation cover, with dyadic lifting and a minimal-counterexample exclusion | [Lean](Erdos64/DyadicLift.lean) |
+| All three normalized generators involutive, with no product restriction and no fixed bound on the dyadic length | [Written proof](docs/INVOLUTIONS.md) with [local lemmas in Lean](Erdos64/InvolutionCover.lean) |
+| Solvable connected covers of power-of-two degree and transfer through suitable blocks | [Written group argument](docs/TWO_GROUPS.md) |
+| Arbitrary K₄ covers through **16 sheets** have C4, C8 or C16. Through **20 sheets** the list includes C32. This settles all 13-sheet monodromies. | [Computer-assisted proof](research/boundary005/thirteen/README.md) |
+| All nonempty simple cubic bipartite graphs through **128 vertices** have C4, C8 or C16. Both branches at 72 are covered. | [Computer-assisted proof](research/boundary005/bipartite/README.md) without cage classifications |
+| Minimum degree at least three and girth at least nine force C16 through order 129, or 258 for bipartite graphs | [Written spectral proof](research/boundary005/bipartite/SPECTRUM.md) |
+| A counterexample minimal by order and then edge count, with h vertices of degree above three, has cutwidth at most 4(n−3h)+1 | [Written proof and separate finite refinements](research/boundary005/general/README.md) |
+
+The new finite results give a dyadic cycle on **all four** recorded
+24-vertex bases through 20 sheets and on the theta base alone through
+64 sheets. The K₄ witnesses expand by four, and the theta witnesses by
+eight, with parallel theta paths already giving a C16. These numerical
+extensions are computer-assisted. The earlier bounded Lean implications
+still take `CubicBound48` explicitly.
+
+The current [source and verification record](verification/research006/README.md)
+includes **1,119 declarations in 35 proof modules**, including private
+declarations, and successful sandboxed comparisons for **both** the affine
+and abelian targets. The only permitted axioms are `propext`,
+`Classical.choice` and `Quot.sound`. Neither comparison covers the finite
+searches or the full conjecture. See [the continuation record](docs/CONTINUATION.md)
+for exact limits, failed transfers and related literature, including the
+external cubic bipartite result through 162 that allows C32. No priority
+claim is made.
+
+## Earlier Lean theorem on all finite abelian covers of K₄
 
 **Every positive-sheet permutation cover of `K₄` with abelian monodromy
 contains a simple cycle of length 4, 8, or 16.** The cover may be disconnected,
@@ -39,7 +85,7 @@ cycles of lengths `4L`, `8L`, or `16L`. For the three recorded length-four `K₄
 subdivisions, every positive-sheet ambient cover with abelian **induced**
 monodromy contains a simple cycle of length **16, 32, or 64**.
 
-The combined Lean build and dependency audit check **740 declarations** across
+The earlier combined Lean build and dependency audit checked **740 declarations** across
 the 18 owned mathematical proof modules. Their only axiom dependencies are
 `propext`, `Classical.choice`, and `Quot.sound`. Exact source hashes and logs
 are recorded in [the release verification](verification/release005/result.json).
@@ -55,20 +101,19 @@ certificates, and completed the sandboxed independent-statement comparison.
 hosted [records and original artifact](verification/hosted-6f1caf9/RECORD.json)
 are preserved separately from earlier local checks.
 
-## Other results and their status
+## Historical packet 004 and the earlier Lean release
 
 | Result | Status in this repository |
 | --- | --- |
 | Abelian `K₄` covers and the stated subdivision consequences | Complete Lean proofs; no external finite-bound assumption. |
 | Structural cover lifting and smaller-counterexample reduction | Complete earlier Lean proofs, adapted to the current module format. |
 | Exclusion through twelve sheets over the four census bases | Lean implication with the explicit published-bound hypothesis `CubicBound48`. |
-| One-dimensional affine covers over finite fields | Written proof and exact symbolic/finite checks in packet 004; not yet formalized here. |
+| One-dimensional affine covers over finite fields | Written proof and exact checks in packet 004, now separately formalized above. |
 | Cubic bipartite graphs through 70 vertices | Computer-assisted proof using search certificates and external cage theorems; not yet formalized here. |
 | Partial `H₇`/`H₁₅` replacement criteria | Written proofs and finite checks; the global argument uses Edmonds' theorem. |
 
 The historical `004` packet is preserved unchanged and is not retrospectively
-relabeled as Lean-checked. The new source is a separate formalization of its
-abelian-cover result.
+relabeled as Lean-checked. Both cover formalizations are maintained separately from the original evidence.
 
 ## Reproduce the Lean verification
 
@@ -77,6 +122,7 @@ Install the exact release in `lean-toolchain`, then run:
 ```sh
 python3 scripts/verify_lean.py --fetch-cache
 python3 scripts/verify_comparator.py
+python3 scripts/verify_comparator.py --target affine
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -86,7 +132,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The second command runs Lean's sandboxed comparator with the release's bundled
+The last two commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -100,23 +146,31 @@ the audit are separate from the mathematical review of what a theorem states.
 
 `Challenge.lean` is an independent statement for the submission comparator.
 Its single intentional `sorry` marks the problem to be solved; the actual
-proof modules and `Solution.lean` do not import it. The 740-declaration proof
-audit excludes that statement-only module. The comparator checks that the
-solution proves its exact statement with the allowed axioms.
+proof modules and `Solution.lean` do not import it. The analogous pair for the field theorem is
+`AffineChallenge.lean` and `AffineSolution.lean`. The proof audit excludes
+both independent challenges. Neither is imported by a proof module. The
+comparator checks the selected statement and concrete definitions, with
+no definition holes.
 
 ## Replay the preserved computational evidence
 
 ```sh
 python3 evidence/verify_preservation.py
 python3 evidence/replay_boundary004.py
+python3 evidence/replay_boundary005.py
+python3 evidence/replay_boundary005.py --full
 ```
 
-The replay runs in a disposable copy, leaving the frozen archive hashes
-unchanged. It checks both complete search certificates and the other eight
-finite/symbolic checks. Python 3 and a C++17 compiler are required.
+Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
+stored certificates and regression cases by default. The full invocation
+also regenerates and verifies larger streams through degree 20 and side
+64, taking several minutes and temporary disk space. The two invocations
+are alternatives. See the [verification notes](verification/research006/README.md)
+for checkpoint options. Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
 
+- [Packet 005](research/boundary005/) contains the new coverage proofs, programs and certificate records.
 - `research/boundary004/`: complete written proofs, graph data, C++/Python
   checkers, and compressed search certificates.
 - `evidence/`: immutable earlier evidence and its provenance records.

@@ -82,3 +82,22 @@ new theorems of this project:
 Lean and Mathlib are external pinned dependencies. Their licenses and notices
 remain with their respective distributions. This notice does not assert
 historical priority for the new research arguments.
+
+## Packet 005
+
+The [side-36 replay](research/boundary005/bipartite/replay36.py) derives
+temporary sources from the credited Tranquilli–Zhuge material in packet
+004. The original sources, notices and their
+[MIT terms](research/boundary004/cap35_attack/LICENSE-CODE.txt) remain
+unchanged. The separate packing generator and checker use the same
+incidence interpretation and triangle roots. See the
+[method comparison and references](research/boundary005/bipartite/README.md)
+for related searches, including Henriksson and Fang.
+
+The [spectral proof](research/boundary005/bipartite/SPECTRUM.md)
+identifies the preceding nonbacktracking arguments. The
+[layout proof](research/boundary005/general/README.md) distinguishes
+the component, triangle and density facts due to Carr, Ducoffe and
+Dumitru, Bisch and Fang from the whole-graph cutwidth argument and
+finite refinements here. The [continuation record](docs/CONTINUATION.md)
+lists other primary reports checked on 12 December 2026.

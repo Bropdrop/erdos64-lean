@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "cap35 orbit1",
+    "cap35 orbit2",
+    "verify_subdivisions.py",
+    "cages/verify_cages.py",
+    "covers/verify_affine_all_fields.py",
+    "covers/verify_affine_k4_13.py",
+    "covers/weighted_k33_control.py",
+    "gadgets/interval_certificate.py",
+    "critique/cubic_cover_projection.py",
+    "critique/eight_sheet_projection.py"
+  ],
+  "lean_checked": false,
+  "frozen_evidence_unchanged": true
+}

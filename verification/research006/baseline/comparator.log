@@ -1,0 +1,23 @@
+Resolving dependencies
+Building Challenge
+⚠ [1086/1087] Built Challenge (2.4s)
+warning: Challenge.lean:67:8: declaration uses `sorry`
+Build completed successfully (1087 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.K4Cover.exists_short_cycle_of_abelian, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [3169/3175] Built CycleTransfer (2.4s)
+✔ [3170/3175] Built K4Cover (3.7s)
+✔ [3171/3175] Built Erdos64.AbelianGauge (5.3s)
+✔ [3172/3175] Built Erdos64.Translation (29s)
+✔ [3173/3175] Built Erdos64.AbelianCover (4.5s)
+✔ [3174/3175] Built Solution (2.7s)
+Build completed successfully (3175 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.K4Cover.exists_short_cycle_of_abelian, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 6656 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

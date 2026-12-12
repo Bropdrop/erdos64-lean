@@ -1,9 +1,25 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-12",
   "full_erdos64_solution": false,
   "lean_version": "4.35.0",
   "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
-  "new_formal_results": [
+  "legacy_conditional_results": {
+    "declaration": "Erdos64.up_to_twelve_sheet_census_covers",
+    "explicit_assumption": "Erdos64.CubicBound48",
+    "assumption_proved_here": false
+  },
+  "not_yet_formalized": [
+    "unrestricted involutive generators with unbounded dyadic length",
+    "block transfer via 2-groups",
+    "finite K4 and cubic bipartite enumerations",
+    "spectral and layout bounds",
+    "partial gadget replacement criterion"
+  ],
+  "palomar_registration": "not_submitted",
+  "formal_conjectures_submission": "not_submitted",
+  "review": "AI-assisted internal semantic review; external human peer review not claimed",
+  "starting_commit": "1a0cebe30b611b2855070184fef9d24f4d49957c",
+  "earlier_formal_results": [
     {
       "declaration": "Erdos64.Translation.exists_short_cycle",
       "scope": "Arbitrary additive commutative group; normalized K4 translation graph; simple cycle length 4, 8, or 16.",
@@ -29,26 +45,13 @@
       "external_mathematical_hypotheses": []
     }
   ],
-  "legacy_conditional_results": {
-    "declaration": "Erdos64.up_to_twelve_sheet_census_covers",
-    "explicit_assumption": "Erdos64.CubicBound48",
-    "assumption_proved_here": false
-  },
-  "not_yet_formalized": [
-    "affine cover theorem",
-    "cubic bipartite bound through 70",
-    "partial gadget replacement criterion"
-  ],
-  "combined_audit": {
+  "previous_audit": {
     "passed": true,
     "audited_declarations": 740,
     "mathematical_proof_modules": 18,
     "report": "verification/release005/result.json"
   },
-  "palomar_registration": "not_submitted",
-  "formal_conjectures_submission": "not_submitted",
-  "review": "AI-assisted internal semantic review; external human peer review not claimed",
-  "submission_comparator": {
+  "historical_abelian_comparator": {
     "local_status": "environment_blocked_before_comparison",
     "local_record": "verification/local-comparator/comparator-result.json",
     "reason": "Host denies sandbox network-namespace NETLINK_ROUTE socket creation.",
@@ -62,5 +65,119 @@
       "NanoDa",
       "con-ron"
     ]
-  }
+  },
+  "new_formal_results": [
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_affine",
+      "scope": "Every finite field, reversible K4 cover with affine monodromy in common field coordinates. Simple cycle of length 4, 8 or 16 in the original cover.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_affine_subset",
+      "scope": "The same conclusion from an injectively embedded invariant affine subset of sheets.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.UniformK4.exists_scaled_cycle_of_affine",
+      "scope": "Uniform K4 subdivision of length L with affine induced labels. Simple cycle of length 4L, 8L or 16L. Recorded instances base1_cover_affine, base2_cover_affine, base3_cover_affine have L=4.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_solvable_prime",
+      "scope": "Connected prime-degree K4 cover with solvable monodromy. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_signed",
+      "scope": "K4 cover with monodromy acting by signed translations on an abelian group. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_even",
+      "scope": "Positive-sheet K4 cover whose even products of normalized non-star labels commute. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_central_square",
+      "scope": "K4 cover with p squared moving some sheet and commuting with q and r. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_commuting_derangements",
+      "scope": "Connected K4 cover with commuting fixed-point-free monodromy elements. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_twoCycle",
+      "scope": "Involutive p,q,r with a two-point orbit of rqp. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.K4Cover.exists_short_cycle_of_involutions",
+      "scope": "Positive sheet count with p,q,r and rqp involutive. Simple cycle of length 4, 8 or 16.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.PermutationCover.cycle_lifts",
+      "scope": "Every simple base cycle in a finite-sheet cover lifts from any sheet with length multiplied by its minimal return period.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.PermutationCover.not_counterexampleOrderMinimal",
+      "scope": "A nontrivial finite cover of a finite nonempty simple graph with minimum degree at least three and power-of-two order returns on dyadic simple cycles cannot be an order-minimal counterexample.",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "combined_audit": {
+    "passed": true,
+    "audited_declarations": 1119,
+    "mathematical_proof_modules": 35,
+    "report": "verification/research006/result.json"
+  },
+  "independent_comparisons": [
+    {
+      "target": "abelian",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research006/comparator-result.json"
+    },
+    {
+      "target": "affine",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research006/affine-comparator-result.json"
+    }
+  ],
+  "computer_assisted": {
+    "lean_checked": false,
+    "report": "verification/research006/boundary005.json",
+    "k4_covers_by_sheet_count": {
+      "1-16": [
+        4,
+        8,
+        16
+      ],
+      "17-20": [
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    "cubic_bipartite_through_order_128": [
+      4,
+      8,
+      16
+    ],
+    "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 8 if h >= 11 and n-3h >= 10 if h >= 14."
+  },
+  "continuation": "docs/CONTINUATION.md"
 }

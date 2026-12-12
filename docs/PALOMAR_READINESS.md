@@ -153,3 +153,16 @@ explicitly records AI-generated implementation and AI review. It does not
 claim human proof review, source-author endorsement, historical priority,
 or registration. The project license is MIT; retained third-party notices
 remain applicable as described in `THIRD_PARTY_NOTICES.md`.
+
+## Separate affine target, 12 December 2026
+
+The [new verification](../verification/research006/README.md) adds
+`AffineChallenge.lean`, `AffineSolution.lean` and
+`affine-comparator.json`. The exact target is
+`Erdos64.K4Cover.exists_short_cycle_of_affine`. Run
+`python3 scripts/verify_comparator.py --target affine` for this comparison.
+Both targets passed the sandboxed comparator and three kernels on the
+recorded proof sources. The original abelian challenge, solution,
+configuration and `formalization.yaml` are unchanged. The metadata and
+historical Palomar preflight above concern that abelian theorem only.
+No external submission, registration, or affine preflight is claimed.
