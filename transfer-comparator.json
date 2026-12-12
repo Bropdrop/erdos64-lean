@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TransferChallenge",
+  "solution_module": "TransferSolution",
+  "theorem_names": [
+    "Erdos64.TurnExpansion.exists_isCycle",
+    "Erdos64.DetourExpansion.exists_isCycle",
+    "Erdos64.triangle_transfer",
+    "Erdos64.triangle_reduction",
+    "Erdos64.triangle_terminal_path"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
