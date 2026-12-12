@@ -11,3 +11,4 @@ __pycache__/
 .toolchains/
 verification/current/
 verification/evidence-replay.json
+verification/boundary006.json

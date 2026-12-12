@@ -106,18 +106,15 @@ first return in the lift is a simple cycle. The block argument weakens
 the required return condition. These are exclusions, with no assertion
 that every graph has such a quotient.
 
-For $h$ vertices of degree at least four and $f=n-3h$,
-the [layout and certificate argument](../research/boundary005/general/README.md)
-gives cutwidth at most $4f+1$, $f\ge8$ for $h\ge11$ and $f\ge10$
-for $h\ge14$. Using the external general bound through 40 yields
-$f\ge8$ globally. The remaining orders for $f\in\{8,9\}$ are
-41, 42, 44, 45, 47 and 48. A finite next step is to complete the
-deficient degree-three incidences for the retained high-vertex graphs
-of orders 11 to 13. A more general step would be to force a power of
-two among the path lengths at a balanced cut, using the
-[paired triangles](../research/boundary005/general/README.md)
-to vary lengths without repeating branch vertices. The cutwidth
-inequality alone supplies no such path-length guarantee.
+The next branch `research/contraction-obstruction` continues from
+`e7881308bf74d375198f9098f63f085a9deff232`. The [formal invariants](CONTRACTION.md)
+apply to global minimum order. If edge count is also minimized, the
+[layout bound](../research/boundary005/general/README.md) gives
+cutwidth at most $4(n-3h)+1$, with $h$ vertices of degree above three.
+The [new finite proof](../research/boundary006/density/README.md)
+closes the six residual degree-count cases and gives $n-3h\ge10$
+for $h\ge11$. The external general bound through 40 handles $h\le10$.
+This does not prove the conjecture at all orders 41 through 48.
 
 Two false shortcuts matter. A [14-vertex properly edge-colored cubic
 graph](../research/boundary005/thirteen/TRANSFER.md) has a simple C16
@@ -127,3 +124,39 @@ has a simple C8 in its bipartite double cover and no simple C4, C8
 or C16 downstairs. Projection can repeat vertices. There is still no
 proved bridge from these cover families to all cubic graphs, or from
 all cubic graphs to the full minimum-degree problem.
+
+## Next step after the simultaneous theorem
+
+Given a hypothetical global minimum, construct **one nonempty admissible
+matching** for which every simple cycle either has zero gap, misses the
+required intersection count, or has a selected chord. This contradicts
+the proved obstruction. The raw equation asks to eliminate even the
+chord cases. The [four-edge control](../research/boundary006/matching/ESCAPE.md)
+does that in a test graph which itself has C16s. The [negative controls](../research/boundary006/matching/README.md)
+show that excluding any fixed list of powers cannot by itself make
+selection possible. [Even an unbounded-degree vertex and subgraph
+minimality](../research/boundary006/matching/IRREGULAR.md) can coexist
+with witnesses for every matching.
+
+A precise sufficient target for a cut family is a set of sizes $J$
+on which fewer than $|J|$ different even-cycle rows are realizable.
+The [packing bound](../research/boundary006/PACKING.md) supplies such
+families of choices when the high vertices and their neighbors are
+sparse. It supplies no upper bound on realizable rows. A next step is
+to track actual path intersections across several cuts. For fixed ends
+and fixed power $P\ge2$, any two simple paths of length $P$ must share
+an interior vertex, or their union gives a simple $2P$-cycle. For two
+distinct vertices, the pair theorem forces at least one dyadic length,
+at least four unless they have a common cubic neighbor. The missing
+argument is a bound across different pairs and scales, with
+disjointness checked before closing each cycle. A counting argument
+that forgets the paths can lose exactly this information.
+
+For graphs without matching cuts, use the
+[separated-star test](../research/boundary006/STARS.md) and the
+[small bipartite side restrictions](../research/boundary006/global/TERMINALS.md).
+The latter imply odd cycles on both sides of every two-edge cut. The
+[one-exception problem](../research/boundary006/rooted/README.md)
+permits stronger statements under a different minimization. No argument
+here excludes every graph with many high vertices or proves the
+existence of a matching cut in that regime.

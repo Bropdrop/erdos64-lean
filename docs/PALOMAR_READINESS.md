@@ -166,3 +166,13 @@ recorded proof sources. The original abelian challenge, solution,
 configuration and `formalization.yaml` are unchanged. The metadata and
 historical Palomar preflight above concern that abelian theorem only.
 No external submission, registration, or affine preflight is claimed.
+
+## Separate contraction target, 12 December 2026
+
+The [third comparison](../verification/research007/README.md) checks
+`Erdos64.contraction_invariants` using `ContractionChallenge.lean`,
+`ContractionSolution.lean` and `contraction-comparator.json`. Run
+`python3 scripts/verify_comparator.py --target contraction`.
+The declaration is conditional on global minimality of a hypothetical
+counterexample. It does not prove the full conjecture. No registration
+or submission was made.

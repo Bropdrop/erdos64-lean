@@ -13,7 +13,10 @@
     "block transfer via 2-groups",
     "finite K4 and cubic bipartite enumerations",
     "spectral and layout bounds",
-    "partial gadget replacement criterion"
+    "partial gadget replacement criterion",
+    "matching-cut packing and high-girth obstruction families",
+    "small bipartite region bounds and terminal spectrum tests",
+    "degree-count refinement and matching certificates"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -126,13 +129,27 @@
       "declaration": "Erdos64.PermutationCover.not_counterexampleOrderMinimal",
       "scope": "A nontrivial finite cover of a finite nonempty simple graph with minimum degree at least three and power-of-two order returns on dyadic simple cycles cannot be an order-minimal counterexample.",
       "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.contraction_invariants",
+      "scope": "Five conditions on a globally order-minimal counterexample, including exact matching intersections and distinct even-cycle rows across all selection sizes.",
+      "external_mathematical_hypotheses": [],
+      "hypotheses": [
+        "3 ≤ G.minDegree",
+        "¬ HasDyadicCycle G",
+        "CounterexampleOrderMinimal G"
+      ]
+    },
+    {
+      "declaration": "Erdos64.CutFamily.escape",
+      "scope": "A row shortage on any collection of layers yields one matching without a gap witness. The shortage hypothesis remains open in general."
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 1119,
-    "mathematical_proof_modules": 35,
-    "report": "verification/research006/result.json"
+    "audited_declarations": 1492,
+    "mathematical_proof_modules": 47,
+    "report": "verification/research007/result.json"
   },
   "independent_comparisons": [
     {
@@ -143,7 +160,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research006/comparator-result.json"
+      "report": "verification/research007/comparator-result.json"
     },
     {
       "target": "affine",
@@ -153,12 +170,22 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research006/affine-comparator-result.json"
+      "report": "verification/research007/affine-comparator-result.json"
+    },
+    {
+      "target": "contraction",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research007/contraction-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research006/boundary005.json",
+    "report": "verification/research007/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -177,7 +204,9 @@
       8,
       16
     ],
-    "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 8 if h >= 11 and n-3h >= 10 if h >= 14."
+    "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
+    "matching_and_density": "verification/research007/boundary006.json"
   },
-  "continuation": "docs/CONTINUATION.md"
+  "continuation": "docs/CONTINUATION.md",
+  "contraction_baseline": "e7881308bf74d375198f9098f63f085a9deff232"
 }
