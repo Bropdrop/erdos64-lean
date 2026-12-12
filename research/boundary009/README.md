@@ -89,7 +89,7 @@ These applications and extensions are **written proofs**.
   configurations at the seven-vertex obstruction and force path
   intersections when a port is retained.
 * [Power paths](blocks/README.md) must admit different turns at both
-  ends. In case C, at every root, at least one third of the vertices
+  ends. In case C, at every root, at least [half](blocks/HALF.md) of the vertices
   at distance at least three admit a power-length path from the root
   longer than the girth. The two-terminal case allows high-degree
   vertices and additional changes to their incident edges.
