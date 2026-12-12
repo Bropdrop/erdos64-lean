@@ -9,6 +9,32 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## When minimality forces the missing terminal path
+
+Let $B$ have total degree deficit at most one, and suppose every
+smaller nonempty graph with that bound contains a dyadic cycle.
+If $B-r$ is dyadic-free, the [new Lean theorem](Erdos64/TriangleReduction.lean)
+forces a simple path of length $2^k-2$ between two distinct neighbors
+of $r$ in $B-r$ under the following local condition.
+
+Partition $B$ into singletons and triangles with at least one triangle.
+Mark each vertex with neighbors in at least two different classes other
+than its own. No edge between classes may join two marked vertices.
+The [proof](research/boundary009/README.md) doubles a cycle of the smaller
+quotient and then opens it at $r$. It allows arbitrarily high degrees.
+
+This rules out a triangle partition covering every vertex of a minimum
+failure. A [written extension](research/boundary009/CLUSTERS.md) allows
+overlapping triangles when every vertex lies on a triangle and distinct
+high vertices are at distance at least four. In the cubic case a
+[separate written argument](research/boundary009/global/README.md)
+requires at least seven vertices outside triangles.
+The triangle-free case remains open.
+
+The [current checks](verification/research010/README.md) cover 1,912
+declarations in 71 proof modules and six independent comparisons. See
+[the continuation record](docs/CONTINUATION.md#continuation-after-terminal-transfer).
+
 ## One selection against all witnesses
 
 [Packet 008](research/boundary008/README.md) gives a new test in both
@@ -31,7 +57,7 @@ these conditions from rank and layer counts. The degree pattern alone
 still allows all matchings to be blocked. The open step is to combine
 coverage with the exclusion of all $2^k-2$ terminal paths.
 See [the continuation record](docs/CONTINUATION.md#continuation-after-residual-selection)
-and [the current verification archive](verification/research009/README.md).
+and [the residual verification archive](verification/research009/README.md).
 
 ## Paths, small cuts and three-vertex connectivity
 
@@ -218,6 +244,7 @@ python3 scripts/verify_comparator.py --target affine
 python3 scripts/verify_comparator.py --target contraction
 python3 scripts/verify_comparator.py --target paths
 python3 scripts/verify_comparator.py --target residual
+python3 scripts/verify_comparator.py --target transfer
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -227,7 +254,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last five commands run Lean's sandboxed comparator with the release's bundled
+The last six commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -247,8 +274,9 @@ proof modules and `Solution.lean` do not import it. The analogous pair for the f
 The fourth pair is `PathChallenge.lean` and `PathSolution.lean`, covering
 both path invariants and terminal completion. The fifth pair is
 `ResidualChallenge.lean` and `ResidualSolution.lean`, covering five
-selection and deletion results. The proof audit excludes all five
-independent challenges.
+selection and deletion results. The sixth pair, `TransferChallenge.lean`
+and `TransferSolution.lean`, covers exact doubling, triangle reduction
+and terminal paths. The proof audit excludes all six independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -263,7 +291,7 @@ python3 evidence/replay_boundary005.py --full
 python3 evidence/replay_boundary006.py --rebuild
 python3 evidence/replay_boundary007.py --full
 python3 evidence/replay_boundary008.py
-python3 verification/research009/check_records.py
+python3 verification/research010/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the

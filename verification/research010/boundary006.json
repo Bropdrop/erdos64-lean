@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "rebuild": true,
+  "source_sha256": {
+    "evidence/replay_boundary006.py": "e2287fe61ddbabda094f9d6f78bf2493302ea4d5d558101d17ced95d9c52e62f",
+    "research/boundary005/general/README.md": "2ef5f8739406a7dc8ac33240d727f0202d5417d1df488f2ce8693b34a93ad24a",
+    "research/boundary005/general/SHA256SUMS": "9cb9531a29e6d7e801f22fea323a06c1b19ebd3b70bbb0df5b5f9b28ac667398",
+    "research/boundary005/general/certificate/b9-01.json.gz": "c7fc9bc8d26e5e31e7825adb3a0280695b9fc91cbead3cdb4b2fc2d13450e03f",
+    "research/boundary005/general/certificate/b9-02.json.gz": "f04fa782ac64cce8f58af389b71336367aac8d1c0fe0033714ac74a75c5ba368",
+    "research/boundary005/general/certificate/b9-03.json.gz": "f51694e948a36efc4ffb5b3919365c3b7fa12548ae6be5e93f5784458726a061",
+    "research/boundary005/general/certificate/b9-04.json.gz": "84ffbfe118879725818a6e053ae2acbe6a636597acd18b41a1777aee2bcb85f1",
+    "research/boundary005/general/certificate/b9-05.json.gz": "88d2a7e077d728135a46d873a51107fa80789783d59b57780cede565a16db201",
+    "research/boundary005/general/certificate/b9-06.json.gz": "c83582bb9866b55d6ee7edc724665de42c97967b3324a93190deef2eefdb4e2a",
+    "research/boundary005/general/certificate/b9-07.json.gz": "148ac5874696dce1e2ac35e026ec3c6f358a32f3883c4ad88db952d77fee1b3a",
+    "research/boundary005/general/certificate/b9-08.json.gz": "b7da477de12df4e292a65e0f0939f1d261206e605af67b404acf1739c6e6b0f3",
+    "research/boundary005/general/certificate/b9-09.json.gz": "2acfb07f0367bce851f722937abcf4253b8db4252f05b8f242a9ddf7e2eaefdb",
+    "research/boundary005/general/certificate/b9-10.json.gz": "e277ad2592467fc59b80bbd5f0c3bff78742336ea63c2e4062223e1adbf2ff94",
+    "research/boundary005/general/certificate/b9-11.json.gz": "f584bda6ee48805522376619ba90d016bba7b06663f18090f00ed807aa59f983",
+    "research/boundary005/general/certificate/b9-12.json.gz": "1768724271a38cf83acc9ec266c4f085e925c7ca85cf5894f3a88cca32415efd",
+    "research/boundary005/general/certificate/b9-13.json.gz": "496eed3f1f6aa5be4e84bcd95f8d58547ae50dff6f6e0a241c6a068d7fe6ad94",
+    "research/boundary005/general/certificate/b9-14.json.gz": "cc97508c1ad0b9d642b4d80719b52aff7c54cdd3f302fcdc15d572cce2ee8546",
+    "research/boundary005/general/certificate/b9-15.json.gz": "d4e9f451090ca59b05a1036edcb866efae4dabc12a7005c31679929105a57964",
+    "research/boundary005/general/certificate/b9-16.json.gz": "e8092ff0a135b3ba3ad5f2513b62eb1e7062e85e75361af5876589bde307f183",
+    "research/boundary005/general/certificate/pairs-14.json.gz": "c8b471ae116f644be908204675c3e1b60339f72f12beeeed09b2345b003966d4",
+    "research/boundary005/general/certificate/pairs-15.json.gz": "2f2f5a355403fc1b7411c837a38d0d7c528e38aac62b0d237a064b801a056975",
+    "research/boundary005/general/generate.py": "748ecaae6387101aca952b02aeaa5854f9e03a0da13e8d53ed90ccea96b2beed",
+    "research/boundary005/general/generate_pairs.py": "753559ec9a6d1537d1c5e0e4ee263b05e60d2ac1643205114c14842b06c9e516",
+    "research/boundary005/general/verify.log": "a5e52de8518b016496b89aa5a9da75c4f0790878a4b25325f225d87ea329bf9c",
+    "research/boundary005/general/verify.py": "5fa3aea5d1dabd217e7a650c401ababdd9aa7885f9bfb8991f6c45be276d7d15",
+    "research/boundary006/PACKING.md": "5ca92fcde2b3509a21e69153f5a9976eae1c8f1f8e202f67c7dcd505718d8a3f",
+    "research/boundary006/README.md": "826b80bdea06946442fc0e9678be0f9ad0cc56ecd2798644ae110ec045ed4495",
+    "research/boundary006/STARS.md": "53984a85427d882b52f7a3d6282fd36a0d3680e06702c858d0d08e486bc9ff62",
+    "research/boundary006/density/README.md": "cbbb88723c9884e92afcda2fd3b92060fbf82cf7fc9f52418831ec847ae316ff",
+    "research/boundary006/density/generate.cpp": "aca9dec9e14f22811478751860a646342e6c53d9c9ec12e774f3f547cc7a1e92",
+    "research/boundary006/density/level11.gz": "3f16e3cdb040681e7f047f3ff0ab68dbcb1da42a69a620031f78bcd7be59d8ec",
+    "research/boundary006/density/level12.gz": "a3a2679881117661216d5fd1d3ad8b99e1e06b51e94d98059059ce80e7743c89",
+    "research/boundary006/density/level13.gz": "dcf00be3b52b7de6e75d26ed8e482d3ecdf3ab00b148fa7064b33bfbfe472874",
+    "research/boundary006/density/replay.py": "4c7f1bcf1b50213f42cf56bfedb3254fda2ca3ef0bb81b73bffbd0a819d295b1",
+    "research/boundary006/density/verify.cpp": "14297f7dd224853b9e920f5c511e139c32eebfa49045f46b353435d466e152d8",
+    "research/boundary006/global/README.md": "b375a9cacf606c81803ae209e6ed16e4dac2cdf71ca4a794939f73300f73b592",
+    "research/boundary006/global/TERMINALS.md": "d6554915d3cb8ee9ed1651cb41f14ce2d66bbe69e5b89c1d2188d27aaef32829",
+    "research/boundary006/global/ring.py": "4cbdb7380bb2c00ece122d5dec46704ec6c84bb013c518236e0b919f4c90d9d0",
+    "research/boundary006/matching/ESCAPE.md": "b866345336caa1fadd7a27effe70f8d7ceed5e8f6836b3e9c14e948236ab1635",
+    "research/boundary006/matching/HIGH_GIRTH.md": "04a1d96b20d2b5ddcc0e165d7438adfb930dce6bde13174385dfeddddbb0ce9a",
+    "research/boundary006/matching/IRREGULAR.md": "6be98e1e61590e208dbaaf2021250e56fb6146760cc0dfd2ac19879441284aa4",
+    "research/boundary006/matching/README.md": "ee8a2a6f15a26d7a9eaea5c032825e2aa0ec9901da34bccfb5a3cf07e9002f0a",
+    "research/boundary006/matching/escape.py": "83ea2c7152f6cec8bd6bfce3301515ab5394a817e744644662d83759d0f30ee2",
+    "research/boundary006/matching/g34.json": "787b9279cedf03823dc8e1ead87e7b89b81d6f490fc9094c52e2b8db5702cc34",
+    "research/boundary006/matching/generate.py": "ac9fdf4bb7870d02eb0dbd407855f75c63827474d336af65406748a8791e374a",
+    "research/boundary006/matching/matching.txt": "60220ddee7c084783008a8f0aa5cd2361b4ddb7a814e9cc573654f36fa603574",
+    "research/boundary006/matching/verify.py": "5d360ff075e79f8ed7ac53599ba13afa9da20a297e0955266d73454fc1def89b",
+    "research/boundary006/rooted/README.md": "15b7c0015bd3a741b5f7ff02a57b9f0b775c617921fff8adf5398f02ddc25879"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary006/matching/verify.py"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 0.184,
+      "log": "Cubic Hamiltonian graph, girth 5, no C8, explicit C16, matching cut, all neighborhood witnesses and 2891 matching nodes verified.\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary006/matching/escape.py"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 0.221,
+      "log": "548 vertices, degrees 3 and 5. Checked core singletons and smaller cuts: {1: 22, 2: 58, 3: 84}\nOne escaping cut: [(0, 1), (2, 3), (9, 10), (11, 12)]\nCore (length, selected count) pairs: [(5, 2), (5, 2), (16, 0), (17, 2), (17, 2), (18, 4)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary006/global/ring.py"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 0.408,
+      "log": "Ring arithmetic checks passed for 255 synthetic spectra.\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "generate.py"
+      ],
+      "exit_code": 0,
+      "cwd": "temporary copy of matching/",
+      "seconds": 0.211,
+      "log": "2891 nodes [(5, 775), (6, 993), (7, 190), (9, 208), (10, 411), (11, 198), (12, 87), (13, 23), (14, 6)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary006/density/replay.py",
+        "--rebuild"
+      ],
+      "exit_code": 0,
+      "cwd": "repo",
+      "seconds": 28.799,
+      "log": "order reps min_budget min_deficit cycle_rejections extensions\n1 1 2 2 0 1\n2 2 3 3 0 2\n3 4 3 3 0 8\n4 8 4 4 4 24\n5 16 4 4 14 68\n6 35 5 5 67 173\n7 80 5 5 238 463\n8 180 5 5 869 1167\n9 442 6 6 2873 2799\n10 998 6 6 10639 6254\n11 1720 7 7 33720 10271\n12 1692 7 7 72544 9807\n13 980 7 7 81915 5366\n14 359 8 8 54119 1754\npair test 14 {'paths': 164316, 'capacity': 1198, 'isolated': 477}\n15 58 8 8 22469 242\npair test 15 {'paths': 32362, 'capacity': 268}\n16 0 - - 4188 0\nPASS {'extensions': 38399, 4: 141982, 8: 141677}\nh = 11, 890976 nodes, sha256 7143efea5f1d7d68e7f60110b2f0d60929c07d769508d9512a560d7e860142d1\n1720 graphs, 11722 degree assignments, 983 with L0, 361630 branches, 529346 leaves\nh = 12, 170535 nodes, sha256 0641742e324fe4389748c0b4e478f8d7526be0547603b8f246dc44e1f595dbdf\n1692 graphs, 10128 degree assignments, 218 with L0, 64749 branches, 105786 leaves\nh = 13, 34661 nodes, sha256 29a65b55da61a4601e68e4f0cf42211a74542580abf4fc9292f0b1bc253d7367\n980 graphs, 5293 degree assignments, 46 with L0, 10026 branches, 24635 leaves\nPASS density extension for 11, 12 and 13 high vertices\n"
+    }
+  ],
+  "scope": "Density extension and matching controls. Ring tests are arithmetic only."
+}

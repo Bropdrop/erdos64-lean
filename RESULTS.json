@@ -21,7 +21,8 @@
     "Three-edge selection and six rewirings",
     "Three-terminal finite and spectral arguments",
     "Full terminal equivalence and minimal graph selection",
-    "Marking at hexagons, block shortening, residual row and matching identities"
+    "Marking at hexagons, block shortening, residual row and matching identities",
+    "Applications to overlapping triangles, cubic uncovered vertices and further terminal and hexagon restrictions"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -190,14 +191,34 @@
     {
       "declaration": "Erdos64.AdmissibleMatching.even_after_deletion",
       "scope": "For an admissible matching cut in a dyadic-free graph with OneDeficitBound at its order, any spanning subgraph retaining the matching with exact pair quotient of deficit at most one has an even gap witness of gap at least two."
+    },
+    {
+      "declaration": "Erdos64.TurnExpansion.exists_isCycle",
+      "scope": "Local turn-dependent ports give a Mathlib simple cycle of length 2n for each simple cyclic enumeration of length n."
+    },
+    {
+      "declaration": "Erdos64.DetourExpansion.exists_isCycle",
+      "scope": "Isolated coincident ports with detours at distinct ports give a Mathlib simple cycle of length 2n from a simple cyclic enumeration of length n."
+    },
+    {
+      "declaration": "Erdos64.triangle_transfer",
+      "scope": "A dyadic cycle in the quotient by TriangleFibers with separatedBranches forces a dyadic cycle in the original nonempty graph."
+    },
+    {
+      "declaration": "Erdos64.triangle_reduction",
+      "scope": "An eligible proper partition into singletons and triangles with separatedBranches, total deficit at most one and OneDeficitBound at the original order forces a dyadic cycle."
+    },
+    {
+      "declaration": "Erdos64.triangle_terminal_path",
+      "scope": "Under the same hypotheses, if deleting r leaves a dyadic-free graph, its induced graph contains a Mathlib simple path between distinct neighbors of r of length 2^k minus two for k at least two."
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 1834,
-    "mathematical_proof_modules": 66,
-    "report": "verification/research009/result.json",
-    "private_declarations": 783
+    "audited_declarations": 1912,
+    "mathematical_proof_modules": 71,
+    "report": "verification/research010/result.json",
+    "private_declarations": 807
   },
   "independent_comparisons": [
     {
@@ -208,7 +229,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research009/comparator-result.json"
+      "report": "verification/research010/comparator-result.json"
     },
     {
       "target": "affine",
@@ -218,7 +239,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research009/affine-comparator-result.json"
+      "report": "verification/research010/affine-comparator-result.json"
     },
     {
       "target": "contraction",
@@ -228,7 +249,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research009/contraction-comparator-result.json"
+      "report": "verification/research010/contraction-comparator-result.json"
     },
     {
       "target": "paths",
@@ -238,7 +259,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research009/paths-comparator-result.json"
+      "report": "verification/research010/paths-comparator-result.json"
     },
     {
       "target": "residual",
@@ -248,12 +269,22 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research009/residual-comparator-result.json"
+      "report": "verification/research010/residual-comparator-result.json"
+    },
+    {
+      "target": "transfer",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research010/transfer-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research009/boundary005.json",
+    "report": "verification/research010/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -273,7 +304,7 @@
       16
     ],
     "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
-    "matching_and_density": "verification/research009/boundary006.json",
+    "matching_and_density": "verification/research010/boundary006.json",
     "subcubic_bipartite_deficit_at_most_three": {
       "order": [
         2,
@@ -286,10 +317,10 @@
       ],
       "cap44_states": 6110318,
       "paths_checked": 231149764,
-      "report": "verification/research009/boundary007.json"
+      "report": "verification/research010/boundary007.json"
     },
     "residual_controls": {
-      "report": "verification/research009/boundary008.json",
+      "report": "verification/research010/boundary008.json",
       "graphs": [
         15,
         53
@@ -301,5 +332,6 @@
   "continuation": "docs/CONTINUATION.md",
   "contraction_baseline": "e7881308bf74d375198f9098f63f085a9deff232",
   "paths_baseline": "990a179cec0950ed605397e30ba26405d921ecf4",
-  "residual_baseline": "1a73b028732da0409b1cf7c3541fbcebd7db024a"
+  "residual_baseline": "1a73b028732da0409b1cf7c3541fbcebd7db024a",
+  "transfer_baseline": "3bb8f9ca73dd979917e512544d21da951228d294"
 }
