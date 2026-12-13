@@ -9,6 +9,25 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Contacts and short cycle blocks
+
+[Four exterior path theorems in Lean](ContactChallenge.lean) compare
+one or two replacement vertices, including overlapping contact sets.
+For a triangle with cubic corners in a hypothetical minimum with
+total degree deficit at most one, [the application](research/boundary019/high/LOCAL.md)
+forces paths of length $2^k-2$ for at least two exterior pairs,
+and all three pairs with no ambient deficit. The powers may differ.
+
+[Packet 019](research/boundary019/README.md) also gives a written
+proof for [ordinary pentagons](research/boundary019/plain/README.md)
+linked by disjoint two-edge paths under the stated coverage and
+cycle restrictions. Separately, for pentagons **after triangle
+contraction**, [three simultaneous selection bounds](research/boundary019/many/POLY.md)
+force a linear exterior even with unrestricted degrees.
+[The larger block argument](research/boundary019/many/SCALES.md)
+has no upper scale limit but needs restrictions on the contacts.
+None of these hypotheses is known to hold throughout a minimum.
+
 ## Disjoint paths between different cycles
 
 [Packet 017](research/boundary017/README.md) gives a simultaneous
@@ -68,8 +87,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research013/README.md)
-covers 2,476 declarations in 99 proof modules and ten independent
+The [current verification record](verification/research019/README.md)
+covers 2,531 declarations in 102 proof modules and eleven independent
 comparisons. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
 when each minimum-odd-part cycle has vertices with other contacts.
@@ -383,6 +402,7 @@ python3 scripts/verify_comparator.py --target pentagon
 python3 scripts/verify_comparator.py --target route
 python3 scripts/verify_comparator.py --target parity
 python3 scripts/verify_comparator.py --target descent
+python3 scripts/verify_comparator.py --target contact
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -392,7 +412,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last ten commands run Lean's sandboxed comparator with the release's bundled
+The last eleven commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -422,7 +442,9 @@ The ninth pair, `ParityChallenge.lean` and `ParitySolution.lean`, covers
 the incidence selection and its application using smaller-order minimality.
 The tenth pair, `DescentChallenge.lean` and `DescentSolution.lean`,
 covers the nine weighted selection and simple cycle theorems.
-The proof audit excludes all ten independent challenges.
+The eleventh pair, `ContactChallenge.lean` and `ContactSolution.lean`,
+covers both replacements and the two triangle contact theorems.
+The proof audit excludes all eleven independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -441,6 +463,7 @@ python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
 python3 verification/research013/check_records.py
+python3 evidence/replay_boundary019.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the

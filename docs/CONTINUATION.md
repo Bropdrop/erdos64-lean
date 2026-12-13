@@ -6,6 +6,40 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the contact tests
+
+[Packet 019](../research/boundary019/README.md) adds
+[four Lean results](../ContactChallenge.lean) on exterior paths.
+The overlapping split gives a path from **each chosen** contact
+to one other contact, even with one degree deficit elsewhere.
+The hypotheses include the smaller-order bound. One prescribed
+path for each pair still does not force a common power or
+compatible intersections. The [59-vertex extension check](../research/boundary019/control/HIGH.md)
+requires at least 21 new neighbors when the control has minimum
+ambient degree three on its vertices. A general minimum need
+not contain that particular graph.
+
+**Next local proposition.** In the [ordinary pentagon system](../research/boundary019/plain/README.md),
+exclude simultaneous failure of all near-turn path closures even
+when the link graph has cycles of lengths $(4^a-1)/3$.
+Every maximal path following only near turns would force two
+returns whose comparison has that length and two consecutive
+far turns. At length five the attainable interval is exactly
+17 through 28. Merely rerunning the interval estimate cannot
+work. Compare different paths through the same two exits, with
+the shared contact positions fixed.
+
+**Next global proposition.** In the one-deficit minimum force a
+ring of distinct pieces of the partition below, with simultaneously
+usable internal paths giving a dyadic total. The
+[polynomial bound](../research/boundary019/many/POLY.md) treats
+one particular small-block family after contracting triangles.
+The [all-scale bound](../research/boundary019/many/SCALES.md)
+still needs diameters and a supply of links on one scale.
+Four near-antipodal turns on 33-position blocks miss all powers.
+The minimum can also lack triangles altogether. The local proposition
+would not by itself settle this global one.
+
 ## Direct returns and exterior paths
 
 [Packet 018](../research/boundary018/README.md) proves that

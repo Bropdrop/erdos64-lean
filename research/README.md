@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 019](boundary019/README.md) formalizes four exterior
+  path tests, including a degree exception. The written results
+  include a two-return theorem for ordinary pentagons, a polynomial
+  boundary estimate for pentagons after triangle contraction and
+  a projection for all larger scales with explicit contact windows.
+  Finite checks bound extensions of the 59-vertex control.
 * [Packet 018](boundary018/README.md) gives a direct edge and a
   disjoint return at each optimized block separately, and a
   simultaneous test on partitions of exterior contacts. A triangle
