@@ -7,8 +7,8 @@ is simple and has length a power of two at least four.
   components in the cubic girth-ten contact setting has girth at
   most 40 if simple and the original graph has no dyadic cycle.
   The result allows the specified groupings. For clean components
-  there must be a short eligible circuit even after grouping
-  triangles. The evidence also covers overlapping doubled links.
+  there must be an eligible circuit on at most six blocks after
+  the specified triangle grouping if the graph remains simple. The evidence also covers overlapping doubled links.
   Lean checks the four-path identity for all edge weights.
 * [Packet 032](boundary032/README.md) proves disjointness and
   separation of internal returns on arbitrarily long degree-two

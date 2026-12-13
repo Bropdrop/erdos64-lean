@@ -25,10 +25,12 @@ power-of-two cycle.
   group, including pairs joined twice.
 * If the components have no internal links, group all balanced
   triangles of isolated pairs. If the link graph is simple both
-  before and after grouping, there is a [circuit on four to seven
+  before and after grouping, there is a [circuit on four to six
   blocks](research/boundary033/clean/README.md) containing a ring
-  or admitting consistent alternating colors. The bounds concern
-  the auxiliary graph. The proof builds simple cycles in the
+  or admitting consistent alternating colors. At four the only possibility is the chorded square Q.
+  At five and six the selected route uses [at most thirteen
+  faces](research/boundary033/lengths/SEVEN.md). These bounds
+  concern the auxiliary graph. The proof builds simple cycles in the
   original graph when these restrictions fail.
 * For two doubled links from one clean path to disjoint neighbors,
   with opposite signs in each double, [overlap on a spine edge

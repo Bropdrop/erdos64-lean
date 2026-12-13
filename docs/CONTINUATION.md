@@ -29,14 +29,18 @@ targets.
 1. When every component of $H$ is clean and the graph of links
    is simple, every eligible triangle or square uses the listed
    small components. Group the balanced triangles. If the graph
-   stays simple, the shortest eligible circuit now has four to
-   seven blocks. Prove that every such circuit forces a simple
-   dyadic cycle or admits a further merger preserving the
-   hypotheses needed by the length argument. In particular,
-   a square could involve a triangle group opposite a long path.
-   At order seven equal-sign returns may be three apart. The
-   argument using unique antipodes on eight positions no longer
-   applies. Shortestness must control actual extra meetings.
+   stays simple, the shortest eligible circuit has four to
+   six blocks. The [square test](../research/boundary033/square/README.md)
+   excludes every eligible square involving a triangle group.
+   Order four therefore requires the chorded square Q. For
+   orders five and six, the [new count](../research/boundary033/lengths/SEVEN.md)
+   leaves at most thirteen faces on the chosen incidence circuit.
+   Classify those surviving routes with their actual neighboring
+   wide partners and chord. A finite enumeration must justify
+   every omitted partner, since entire blocks have unbounded size.
+   At Q, try grouping the square and checking both possible
+   parities of the routes through it. A proof would still need
+   to account for new multiple links and shorter circuits.
 2. If contacts can be parallel, the new two-double bounds leave
    spans meeting in just a face, exterior neighbors that also
    meet each other, and separated spans. The girth theorem
@@ -57,7 +61,7 @@ targets.
 The previous construction realizing arbitrary long components
 while passing the selection tests cannot be made dyadic-free
 by merely changing its planted cycle and keeping the large
-grouped girth. This follows from the new seven-block bound.
+grouped girth. This follows from the new six-block bound.
 The unresolved cases require genuinely different contact patterns.
 
 ## After the chain and ring bounds
