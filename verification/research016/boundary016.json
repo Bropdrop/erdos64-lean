@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Total deficit at most two through 23, chain and stationary states, uniform turns",
+  "source_sha256": {
+    "evidence/replay_boundary016.py": "f4cbadde9b85df325c0d9249e7f0864ef7c3f10b49faf8e955ec5a97c9b65a86",
+    "research/boundary014/forest/check.py": "cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0",
+    "research/boundary014/forest/README.md": "1ebe7056cbabf6fdafc6a6c1cacdedf6f41051b0250b2119c056d5a76ed21cc1",
+    "research/boundary014/orders/README.md": "efb856c4d3d0086c4e74a4d360b7d385745b59b3d2c4961986a77fece750af86",
+    "research/boundary014/orders/check.py": "96d465f2e65fbc7990e47ca6c028b39579d88cc5298bbcac88cf50b26d985d92",
+    "research/boundary013/README.md": "9cd7e2f41cbbe969afcece753a49d3f86c0ab0748503964d479f12c711bb2fc3",
+    "research/boundary015/LOCAL.md": "9dd99f0210ad3943ddec6ec0a3d55ffe0effaec9852e71a316769b7fd803d1ca",
+    "research/boundary015/DENSITY.md": "cea4b66a82e4df340ab8bad79073d89d2ea34ddd724308b06ec298e28b73c0ac",
+    "research/boundary015/RETURNS.md": "cb4edcf8435c3c60a8ef29fdaab35586177cfe52861ace39da70c67604655e80",
+    "research/boundary015/forest/README.md": "792a74376444339128a5b0e240057d0541e64b928524f4369646f23ebabcd8bc",
+    "research/boundary015/forest/check.py": "3a222df52d511fc226648ca0c8395018bcdda70fc7708003d09227ecfc0a115e",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary016/README.md": "bb61d40f17f8ab64e7e474de4e1b54e209adc0367f5275642640f27618b2993b",
+    "research/boundary016/RINGS.md": "ce0fe331a99d9c4ba3f73fafb98b335eda5c79c4a2c7e216d912a93e758f819b",
+    "research/boundary016/chain/README.md": "58b0c093f7ae9a8de189308010dbc4befafd0a91ffbb75f7b2f759a71173eb78",
+    "research/boundary016/chain/check.py": "311ea39e355809a3529aa294f9cda1ccade77319aff9641a4cfd76e1ec7a81f9",
+    "research/boundary016/finite/README.md": "cfafb01e0269c195479ceddeb19fac3af378f27a82375f986ed3e4f106115dd6",
+    "research/boundary016/finite/check.py": "784835f7066edf5743ced901311c7cf43c123ed6f393b57fc5036e7e1d17d379",
+    "research/boundary016/finite/frontier.txt": "fb939ce59d7ddc57943aa713324c37489c5ef8a4133854dad6f97e3e3ccaa503",
+    "research/boundary016/finite/reference.py": "c6318f0235d1c97a7d7e0ce54ee13b086648c25aa757bac3c5a87c9320103c65",
+    "research/boundary016/finite/search.cpp": "558fccc4dfe375dd2013f7718fb6fc0d6b1ab5ac2f524d0dc93cf3cf03d55e05",
+    "research/boundary016/stationary/CROSS.md": "4f9bae7f9b32643da27806c9a95d405fe2a505d9ebbe7eeb985336818e3800b0",
+    "research/boundary016/stationary/README.md": "5c505590457c80bd7f4d42a959d18beed3438701997317b7d0ae5a8e169e7921",
+    "research/boundary016/stationary/check.py": "ea4228590a4403ab411ca935e499fc88f9398c1fefce4bcac499b393f687d3d4",
+    "research/boundary016/uniform/ELEVEN.md": "7fdad3e241af82281ecad7a176db64fbd3a07c81e000de7e93d2d0d701be29bd",
+    "research/boundary016/uniform/README.md": "297f813f9b52a0a11351507eb6b6b02a9523ed4a506fc065ebd5005933e55d63",
+    "research/boundary016/uniform/eleven.py": "763484c2f783a2eccbfb0de8dd9799468a324c1160bd1b7ee2aa12e882ec2fba",
+    "research/boundary016/uniform/window.py": "26ad02eee984c1a2c002e70f4cfaa29c9807bfb8e6778b9e324d146e44eebaeb"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/finite/check.py"
+      ],
+      "exit_code": 0,
+      "log": "cap 23 prefix depth 6 jobs 852 reported nodes 38860133 reported leaves 19395411\nfrontier sha256 fb939ce59d7ddc57943aa713324c37489c5ef8a4133854dad6f97e3e3ccaa503\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/finite/reference.py"
+      ],
+      "exit_code": 0,
+      "log": "cap 14 nodes 725773 by order [(3, 2), (4, 3), (5, 4), (6, 13), (7, 79), (8, 493), (9, 1901), (10, 5850), (11, 17807), (12, 51808), (13, 152950), (14, 494863)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/chain/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Surviving prefixes of lengths 1 to 15 [2, 4, 6, 9, 15, 25, 34, 45, 39, 42, 45, 37, 19, 10, 4]\nFinal words ['MMYYMMYYMMYYMMY', 'MYYMMYYMMYYMMYY', 'YMMYYMMYYMMYYMM', 'YYMMYYMMYYMMYYM']\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/stationary/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Source SHA-256 for boundary014/forest/check.py cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0\nHanging trees, those without an odd-depth mark 25 1\nChain length and exact masks 1 43\nChain length and exact masks 2 73\nChain length and exact masks 3 77\nIncompatible unordered triples 79079\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/uniform/window.py"
+      ],
+      "exit_code": 0,
+      "log": "first k 1221 orders 4990 largest J 40 minimum doubled margin 411\nfirst k 2464 orders 4368 largest J 40 minimum doubled margin 882\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/uniform/eleven.py"
+      ],
+      "exit_code": 0,
+      "log": "phase 0 corners (1, -1, 2, -2) prefixes 16 joint search nodes 1652\nphase 0 corners (2, 1, -1) prefixes 16 joint search nodes 256\nphase 1 corners (5,) prefixes 32 joint search nodes 32\nphase 2 corners (3, -3, 4, -4) prefixes 16 joint search nodes 1950\nphase 2 corners (4, 3, -3, -4) prefixes 16 joint search nodes 2016\nphase 3 corners (1, -1) prefixes 32 joint search nodes 112\n"
+    }
+  ]
+}
