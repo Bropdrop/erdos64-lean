@@ -9,6 +9,45 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Forcing ordered choices on paths and cycles
+
+[Packet 042](research/boundary042/README.md) proves the
+conclusion at every order for two restricted classes.
+
+* A nonempty simple graph of [treewidth at most three](research/boundary042/tree/README.md)
+  and minimum degree at least three has a simple cycle of
+  length **4, 8 or 16**. Allowing total deficit at most
+  two gives 4, 8, 16 or 32.
+* [Disjoint ten-cycles](research/boundary042/pivot/README.md)
+  with a matching between blocks covering every vertex
+  suffice when the projection is simple. Parallel links
+  with contact distances three or five on each side are
+  allowed. One designated block needs only a single link.
+
+These are computer-assisted theorems with
+[replayable checks](evidence/replay_boundary042.py). No
+treewidth or cycle decomposition of this kind is assumed
+in the general problem.
+
+A hypothetical counterexample contains [linearly many
+disjoint bounded subdivisions of $K_4$](research/boundary042/packing/README.md).
+In the selected graph, [any fixed number](research/boundary042/ordered/README.md)
+can be traversed in order with a common positive length
+change, at sufficiently large order and arbitrary degrees.
+For bounded-degree 3-connected graphs, [independent choices
+on an actual cycle](research/boundary042/ordered/CYCLES.md)
+are forced at almost every specified edge. Their costs
+need not be uniformly small as the number of choices grows.
+
+The [geodesic argument](research/boundary042/route/README.md)
+needs just a bounded average of two bypass tests on a
+sufficiently long shortest path to reach a power. This is
+a written proof. [Lean](Erdos64/CapPlacement.lean) verifies
+the precise choice of closing positions for bounded costs
+and independent increases of two. See the [verification
+archive](verification/research042/README.md) and
+[remaining obstruction](docs/CONTINUATION.md#after-forcing-ordered-choices).
+
 ## Three disjoint paths and two choices of power
 
 [Packet 041](research/boundary041/README.md) gives three
@@ -703,8 +742,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research041/README.md)
-covers 3,072 declarations in 124 proof modules and 31 independent
+The [current verification record](verification/research042/README.md)
+covers 3,109 declarations in 125 proof modules and 32 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1040,6 +1079,7 @@ python3 scripts/verify_comparator.py --target crossing
 python3 scripts/verify_comparator.py --target collapse
 python3 scripts/verify_comparator.py --target placement
 python3 scripts/verify_comparator.py --target boundary
+python3 scripts/verify_comparator.py --target cap
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1049,7 +1089,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 31 commands run Lean's sandboxed comparator with the release's bundled
+The last 32 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1126,7 +1166,10 @@ automatic choice of a dyadic length.
 The thirty-first pair, `BoundaryChallenge.lean` and `BoundarySolution.lean`,
 covers common-power lifting, the deficit and edge bounds, and
 the cycle predicate, deficit and smaller-order assumption.
-The proof audit excludes all 31 independent challenges.
+The thirty-second pair, `CapChallenge.lean` and `CapSolution.lean`,
+covers the two possible powers for the closing positions and
+the graph application under the specified cycle hypotheses.
+The proof audit excludes all 32 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1144,7 +1187,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research041/check_records.py
+python3 verification/research042/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -1162,6 +1205,7 @@ python3 evidence/replay_boundary031.py
 python3 evidence/replay_boundary032.py
 python3 evidence/replay_boundary033.py
 python3 evidence/replay_boundary034.py
+python3 evidence/replay_boundary042.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the

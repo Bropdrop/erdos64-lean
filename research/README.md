@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 042](boundary042/README.md) forces ordered choices
+  on a path and, under stronger connectivity, on actual
+  cycles. Bounded mean local bypass cost on a long geodesic
+  suffices. It covers treewidth at most three and matchings
+  on ten-cycles under stated parallel conditions. Lean checks
+  the two-power placement argument for bounded section costs.
 * [Packet 041](boundary041/README.md) proves the conclusion
   for sufficiently large connected vertex-transitive graphs
   of degree at least three. It forces a linear packing of

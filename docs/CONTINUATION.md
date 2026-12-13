@@ -6,6 +6,73 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After forcing ordered choices
+
+[Packet 042](../research/boundary042/README.md) starts at
+`2a5fd9f51fc4eaa2165c054a65561be7c763a59e`. It separates
+three steps that must work together.
+
+**What is now forced.** In the selected $K=J-e$, of
+sufficiently large order, [arbitrarily many bounded
+subdivisions](../research/boundary042/ordered/README.md)
+can be used in a single simple path with independent choices
+at distinct entry and exit positions. This works even after
+deleting $o(n)$ vertices and with no degree ceiling. At
+bounded degree and with 3-connectivity up to $o(n)$ missing
+edges in a 2-connected graph of minimum degree three,
+[actual cycles](../research/boundary042/ordered/CYCLES.md)
+carry any fixed number of independent four-choice operations
+through almost every prescribed edge or two-edge turn.
+Each operation has a signed difference of two.
+
+**What would finish the length argument.** If a long
+geodesic has bounded mean cost in [two local bypass tests](../research/boundary042/route/README.md),
+the separate [travel and working paths](../research/boundary042/route/TRANSFER.md)
+force a power on a simple cycle. Thus for each $C$ a fixed
+cutoff $L(C)$ exists such that the sum of the costs truncated
+at $L(C)$ exceeds $Cn$ on every sufficiently long geodesic
+of length $n$ in a dyadic-free graph. Even a vanishing
+fraction of exceptionally expensive detours cannot account
+for this. The [two control graphs](../research/boundary042/route/CONTROLS.md)
+explain the need for both tests.
+
+**Precise obstruction.** Arbitrarily many operations do
+not imply positive density relative to traversal cost.
+The four choices in a block have
+$c_1+c_2-c_3-c_4=2$. Only a repeated quadruple in two
+separate blocks automatically converts that identity to
+a usable increase of two. Unbounded cost can defeat the
+repetition argument and leave large gaps between closing
+positions. [A cubic control](../research/boundary042/packing/CONTROL.md)
+forces quadratic travel cost while passing any prescribed
+finite initial list of cycle exclusions. Its two-edge cuts
+and the longer lengths left untested are important.
+
+**Next test.** In a bounded-degree limit with connectivity
+after two deletions, the [one-end argument](../research/boundary042/ordered/CYCLES.md#the-limit-has-one-end)
+gives three rays from any chosen edge and a spare vertex.
+Seek consecutive usable portions with a bounded ratio of
+total length to the number of repeated increments. In
+particular try to control the cost of returning to those
+rays after bypassing a local separating pair. In arbitrary
+degrees the [mixed three-path theorem](../research/boundary042/hubs/MIXED.md)
+keeps two starts in a prescribed large set. The third can
+be diverted to a high-degree vertex's neighborhood. A
+common way to use the three arms without revisiting that
+vertex remains necessary.
+
+**Cases that cannot be lost.** For the actual $H$ or
+real region $F$ in the [return reduction](../research/boundary039/pairs/REDUCTION.md)
+one still needs an internal dyadic cycle or a power in
+$L_{ij}+T_{ij}$ for one common terminal pair, including
+at small order. The [width-three certificate](../research/boundary042/tree/README.md)
+excludes treewidth at most three for any such dyadic-free
+$K$ of total deficit two. The [decagon theorem](../research/boundary042/pivot/README.md)
+sets no condition on triangles or squares of the projection,
+but a suitable matching must exist and unrestricted parallel
+links are still open. Neither result provides a universal
+decomposition.
+
 ## After the three-path construction
 
 [Packet 041](../research/boundary041/README.md) starts at
