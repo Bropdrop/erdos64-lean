@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ReturnChallenge",
+  "solution_module": "ReturnSolution",
+  "theorem_names": [
+    "Erdos64.double_return",
+    "Erdos64.decagon_returns"
+  ],
+  "definition_names": [
+    "Erdos64.mark_return"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -111,6 +111,7 @@ import all Erdos64.FaceSelection
 import all Erdos64.OddJoins
 import all Erdos64.JoinResidues
 import all Erdos64.MarkSelection
+import all Erdos64.DoubleReturn
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -406,6 +407,11 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.independent_marks
 #check Erdos64.three_mark_detours
 #print axioms Erdos64.three_mark_detours
+#check Erdos64.mark_return
+#check Erdos64.double_return
+#print axioms Erdos64.double_return
+#check Erdos64.decagon_returns
+#print axioms Erdos64.decagon_returns
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -643,7 +649,8 @@ run_cmd do
     `Erdos64.FaceSelection,
     `Erdos64.OddJoins,
     `Erdos64.JoinResidues,
-    `Erdos64.MarkSelection]
+    `Erdos64.MarkSelection,
+    `Erdos64.DoubleReturn]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
