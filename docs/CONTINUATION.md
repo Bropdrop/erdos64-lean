@@ -24,10 +24,11 @@ doing this contradicts minimality. The triangle case forces one
 path for each contact pair in a cubic minimum. The
 [control](../research/boundary018/control.py) shows why three
 different powers and the existence of returns alone do not
-suffice. It loses the exterior degree bound. A next step is to
-use the two extra edges required at each contact of a cubic
-triangle after deletion and degree three at every noncontact
-to constrain intersections of the three paths.
+suffice. It loses the exterior degree bound. Even the [stronger control](../research/boundary018/TRIPLES.md)
+has paths of lengths $P-2,P-1,P$ for each pair, yet its 191
+cycles all miss powers of two. A next step is to use degree
+three at every noncontact and degree two at the three contacts
+in the deletion to constrain intersections of the prescribed paths.
 
 ## Continuation after simultaneous replacements
 

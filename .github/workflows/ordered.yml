@@ -46,7 +46,7 @@ jobs:
         run: python3 evidence/replay_boundary016.py --output verification/current/boundary016.json
       - name: Rebuild the order-24 frontier and check cluster expansions
         run: python3 evidence/replay_boundary017.py --output verification/current/boundary017.json
-      - name: Traverse both triangle controls
+      - name: Traverse the triangle controls
         run: python3 research/boundary018/control.py
       - name: Preserve outputs and input digests
         if: always()

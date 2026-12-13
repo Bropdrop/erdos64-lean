@@ -36,6 +36,44 @@ def cycles(adj):
         yield from visit((start,))
 
 
+def strengthened():
+    powers = (8, 16, 32)
+    adj = graph(powers)
+    n = len(adj)-3
+    contacts = (0, powers[0]-2, powers[0]+powers[1]-4)
+    for x in contacts:
+        for i in (1, 3):
+            a, b = x+i, x+i+1
+            if b not in adj[a]:
+                raise ValueError("missing base edge")
+            adj[a].add(len(adj))
+            adj[b].add(len(adj))
+            adj.append({a, b})
+
+    def paths(path, target):
+        if path[-1] == target:
+            yield len(path)-1
+            return
+        for v in adj[path[-1]]:
+            if v not in path and not n <= v < n+3:
+                yield from paths(path + (v,), target)
+
+    for i, x in enumerate(contacts):
+        y = contacts[(i+1) % 3]
+        lengths = set(paths((x,), y))
+        print("exterior pair", x, y, sorted(lengths))
+        p = powers[i]
+        if adj[x] & adj[y] or not {p-2, p-1, p} <= lengths:
+            raise ValueError("missing triple or shared neighbor")
+    freq = Counter(len(p) for p in cycles(adj))
+    degrees = Counter(map(len, adj))
+    print("strengthened", powers, "degrees", sorted(degrees.items()),
+          "cycles", sum(freq.values()), sorted(freq.items()))
+    if (degrees != {2: 41, 3: 18} or sum(freq.values()) != 191
+            or any(k & (k-1) == 0 for k in freq)):
+        raise ValueError("unexpected strengthened control")
+
+
 def main():
     for powers in [(4, 8, 16), (4, 4, 8)]:
         adj = graph(powers)
@@ -50,6 +88,7 @@ def main():
         if (degrees != {2: len(adj)-6, 3: 6} or freq != expected
                 or dyadic != ([] if len(set(powers)) == 3 else [8])):
             raise ValueError(powers)
+    strengthened()
 
 
 if __name__ == "__main__":

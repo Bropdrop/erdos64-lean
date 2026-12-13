@@ -1,5 +1,7 @@
 # A direct return at every optimized block and a simultaneous contact test
 
+See also the [stronger three-length test and its control](TRIPLES.md).
+
 These are written consequences of [order minimality](../../docs/TERMINAL_SELECTION.md)
 and the [return lemma](../boundary017/RETURNS.md). The final
 control has an independent finite check. These arguments have
