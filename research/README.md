@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 026](boundary026/README.md) obtains a simple dyadic
+  cycle in any simple graph containing a finite nonempty family
+  of ten-cycles meeting exactly along single edges, each sharing
+  five alternating edges with distinct neighbors, with two cycles
+  per shared edge and triangle-free intersection graph.
 * [Packet 025](boundary025/README.md) forces a ten-cycle with at
   least five missing turns within two face intersections of every
   ten-cycle and $46U\ge15n$ globally in cubic girth ten without

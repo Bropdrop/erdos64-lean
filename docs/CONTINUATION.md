@@ -6,6 +6,29 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the alternating ten-cycle theorem
+
+[Packet 026](../research/boundary026/README.md) rules out an
+entire pattern in any dyadic-free graph. Suppose a finite
+nonempty family of ten-cycles meets only in individual edges
+and their endpoints. Each member shares five alternating edges,
+each with exactly one other member. Then three members must
+intersect pairwise. In particular, the cubic girth-ten case
+with one or two ten-cycles per edge and double edges forming
+a perfect matching now requires a triangle in the intersection
+graph. Here “double” counts ten-cycles on a simple edge.
+
+**Next proposition.** Remove the triangle-free assumption from
+the alternating ten-cycle theorem, initially allowing just one
+triangle in each connected component of the intersection graph.
+A shortest balanced circuit can itself be a triangle. With
+short arcs all three and joining bits all one it admits lengths
+12, 14 and 18, so independent increases by eight alone fail.
+A different balanced circuit or a detour changing the residue
+is necessary for that pattern. Even a proof allowing every
+triangle would still require a separate argument in graphs
+with missing contacts, longer shared paths or no such collection.
+
 ## After simultaneous extension of four-miss faces
 
 [Packet 025](../research/boundary025/README.md) excludes a whole

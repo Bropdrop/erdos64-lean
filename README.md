@@ -9,6 +9,25 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## A power-of-two cycle from ten-cycles sharing alternate edges
+
+[Packet 026](research/boundary026/README.md) proves an unrestricted-order
+result about a configuration in any simple graph. Take a finite
+nonempty collection of ten-cycles. Assume intersecting cycles
+meet in just one edge and its endpoints. On each cycle exactly
+five edges are shared, alternating with the other five, and every
+shared edge belongs to exactly two selected cycles. **If the graph
+of intersections is triangle-free, the original graph contains a
+simple cycle of power-of-two length.**
+
+The proof chooses a circuit by parity, fixes the length modulo
+eight, and counts how many shared edges can simultaneously be
+replaced by disjoint nine-edge paths. The triangle-free case uses
+written proofs and finite integer checks. There is also a direct
+proof when the intersection graph has girth at least five.
+Minimum degree three alone has not been shown to force this
+configuration.
+
 ## A neighborhood of ten-cycles cannot sustain equality
 
 [Packet 025](research/boundary025/README.md) treats finite simple
@@ -207,9 +226,10 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research025/README.md)
+The [Lean verification record](verification/research025/README.md)
 covers 2,665 declarations in 106 proof modules and fifteen independent
-comparisons. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
+comparisons. [Packet 026 verification](verification/research026/README.md)
+connects these results to the current sources. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
 when each minimum-odd-part cycle has vertices with other contacts.
 
@@ -594,7 +614,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research025/check_records.py
+python3 verification/research026/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -603,6 +623,7 @@ python3 research/boundary022/general/five.py
 python3 research/boundary023/five.py
 python3 evidence/replay_boundary024.py
 python3 evidence/replay_boundary025.py
+python3 evidence/replay_boundary026.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -626,6 +647,8 @@ and the exterior-growth certificate.
 Packet 025 rebuilds the four-miss census and its extension tests,
 verifies the improved weight bound and checks star repairs,
 the control family and paired returns.
+Packet 026 checks the length residues and the number of
+available detours in the alternating ten-cycle family.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
