@@ -121,6 +121,7 @@ import all Erdos64.BridgeReturns
 import all Erdos64.TwoBridges
 import all Erdos64.ContactTree
 import all Erdos64.MixedIntervals
+import all Erdos64.CollapseContacts
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -459,6 +460,8 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.crossing_eight
 #check Erdos64.mixed_interval_bound
 #print axioms Erdos64.mixed_interval_bound
+#check Erdos64.collapse_contacts
+#print axioms Erdos64.collapse_contacts
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -704,7 +707,7 @@ run_cmd do
     `Erdos64.TerminalSumset,
     `Erdos64.IntervalChain,
     `Erdos64.BridgeReturns,
-    `Erdos64.TwoBridges, `Erdos64.ContactTree, `Erdos64.MixedIntervals]
+    `Erdos64.TwoBridges, `Erdos64.ContactTree, `Erdos64.MixedIntervals, `Erdos64.CollapseContacts]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
