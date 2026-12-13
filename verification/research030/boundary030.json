@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Ten-cycle contacts with at most one wide partner per face and further selection constraints",
+  "source_sha256": {
+    "evidence/replay_boundary030.py": "246201ba33133ebd0f5e5833172a7a0320f2d7578774814febd2b51a8469856b",
+    "Erdos64/JoinResidues.lean": "58e0131a21fd10fe5bbf5c4485500abe232e88f15a722888b2dad9222ccefad4",
+    "research/boundary030/README.md": "da855338bb82ba7a6bf001aed501bce1e363caea47c3a5135e1ef856be2f2506",
+    "research/boundary030/chains/README.md": "994bb09598936f5cab3bb99c2cb134a9b0eb82bea586bfd80b025badf1a799b5",
+    "research/boundary030/chains/check.py": "f6a3513d76adcd2e72f23282ad7e389d0146c5e390395d5cf7e111f28f93e27d",
+    "research/boundary030/doubles/README.md": "95e230fb18cba94c8f422b7a9819ccf6c76a0db95c34e0e47801c6d92d1909ee",
+    "research/boundary030/doubles/check.py": "e3a3c05debcf1be83db20e621b032c012ef550a5271edf139099e0cea6234f11",
+    "research/boundary030/doubles/chords.cpp": "0fdb7cfb30a7bf627e104499077dc893d56e0fcc293920c0e11ac37e63363ebd",
+    "research/boundary030/doubles/rings.py": "d7c422f6048a3fe2bba089918854fa9d36d8aa8f0e27bc569c5d39d0eb5fbd9d",
+    "research/boundary030/higher/README.md": "12b2a7fbd53248dfd6e4f1238a9914503cbe78bc10f39d5231ebb3cc77cbf5b6",
+    "research/boundary030/higher/blocksD.py": "dad04227a8aac95a5b814854e65caf81694b300e155614d1d893a61ebaf4969c",
+    "research/boundary030/higher/check.py": "483f66a3bf0eb9f2e4172a445e05307daa63926660893abd7ed14e478e80ca1b",
+    "research/boundary030/higher/remaining.txt": "906f4e0ffd4bb94b253c9fb7d5c46695858714e38e1b0393526a1b4dd5c1f70c",
+    "research/boundary030/lengths/README.md": "9b3356a4342920aad3915033b7b1e42420252527aa74be8d8f3f4d37b3e4128a",
+    "research/boundary030/lengths/check.cpp": "a523d7a3044bc31a879199c353e2dda9666c30046283a3d5292a1afb5de1fee0",
+    "research/boundary030/lengths/seven.py": "83e0b6ec03ac23337bbabe60dc8e0b6163dd762a3fb839da76afba8b1bc08c08",
+    "research/boundary030/long/README.md": "89b946f79edbbf8ebbbfcb9ee191c66d5baa568adc494688876ed7b6b1d15b11",
+    "research/boundary030/long/check.py": "01a225ccf4810d7d2a98207c3d3ec5f1794c3d246bb25a4d52514b35608b0ef1",
+    "research/boundary030/medium/README.md": "e3aed9435e010dbd45c4598a82610a4d978d5063ef5785aa3be54dbf75e8977e",
+    "research/boundary030/medium/check.py": "c8f52f54e8b242e435fe19b4ef060cccf050cf2f5ff92c1c92998cec7f23c10c",
+    "research/boundary030/merged/README.md": "29887d21809350f5a6181cfd51ad30ddda317cd5ad1135622e8918bcd5234de3",
+    "research/boundary030/merged/blocks.py": "80009500470d6e1659e548ba4a6a2aaaa05539481c4522dcd176ed4f182a1ab2",
+    "research/boundary030/merged/cases.txt": "d2427da0203cab4bc4fb1190f9e44b433459d25da422b48d4221214f6cc1cda3",
+    "research/boundary030/merged/links.cpp": "f551f079fd7c94ae6eb6a2130728d1159df739e51dae2ac9b1126b56b66709c6",
+    "research/boundary030/regroup/README.md": "3af7caad66294cbd18bec5dfb82077219dd8694e816fc24021a14d5a435c727d",
+    "research/boundary030/regroup/check.py": "795607d3d5a37ca1ce8ede3c6ddf1d703f1d1243dd971f7cff7286129a6824d2",
+    "research/boundary030/regroup/products.cpp": "546b7fd97dc44c0d085025d298bf3c99d340e0f1bb2f717ecedd74e80f9fd8ba",
+    "research/boundary030/segments/README.md": "8a6ad7c4cf69b494ac1c04e917ec06b43f3fc5588a83dcb892d51282ca875734",
+    "research/boundary030/segments/check.cpp": "d601fa49c5cdf4ab16b84e33262eef6f7bdae58af9525cc61be7d54297deb22a",
+    "research/boundary030/segments/check.py": "d7cf650defd50eb2b64d044fec98385558c83d8a2a6f99e1caa2bc48faa37768",
+    "research/boundary030/selection/README.md": "5a69e25a3fd016308b0cb3c5749e1bbb82ccb3012528118830c56147b63a2ca5",
+    "research/boundary030/selection/check.cpp": "5ff39d0106089c1a3499bd5c1054649f4be89e40d4f380965b122aca515aeb6c",
+    "research/boundary030/selection/control.md": "64eda2f4b8e6f59a8da5c6d4373a0fd1ee9742b153d5b2446c5f8070537906bd",
+    "research/boundary030/selection/control.py": "357f3a21691d899433e1dcf5c42d9ae73f98c29f51ba6e6f5da93b912aa6fc1b",
+    "research/boundary030/selection/count.md": "805768e289ad8ec8c40d1d5ba3e06a3885816df0cf146a181798d8bdad7e6949",
+    "research/boundary030/short/README.md": "855c6326e5749e4a56679b4bbd87f4d385d6ee02eb66ea4f0e1e1f0ff2de198f",
+    "research/boundary030/short/check.cpp": "b77fdfa6fafb9a699b3f3bbde20ed4b0dc1e50685903f1e37c734d797ef8a983",
+    "research/boundary030/short/cross.cpp": "1efe85350923ce3182a2e73c032b000a8248add54783fb7218587c85a8bc7080",
+    "research/boundary030/short/iso.py": "df8348c3fe4e6a80e52363124aee96baf0a9314e8b4195b94c5e6abd9ae7ab21",
+    "research/boundary030/ultimate/README.md": "e4aca88737485b7e90d33d62bea6794226aca04342e2745a17a7ab4b6a781907",
+    "research/boundary030/ultimate/check.cpp": "af262d69a17fa47b71cf621f0c3aeffc1c0142d8e985d631be068017101ccc0c",
+    "research/boundary030/ultimate/check.py": "7d4a9ee1b4fdfc097e91c144b90ba372642f3bd1539cfac321afd07a96b5b16d",
+    "research/boundary029/README.md": "4473b421529851ab488a0f3a8d8eced00e53f3e16b1bfd26517f0efd609b0fa8",
+    "research/boundary029/arithmetic/README.md": "e33a2842323d8f308c4d55f39aee93903141729907bb6393ba458980fb60025b",
+    "research/boundary029/arithmetic/check.py": "314666009cfbd0c10bdfbcc57f2171f539072e1eca1879d811e517a7674d67ee",
+    "research/boundary029/exits/EXTENSIONS.md": "769bc9b6e8c2ff31a6b9768e3efdb0223407b8298a6dbb9f7015c521723ada3d",
+    "research/boundary029/exits/README.md": "eb68cf34b200a2c3c006023441217bd688c1ab87dd6af7d19bedd4e09eb07802",
+    "research/boundary029/exits/centers.py": "a20ed0c712060235e17f4dae37ea0d2a224a5a44b376d0080179b62ac893986d",
+    "research/boundary029/exits/check.py": "0470b6d0089a7d6a9974d6b43d39c52f80454613c876c3fa7a894d61e47b46f7",
+    "research/boundary029/exits/count.md": "6cf88fcb4baa7f7c49781032cc254802ba7e6107c5a103a0fc7145e917b923d0",
+    "research/boundary029/exits/cover.cpp": "16829fe182df75624c326533c85ee001d32ae3650a0181a47d0d778d049cb63b",
+    "research/boundary029/exits/extensions.py": "4d73453188c2f20762008adb93961c03f41925e0f2c5533148ed22c7bfb3130d",
+    "research/boundary029/exits/higher.md": "c1438906e10de1e69fba76f9adadff15accc603a3e8b93f109017a0ec8b9dc72",
+    "research/boundary029/five/README.md": "72d0a5e78ead27a0df609271260f982caa709ec61f8cb5fca793993da2ce02ee",
+    "research/boundary029/five/check.py": "ace4d68fb401cd64d9efcfd4b403a3ce39b6e387e56c4b131261bd22e70316b9",
+    "research/boundary029/hubs/README.md": "cc1bbecf420931f0e266ab3dec848795c10499f7c14890f94f94055eee84968f",
+    "research/boundary029/hubs/check.py": "ad35edc077b535cac917c1f9a32aee9033be491746ed5aef805b9a67598f2be8",
+    "research/boundary029/lifts/README.md": "3a0800ba05daf2b1212439d95f891bb75a5119477b104c159ab44040d3285063",
+    "research/boundary029/lifts/check.cpp": "f4fb886771963014f30c0b82f6a4dd969e58b654d5b68d84bcf1d040d0896ab2",
+    "research/boundary029/lifts/counts.txt": "256b8d609e2e57d25f1017196ebf2dbabb0f8677d4c74bb2f6afaf141ba93b7c",
+    "research/boundary029/long/README.md": "58767243643d29dde3880100a51f04935fa06c578b562388081bed8a62119093",
+    "research/boundary029/mixed/README.md": "ac2bf25f4baf341a99312ab14f40b3c805c478963a0a59ca579760ab0a64f4ff",
+    "research/boundary029/mixed/check.cpp": "61ed2869d4e80aacd8f175ff5514f6d89dbe192190cda0598fd0ca3161ecb734",
+    "research/boundary029/pieces/README.md": "c9896817cad8546c170594e8414524f66c8c5cf243d89466861f8497b321e426",
+    "research/boundary029/pieces/pairs.py": "03b868a40ff464028206c75319852d7611db5810cff3b0f3c17e8de1479a4ba1",
+    "research/boundary029/short/README.md": "3734eb73f0469634015872e96f7a159fd58dae932dbed5308b6b06359cb4ae8a",
+    "research/boundary029/short/control.py": "6bf1335c0abbb8302d97c694ea53fe22794c6963d7576979b80027b3fa4b177b",
+    "research/boundary029/six/README.md": "2161d54829b556e55a80399544055734fe2c63c59bd1619994e7f90f331a0839",
+    "research/boundary029/six/check.py": "42b33a4bcda8292b73687c4b777009e07d9197df70717b29926f9eacfd9257c5",
+    "research/boundary029/small/README.md": "7797fc4df77170f90d7865517f75f98283a409c21e0034f0119d6203a280c2a5",
+    "research/boundary029/small/check.py": "beda0552940098a4e6f254027a1a88788f09f6a6d8e457e27494e502fd1f90ee",
+    "research/boundary029/small/control.py": "dc3ec3df04c9630801116e7ceb1d9123daab7a7d164a9a0fe5ba4ddd7dcb277d",
+    "research/boundary029/small/square.py": "f1b9fa12d2022cc9683078094befe6a3bf908f4317e0229079fe07b9f4b73f1f",
+    "research/boundary029/small/triangle.py": "7715fd24866a589f7a25c559b1ed3e6da3673c5183afcb0f1d34f94ba1b48a07",
+    "research/boundary028/README.md": "74c38cd4241a6cd3c3182e83b0f79db3f8c886bbd39cc978e7bd18f533edb6c8",
+    "research/boundary028/diamond/README.md": "93b872dcce49a7727ba374233e06375e77ec28cc0268fd919ac47989dcf7c400",
+    "research/boundary028/diamond/check.py": "4e5ecd33d4bd732c8b28eded2974426c57c240defbf093e2102f96c800bb0722",
+    "research/boundary028/four/README.md": "aba8c5283ee6dfe58a1e71dd44529412e6658a4b7397144c3763fcd7bcf2699b",
+    "research/boundary028/four/arms.md": "b4855f1805e01af834fdab5e3f5826518cf95c74c2217d2e5c53e0fdb62c0b4d",
+    "research/boundary028/four/check.py": "62fc2ccd55a898e0c60aa0f5cabe8770544e1bb1940e284bdb85a505b22a6859",
+    "research/boundary028/four/five.md": "21f5da5ce14563e0623184097fe4062a959fc6b180cd8f3b61c3436c9f078b9e",
+    "research/boundary028/four/greedy.md": "027dc64499b9f6c1464178ef6fb38939cf3f5d6c71e268514f5a1c01bf72ced6",
+    "research/boundary028/four/short.md": "5e95130c375d82eea8a9f074bf2d986a22981629efec5fc46ef1edf2e8ee12b0",
+    "research/boundary028/incidence/README.md": "3e9febdd41d68a534e20774ddfbd1a2ea31c203a4ab98a2c6c58a87847d86cb0",
+    "research/boundary028/incidence/chain.md": "a9319a912a8abd73e0757634d37f4076655fb653c81cb3d5978c834831da3856",
+    "research/boundary028/incidence/check.py": "aac3834d901704924035482f96bc6f5e9157ea55174e582de0cfceced88c169f",
+    "research/boundary028/incidence/control.md": "0a7c3bdd1e8199651494fdd9522bef00ccd850708da5d0e8b0a83d2fb8332409",
+    "research/boundary028/incidence/segments.py": "ba8cb27e24cca5d6faa959296b35a13c3562934ebd5c214d7403747868e59f1e",
+    "research/boundary028/interlock/README.md": "8bc8a42cf03d4ddda1370b4e174a1439dc2f6eebfc7820b3ce41a1911eeb7bd4",
+    "research/boundary028/interlock/modules.md": "49bf2d4f536beaa169aa9691be80a67182474e1540e41d1eca9daeb701851f56",
+    "research/boundary028/lifts/README.md": "fdc47bd69937794e1a558e40ca4826c0bffe555d0b9377abe0fa6061fee46e2e",
+    "research/boundary028/lifts/check.py": "832832d5d6aba9966acc75039264a35da2c8f17853afb97cf66557d0568fabb7",
+    "research/boundary028/multi/README.md": "a8fd6e753efd605dc6b056ddd8931fe6a48db7bba2918e1bfb8271e7c2fcc4b9",
+    "research/boundary028/multi/check.py": "eca8dbab9f1867dabb4e734e788f0f67d9a0b4d8072f513c603c486f1760aaf9",
+    "research/boundary028/multi/controls.md": "708a88957ec0855259776ccb08fa057a0d8e999e3d53f1224d68d5f746bc8cc2",
+    "research/boundary028/multi/cores.txt": "c8891a12a92bcd4a12592cd3517fbe0c8e421d902a089d53f6eba6c75ce80758",
+    "research/boundary028/private/README.md": "906bb62e5350549a823ff4a74daff1aaf427ac5e6fff074f22edb473457a3739",
+    "research/boundary028/private/forced.md": "015995e15a7544757465eefafe57ed7c8b6e0ba34bd5019b8431a627dd647ca0",
+    "research/boundary028/pruning.md": "4b8fe5ec89aa03e64ae542d9e5b75ffa0efd70f29f9f29cffcb950bef30f60de",
+    "research/boundary028/rails/README.md": "d0706a1240ad7a7e735e4911e0bcffa4be47adb097e33425c8e6d4dfcfd943e9",
+    "research/boundary028/theta/README.md": "980db421a625c2125f4b63bb2f47b965b4013a70505a50abc90663114414d643",
+    "research/boundary028/theta/check.py": "d794a5d2ab54cc9c443ab445d2b79e0c41f8c46b0a50fa9e05a6022079a918e8",
+    "research/boundary028/triple/README.md": "920e1f5e1b3159a85e63f8967a080617910e49c1b415259bd62f412b56978c97",
+    "research/boundary028/triple/check.py": "33202fd4eb0d1fd974f436663e358228fa8f5576762168cd9ef48a9cad73bf56",
+    "research/boundary028/weights/README.md": "d0548152c52ab26bf866b7d75f5a2ac897fa2afdff59acb931b56bf9e8498c5a",
+    "research/boundary028/weights/check.py": "23c816d9b8a45076acc20421a26cf57e7e51b95fb26d5a1f02b9c01988988a29"
+  },
+  "commands": [
+    {
+      "check": "segments/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/segments/check.py"
+      ],
+      "exit_code": 0,
+      "log": "OTB profiles 130\nRSVWX profiles 1600\nUQ profiles 438\nD profiles 13742\nflexible 0 pairs 2768000 triples 138400 quadruples 0\nflexible 1 pairs 949584 triples 1144704 quadruples 138752\nlast grouping singles 13742 pairs 5982160 triples 16800960\n"
+    },
+    {
+      "check": "merged/blocks.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/merged/blocks.py"
+      ],
+      "exit_code": 0,
+      "log": "RO 1020/660 remaining 660\nRT 3180/336 72/0 remaining 0\nRB 8484/4092 remaining 0\nRU 2820/0 612/0 remaining 0\nRR 29376/17028 115380/0 51012/0 1116/0 remaining 0\nSO 860/80 remaining 80\nST 2968/1076 136/0 remaining 0\nSB 8356/4044 764/0 8/0 remaining 0\nSU 2532/0 326/0 remaining 0\nSR 28950/17976 102912/0 29670/0 570/0 remaining 0\nSS 28833/19428 87758/0 20101/0 188/0 remaining 0\nVO 820/110 remaining 110\nVT 2912/876 88/0 remaining 0\nVB 8284/4396 536/0 remaining 0\nVU 2452/0 274/0 remaining 0\nVR 28716/18000 96078/0 23268/0 138/0 remaining 0\nVS 28610/18902 84703/0 17252/0 121/0 remaining 0\nVV 28380/18716 81575/0 14786/0 105/0 remaining 0\nWO 800/160 remaining 160\nWT 2900/732 104/0 remaining 0\nWB 8392/4328 remaining 0\nWU 2014/0 130/0 remaining 0\nWR 28308/17268 64584/0 12462/0 48/0 remaining 0\nWS 28268/18896 61130/0 7504/0 21/0 remaining 0\nWV 28065/18624 59381/0 6829/0 28/0 remaining 0\nWW 27624/18320 30343/0 2752/0 15/0 remaining 0\nXO 830/180 remaining 180\nXT 2960/1196 148/0 remaining 0\nXB 8416/4312 108/0 remaining 0\nXU 2084/0 208/0 remaining 0\nXR 28494/18204 65718/0 14652/0 156/0 remaining 0\nXS 28541/19540 64735/0 8901/0 57/0 remaining 0\nXV 28287/19144 61549/0 7501/0 30/0 remaining 0\nXW 27801/19154 30521/0 2955/0 11/0 remaining 0\nXX 28086/19612 32485/0 3592/0 17/0 remaining 0\nQO remaining 0\nQT 36/0 remaining 0\nQB 96/0 remaining 0\nQU 50/0 remaining 0\nQR 4758/0 1068/0 remaining 0\nQS 4389/0 506/0 2/0 remaining 0\nQV 4219/0 415/0 1/0 remaining 0\nQW 3738/0 179/0 remaining 0\nQX 3817/0 246/0 1/0 remaining 0\nQQ 81/0 remaining 0\nCenter O rows 230 pairs 9555 extra 0\nCenter R rows 66 pairs 1239 extra 3774\nCenter S rows 8 pairs 9 extra 34\nCenter V rows 11 pairs 27 extra 94\nCenter W rows 16 pairs 76 extra 254\nCenter X rows 18 pairs 91 extra 308\nD shapes 119 crossed return sets 507 54\n"
+    },
+    {
+      "check": "regroup/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/regroup/check.py"
+      ],
+      "exit_code": 0,
+      "log": "O 12\nT 116\nB 460\nU 1160\nR 1062\nS 3456\nV 3472\nW 3472\nX 3470\nQ 1920\nsingle matrices 1444 large 1420 products 18116 22000\ntriangles and chordless squares passed\n10 hard\n3464 second\n36 simultaneous avoidance trials passed\npairs 2604\nchorded square tests 64 240 1136 320 passed\nD square 0 0 products 5250 10890\nD square 0 1 products 5250 594\nD square 1 0 products 19988 7302\nD square 1 1 products 19988 240\nD triangles and squares passed\n"
+    },
+    {
+      "check": "ultimate/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/ultimate/check.py"
+      ],
+      "exit_code": 0,
+      "log": "D profiles 3282 middle 7870 boundary 14205 retained 1430\npairs 9386520 triples 3179480 quadruples 2310880\n"
+    },
+    {
+      "check": "medium/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/medium/check.py"
+      ],
+      "exit_code": 0,
+      "log": "local choices RSVWX one 801 retained 143\nlocal choices OTBRSVWX plain 866 retained 123\nsigned order 5 states [48, 60]\nlocal choices RSVWX plain 801 retained 143\nsigned order 6 states [49, 47, 41]\nsigned order 7 states [55, 53, 50]\nsigned order 8 states [64, 61, 59, 59]\nlocal choices UQ all 219 retained 157\nlocal choices OTBRSVWXUQ plain 1085 retained 222\nflexible order 5 states 668\nflexible order 6 states 312\nflexible order 7 states 324\nflexible order 8 states 378\n"
+    },
+    {
+      "check": "short/check.cpp",
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "research/boundary030/short/check.cpp",
+        "-o",
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": ""
+    },
+    {
+      "check": "short/check.cpp",
+      "argv": [
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": "3 3 3 b 0 chords -1,-1,0 -1,-1,0\n3 3 3 b 3 chords -1,-1,0 -1,-1,0\n3 3 3 b 5 chords -1,-1,0 -1,-1,0\n3 3 3 b 6 chords -1,-1,0 -1,-1,0\n3 7 9 b 0 chords -1,-1,0 -1,-1,0\n3 7 9 b 3 chords -1,-1,0 -1,-1,0\n3 7 9 b 5 chords -1,-1,0 -1,-1,0\n3 7 9 b 6 chords -1,-1,0 -1,-1,0\n3 9 7 b 0 chords -1,-1,0 -1,-1,0\n3 9 7 b 3 chords -1,-1,0 -1,-1,0\n3 9 7 b 5 chords -1,-1,0 -1,-1,0\n3 9 7 b 6 chords -1,-1,0 -1,-1,0\n7 9 10 b 0 chords -1,-1,0 -1,-1,0\n7 9 10 b 3 chords -1,-1,0 -1,-1,0\n7 9 10 b 5 chords -1,-1,0 -1,-1,0\n7 9 10 b 6 chords -1,-1,0 -1,-1,0\n7 10 9 b 0 chords -1,-1,0 -1,-1,0\n7 10 9 b 3 chords -1,-1,0 -1,-1,0\n7 10 9 b 5 chords -1,-1,0 -1,-1,0\n7 10 9 b 6 chords -1,-1,0 -1,-1,0\n10 10 10 b 0 chords -1,-1,0 -1,-1,0\n10 10 10 b 3 chords -1,-1,0 -1,-1,0\n10 10 10 b 5 chords -1,-1,0 -1,-1,0\n10 10 10 b 6 chords -1,-1,0 -1,-1,0\norder 3 patterns 3472 unhit 35\nchords 0 candidates 35 valid 31 extensions 24\nchords 1 candidates 0 valid 0 extensions 0\nchords 2 candidates 0 valid 0 extensions 0\n0 1 0 9 b 0 chords 3,2,1 -1,-1,0\n0 1 0 9 b 0 chords 4,3,1 -1,-1,0\norder 4 patterns 71056 unhit 762\nchords 0 candidates 66 valid 66 extensions 0\nchords 1 candidates 10502 valid 129 extensions 2\nchords 2 candidates 330828 valid 0 extensions 0\ntwo triangles on a common piece, placements 11264 valid 0\n"
+    },
+    {
+      "check": "short/cross.cpp",
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "research/boundary030/short/cross.cpp",
+        "-o",
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": ""
+    },
+    {
+      "check": "short/cross.cpp",
+      "argv": [
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": "0 cases 360 calls 864 open 0\n1 cases 16 calls 16 open 0\n2 cases 8 calls 8 open 0\n3 cases 576 calls 12048 open 0\n"
+    },
+    {
+      "check": "short/iso.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/short/iso.py"
+      ],
+      "exit_code": 0,
+      "log": "marked circuit representatives [('Q', 2), ('R', 8), ('S', 4), ('V', 4), ('W', 4), ('X', 4)]\n"
+    },
+    {
+      "check": "doubles/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/doubles/check.py"
+      ],
+      "exit_code": 0,
+      "log": "OB links 100 32-cycle witnesses by clique order []\nOU links 100 32-cycle witnesses by clique order []\nTB links 140 32-cycle witnesses by clique order [(2, 404)]\nTU links 140 32-cycle witnesses by clique order [(2, 72)]\nBB links 200 32-cycle witnesses by clique order [(2, 1708), (3, 96)]\nBU links 200 32-cycle witnesses by clique order [(2, 32)]\nUU links 200 32-cycle witnesses by clique order [(2, 96)]\n"
+    },
+    {
+      "check": "doubles/rings.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/doubles/rings.py"
+      ],
+      "exit_code": 0,
+      "log": "matrices 304 products 41210 first products 34852\nsquares 0 triangle row pairs 88\nUOO 5760 24-cycle witnesses 92 U mark pairs [(0, 3), (0, 4), (1, 2), (1, 3), (2, 4), (2, 7), (3, 5), (3, 6), (3, 7), (4, 6)]\nB square profiles 188942000 balanced 94471000 needing 32 37989192 survivors 0\n"
+    },
+    {
+      "check": "higher/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/higher/check.py"
+      ],
+      "exit_code": 0,
+      "log": "D types 119 40-cycle cases 89 remaining 30 raw 300\n"
+    },
+    {
+      "check": "long/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/long/check.py"
+      ],
+      "exit_code": 0,
+      "log": "All ordered mark pairs and all incoming detours verified.\nsegment bound 39 states 335\nB position 1 passed\nB position 2 passed\nB position 3 passed\nU with short detours 4206\nsegment bound 33 states 2436\nU at order nine 532\nU at order eight 609\n"
+    },
+    {
+      "check": "lengths/check.cpp",
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "research/boundary030/lengths/check.cpp",
+        "-o",
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": ""
+    },
+    {
+      "check": "lengths/check.cpp",
+      "argv": [
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": "order 5 fixed cost 1 remaining words 750\norder 5 fixed cost 2 remaining words 346\norder 5 fixed cost 3 remaining words 1108\norder 5 fixed cost 4 remaining words 352\norder 5 fixed cost 5 remaining words 986\norder 5 fixed cost 6 remaining words 480\norder 5 fixed cost 7 remaining words 744\ntested 42086 including chordless 7628 two-detour tests passed 0\norder 6 fixed cost 1 remaining words 94\norder 6 fixed cost 2 remaining words 972\norder 6 fixed cost 3 remaining words 233\norder 6 fixed cost 4 remaining words 2255\norder 6 fixed cost 5 remaining words 4726\norder 6 fixed cost 6 remaining words 14125\norder 6 fixed cost 7 remaining words 30933\ntested 263733 including chordless 31441 two-detour tests passed 10704\norder 7 ordinary cases 476352 needing detours 0\norder 8 ordinary cases 1428992 needing detours 25006\n"
+    },
+    {
+      "check": "lengths/seven.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/lengths/seven.py"
+      ],
+      "exit_code": 0,
+      "log": "ordered pairs 62 types 13\nclosed states [1, 13, 67, 233, 321, 142, 30]\norder 7 oriented pairs [568, 16692, 62444]\ncost seven, order 7 states [88, 84, 74, 74, 139]\norder 8 oriented pairs [120, 7384, 86028, 217156]\ncost seven, order 8 states [74, 63, 55, 55, 55, 54]\n"
+    },
+    {
+      "check": "selection/check.cpp",
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "research/boundary030/selection/check.cpp",
+        "-o",
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": ""
+    },
+    {
+      "check": "selection/check.cpp",
+      "argv": [
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": "order 5 words 136 patterns 2176 without direct hit 363 flag assignments 8966 placements before deduplication 103814 cores 923 selected extensions 8 unselected extensions 0\norder 6 words 430 patterns 13760 without direct hit 151 flag assignments 61484 placements before deduplication 424384 cores 8505 selected extensions 704 unselected extensions 0\norder 7 words 1300 patterns 83200 without direct hit 0 flag assignments 1744 placements before deduplication 0 cores 0 selected extensions 0 unselected extensions 0\norder 8 words 4435 patterns 567680 without direct hit 0 flag assignments 602253 placements before deduplication 2752 cores 0 selected extensions 0 unselected extensions 0\n"
+    },
+    {
+      "check": "selection/control.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/selection/control.py"
+      ],
+      "exit_code": 0,
+      "log": "intervals 25 vertices checked 200 normalized rate below -1/100\n"
+    },
+    {
+      "check": "chains/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary030/chains/check.py"
+      ],
+      "exit_code": 0,
+      "log": "ten-position states [17, 152, 1203, 6046, 17877, 31842, 41520, 43025, 44315, 47288]\norder 3 final states [4, 30, 100]\norder 4 final states [8, 60, 575]\norder 5 final states [16, 120, 1150]\norder 6 final states [32, 240, 3708]\norder 7 final states [60, 434, 7236]\norder 8 final states [112, 840, 18330]\norder 9 final states [206, 1406, 31360]\norder 10 final states [356, 2612, 62948]\norder 11 final states [586, 3958, 92050]\norder 12 final states [910, 6452, 157724]\norder 13 final states [1360, 8842, 204198]\nmisses {(4, 2): 8, (6, 2): 19}\nprotected misses [((4, 2), 8), ((6, 1), 8), ((6, 2), 22), ((7, 1), 1), ((7, 2), 6)]\none extra meeting 6 1 [('fixed', 8), ('gluings', 46), ('words', 240)]\none extra meeting 6 2 [('fixed', 22), ('gluings', 48), ('words', 1780)]\none extra meeting 7 1 [('fixed', 2), ('gluings', 8), ('words', 480)]\none extra meeting 7 2 [('fixed', 6), ('gluings', 8), ('words', 4560)]\nsix-face test [('cores', 44), ('placements', 5568), ('tilings', 60)]\nshort returns on ring 3 16 rejected\nshort returns on ring 4 32 rejected\nsix-ring geometries 64 cores 26 extensions 0\n"
+    }
+  ]
+}
