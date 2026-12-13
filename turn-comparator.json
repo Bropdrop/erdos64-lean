@@ -1,0 +1,14 @@
+{
+  "challenge_module": "TurnChallenge",
+  "solution_module": "TurnSolution",
+  "theorem_names": [
+    "Erdos64.pentagon_turn_counts",
+    "Erdos64.pentagon_turn_cycle"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

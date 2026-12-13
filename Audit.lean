@@ -102,6 +102,7 @@ import all Erdos64.SignedDetours
 import all Erdos64.ContactStar
 import all Erdos64.ContactSplit
 import all Erdos64.ContactTriangle
+import all Erdos64.TurnSums
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -373,6 +374,10 @@ is introduced by this audit or by the mathematical modules.
 
 #print Erdos64.DetourRing
 #print Erdos64.DetourRing.arc
+#check Erdos64.pentagon_turn_counts
+#print axioms Erdos64.pentagon_turn_counts
+#check Erdos64.pentagon_turn_cycle
+#print axioms Erdos64.pentagon_turn_cycle
 #check Erdos64.contact_star_path
 #print axioms Erdos64.contact_star_path
 #check Erdos64.contact_split_paths
@@ -597,7 +602,8 @@ run_cmd do
     `Erdos64.SignedDetours,
     `Erdos64.ContactStar,
     `Erdos64.ContactSplit,
-    `Erdos64.ContactTriangle]
+    `Erdos64.ContactTriangle,
+    `Erdos64.TurnSums]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
