@@ -1,0 +1,14 @@
+{
+  "challenge_module": "SpacingChallenge",
+  "solution_module": "SpacingSolution",
+  "theorem_names": [
+    "Erdos64.dyadic_spacing",
+    "Erdos64.dyadic_spacing_cycle"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

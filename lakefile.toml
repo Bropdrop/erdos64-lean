@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution"]
 
 [[require]]
 name = "mathlib"
@@ -192,3 +192,9 @@ name = "SeriesChallenge"
 
 [[lean_lib]]
 name = "SeriesSolution"
+
+[[lean_lib]]
+name = "SpacingChallenge"
+
+[[lean_lib]]
+name = "SpacingSolution"
