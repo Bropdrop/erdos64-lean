@@ -1,0 +1,313 @@
+{
+  "branch": "research/odd-descent",
+  "baseline": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+  "formal_inputs": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+  "research_revision": "fae7109f996742a19c59beda1b2811500abd2b05",
+  "status_revision": "2e3e73b5c278c1baaf311d382b11eb6eae43f810",
+  "hosted_formal_run": 49152041840,
+  "full_conjecture": false,
+  "log_and_report_sha256": {
+    "README.md": "3ed467218f31c06352c1748f865687225a55862143621cd4653ea22b1bb3ce66",
+    "affine-comparator-result.json": "f6e17e87f1c2d8a2f4972055697ecea63953443d060b6cd1c5acfbacff287d49",
+    "affine-comparator.log": "340f7921ce6391c48fc2290bf17611bd6cb4808ec5440a4b1373f7f5a4fc589f",
+    "axiom-audit.log": "a6930a0a6b305fa859066aa9d2080f2b19896eaf1334ae442b672b6fd377acaf",
+    "barrier-comparator-result.json": "ebcea483e14e1ba2b6a3aed6d94ecedd9e10746a05a01793a7cc97163bb00d40",
+    "barrier-comparator.log": "5ee2c89a3e84ec430f7d32ea52ae9924acbc805f0d397c77f5e1cf9de96f710e",
+    "boundary024.json": "db7954363a248845df3a2d8be7a3e77c9628a94ce3e2dfa19daaed176903e686",
+    "boundary025.json": "77547b33c29c74d927d2184e3a87ff06a24c13d77b17d83e7ee39293f89acf51",
+    "boundary026.json": "1ca22f8f1cefea2a744a4de6a80c30e857edafd513586f9edff5e6442c060dd3",
+    "boundary027.json": "1b05d0ae515cf622c779a33e50c5880166ae450add140839465556fed602e619",
+    "boundary028.json": "f1386d89bbeae9030c6bb467c8f5474e1153c69aa9bd91201b3931986933e38c",
+    "boundary029.json": "0b248ca6c2705484e92ca04c1863f760bcf5377c5631f613f504dc150b286dcc",
+    "boundary030.json": "cf7c66093e3c857fe51d6a96a6f6a89176a9e34ee38343beb56ca63f2eee7129",
+    "boundary031.json": "887fa5703a3a5e081049e4020e852e98e97aeed83733dc3397c62beaca6b73a1",
+    "boundary032.json": "7be07ffa0ae0a7e7b1a50f8707dfbb737c2a632ff2ab19dccf4fe5d75b07b5f5",
+    "boundary033.json": "0ec84608bc2578876ebdf5eaeb9bcda922a5c6695172c1f1e0efef5770a8d64b",
+    "boundary034.json": "0084a9f6da5581f0f4cbee1a00d6f6e016bd4e2993ecd448e268c5fd2c877886",
+    "check_records.py": "8bd43ac3ede6b0bb4e358f028ff06b435d7a9c999df90b2b4818f38ff6b4f335",
+    "comparator-result.json": "3d6b736b2ef08a5063545bfef445021e54afe6391793f858abe0a8c08986921c",
+    "comparator.log": "7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526",
+    "contact-comparator-result.json": "7d55ada34eae7a191cee17b1129f20eb0b49c5c08db96c313add5db14e5fe762",
+    "contact-comparator.log": "b9e3123c2fde4f4ff8c9f69b34d4163be8614adcd54aadb5f06d36107c6a0b26",
+    "contraction-comparator-result.json": "ee75b13dac5b90744efaa71de2f4389df5909d3f92089f74a6bc290f2b0bfe9b",
+    "contraction-comparator.log": "deef3a8d18b8c11b577e9555a24c395850d2d9a0a646032374e9ac43155c6d11",
+    "descent-comparator-result.json": "f9050f568538ed70e7623c3e1ae1d37adba0becfe9a03f1c44334875b16e03e5",
+    "descent-comparator.log": "094d16e886c8602e1241e3bde5c5c08e34984899771b47007f788e478610fd8c",
+    "exit-comparator-result.json": "56ecd7a3c13a5974cefa4ddd6ec544168bf932ca02f2bc972518438117444361",
+    "exit-comparator.log": "eeb35f73ff36a5fcb753772868b033bc90f79ac9e5224a986b5cc5678459a5da",
+    "fan-comparator-result.json": "b3995650c6e38de7caa4a219be9cf0919eb402aa87e34de71853fb95dcb5a248",
+    "fan-comparator.log": "0575000802f6f561f98ed382af194d316dad1d4030ef8088575d675775af188c",
+    "five-face.log": "b92b28f8a150ff569632e44d46f8b177f4d8469819c8903270638bee08d62019",
+    "five.log": "aef3ff8442cc26dd276f39c3f181016fcc705b6f58d26e00ac376578c9273e30",
+    "identity-comparator-result.json": "b8e7bd99d231f028def1946cf0ef661e6f1fd4906469cfbb41a40b2e917eca6e",
+    "identity-comparator.log": "653fe38bc90b1858059835d4c2ae33471f83555f4ec9d7b337bf41bb7f3fc1e9",
+    "joins-comparator-result.json": "5a8c6bd5f301a8936c7b1f337a3e9b78f236229f28047fa567fab70b1dbfd410",
+    "joins-comparator.log": "1f89d767c0413d56f105ef2590313d35a42ea31fd60bc64823a6ebac6dae0257",
+    "lake-build.log": "30152020ec53bb97b66b30d09eec72ddf8c5ef92d44c13fb540227b4c820b811",
+    "lean-version.log": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+    "marks-comparator-result.json": "e1b8b772214f506207c64012d592b71c7ec93cd33682755b5c8287aef4e928e7",
+    "marks-comparator.log": "b61b17112bf45e5d299f42b9ef0673294ea44f197c67431fbbb0e484c9a61070",
+    "mathlib-cache.log": "f8364f7f27a2c05573f20b2527f5c7b6fb53b5d5662359c0124f05632ec30623",
+    "parity-comparator-result.json": "b47a00b2e613ae5bea8292fb7434323a751381f5078802edd9cdfe3098876b51",
+    "parity-comparator.log": "6ee619a056d48fdbc089a71dfb5fd69c803a130bc53168c2b2b43b1290d650c2",
+    "paths-comparator-result.json": "e0e4e28f35545d8b08a07855e7a8a5b6660d98c10b3d79d681970d2225ae02b7",
+    "paths-comparator.log": "6f778d42b0bf8a1d655c6692d79d899633f88d2fcd332948200629a7fcfea9d6",
+    "pentagon-comparator-result.json": "fb2371aebf7e9b60d857d7b40b798ae1a09dcbbd69b7ee2173438fd62e70b00a",
+    "pentagon-comparator.log": "526d6c20189cf3c0126a856bb94ffa11d4ea0897f3ab1186d56dcfa60eac24cd",
+    "preservation.log": "c616f07c22847468f50b2080e7b2748a7ede525da47c377b3ecd4e587f56fcb4",
+    "replay004.json": "286cf0e575adb7e095655d9bac339948e7ba08fe1ce291383033a743ec0a1a9f",
+    "residual-comparator-result.json": "b15bf0b5097f6a6dfa340c8e7788026a3ad49b427b11b3cb1b33ae590f2315e0",
+    "residual-comparator.log": "92f87d5bd876b9810ddb122c494dc7b1e62f57a474ed1711679a2166447ddae7",
+    "residues-comparator-result.json": "21ea2ba842f8ef6df30c96c59052210a1d377994071ed834040b633f91e4248b",
+    "residues-comparator.log": "8dcfe64e1c933f5e679fc6e332b44eb162851902219467145ac47ac1e3b21f6f",
+    "result.json": "9ddb30ffdde7ac45008225eb06c250f736ad0c6383b6920397c5e49e2b77906f",
+    "return-comparator-result.json": "a56d1f5ab6f9d70c4118b62ee4bb5daaa36842f5443eb982c1799e06761f9870",
+    "return-comparator.log": "7fbfa3a2605230ad36efe68d081180dab0f294ac7674ff1d71b8f9acb17661a6",
+    "route-comparator-result.json": "c9a05bfd9dcc5c609a6621cbabffc392ac8b1fc2fb01d054910b55c27b452631",
+    "route-comparator.log": "21d251d815186daab15a2c104082b0be9b8c1cff73b691a35c36b4e3fb58e468",
+    "selection-comparator-result.json": "8468e72f485265eb87be3a96f227a4bf89d250b3006c7496270463808a836d9a",
+    "selection-comparator.log": "9f8bddb2ae0b34771f2c1a4b5d4e308d0821cd45906a5ba238a284c23e7e9935",
+    "series-comparator-result.json": "9d0207b4c6f60c303b4874b3d7623284f9899e28bc500d21685cf000c3643edd",
+    "series-comparator.log": "5dc9bcf4c92609b105910c92fac279e3cc93ec040660446b84ae39cecd2d78a5",
+    "spacing-comparator-result.json": "d810e12041e0f863f5a607c030a7c096b817cea47efa0d2346c5d7463997dd3e",
+    "spacing-comparator.log": "e80b0c458901ec8fda9d04a9b74d8b787e43c51ec2b77db6fc68c72e564287ec",
+    "switch-comparator-result.json": "2b76d76b59c03ea8010c7a10076454ed6b4e32842e6790e534b5cc760b0a87b4",
+    "switch-comparator.log": "f579787667e9bc0f216cfb459ac6828406131eb3e28302b70a60ba4073d2ba5b",
+    "transfer-comparator-result.json": "6607e5dbebd2df17ae374235601e1c4e0c707903557a1283895b5b57ffda1d80",
+    "transfer-comparator.log": "33ea65e3ba30bba28335265d77f839959b1cf61e987b36cf5c104c4a722f8447",
+    "turn-comparator-result.json": "0121827c2124d696aecb48c486651ab34bd9e53702cc66c3db6033665fdab7a0",
+    "turn-comparator.log": "68665325aa37d966cf3d91c40be514f9d90c020a68e98e4c88642aa5d88d867c"
+  },
+  "additional_source_sha256": {
+    "README.md": "3cb251ed354b2b731516c969d16eb7977ebf19cf9e8e7a8b14db0bfabb6ac079",
+    "docs/CONTINUATION.md": "ba588cac3778e700a63f784b2ac917dbbf59e463219a099b96c3bc203a972999",
+    "research/README.md": "944e482687aa2e0dce0d0fc5a042adc4a2204dc73d072023cf1aa870309d5046",
+    ".github/workflows/ordered.yml": "88e39ed45219ac960f5b117d3728c66c7c821c4b8da7b2b6959cfc9bf1771dbd",
+    ".github/workflows/verify.yml": "568dd397c14c47a1f079e49fd09184334f9ab078fdc98290f2468f1431d700be",
+    "scripts/verify_lean.py": "09bd6e72479bbc865e8a4befd2da5d87747cdf012c51b1e116f4fc3f0edd8358",
+    "scripts/verify_comparator.py": "f65ce8a93a9550b4294f5c2d768d8e191f6ed6e92cb19618ba325a6804320276",
+    "evidence/verify_preservation.py": "f78ace66c9e21243a879c76caa68dbd5c9c3a69ebe419e14192a5bddb9d3c8f1",
+    "evidence/replay_boundary004.py": "f4695355263bb0f000d9c36384785f3c2de169b8244b7e8bc4cacb8887ce0fd8",
+    "research/boundary022/general/five.py": "8003b4e45d8d89249dc29f7b21355d1e0b3af14e4464a23e8632c0378ce5d981",
+    "research/boundary023/five.py": "564375ee7b4a635fa2105fb173e74f6f334c21943604e4a7f76f07e8f4f4edfe",
+    "research/boundary034/README.md": "ce8f7bc6e4fbcdec0ec50df016251afc2e8e396a89aca2e0d27fc4eee677661c",
+    "research/boundary034/extremal/FOREST.md": "226b43364deecb4117d58b90a5b96f2d5c933119834f13e510647cd425d15f20",
+    "research/boundary034/extremal/LINKS.md": "169f740d1b85a67b4eac8119e04c136f5b80fcdc9512f63f1809c536025a7977",
+    "research/boundary034/extremal/README.md": "4b57ace8e32468ee9cc45863e3bc9aecf0076fdfb4c6acfb5ff09a717b25f652",
+    "research/boundary034/extremal/SHARED.md": "472798b4176442012df6f0be822ae6ccca936fb4eb8df354be08f07d91490747",
+    "research/boundary034/matching/README.md": "f3240f4ed0a2b658ed8136fe51a8e54107ecaaab3b49cab8f940f5eba0ac0d0a",
+    "research/boundary034/matching/SWITCHES.md": "3bfe8ff269263480b618cfeea57fd5e4cba9f9bdc6a53f61d36c73a362c2ad4c",
+    "research/boundary034/parity/README.md": "b00ca85be7c9482ba7d7615caff593007b70df0236b1ed7835b86699836db456",
+    "research/boundary034/parity/peel.md": "df2b2e323a8b79c629186f72f8bbe8a61f0166ed1cffc2f5645fb74e63ab62a2",
+    "research/boundary034/parity/unique.md": "a76f335fdb907b29af6f8375c72ae5b01eb19e5a63253a59a87c24af39ea142d",
+    "research/boundary034/rotations/BRIDGE.md": "1fcd2e349229e046a357dc1872a016113c2839a7ddf5a0d5b2472f72a22450ca",
+    "research/boundary034/rotations/EDGE.md": "9a48f7a2524d91cfbfc80e9565da3ae2697d93e52dab2110ed8f2a81319256db",
+    "research/boundary034/rotations/INTERVAL.md": "832ae86e1aaa5827b4ce4d12492482053e9af79a85d412ac666b1ee10a7d517c",
+    "research/boundary034/rotations/README.md": "11494da54ab46f17af22fefbe2f804d6922b4a6e6cf34f8e7fbe5d23be973195",
+    "research/boundary034/separators/README.md": "4ea746dae87f132f19577a6036323745b79edb6d730c327a171d9ee535e50d50",
+    "research/boundary034/surgery/README.md": "f549c4bcc51492f889fa30072808db0dff40156568acf16c6b8f4b6217a90533",
+    "research/boundary034/surgery/triangle.md": "0c547fd68e31d69d4f1d2abf8619d83a9f9bb47995dee3c42f93a8583d60a742"
+  },
+  "commands": [
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/verify_preservation.py",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary004.py --output /tmp/check034/replay004.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 research/boundary022/general/five.py",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 research/boundary023/five.py",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_lean.py --fetch-cache --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target spacing --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target series --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target identity --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target return --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target marks --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target residues --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target joins --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target selection --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target switch --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target exit --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target fan --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target abelian --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target affine --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target contraction --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target paths --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target residual --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target transfer --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target pentagon --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target route --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target parity --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target descent --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target contact --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target turn --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "0e4154b4452b97210530e42d6d027b783f1ee8cb",
+      "command": "python3 scripts/verify_comparator.py --target barrier --output /tmp/final034",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary024.py --output /tmp/check034/boundary024.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary025.py --output /tmp/check034/boundary025.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary026.py --output /tmp/check034/boundary026.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary027.py --output /tmp/check034/boundary027.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary028.py --output /tmp/check034/boundary028.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary029.py --output /tmp/check034/boundary029.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary030.py --output /tmp/check034/boundary030.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary031.py --output /tmp/check034/boundary031.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary032.py --output /tmp/check034/boundary032.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "b76efa191775998ac23dc321e1e2064e9e6cca40",
+      "command": "python3 evidence/replay_boundary033.py --output /tmp/check034/boundary033.json",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "fae7109f996742a19c59beda1b2811500abd2b05",
+      "command": "python3 evidence/replay_boundary034.py --output /tmp/check034/boundary034.json",
+      "exit_code": 0
+    }
+  ]
+}
