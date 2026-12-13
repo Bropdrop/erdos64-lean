@@ -117,6 +117,7 @@ import all Erdos64.TerminalSeries
 import all Erdos64.DyadicSpacing
 import all Erdos64.TerminalSumset
 import all Erdos64.IntervalChain
+import all Erdos64.BridgeReturns
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -439,6 +440,12 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.interval_chain_dyadic
 #check Erdos64.interval_chain_gaps
 #print axioms Erdos64.interval_chain_gaps
+#check Erdos64.bridge_returns
+#print axioms Erdos64.bridge_returns
+#check Erdos64.bridge_cycles
+#print axioms Erdos64.bridge_cycles
+#check Erdos64.bridge_cycle_identity
+#print axioms Erdos64.bridge_cycle_identity
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -682,7 +689,8 @@ run_cmd do
     `Erdos64.TerminalSeries,
     `Erdos64.DyadicSpacing,
     `Erdos64.TerminalSumset,
-    `Erdos64.IntervalChain]
+    `Erdos64.IntervalChain,
+    `Erdos64.BridgeReturns]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
