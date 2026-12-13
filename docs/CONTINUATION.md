@@ -6,6 +6,27 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Missing turns after the multiplicity bound
+
+[Packet 023](../research/boundary023/README.md) forces
+$\lceil n/21\rceil$ uncovered turns in every cubic graph of girth
+ten avoiding 16 and 32, regardless of eleven-cycles. A vertex has
+three turns, so these involve at least $\lceil n/63\rceil$ centers.
+In a cubic one-deficit minimum each such $x,v,y$ requires two simple
+$x,y$ paths outside $v$, of lengths $Q$ and $R-1$ for powers of two
+$Q,R\ge16$. Can the set of turns admitting both paths but no
+dyadic cycle be bounded by less than $n/21$ in such a minimum?
+An upper bound would contradict the missing-turn theorem at this
+girth. Each path is individually simple. Uncontrolled intersections
+prevent concatenating them.
+
+A second target, applicable beyond girth ten, is to find nonnegative
+weights on shortest cycles giving positive coverage with largest
+turn weight at most three times the smallest **at each vertex**.
+The weighted theorem would then force a dyadic cycle at girth $P+2$
+for $P\ge8$ a power of two. Missing turns already preclude those
+weights. Neither test treats arbitrary girths or degrees.
+
 ## After the exterior and shortest-cycle tests
 
 **General problem.** Can the paths forced at uncovered turns in a

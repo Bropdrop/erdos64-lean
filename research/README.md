@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 023](boundary023/README.md) shows that any cubic graph of
+  girth ten with no 16- or 32-cycle has at least $n/21$ turns
+  on no ten-cycle, including in nonbipartite graphs. At girth
+  $P+2$ for powers of two $P\ge8$, full coverage by weighted
+  shortest cycles forces a local weight ratio greater than three
+  unless there is a $2P$- or $4P$-cycle.
 * [Packet 022](boundary022/README.md) restricts overlapping shortest
   cycles without assuming any decomposition. It proves dyadic cycles
   for cubic graphs of girth $P+1$ with all edges covered and cubic

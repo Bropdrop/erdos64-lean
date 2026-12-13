@@ -9,6 +9,22 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## A positive fraction of turns must be missing at girth ten
+
+[Packet 023](research/boundary023/README.md) removes the bipartite
+hypothesis at girth ten. In any finite simple cubic graph on $n$
+vertices of girth ten with neither a 16-cycle nor a 32-cycle, **at
+least $n/21$ unordered pairs of incident edges lie on no ten-cycle**.
+The proof counts how often the same pair can occur. At most five
+ten-cycles can use it, and a missing pair restricts which other
+pairs can occur together. The order is unrestricted.
+
+More generally, let $P\ge8$ be a power of two. In a cubic graph of
+girth $P+2$ avoiding $2P$- and $4P$-cycles, assign nonnegative weights
+to the shortest cycles. If every turn has positive total weight, at
+some vertex one turn has more than three times the weight of another.
+These are written proofs using the five-edge calculation of packet 022.
+
 ## What the 58 missing degrees force
 
 [Packet 021](research/boundary021/README.md) proves a computer-assisted
@@ -532,6 +548,7 @@ python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
 python3 evidence/replay_boundary021.py
 python3 research/boundary022/general/five.py
+python3 research/boundary023/five.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -548,8 +565,8 @@ Packet 011 reruns seven checks of trees, incidence counts and cycle choices.
 Packet 012 regenerates 35 short-chord certificates and checks linked
 twelve-cycle turns and binary line configurations.
 Packet 021 rebuilds both exterior certificates and checks the paired
-circuits and return lengths. The final command verifies 25 symbolic
-cycle lengths for packet 022.
+circuits and return lengths. The last two commands verify 25 symbolic
+cycle lengths for packet 022 and the subcubic five-face example for packet 023.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
