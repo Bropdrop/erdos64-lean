@@ -1,0 +1,35 @@
+name: Verify cyclic order and marked forests
+
+on:
+  push:
+    paths:
+      - 'research/boundary014/**'
+      - 'evidence/replay_boundary014.py'
+      - '.github/workflows/ordered.yml'
+  pull_request:
+    paths:
+      - 'research/boundary014/**'
+      - 'evidence/replay_boundary014.py'
+      - '.github/workflows/ordered.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ordered:
+    name: Rebuild certificates and exhaust finite states
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Regenerate and verify packet 014
+        run: python3 evidence/replay_boundary014.py --output verification/current/boundary014.json
+      - name: Preserve outputs and input digests
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ordered-evidence-${{ github.sha }}
+          path: verification/current/boundary014.json
+          if-no-files-found: error

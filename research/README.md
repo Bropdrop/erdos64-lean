@@ -1,0 +1,25 @@
+# Current research on Erdős 64
+
+The general conjecture is open in this repository. A dyadic cycle
+is simple and has length a power of two at least four.
+
+* [Packet 014](boundary014/README.md) addresses cyclic order. It
+  forces many vertex-disjoint links of one length in the set
+  1, 2, 4, 8. Choosing the most disjoint cycles and minimizing
+  their total length forces compatible arc choices above an explicit
+  threshold. Failure of the projection test at that density would
+  contradict order minimality. The [theta identity](boundary014/THETA.md)
+  eliminates a common odd divisor under a further density condition.
+  The [remaining cases](boundary014/README.md#what-still-fails)
+  concern the actual subset sums and the case of many small blocks.
+* [Packet 013](boundary013/README.md) establishes a linear supply
+  of links of bounded length in every maximal cycle collection of
+  a hypothetical one-deficit minimum, without a degree ceiling.
+* [Packet 012](boundary012/README.md) gives the weighted descent
+  mechanism and separate results for chords and linked twelve-cycles.
+
+The [formal verification archive](../verification/research013/README.md)
+covers the Lean statements through weighted descent. The
+[ordered-link replay](../verification/research014/README.md) is
+separate computer-assisted evidence for packet 014. The universal
+graph arguments of packets 013 and 014 are written proofs.
