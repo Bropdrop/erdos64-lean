@@ -3,6 +3,13 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 024](boundary024/README.md) forces four missing turns
+  per ten-cycle and $2861U\ge729n$ globally in a cubic graph of girth
+  ten with neither a 16- nor a 32-cycle. Exterior paths force at
+  least 1,666 vertices around a particular 52-vertex example under
+  the added exclusion of a 64-cycle. Further results constrain the
+  odd witnesses and the two possible ways to project a binary
+  adjacency solution. Lean verifies forced overlap at general girth.
 * [Packet 023](boundary023/README.md) shows that any cubic graph of
   girth ten with no 16- or 32-cycle has at least $n/21$ turns
   on no ten-cycle, including in nonbipartite graphs. At girth

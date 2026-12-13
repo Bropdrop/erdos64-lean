@@ -9,6 +9,30 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## At least four missing turns on each ten-cycle
+
+[Packet 024](research/boundary024/README.md) proves a stronger
+computer-assisted bound at girth ten. In a finite simple cubic
+graph of order $n$ without 16- or 32-cycles, let $U$ count the
+unordered pairs of incident edges on no ten-cycle. Assuming girth
+ten, every ten-cycle contains the centers of at least four such
+turns. An [integer certificate](research/boundary024/charge/README.md)
+then gives **$2861U\ge729n$**, so $U>n/4$.
+
+The [52-vertex example](research/boundary024/density/README.md)
+admits both required path lengths at every missing turn while
+avoiding every dyadic cycle. It has 34 vertices of degree two.
+A [cubic extension](research/boundary024/exits/README.md) of girth
+ten avoiding 16, 32 and 64 needs at least **1,666 vertices**.
+The [surgery](research/boundary024/surgery/README.md) also forces
+simultaneous conditions on the four neighbors outside an edge in
+a cubic one-deficit minimum.
+
+[Forced overlap in Lean](FanChallenge.lean) verifies the
+shortest-cycle argument for all integers $0<s<P$ at girth $P+s$
+when there is no $2P$-cycle. The counting results above use
+separate written proofs and external checks.
+
 ## A positive fraction of turns must be missing at girth ten
 
 [Packet 023](research/boundary023/README.md) removes the bipartite
@@ -161,8 +185,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research021/README.md)
-covers 2,563 declarations in 104 proof modules and thirteen independent
+The [current verification record](verification/research024/README.md)
+covers 2,626 declarations in 105 proof modules and fourteen independent
 comparisons. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
 when each minimum-odd-part cycle has vertices with other contacts.
@@ -479,6 +503,7 @@ python3 scripts/verify_comparator.py --target descent
 python3 scripts/verify_comparator.py --target contact
 python3 scripts/verify_comparator.py --target turn
 python3 scripts/verify_comparator.py --target barrier
+python3 scripts/verify_comparator.py --target fan
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -488,7 +513,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last thirteen commands run Lean's sandboxed comparator with the release's bundled
+The last fourteen commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -524,7 +549,9 @@ The twelfth pair, `TurnChallenge.lean` and `TurnSolution.lean`,
 covers turn counts and the simple-cycle lift on marked pentagons.
 The thirteenth pair, `BarrierChallenge.lean` and `BarrierSolution.lean`,
 covers exterior walk separation and path packing.
-The proof audit excludes all thirteen independent challenges.
+The fourteenth pair, `FanChallenge.lean` and `FanSolution.lean`,
+covers forced continuation on two overlapping shortest-cycle segments.
+The proof audit excludes all fourteen independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -542,13 +569,14 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research021/check_records.py
+python3 verification/research024/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
 python3 evidence/replay_boundary021.py
 python3 research/boundary022/general/five.py
 python3 research/boundary023/five.py
+python3 evidence/replay_boundary024.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -565,8 +593,10 @@ Packet 011 reruns seven checks of trees, incidence counts and cycle choices.
 Packet 012 regenerates 35 short-chord certificates and checks linked
 twelve-cycle turns and binary line configurations.
 Packet 021 rebuilds both exterior certificates and checks the paired
-circuits and return lengths. The last two commands verify 25 symbolic
-cycle lengths for packet 022 and the subcubic five-face example for packet 023.
+circuits and return lengths. The two `five.py` commands check the 25 symbolic
+cycle lengths in packet 022 and the subcubic five-face example in packet 023.
+Packet 024 verifies the ten-cycle census, the missing-turn weights
+and the exterior-growth certificate.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

@@ -6,6 +6,41 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the ten-cycle census and joint path test
+
+[Packet 024](../research/boundary024/README.md) improves the previous
+$n/21$ to $729n/2861$. **An upper bound of $n/4$ now suffices** in the
+cubic girth-ten branch of the one-deficit minimum. Here $U$ counts
+turns missing from all ten-cycles, and minimality requires all of them
+to admit both exterior lengths. The local version is also useful.
+A proof that some ten-cycle has at most three missing turns centered
+on it would contradict [the contact census](../research/boundary024/density/README.md).
+
+The two exterior paths at one missing turn can coexist at the
+same power. This happens at every missing turn of the 52-vertex
+example, which is subcubic and fails the [all-pairs test](../research/boundary024/exits/README.md).
+The 1,666-vertex lower bound applies only to extensions of that
+particular example. There is no proof that all four-miss cases
+contain it.
+
+**Next joint test.** On a single ten-cycle use the four forced
+misses to compare [the repairs at consecutive edges](../research/boundary024/surgery/README.md).
+A repair across a pair of deleted vertices can give disjoint
+paths on all four remaining contacts. Can such paths avoid
+all forbidden totals while the neighboring repair also has
+to work? If the disjoint alternative fails, track the common
+three-edge continuations through the two-by-two tables. The
+[17-cycle estimates](../research/boundary024/overlap/README.md)
+also force witnesses at least 33 unless many short odd cycles
+are present. They do not currently force these witnesses on
+the same turns as the ten-cycle misses.
+
+For larger girths the [two-step projection](../research/boundary024/minima/README.md)
+gives a second route. A dyadic cycle in the projected graph
+with no pair of consecutive middle labels on any induced cycle
+would lift simply. Finding it is open. None of the counts above
+eliminates the irregular case of the terminal reduction.
+
 ## Missing turns after the multiplicity bound
 
 [Packet 023](../research/boundary023/README.md) forces
