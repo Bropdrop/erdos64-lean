@@ -13,6 +13,8 @@ on:
       - 'research/boundary021/**'
       - 'research/boundary022/**'
       - 'research/boundary023/**'
+      - 'research/boundary026/**'
+      - 'evidence/replay_boundary026.py'
       - 'research/boundary025/**'
       - 'evidence/replay_boundary025.py'
       - 'research/boundary024/**'
@@ -37,6 +39,8 @@ on:
       - 'research/boundary021/**'
       - 'research/boundary022/**'
       - 'research/boundary023/**'
+      - 'research/boundary026/**'
+      - 'evidence/replay_boundary026.py'
       - 'research/boundary025/**'
       - 'evidence/replay_boundary025.py'
       - 'research/boundary024/**'
@@ -86,6 +90,8 @@ jobs:
         run: python3 evidence/replay_boundary024.py --output verification/current/boundary024.json
       - name: Check simultaneous repairs and exterior path choices
         run: python3 evidence/replay_boundary025.py --output verification/current/boundary025.json
+      - name: Verify the triangle-free ten-cycle intersection theorem
+        run: python3 evidence/replay_boundary026.py --output verification/current/boundary026.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -97,4 +103,5 @@ jobs:
             verification/current/boundary021.json
             verification/current/boundary024.json
             verification/current/boundary025.json
+            verification/current/boundary026.json
           if-no-files-found: error
