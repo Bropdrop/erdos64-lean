@@ -1,0 +1,14 @@
+{
+  "challenge_module": "SeriesChallenge",
+  "solution_module": "SeriesSolution",
+  "theorem_names": [
+    "Erdos64.terminal_series",
+    "Erdos64.terminal_series_cycle"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
