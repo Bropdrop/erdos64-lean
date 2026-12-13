@@ -3,6 +3,14 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 016](boundary016/README.md) excludes arbitrary-degree
+  dyadic-free graphs with total degree deficit at most two through
+  order 23. Its [finite certificate](boundary016/finite/README.md)
+  replays 852 subtrees. A stationary walk argument forces bounded
+  dyadic links even with cycles outside the packing. The
+  [inter-block bound](boundary016/stationary/CROSS.md) controls
+  the degree sum of every set meeting all such cross links.
+  New results also cover series of two-edge cuts and uniform factors.
 * [Packet 015](boundary015/README.md) proves that a fixed positive
   density of disjoint links of a common power-of-two length between
   sufficiently long cycles, with bounded multiplicity per pair, forces

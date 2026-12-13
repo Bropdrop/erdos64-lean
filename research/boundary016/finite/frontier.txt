@@ -1,0 +1,852 @@
+cap 23 shared 0 prefix 0 0 0 0 0 0 nodes 3122 leaves 1430 by_step 1 1 1 1 1 1 1 1 1 5 16 57 172 452 840 1034 449 87 1
+cap 23 shared 0 prefix 0 0 0 0 1 0 nodes 3057 leaves 1484 by_step 1 1 1 1 1 1 1 2 2 2 10 43 221 760 1333 559 108 10
+cap 23 shared 0 prefix 0 0 0 0 1 1 nodes 23043 leaves 11843 by_step 1 1 1 1 1 1 1 2 3 6 9 69 299 2212 5254 7803 4647 2409 323
+cap 23 shared 0 prefix 0 1 0 0 0 0 nodes 23634 leaves 11575 by_step 1 1 1 1 1 1 1 3 5 14 38 169 585 1541 3918 8140 6240 2556 418
+cap 23 shared 0 prefix 0 1 0 1 0 0 nodes 52677 leaves 26076 by_step 1 1 1 1 1 1 1 2 3 21 63 353 1426 6591 12838 16004 9632 4829 876 32
+cap 23 shared 0 prefix 0 1 1 0 0 0 nodes 1622 leaves 848 by_step 1 1 1 1 1 1 1 1 3 6 9 19 33 163 396 679 262 44
+cap 23 shared 0 prefix 0 1 1 0 1 0 nodes 280 leaves 132 by_step 1 1 1 1 1 1 1 1 1 2 3 3 7 16 61 108 60 11
+cap 23 shared 0 prefix 0 1 1 0 1 1 nodes 1489 leaves 669 by_step 1 1 1 1 1 1 1 1 1 3 12 30 134 448 514 248 68 23
+cap 23 shared 0 prefix 0 1 1 0 1 2 nodes 1800 leaves 885 by_step 1 1 1 1 1 1 1 1 2 4 7 14 48 197 443 633 320 124
+cap 23 shared 0 prefix 0 1 1 0 1 3 nodes 10044 leaves 5360 by_step 1 1 1 1 1 1 1 1 4 16 32 89 252 1338 3249 3325 1560 171
+cap 23 shared 0 prefix 0 1 1 1 0 0 nodes 2674 leaves 1227 by_step 1 1 1 1 1 1 1 2 3 3 12 32 141 476 784 873 281 41 19
+cap 23 shared 0 prefix 0 1 1 1 0 1 nodes 14867 leaves 7731 by_step 1 1 1 1 1 1 1 4 9 18 53 206 668 2491 5144 4588 1495 165 19
+cap 23 shared 0 prefix 0 1 1 1 1 0 nodes 1832 leaves 1032 by_step 1 1 1 1 1 1 1 2 3 3 3 13 51 274 710 434 308 24
+cap 23 shared 0 prefix 0 1 1 1 1 1 nodes 5322 leaves 2889 by_step 1 1 1 1 1 1 1 4 9 18 18 56 296 867 2245 1424 360 18
+cap 23 shared 0 prefix 0 1 1 1 1 2 nodes 923 leaves 480 by_step 1 1 1 1 1 1 1 2 3 4 4 9 43 138 235 336 120 22
+cap 23 shared 0 prefix 0 1 1 1 1 3 nodes 17541 leaves 9203 by_step 1 1 1 1 1 1 1 3 6 31 74 159 504 2102 5367 6251 2642 378 17
+cap 23 shared 0 prefix 0 1 1 1 1 4 nodes 5927 leaves 3025 by_step 1 1 1 1 1 1 1 7 18 30 50 115 421 1249 2398 1277 326 29
+cap 23 shared 0 prefix 0 1 1 1 1 5 nodes 47767 leaves 24203 by_step 1 1 1 1 1 1 1 7 23 149 416 1364 3252 9671 16027 12714 3628 429 80
+cap 23 shared 0 prefix 1 0 0 0 0 0 nodes 23634 leaves 11575 by_step 1 1 1 1 1 1 1 3 5 14 38 169 585 1541 3918 8140 6240 2556 418
+cap 23 shared 0 prefix 1 0 0 1 0 0 nodes 52677 leaves 26076 by_step 1 1 1 1 1 1 1 2 3 21 63 353 1426 6591 12838 16004 9632 4829 876 32
+cap 23 shared 0 prefix 1 0 1 0 0 0 nodes 1622 leaves 848 by_step 1 1 1 1 1 1 1 1 3 6 9 19 33 163 396 679 262 44
+cap 23 shared 0 prefix 1 0 1 0 1 0 nodes 280 leaves 132 by_step 1 1 1 1 1 1 1 1 1 2 3 3 7 16 61 108 60 11
+cap 23 shared 0 prefix 1 0 1 0 1 1 nodes 1489 leaves 669 by_step 1 1 1 1 1 1 1 1 1 3 12 30 134 448 514 248 68 23
+cap 23 shared 0 prefix 1 0 1 0 1 2 nodes 1800 leaves 885 by_step 1 1 1 1 1 1 1 1 2 4 7 14 48 197 443 633 320 124
+cap 23 shared 0 prefix 1 0 1 0 1 3 nodes 10044 leaves 5360 by_step 1 1 1 1 1 1 1 1 4 16 32 89 252 1338 3249 3325 1560 171
+cap 23 shared 0 prefix 1 0 1 1 0 0 nodes 2674 leaves 1227 by_step 1 1 1 1 1 1 1 2 3 3 12 32 141 476 784 873 281 41 19
+cap 23 shared 0 prefix 1 0 1 1 0 1 nodes 14867 leaves 7731 by_step 1 1 1 1 1 1 1 4 9 18 53 206 668 2491 5144 4588 1495 165 19
+cap 23 shared 0 prefix 1 0 1 1 1 0 nodes 1832 leaves 1032 by_step 1 1 1 1 1 1 1 2 3 3 3 13 51 274 710 434 308 24
+cap 23 shared 0 prefix 1 0 1 1 1 1 nodes 5322 leaves 2889 by_step 1 1 1 1 1 1 1 4 9 18 18 56 296 867 2245 1424 360 18
+cap 23 shared 0 prefix 1 0 1 1 1 2 nodes 923 leaves 480 by_step 1 1 1 1 1 1 1 2 3 4 4 9 43 138 235 336 120 22
+cap 23 shared 0 prefix 1 0 1 1 1 3 nodes 17541 leaves 9203 by_step 1 1 1 1 1 1 1 3 6 31 74 159 504 2102 5367 6251 2642 378 17
+cap 23 shared 0 prefix 1 0 1 1 1 4 nodes 5927 leaves 3025 by_step 1 1 1 1 1 1 1 7 18 30 50 115 421 1249 2398 1277 326 29
+cap 23 shared 0 prefix 1 0 1 1 1 5 nodes 47767 leaves 24203 by_step 1 1 1 1 1 1 1 7 23 149 416 1364 3252 9671 16027 12714 3628 429 80
+cap 23 shared 0 prefix 1 1 0 0 0 0 nodes 8847 leaves 4622 by_step 1 1 1 1 1 1 1 1 3 5 18 40 108 554 1889 3662 2124 411 25
+cap 23 shared 0 prefix 1 1 0 0 0 1 nodes 28363 leaves 15145 by_step 1 1 1 1 1 1 1 2 13 46 97 296 927 2967 5884 11102 5864 1050 108
+cap 23 shared 0 prefix 1 1 1 0 0 0 nodes 8847 leaves 4622 by_step 1 1 1 1 1 1 1 1 3 5 18 40 108 554 1889 3662 2124 411 25
+cap 23 shared 0 prefix 1 1 1 0 0 1 nodes 45899 leaves 25059 by_step 1 1 1 1 1 1 1 2 15 41 123 404 1196 5040 13260 17816 6899 1027 69
+cap 23 shared 0 prefix 1 1 2 0 0 0 nodes 8847 leaves 4622 by_step 1 1 1 1 1 1 1 1 3 5 18 40 108 554 1889 3662 2124 411 25
+cap 23 shared 0 prefix 1 1 2 0 0 1 nodes 28363 leaves 15145 by_step 1 1 1 1 1 1 1 2 13 46 97 296 927 2967 5884 11102 5864 1050 108
+cap 23 shared 0 prefix 1 1 2 1 0 0 nodes 8847 leaves 4622 by_step 1 1 1 1 1 1 1 1 3 5 18 40 108 554 1889 3662 2124 411 25
+cap 23 shared 0 prefix 1 1 2 1 0 1 nodes 45899 leaves 25059 by_step 1 1 1 1 1 1 1 2 15 41 123 404 1196 5040 13260 17816 6899 1027 69
+cap 23 shared 0 prefix 1 1 2 2 0 0 nodes 3195 leaves 1756 by_step 1 1 1 1 1 1 1 2 3 10 16 42 78 290 775 1371 565 36
+cap 23 shared 0 prefix 1 1 2 2 1 0 nodes 1276 leaves 580 by_step 1 1 1 1 1 1 1 3 9 17 43 77 214 362 405 117 22
+cap 23 shared 0 prefix 1 1 2 2 1 1 nodes 6072 leaves 3083 by_step 1 1 1 1 1 1 1 3 9 16 31 102 280 684 1532 2143 1095 170
+cap 23 shared 0 prefix 1 1 2 2 1 2 nodes 21392 leaves 10909 by_step 1 1 1 1 1 1 1 4 21 63 184 389 1286 3454 6422 6113 2894 546 9
+cap 23 shared 0 prefix 1 1 2 2 2 0 nodes 1276 leaves 580 by_step 1 1 1 1 1 1 1 3 9 17 43 77 214 362 405 117 22
+cap 23 shared 0 prefix 1 1 2 2 2 1 nodes 7061 leaves 3555 by_step 1 1 1 1 1 1 1 4 9 16 33 121 330 734 1657 2564 1361 225
+cap 23 shared 0 prefix 1 1 2 2 2 2 nodes 24437 leaves 12358 by_step 1 1 1 1 1 1 1 6 21 63 184 389 1533 4669 7219 6677 3077 583 9
+cap 23 shared 0 prefix 1 1 2 2 3 0 nodes 3195 leaves 1756 by_step 1 1 1 1 1 1 1 2 3 10 16 42 78 290 775 1371 565 36
+cap 23 shared 0 prefix 1 1 2 2 3 1 nodes 6072 leaves 3083 by_step 1 1 1 1 1 1 1 3 9 16 31 102 280 684 1532 2143 1095 170
+cap 23 shared 0 prefix 1 1 2 2 3 2 nodes 33565 leaves 17153 by_step 1 1 1 1 1 1 1 4 21 92 241 449 1517 4246 9368 11114 5847 653 6
+cap 23 shared 0 prefix 1 1 2 2 3 3 nodes 7061 leaves 3555 by_step 1 1 1 1 1 1 1 4 9 16 33 121 330 734 1657 2564 1361 225
+cap 23 shared 0 prefix 1 1 2 2 3 4 nodes 38290 leaves 19426 by_step 1 1 1 1 1 1 1 6 21 92 241 457 1791 5598 10349 12491 6509 722 6
+cap 23 shared 0 prefix 1 1 2 2 3 5 nodes 84864 leaves 42662 by_step 1 1 1 1 1 1 1 12 69 172 397 1107 4237 13485 25311 23915 13645 2437 70
+cap 23 shared 0 prefix 1 1 2 2 3 6 nodes 301168 leaves 151408 by_step 1 1 1 1 1 1 1 10 80 444 1791 5465 14728 55070 103341 84620 30690 4820 102
+cap 23 shared 0 prefix 1 1 3 0 0 0 nodes 15087 leaves 7890 by_step 1 1 1 1 1 1 1 6 15 42 91 329 869 2722 5490 4315 1077 124
+cap 23 shared 0 prefix 1 1 4 0 0 0 nodes 5467 leaves 2981 by_step 1 1 1 1 1 1 1 6 13 13 36 111 459 1434 2309 956 123
+cap 23 shared 0 prefix 1 1 4 0 0 1 nodes 34442 leaves 17367 by_step 1 1 1 1 1 1 1 3 17 54 256 763 1069 4181 9211 11698 6106 1037 40
+cap 23 shared 0 prefix 1 1 4 0 1 0 nodes 2037 leaves 1059 by_step 1 1 1 1 1 1 1 2 5 8 10 18 49 175 526 898 292 47
+cap 23 shared 0 prefix 1 1 4 0 1 1 nodes 11019 leaves 5374 by_step 1 1 1 1 1 1 1 6 17 47 145 304 921 2104 3406 2959 981 122
+cap 23 shared 0 prefix 1 1 4 0 2 0 nodes 2316 leaves 1169 by_step 1 1 1 1 1 1 1 1 5 11 15 42 141 353 810 694 230 7
+cap 23 shared 0 prefix 1 1 4 0 2 1 nodes 11506 leaves 5530 by_step 1 1 1 1 1 1 1 3 23 76 217 376 963 2596 4067 2656 488 34
+cap 23 shared 0 prefix 1 1 4 0 2 2 nodes 14512 leaves 6862 by_step 1 1 1 1 1 1 1 5 31 104 251 445 1122 2629 4279 3721 1698 211 9
+cap 23 shared 0 prefix 1 1 4 0 2 3 nodes 74149 leaves 36171 by_step 1 1 1 1 1 1 1 7 56 252 1095 3527 8360 21092 22874 13241 3298 340
+cap 23 shared 0 prefix 1 1 5 0 0 0 nodes 5467 leaves 2981 by_step 1 1 1 1 1 1 1 6 13 13 36 111 459 1434 2309 956 123
+cap 23 shared 0 prefix 1 1 5 0 0 1 nodes 2037 leaves 1059 by_step 1 1 1 1 1 1 1 2 5 8 10 18 49 175 526 898 292 47
+cap 23 shared 0 prefix 1 1 5 0 0 2 nodes 2316 leaves 1169 by_step 1 1 1 1 1 1 1 1 5 11 15 42 141 353 810 694 230 7
+cap 23 shared 0 prefix 1 1 5 0 0 3 nodes 12913 leaves 6298 by_step 1 1 1 1 1 1 1 3 23 76 171 372 949 2568 4365 3584 759 36
+cap 23 shared 0 prefix 1 1 5 0 1 0 nodes 34442 leaves 17367 by_step 1 1 1 1 1 1 1 3 17 54 256 763 1069 4181 9211 11698 6106 1037 40
+cap 23 shared 0 prefix 1 1 5 0 1 1 nodes 11019 leaves 5374 by_step 1 1 1 1 1 1 1 6 17 47 145 304 921 2104 3406 2959 981 122
+cap 23 shared 0 prefix 1 1 5 0 1 2 nodes 14512 leaves 6862 by_step 1 1 1 1 1 1 1 5 31 104 251 445 1122 2629 4279 3721 1698 211 9
+cap 23 shared 0 prefix 1 1 5 0 1 3 nodes 92368 leaves 44979 by_step 1 1 1 1 1 1 1 7 56 252 1414 4534 10021 25202 27788 17094 5435 558
+cap 23 shared 0 prefix 1 1 6 0 0 0 nodes 15087 leaves 7890 by_step 1 1 1 1 1 1 1 6 15 42 91 329 869 2722 5490 4315 1077 124
+cap 23 shared 0 prefix 1 1 6 1 0 0 nodes 2219 leaves 1152 by_step 1 1 1 1 1 1 1 3 4 8 10 21 82 228 526 940 332 58
+cap 23 shared 0 prefix 1 1 6 1 0 1 nodes 12924 leaves 6563 by_step 1 1 1 1 1 1 1 3 10 44 154 315 703 1985 3612 3541 2241 291 18
+cap 23 shared 0 prefix 1 1 6 1 1 0 nodes 5467 leaves 2981 by_step 1 1 1 1 1 1 1 6 13 13 36 111 459 1434 2309 956 123
+cap 23 shared 0 prefix 1 1 6 1 1 1 nodes 56381 leaves 28374 by_step 1 1 1 1 1 1 1 9 31 110 371 1136 4069 10628 20662 14658 4251 438 11
+cap 23 shared 0 prefix 1 1 6 1 2 0 nodes 3179 leaves 1627 by_step 1 1 1 1 1 1 1 3 5 11 20 80 211 570 1227 788 241 16
+cap 23 shared 0 prefix 1 1 6 1 2 1 nodes 14814 leaves 7507 by_step 1 1 1 1 1 1 1 11 36 81 220 406 1303 3423 5870 2993 440 24
+cap 23 shared 0 prefix 1 1 6 1 2 2 nodes 25534 leaves 12695 by_step 1 1 1 1 1 1 1 9 35 147 335 586 1741 4490 8080 6751 2881 470 2
+cap 23 shared 0 prefix 1 1 6 1 2 3 nodes 114068 leaves 56161 by_step 1 1 1 1 1 1 1 13 65 337 1411 4535 10456 28267 39191 23550 5597 639
+cap 23 shared 0 prefix 1 1 6 2 0 0 nodes 2219 leaves 1152 by_step 1 1 1 1 1 1 1 3 4 8 10 21 82 228 526 940 332 58
+cap 23 shared 0 prefix 1 1 6 2 0 1 nodes 5467 leaves 2981 by_step 1 1 1 1 1 1 1 6 13 13 36 111 459 1434 2309 956 123
+cap 23 shared 0 prefix 1 1 6 2 0 2 nodes 3179 leaves 1627 by_step 1 1 1 1 1 1 1 3 5 11 20 80 211 570 1227 788 241 16
+cap 23 shared 0 prefix 1 1 6 2 0 3 nodes 16306 leaves 8331 by_step 1 1 1 1 1 1 1 11 36 81 170 395 1271 3380 6228 3980 719 28
+cap 23 shared 0 prefix 1 1 6 2 1 0 nodes 12924 leaves 6563 by_step 1 1 1 1 1 1 1 3 10 44 154 315 703 1985 3612 3541 2241 291 18
+cap 23 shared 0 prefix 1 1 6 2 1 1 nodes 56381 leaves 28374 by_step 1 1 1 1 1 1 1 9 31 110 371 1136 4069 10628 20662 14658 4251 438 11
+cap 23 shared 0 prefix 1 1 6 2 1 2 nodes 25534 leaves 12695 by_step 1 1 1 1 1 1 1 9 35 147 335 586 1741 4490 8080 6751 2881 470 2
+cap 23 shared 0 prefix 1 1 6 2 1 3 nodes 146090 leaves 71726 by_step 1 1 1 1 1 1 1 13 65 337 1939 6025 12783 34538 48296 31630 9470 987
+cap 23 shared 0 prefix 1 1 6 3 0 0 nodes 1519 leaves 652 by_step 1 1 1 1 1 1 1 4 13 21 45 157 320 480 364 104 4
+cap 23 shared 0 prefix 1 1 6 3 0 1 nodes 1526 leaves 688 by_step 1 1 1 1 1 1 1 4 9 22 50 102 287 513 395 127 10
+cap 23 shared 0 prefix 1 1 6 3 0 2 nodes 16684 leaves 7739 by_step 1 1 1 1 1 1 1 6 20 69 199 696 1779 3842 5885 3217 840 108 16
+cap 23 shared 0 prefix 1 1 6 3 1 0 nodes 1519 leaves 652 by_step 1 1 1 1 1 1 1 4 13 21 45 157 320 480 364 104 4
+cap 23 shared 0 prefix 1 1 6 3 1 1 nodes 10600 leaves 5085 by_step 1 1 1 1 1 1 1 4 38 156 472 963 2883 4089 1797 191
+cap 23 shared 0 prefix 1 1 6 3 1 2 nodes 17270 leaves 8099 by_step 1 1 1 1 1 1 1 6 19 75 233 592 1366 3414 5926 4183 1377 68 4
+cap 23 shared 0 prefix 1 1 6 3 1 3 nodes 28482 leaves 13022 by_step 1 1 1 1 1 1 1 5 18 125 520 1101 2500 5426 9405 6487 2534 349 5
+cap 23 shared 0 prefix 1 1 6 3 1 4 nodes 148698 leaves 71247 by_step 1 1 1 1 1 1 1 6 22 243 1313 5266 17923 41463 47117 27844 6741 708 45
+cap 23 shared 0 prefix 1 1 6 3 2 0 nodes 1526 leaves 688 by_step 1 1 1 1 1 1 1 4 9 22 50 102 287 513 395 127 10
+cap 23 shared 0 prefix 1 1 6 3 2 1 nodes 17289 leaves 8105 by_step 1 1 1 1 1 1 1 6 19 75 233 598 1367 3439 5975 4152 1346 68 4
+cap 23 shared 0 prefix 1 1 6 3 2 2 nodes 12245 leaves 5724 by_step 1 1 1 1 1 1 1 18 67 212 645 1293 3351 4331 2071 250
+cap 23 shared 0 prefix 1 1 6 3 2 3 nodes 41196 leaves 19528 by_step 1 1 1 1 1 1 1 16 71 249 725 1464 3554 8959 12921 10178 2826 219 7
+cap 23 shared 0 prefix 1 1 6 3 2 4 nodes 195930 leaves 94288 by_step 1 1 1 1 1 1 1 23 120 520 1982 7559 23882 51512 67283 35124 7554 364
+cap 23 shared 0 prefix 1 1 6 3 3 0 nodes 16684 leaves 7739 by_step 1 1 1 1 1 1 1 6 20 69 199 696 1779 3842 5885 3217 840 108 16
+cap 23 shared 0 prefix 1 1 6 3 3 1 nodes 28482 leaves 13022 by_step 1 1 1 1 1 1 1 5 18 125 520 1101 2500 5426 9405 6487 2534 349 5
+cap 23 shared 0 prefix 1 1 6 3 3 2 nodes 175212 leaves 80884 by_step 1 1 1 1 1 1 1 6 22 243 1316 7107 26194 47231 53283 31360 7631 785 27
+cap 23 shared 0 prefix 1 1 6 3 3 3 nodes 41196 leaves 19528 by_step 1 1 1 1 1 1 1 16 71 249 725 1464 3554 8959 12921 10178 2826 219 7
+cap 23 shared 0 prefix 1 1 6 3 3 4 nodes 234979 leaves 109509 by_step 1 1 1 1 1 1 1 23 120 520 2349 10817 33958 60054 77712 40161 8746 500 12
+cap 23 shared 0 prefix 1 1 6 3 3 5 nodes 585898 leaves 275091 by_step 1 1 1 1 1 1 1 25 138 1355 7560 26168 72397 141696 183161 112449 36257 4597 88
+cap 23 shared 0 prefix 1 1 6 3 3 6 nodes 2024845 leaves 978026 by_step 1 1 1 1 1 1 1 21 128 1562 10676 71976 326395 645837 577206 308360 74305 7718 654
+cap 23 shared 0 prefix 2 0 0 0 0 0 nodes 3121 leaves 1430 by_step 1 1 1 1 1 1 1 1 5 16 57 172 452 840 1034 449 87 1
+cap 23 shared 0 prefix 2 0 0 1 0 0 nodes 166 leaves 72 by_step 1 1 1 1 1 1 1 1 1 2 5 12 18 54 51 15
+cap 23 shared 0 prefix 2 0 0 1 0 1 nodes 2896 leaves 1412 by_step 1 1 1 1 1 1 1 1 1 8 38 209 742 1279 508 93 10
+cap 23 shared 0 prefix 2 0 0 1 1 0 nodes 5072 leaves 2642 by_step 1 1 1 1 1 1 1 1 2 3 12 48 320 852 1876 1120 707 124
+cap 23 shared 0 prefix 2 0 0 1 1 1 nodes 17976 leaves 9201 by_step 1 1 1 1 1 1 1 2 4 6 57 251 1892 4402 5927 3527 1702 199
+cap 23 shared 0 prefix 2 0 1 0 0 0 nodes 978 leaves 469 by_step 1 1 1 1 1 1 1 2 2 5 10 20 39 133 269 318 152 21
+cap 23 shared 0 prefix 2 0 1 0 1 0 nodes 210 leaves 90 by_step 1 1 1 1 1 1 1 1 1 2 4 6 13 20 58 49 42 7
+cap 23 shared 0 prefix 2 0 1 0 1 1 nodes 1336 leaves 732 by_step 1 1 1 1 1 1 1 1 2 3 6 16 39 180 440 503 123 16
+cap 23 shared 0 prefix 2 0 1 0 2 0 nodes 1130 leaves 552 by_step 1 1 1 1 1 1 1 2 2 2 5 18 97 308 437 213 38 1
+cap 23 shared 0 prefix 2 0 1 0 2 1 nodes 11315 leaves 6096 by_step 1 1 1 1 1 1 1 3 3 12 32 93 393 2326 4112 3395 840 99
+cap 23 shared 0 prefix 2 0 2 0 0 0 nodes 959 leaves 425 by_step 1 1 1 1 1 1 1 1 1 1 2 12 48 171 247 321 133 15
+cap 23 shared 0 prefix 2 0 2 0 1 0 nodes 3318 leaves 1787 by_step 1 1 1 1 1 1 1 2 5 7 16 57 196 816 1312 794 106
+cap 23 shared 0 prefix 2 0 3 0 0 0 nodes 876 leaves 419 by_step 1 1 1 1 1 1 1 1 1 1 2 6 10 90 247 321 142 48
+cap 23 shared 0 prefix 2 0 3 0 0 1 nodes 1432 leaves 713 by_step 1 1 1 1 1 1 1 2 5 10 14 53 167 359 360 368 78 9
+cap 23 shared 0 prefix 2 0 3 1 0 0 nodes 209 leaves 90 by_step 1 1 1 1 1 1 1 1 2 4 6 13 20 58 49 42 7
+cap 23 shared 0 prefix 2 0 3 1 0 1 nodes 774 leaves 379 by_step 1 1 1 1 1 1 1 1 3 6 14 26 113 211 269 110 14
+cap 23 shared 0 prefix 2 0 3 1 1 0 nodes 667 leaves 348 by_step 1 1 1 1 1 1 1 1 2 2 7 14 38 89 236 233 29 9
+cap 23 shared 0 prefix 2 0 3 1 1 1 nodes 1336 leaves 732 by_step 1 1 1 1 1 1 1 1 2 3 6 16 39 180 440 503 123 16
+cap 23 shared 0 prefix 2 0 3 1 1 2 nodes 6444 leaves 3410 by_step 1 1 1 1 1 1 1 3 12 32 32 93 285 1033 2126 2161 572 88
+cap 23 shared 0 prefix 2 0 3 2 0 0 nodes 294 leaves 138 by_step 1 1 1 1 1 1 1 1 1 1 3 5 17 74 98 69 18
+cap 23 shared 0 prefix 2 0 3 2 1 0 nodes 261 leaves 127 by_step 1 1 1 1 1 1 1 1 1 1 5 10 15 70 89 50 12
+cap 23 shared 0 prefix 2 0 3 2 1 1 nodes 1719 leaves 753 by_step 1 1 1 1 1 1 1 4 8 14 28 94 241 463 543 290 25 2
+cap 23 shared 0 prefix 2 0 3 2 2 0 nodes 116 leaves 45 by_step 1 1 1 1 1 1 1 1 2 2 2 7 13 22 39 20 1
+cap 23 shared 0 prefix 2 0 3 2 2 1 nodes 2052 leaves 999 by_step 1 1 1 1 1 1 1 4 11 21 38 62 324 733 619 203 30
+cap 23 shared 0 prefix 2 0 3 2 3 0 nodes 101 leaves 40 by_step 1 1 1 1 1 1 1 1 1 2 2 9 19 23 32 5
+cap 23 shared 0 prefix 2 0 3 2 3 1 nodes 1044 leaves 434 by_step 1 1 1 1 1 1 1 2 6 17 35 83 211 292 280 106 5
+cap 23 shared 0 prefix 2 0 3 2 3 2 nodes 2330 leaves 1160 by_step 1 1 1 1 1 1 1 4 10 23 39 66 221 599 813 482 66
+cap 23 shared 0 prefix 2 0 3 2 3 3 nodes 24213 leaves 12333 by_step 1 1 1 1 1 1 1 9 32 103 277 853 2247 7443 8660 3967 588 27
+cap 23 shared 0 prefix 2 1 0 0 0 0 nodes 1621 leaves 848 by_step 1 1 1 1 1 1 1 3 6 9 19 33 163 396 679 262 44
+cap 23 shared 0 prefix 2 1 0 0 1 0 nodes 753 leaves 413 by_step 1 1 1 1 1 1 1 1 3 5 7 9 30 85 282 284 31 9
+cap 23 shared 0 prefix 2 1 0 0 1 1 nodes 1800 leaves 885 by_step 1 1 1 1 1 1 1 1 2 4 7 14 48 197 443 633 320 124
+cap 23 shared 0 prefix 2 1 0 0 1 2 nodes 9213 leaves 5071 by_step 1 1 1 1 1 1 1 1 5 14 32 87 252 1347 2487 3422 1359 200
+cap 23 shared 0 prefix 2 1 0 1 0 0 nodes 2881 leaves 1443 by_step 1 1 1 1 1 1 1 1 2 4 6 24 64 208 502 1033 811 186 33
+cap 23 shared 0 prefix 2 1 0 1 0 1 nodes 2615 leaves 1176 by_step 1 1 1 1 1 1 1 2 2 2 8 29 134 395 622 869 439 101 5
+cap 23 shared 0 prefix 2 1 0 1 0 2 nodes 5500 leaves 2971 by_step 1 1 1 1 1 1 1 3 5 15 25 93 358 1377 2277 1138 194 8
+cap 23 shared 0 prefix 2 1 0 1 1 0 nodes 294 leaves 124 by_step 1 1 1 1 1 1 1 1 1 1 2 4 13 32 58 107 51 12 5
+cap 23 shared 0 prefix 2 1 0 1 1 1 nodes 1925 leaves 958 by_step 1 1 1 1 1 1 1 2 3 6 10 22 61 239 571 692 253 44 15
+cap 23 shared 0 prefix 2 1 0 1 1 2 nodes 1673 leaves 828 by_step 1 1 1 1 1 1 1 2 2 4 8 34 96 295 590 514 110 11
+cap 23 shared 0 prefix 2 1 0 1 1 3 nodes 10795 leaves 5587 by_step 1 1 1 1 1 1 1 4 6 20 80 194 740 2150 3946 2801 743 86 18
+cap 23 shared 0 prefix 2 1 0 1 2 0 nodes 568 leaves 236 by_step 1 1 1 1 1 1 1 1 2 4 5 7 27 59 137 120 141 32 26
+cap 23 shared 0 prefix 2 1 0 1 2 1 nodes 782 leaves 376 by_step 1 1 1 1 1 1 1 2 3 3 10 26 70 238 328 80 15
+cap 23 shared 0 prefix 2 1 0 1 2 2 nodes 1717 leaves 835 by_step 1 1 1 1 1 1 1 2 4 15 49 98 219 403 654 255 9 2
+cap 23 shared 0 prefix 2 1 0 1 2 3 nodes 754 leaves 349 by_step 1 1 1 1 1 1 1 2 6 6 9 19 52 129 275 188 43 13 5
+cap 23 shared 0 prefix 2 1 0 1 2 4 nodes 3263 leaves 1650 by_step 1 1 1 1 1 1 1 3 10 19 37 75 228 782 1136 628 261 46 31
+cap 23 shared 0 prefix 2 1 0 1 2 5 nodes 7805 leaves 4094 by_step 1 1 1 1 1 1 1 6 15 35 83 169 589 1685 3331 1688 193 4
+cap 23 shared 0 prefix 2 1 0 1 2 6 nodes 33715 leaves 16947 by_step 1 1 1 1 1 1 1 7 22 76 294 1050 2929 8217 11795 7803 1342 146 27
+cap 23 shared 0 prefix 2 1 1 0 0 0 nodes 8039 leaves 4046 by_step 1 1 1 1 1 1 1 1 4 8 17 73 209 763 1810 3037 1584 375 135 16
+cap 23 shared 0 prefix 2 1 1 0 0 1 nodes 21517 leaves 11094 by_step 1 1 1 1 1 1 1 2 8 20 37 235 1156 4126 7490 6545 1719 147 25
+cap 23 shared 0 prefix 2 1 1 0 1 0 nodes 574 leaves 288 by_step 1 1 1 1 1 1 1 1 2 2 2 3 17 50 168 234 75 13
+cap 23 shared 0 prefix 2 1 1 0 1 1 nodes 1117 leaves 562 by_step 1 1 1 1 1 1 1 1 2 2 4 21 75 143 372 388 89 13
+cap 23 shared 0 prefix 2 1 1 0 1 2 nodes 5952 leaves 2954 by_step 1 1 1 1 1 1 1 2 4 8 17 58 185 683 1620 2208 834 206 104 16
+cap 23 shared 0 prefix 2 1 1 0 1 3 nodes 23214 leaves 11592 by_step 1 1 1 1 1 1 1 4 8 16 89 282 1540 5188 7000 6664 2135 270 11
+cap 23 shared 0 prefix 2 1 1 0 2 0 nodes 1773 leaves 876 by_step 1 1 1 1 1 1 1 1 6 14 18 31 129 372 707 375 109 4
+cap 23 shared 0 prefix 2 1 1 0 2 1 nodes 6883 leaves 3440 by_step 1 1 1 1 1 1 1 1 6 17 17 88 327 1231 2432 2308 428 21
+cap 23 shared 0 prefix 2 1 1 0 2 2 nodes 5931 leaves 3097 by_step 1 1 1 1 1 1 1 2 13 35 55 114 542 1495 2126 1372 169 1
+cap 23 shared 0 prefix 2 1 1 0 2 3 nodes 12119 leaves 6232 by_step 1 1 1 1 1 1 1 2 17 61 75 194 743 2810 4802 2814 556 38
+cap 23 shared 0 prefix 2 1 1 0 2 4 nodes 12647 leaves 6529 by_step 1 1 1 1 1 1 1 2 12 33 53 239 1132 3580 5174 2121 290 4
+cap 23 shared 0 prefix 2 1 1 0 2 5 nodes 87616 leaves 46185 by_step 1 1 1 1 1 1 1 6 49 182 306 1849 6996 25165 32362 17542 3081 71
+cap 23 shared 0 prefix 2 1 2 0 0 0 nodes 214 leaves 98 by_step 1 1 1 1 1 1 1 1 2 4 10 23 44 59 51 13
+cap 23 shared 0 prefix 2 1 2 0 1 0 nodes 808 leaves 416 by_step 1 1 1 1 1 1 1 1 1 2 3 6 43 120 233 310 70 12
+cap 23 shared 0 prefix 2 1 2 0 1 1 nodes 2479 leaves 1279 by_step 1 1 1 1 1 1 1 3 5 16 33 94 177 632 908 525 72 7
+cap 23 shared 0 prefix 2 1 2 1 0 0 nodes 5146 leaves 2668 by_step 1 1 1 1 1 1 1 2 3 6 31 87 479 1338 2058 966 154 15
+cap 23 shared 0 prefix 2 1 2 1 0 1 nodes 8798 leaves 4522 by_step 1 1 1 1 1 1 1 3 13 31 51 142 464 1659 3469 2508 436 15
+cap 23 shared 0 prefix 2 1 2 1 1 0 nodes 950 leaves 480 by_step 1 1 1 1 1 1 1 1 3 5 8 8 38 163 281 270 136 30
+cap 23 shared 0 prefix 2 1 2 1 1 1 nodes 1089 leaves 547 by_step 1 1 1 1 1 1 1 2 3 3 8 24 69 199 465 268 37 4
+cap 23 shared 0 prefix 2 1 2 1 1 2 nodes 2835 leaves 1450 by_step 1 1 1 1 1 1 1 3 10 18 33 65 258 723 1086 505 118 9
+cap 23 shared 0 prefix 2 1 2 1 2 0 nodes 6116 leaves 3316 by_step 1 1 1 1 1 1 1 3 11 25 52 88 230 1014 2286 1732 568 100
+cap 23 shared 0 prefix 2 1 2 1 2 1 nodes 3205 leaves 1607 by_step 1 1 1 1 1 1 1 4 17 30 45 100 346 855 1153 577 71
+cap 23 shared 0 prefix 2 1 2 1 2 2 nodes 12921 leaves 6589 by_step 1 1 1 1 1 1 1 7 45 129 281 550 1185 3753 4519 2093 334 18
+cap 23 shared 0 prefix 2 1 3 0 0 0 nodes 508 leaves 238 by_step 1 1 1 1 1 1 1 1 1 2 4 6 23 92 160 187 25
+cap 23 shared 0 prefix 2 1 3 0 0 1 nodes 3229 leaves 1553 by_step 1 1 1 1 1 1 1 2 7 23 39 144 375 895 1048 592 88 9
+cap 23 shared 0 prefix 2 1 3 1 0 0 nodes 255 leaves 129 by_step 1 1 1 1 1 1 1 1 1 1 1 2 3 16 53 110 45 15
+cap 23 shared 0 prefix 2 1 3 1 0 1 nodes 2372 leaves 1161 by_step 1 1 1 1 1 1 1 2 5 8 14 36 149 401 855 663 201 31
+cap 23 shared 0 prefix 2 1 3 1 0 2 nodes 1009 leaves 485 by_step 1 1 1 1 1 1 1 2 4 4 8 26 76 183 314 304 71 10
+cap 23 shared 0 prefix 2 1 3 1 0 3 nodes 15772 leaves 7827 by_step 1 1 1 1 1 1 1 4 18 32 110 340 1406 3847 6072 3149 739 48
+cap 23 shared 0 prefix 2 1 3 1 1 0 nodes 238 leaves 111 by_step 1 1 1 1 1 1 1 1 1 3 5 6 16 54 92 49 4
+cap 23 shared 0 prefix 2 1 3 1 1 1 nodes 738 leaves 316 by_step 1 1 1 1 1 1 1 1 3 12 12 22 57 125 216 197 72 14
+cap 23 shared 0 prefix 2 1 3 1 1 2 nodes 3399 leaves 1607 by_step 1 1 1 1 1 1 1 3 9 35 73 140 349 908 1211 525 124 15
+cap 23 shared 0 prefix 2 1 3 1 1 3 nodes 1134 leaves 526 by_step 1 1 1 1 1 1 1 2 4 6 13 35 93 222 463 252 36 1
+cap 23 shared 0 prefix 2 1 3 1 1 4 nodes 2609 leaves 1334 by_step 1 1 1 1 1 1 1 2 5 12 28 72 248 654 869 505 193 14
+cap 23 shared 0 prefix 2 1 3 1 1 5 nodes 6759 leaves 3209 by_step 1 1 1 1 1 1 1 2 11 37 79 221 819 1926 2450 1059 144 4
+cap 23 shared 0 prefix 2 1 3 1 1 6 nodes 43142 leaves 21385 by_step 1 1 1 1 1 1 1 7 38 117 439 1847 4953 13948 15041 5798 887 60
+cap 23 shared 0 prefix 2 1 3 2 0 0 nodes 54 leaves 20 by_step 1 1 1 1 1 1 1 1 2 3 5 6 17 13
+cap 23 shared 0 prefix 2 1 3 2 0 1 nodes 242 leaves 103 by_step 1 1 1 1 1 1 1 1 2 3 5 31 77 91 25
+cap 23 shared 0 prefix 2 1 3 2 0 2 nodes 1104 leaves 596 by_step 1 1 1 1 1 1 1 3 6 16 49 102 491 362 65 3
+cap 23 shared 0 prefix 2 1 3 2 1 0 nodes 66 leaves 29 by_step 1 1 1 1 1 1 1 1 1 2 2 4 6 16 16 11
+cap 23 shared 0 prefix 2 1 3 2 1 1 nodes 269 leaves 132 by_step 1 1 1 1 1 1 1 1 1 3 3 9 15 81 115 31 3
+cap 23 shared 0 prefix 2 1 3 2 1 2 nodes 1138 leaves 530 by_step 1 1 1 1 1 1 1 3 6 15 24 44 164 348 428 96 3
+cap 23 shared 0 prefix 2 1 3 2 2 0 nodes 336 leaves 151 by_step 1 1 1 1 1 1 1 3 4 8 23 37 66 73 91 23 1
+cap 23 shared 0 prefix 2 1 3 2 2 1 nodes 669 leaves 281 by_step 1 1 1 1 1 1 1 1 1 6 23 52 110 202 181 75 10 1
+cap 23 shared 0 prefix 2 1 3 2 2 2 nodes 2507 leaves 1115 by_step 1 1 1 1 1 1 1 2 5 20 45 124 317 634 862 410 81
+cap 23 shared 0 prefix 2 1 3 2 2 3 nodes 13837 leaves 6518 by_step 1 1 1 1 1 1 1 4 20 73 286 870 2108 4789 3928 1553 196 3
+cap 23 shared 0 prefix 2 1 3 3 0 0 nodes 595 leaves 246 by_step 1 1 1 1 1 1 1 1 3 7 14 15 56 136 184 124 45 3
+cap 23 shared 0 prefix 2 1 3 3 0 1 nodes 169 leaves 69 by_step 1 1 1 1 1 1 1 2 2 3 3 9 24 41 45 28 5
+cap 23 shared 0 prefix 2 1 3 3 0 2 nodes 2468 leaves 1131 by_step 1 1 1 1 1 1 1 3 8 23 44 85 319 705 875 328 68 3
+cap 23 shared 0 prefix 2 1 3 3 1 0 nodes 12379 leaves 5842 by_step 1 1 1 1 1 1 1 2 7 44 158 314 751 2502 4021 3419 1094 60
+cap 23 shared 0 prefix 2 1 3 3 1 1 nodes 3580 leaves 1699 by_step 1 1 1 1 1 1 1 2 2 13 38 96 334 975 1410 611 92
+cap 23 shared 0 prefix 2 1 3 3 1 2 nodes 13648 leaves 6599 by_step 1 1 1 1 1 1 1 2 6 41 190 190 826 2642 5460 3338 902 44
+cap 23 shared 0 prefix 2 1 3 3 1 3 nodes 33365 leaves 16132 by_step 1 1 1 1 1 1 1 6 23 159 627 1910 4023 11070 11269 3776 477 18
+cap 23 shared 0 prefix 2 1 3 3 2 0 nodes 152 leaves 54 by_step 1 1 1 1 1 1 1 1 2 7 12 14 15 47 37 9 1
+cap 23 shared 0 prefix 2 1 3 3 2 1 nodes 54 leaves 18 by_step 1 1 1 1 1 1 1 1 1 2 2 4 10 18 7 2
+cap 23 shared 0 prefix 2 1 3 3 2 2 nodes 519 leaves 230 by_step 1 1 1 1 1 1 1 1 2 8 12 15 55 113 201 92 13
+cap 23 shared 0 prefix 2 1 3 3 2 3 nodes 1232 leaves 499 by_step 1 1 1 1 1 1 1 3 6 26 45 112 239 404 277 99 14
+cap 23 shared 0 prefix 2 1 3 3 2 4 nodes 250 leaves 122 by_step 1 1 1 1 1 1 1 1 2 4 7 9 18 54 91 54 3
+cap 23 shared 0 prefix 2 1 3 3 2 5 nodes 701 leaves 320 by_step 1 1 1 1 1 1 1 1 3 9 18 25 65 203 240 109 21
+cap 23 shared 0 prefix 2 1 3 3 2 6 nodes 3984 leaves 1817 by_step 1 1 1 1 1 1 1 4 15 44 111 224 493 1135 1405 467 79
+cap 23 shared 0 prefix 2 1 3 3 2 7 nodes 3013 leaves 1551 by_step 1 1 1 1 1 1 1 3 9 29 68 130 293 919 1167 319 69
+cap 23 shared 0 prefix 2 1 3 3 2 8 nodes 6264 leaves 3077 by_step 1 1 1 1 1 1 1 3 13 59 143 271 776 2169 2075 702 46
+cap 23 shared 0 prefix 2 1 3 3 2 9 nodes 34015 leaves 16464 by_step 1 1 1 1 1 1 1 10 54 211 586 1893 6130 11320 10914 2650 239 1
+cap 23 shared 0 prefix 2 1 3 3 3 0 nodes 4671 leaves 1964 by_step 1 1 1 1 1 1 1 2 6 40 156 392 566 841 1370 895 343 53
+cap 23 shared 0 prefix 2 1 3 3 3 1 nodes 946 leaves 389 by_step 1 1 1 1 1 1 1 1 1 9 29 82 107 240 296 146 28
+cap 23 shared 0 prefix 2 1 3 3 3 2 nodes 6153 leaves 2749 by_step 1 1 1 1 1 1 1 2 4 42 222 222 692 1770 2028 1042 122
+cap 23 shared 0 prefix 2 1 3 3 3 3 nodes 17512 leaves 7707 by_step 1 1 1 1 1 1 1 4 16 128 547 2117 4569 4981 3999 1086 58
+cap 23 shared 0 prefix 2 1 3 3 3 4 nodes 2108 leaves 922 by_step 1 1 1 1 1 1 1 2 4 24 70 159 252 371 658 425 108 28
+cap 23 shared 0 prefix 2 1 3 3 3 5 nodes 7729 leaves 3617 by_step 1 1 1 1 1 1 1 2 7 65 263 337 758 1885 2814 1353 230 8
+cap 23 shared 0 prefix 2 1 3 3 3 6 nodes 32815 leaves 14906 by_step 1 1 1 1 1 1 1 4 18 158 778 2340 5588 9561 9709 3950 675 27
+cap 23 shared 0 prefix 2 1 3 3 3 7 nodes 5772 leaves 2608 by_step 1 1 1 1 1 1 1 3 9 55 172 367 724 1753 1852 759 71
+cap 23 shared 0 prefix 2 1 3 3 3 8 nodes 15370 leaves 6913 by_step 1 1 1 1 1 1 1 4 11 97 393 1426 3058 4088 4567 1540 177 2
+cap 23 shared 0 prefix 2 1 3 3 3 9 nodes 56898 leaves 26478 by_step 1 1 1 1 1 1 1 6 38 399 1905 4222 9663 16559 17689 5693 713 4
+cap 23 shared 0 prefix 2 1 3 3 3 10 nodes 192556 leaves 97520 by_step 1 1 1 1 1 1 1 11 66 684 3481 14283 37942 72149 42566 18787 2528 52
+cap 23 shared 0 prefix 3 0 0 0 0 0 nodes 3008 leaves 1671 by_step 1 1 1 1 1 1 1 1 3 5 10 33 93 363 900 1251 311 31
+cap 23 shared 0 prefix 3 0 0 0 1 0 nodes 12563 leaves 6348 by_step 1 1 1 1 1 1 1 4 8 29 89 206 504 2208 4183 3637 1388 299 1
+cap 23 shared 0 prefix 3 0 0 1 0 0 nodes 3859 leaves 2018 by_step 1 1 1 1 1 1 1 1 2 3 6 24 67 315 947 1519 813 144 11
+cap 23 shared 0 prefix 3 0 0 1 1 0 nodes 3859 leaves 2018 by_step 1 1 1 1 1 1 1 1 2 3 6 24 67 315 947 1519 813 144 11
+cap 23 shared 0 prefix 3 0 0 1 1 1 nodes 13191 leaves 6721 by_step 1 1 1 1 1 1 1 11 24 40 82 186 546 1810 4377 4306 1538 225 39
+cap 23 shared 0 prefix 3 0 0 1 2 0 nodes 2801 leaves 1472 by_step 1 1 1 1 1 1 1 2 3 3 8 22 100 252 1059 947 354 44
+cap 23 shared 0 prefix 3 0 0 1 2 1 nodes 8326 leaves 4293 by_step 1 1 1 1 1 1 1 3 4 7 43 167 461 1824 3005 2324 410 66 5
+cap 23 shared 0 prefix 3 0 0 1 3 0 nodes 1370 leaves 733 by_step 1 1 1 1 1 1 1 1 2 6 10 12 39 104 376 540 259 14
+cap 23 shared 0 prefix 3 0 0 1 3 1 nodes 5633 leaves 2729 by_step 1 1 1 1 1 1 1 9 21 51 81 254 526 1063 1771 1356 399 71 24
+cap 23 shared 0 prefix 3 0 0 1 3 2 nodes 9325 leaves 4701 by_step 1 1 1 1 1 1 1 3 4 21 64 167 461 1833 3538 2488 679 58 2
+cap 23 shared 0 prefix 3 0 0 1 3 3 nodes 74250 leaves 36283 by_step 1 1 1 1 1 1 1 13 26 160 610 2833 11001 20736 21299 14134 3258 173
+cap 23 shared 0 prefix 3 0 1 0 0 0 nodes 443 leaves 233 by_step 1 1 1 1 1 1 1 1 1 2 4 10 23 92 163 127 13
+cap 23 shared 0 prefix 3 0 1 0 0 1 nodes 2863 leaves 1453 by_step 1 1 1 1 1 1 1 5 7 23 39 95 229 721 1052 590 84 11
+cap 23 shared 0 prefix 3 0 1 1 0 0 nodes 5147 leaves 2668 by_step 1 1 1 1 1 1 1 1 2 3 6 31 87 479 1338 2058 966 154 15
+cap 23 shared 0 prefix 3 0 1 1 0 1 nodes 8810 leaves 4643 by_step 1 1 1 1 1 1 1 5 16 33 39 98 291 1319 2886 2823 1051 227 15
+cap 23 shared 0 prefix 3 0 1 1 1 0 nodes 1709 leaves 852 by_step 1 1 1 1 1 1 1 1 4 9 25 25 97 250 610 546 129 6
+cap 23 shared 0 prefix 3 0 1 1 1 1 nodes 3895 leaves 1850 by_step 1 1 1 1 1 1 1 6 24 56 129 227 554 901 1300 626 65
+cap 23 shared 0 prefix 3 0 1 1 1 2 nodes 6811 leaves 3539 by_step 1 1 1 1 1 1 1 2 9 22 71 175 401 1480 2704 1636 282 22
+cap 23 shared 0 prefix 3 0 1 1 1 3 nodes 20475 leaves 9808 by_step 1 1 1 1 1 1 1 9 46 110 319 1261 3758 6885 5346 2319 399 16
+cap 23 shared 0 prefix 3 0 2 0 0 0 nodes 8038 leaves 4046 by_step 1 1 1 1 1 1 1 4 8 17 73 209 763 1810 3037 1584 375 135 16
+cap 23 shared 0 prefix 3 0 2 0 1 0 nodes 8038 leaves 4046 by_step 1 1 1 1 1 1 1 4 8 17 73 209 763 1810 3037 1584 375 135 16
+cap 23 shared 0 prefix 3 0 2 0 1 1 nodes 21741 leaves 10961 by_step 1 1 1 1 1 1 1 4 17 59 169 628 1040 3715 7232 6312 2160 278 104 16
+cap 23 shared 0 prefix 3 0 2 0 2 0 nodes 2026 leaves 1068 by_step 1 1 1 1 1 1 1 2 3 3 21 129 318 792 480 252 19
+cap 23 shared 0 prefix 3 0 2 0 2 1 nodes 19496 leaves 10026 by_step 1 1 1 1 1 1 1 6 17 34 214 1027 3808 6698 6065 1467 128 25
+cap 23 shared 0 prefix 3 0 2 0 3 0 nodes 5495 leaves 2702 by_step 1 1 1 1 1 1 1 4 8 31 52 190 466 1456 1713 1173 333 62
+cap 23 shared 0 prefix 3 0 2 0 3 1 nodes 12935 leaves 5778 by_step 1 1 1 1 1 1 1 3 15 59 266 586 2262 2562 3713 2465 810 179 8
+cap 23 shared 0 prefix 3 0 2 0 3 2 nodes 20502 leaves 10343 by_step 1 1 1 1 1 1 1 6 17 88 325 1027 3813 6844 6423 1843 109
+cap 23 shared 0 prefix 3 0 2 0 3 3 nodes 139358 leaves 70778 by_step 1 1 1 1 1 1 1 6 35 129 841 3968 18246 49788 38448 22152 5134 505 99
+cap 23 shared 0 prefix 3 0 3 0 0 0 nodes 664 leaves 318 by_step 1 1 1 1 1 1 1 1 1 3 5 7 27 102 213 259 39
+cap 23 shared 0 prefix 3 0 3 0 1 0 nodes 3812 leaves 1827 by_step 1 1 1 1 1 1 1 2 7 13 63 176 409 962 1356 703 105 9
+cap 23 shared 0 prefix 3 0 3 1 0 0 nodes 64 leaves 24 by_step 1 1 1 1 1 1 1 1 1 2 4 5 6 17 12 9
+cap 23 shared 0 prefix 3 0 3 1 0 1 nodes 1473 leaves 759 by_step 1 1 1 1 1 1 1 2 4 8 30 73 145 623 482 90 8 1
+cap 23 shared 0 prefix 3 0 3 1 1 0 nodes 1117 leaves 482 by_step 1 1 1 1 1 1 1 3 3 10 31 85 191 369 321 94 3
+cap 23 shared 0 prefix 3 0 3 1 2 0 nodes 1474 leaves 639 by_step 1 1 1 1 1 1 1 4 8 18 31 104 229 354 474 213 32
+cap 23 shared 0 prefix 3 0 3 1 2 1 nodes 18842 leaves 8851 by_step 1 1 1 1 1 1 1 10 33 111 270 1039 3274 6419 5218 2121 336 4
+cap 23 shared 0 prefix 3 0 3 2 0 0 nodes 514 leaves 253 by_step 1 1 1 1 1 1 1 2 2 4 5 8 19 70 149 179 54 15
+cap 23 shared 0 prefix 3 0 3 2 1 0 nodes 514 leaves 253 by_step 1 1 1 1 1 1 1 2 2 4 5 8 19 70 149 179 54 15
+cap 23 shared 0 prefix 3 0 3 2 1 1 nodes 6621 leaves 3126 by_step 1 1 1 1 1 1 1 4 15 51 90 192 536 1381 2328 1586 396 35
+cap 23 shared 0 prefix 3 0 3 2 2 0 nodes 283 leaves 130 by_step 1 1 1 1 1 1 1 3 3 6 8 14 25 63 108 44 2
+cap 23 shared 0 prefix 3 0 3 2 2 1 nodes 4864 leaves 2296 by_step 1 1 1 1 1 1 1 3 10 16 48 199 659 1083 1600 999 221 19
+cap 23 shared 0 prefix 3 0 3 2 3 0 nodes 270 leaves 121 by_step 1 1 1 1 1 1 1 2 2 4 10 14 17 34 71 62 42 5
+cap 23 shared 0 prefix 3 0 3 2 3 1 nodes 4420 leaves 2053 by_step 1 1 1 1 1 1 1 4 12 46 118 190 545 1143 1399 739 191 26
+cap 23 shared 0 prefix 3 0 3 2 3 2 nodes 6186 leaves 2912 by_step 1 1 1 1 1 1 1 3 10 16 71 199 748 1315 2038 1366 375 38
+cap 23 shared 0 prefix 3 0 3 2 3 3 nodes 70998 leaves 35361 by_step 1 1 1 1 1 1 1 4 43 120 655 2283 9791 25246 22934 8569 1307 39
+cap 23 shared 0 prefix 3 0 3 3 0 0 nodes 1606 leaves 756 by_step 1 1 1 1 1 1 1 1 2 10 25 29 67 233 515 532 171 14
+cap 23 shared 0 prefix 3 0 3 3 0 1 nodes 11557 leaves 5410 by_step 1 1 1 1 1 1 1 2 8 41 147 321 740 2405 3687 3085 1056 58
+cap 23 shared 0 prefix 3 0 3 3 1 0 nodes 1606 leaves 756 by_step 1 1 1 1 1 1 1 1 2 10 25 29 67 233 515 532 171 14
+cap 23 shared 0 prefix 3 0 3 3 1 1 nodes 2499 leaves 1123 by_step 1 1 1 1 1 1 1 5 8 33 86 158 309 554 880 395 63 1
+cap 23 shared 0 prefix 3 0 3 3 2 0 nodes 11557 leaves 5410 by_step 1 1 1 1 1 1 1 2 8 41 147 321 740 2405 3687 3085 1056 58
+cap 23 shared 0 prefix 3 0 3 3 2 1 nodes 2499 leaves 1123 by_step 1 1 1 1 1 1 1 5 8 33 86 158 309 554 880 395 63 1
+cap 23 shared 0 prefix 3 0 3 3 2 2 nodes 58895 leaves 27674 by_step 1 1 1 1 1 1 1 13 51 311 1326 3129 8024 17932 17777 8274 1931 120
+cap 23 shared 0 prefix 3 0 3 3 3 0 nodes 618 leaves 304 by_step 1 1 1 1 1 1 1 2 2 5 10 21 43 159 263 102 4
+cap 23 shared 0 prefix 3 0 3 3 3 1 nodes 3646 leaves 1581 by_step 1 1 1 1 1 1 1 2 2 11 31 159 574 942 1257 587 74
+cap 23 shared 0 prefix 3 0 3 3 4 0 nodes 462 leaves 191 by_step 1 1 1 1 1 1 1 1 2 10 25 40 48 84 159 78 7 1
+cap 23 shared 0 prefix 3 0 3 3 4 1 nodes 8055 leaves 3639 by_step 1 1 1 1 1 1 1 3 9 45 174 238 898 1912 2594 1618 521 36
+cap 23 shared 0 prefix 3 0 3 3 4 2 nodes 2480 leaves 1013 by_step 1 1 1 1 1 1 1 3 5 29 84 162 492 704 678 272 44
+cap 23 shared 0 prefix 3 0 3 3 4 3 nodes 46060 leaves 23376 by_step 1 1 1 1 1 1 1 4 21 139 578 1235 6128 16151 15125 5639 998 35
+cap 23 shared 0 prefix 3 0 3 3 5 0 nodes 481 leaves 216 by_step 1 1 1 1 1 1 1 1 2 9 23 30 34 104 166 96 9
+cap 23 shared 0 prefix 3 0 3 3 5 1 nodes 1843 leaves 792 by_step 1 1 1 1 1 1 1 6 9 36 107 175 403 604 394 102
+cap 23 shared 0 prefix 3 0 3 3 5 2 nodes 2517 leaves 1011 by_step 1 1 1 1 1 1 1 3 5 29 84 194 492 704 679 283 37
+cap 23 shared 0 prefix 3 0 3 3 5 3 nodes 42619 leaves 21164 by_step 1 1 1 1 1 1 1 9 25 159 566 1829 8083 17346 11531 2741 322 1
+cap 23 shared 0 prefix 3 0 3 3 6 0 nodes 6117 leaves 2600 by_step 1 1 1 1 1 1 1 2 6 36 147 520 1054 1211 2055 924 146 9
+cap 23 shared 0 prefix 3 0 3 3 6 1 nodes 1485 leaves 535 by_step 1 1 1 1 1 1 1 3 6 28 76 249 369 404 245 86 12
+cap 23 shared 0 prefix 3 0 3 3 6 2 nodes 34982 leaves 16205 by_step 1 1 1 1 1 1 1 10 36 252 1242 3683 7122 11452 8478 2378 308 14
+cap 23 shared 0 prefix 3 0 3 3 6 3 nodes 3646 leaves 1581 by_step 1 1 1 1 1 1 1 2 2 11 31 159 574 942 1257 587 74
+cap 23 shared 0 prefix 3 0 3 3 6 4 nodes 50131 leaves 23770 by_step 1 1 1 1 1 1 1 4 21 139 581 2670 8635 16151 15135 5666 1072 50
+cap 23 shared 0 prefix 3 0 3 3 6 5 nodes 48964 leaves 23511 by_step 1 1 1 1 1 1 1 9 25 159 571 2954 9511 19478 12887 2985 365 13
+cap 23 shared 0 prefix 3 0 3 3 6 6 nodes 348597 leaves 182784 by_step 1 1 1 1 1 1 1 15 131 1023 4711 22553 71842 135976 85107 24396 2757 79
+cap 23 shared 0 prefix 3 1 0 0 0 0 nodes 15087 leaves 7890 by_step 1 1 1 1 1 1 1 6 15 42 91 329 869 2722 5490 4315 1077 124
+cap 23 shared 0 prefix 3 1 0 1 0 0 nodes 9217 leaves 4668 by_step 1 1 1 1 1 1 1 2 4 8 12 62 209 738 2170 3483 1914 578 30
+cap 23 shared 0 prefix 3 1 0 1 0 1 nodes 4354 leaves 2054 by_step 1 1 1 1 1 1 1 6 13 13 27 58 218 629 1235 1437 600 111
+cap 23 shared 0 prefix 3 1 0 1 0 2 nodes 18319 leaves 9157 by_step 1 1 1 1 1 1 1 8 21 54 68 280 940 3286 6298 5322 1736 262 37
+cap 23 shared 0 prefix 3 1 0 1 1 0 nodes 307 leaves 134 by_step 1 1 1 1 1 1 1 1 1 2 6 6 17 37 86 90 48 6
+cap 23 shared 0 prefix 3 1 0 1 1 1 nodes 394 leaves 165 by_step 1 1 1 1 1 1 1 2 2 2 3 9 25 50 100 113 60 21
+cap 23 shared 0 prefix 3 1 0 1 1 2 nodes 768 leaves 341 by_step 1 1 1 1 1 1 1 2 3 5 7 13 71 158 252 157 74 19
+cap 23 shared 0 prefix 3 1 0 1 1 3 nodes 2259 leaves 1076 by_step 1 1 1 1 1 1 1 2 4 8 22 50 136 383 745 703 176 23
+cap 23 shared 0 prefix 3 1 0 1 1 4 nodes 890 leaves 429 by_step 1 1 1 1 1 1 1 2 4 6 8 12 44 119 256 305 106 21
+cap 23 shared 0 prefix 3 1 0 1 1 5 nodes 3880 leaves 1929 by_step 1 1 1 1 1 1 1 3 14 27 57 93 188 735 1355 955 367 79
+cap 23 shared 0 prefix 3 1 0 1 2 0 nodes 3394 leaves 1672 by_step 1 1 1 1 1 1 1 2 6 14 38 40 149 389 834 1029 719 167
+cap 23 shared 0 prefix 3 1 0 1 2 1 nodes 1885 leaves 893 by_step 1 1 1 1 1 1 1 6 14 14 26 63 144 442 710 381 60 18
+cap 23 shared 0 prefix 3 1 0 1 2 2 nodes 10073 leaves 4696 by_step 1 1 1 1 1 1 1 8 22 61 175 286 949 2166 3435 2260 635 63 6
+cap 23 shared 0 prefix 3 1 0 1 2 3 nodes 490 leaves 209 by_step 1 1 1 1 1 1 1 2 4 5 9 12 41 108 164 110 25 3
+cap 23 shared 0 prefix 3 1 0 1 2 4 nodes 12585 leaves 6075 by_step 1 1 1 1 1 1 1 4 18 51 166 360 772 2292 4099 3583 1094 138 1
+cap 23 shared 0 prefix 3 1 0 1 2 5 nodes 11400 leaves 5304 by_step 1 1 1 1 1 1 1 12 37 68 197 408 1076 2460 4114 2503 510 8
+cap 23 shared 0 prefix 3 1 0 1 2 6 nodes 59499 leaves 27871 by_step 1 1 1 1 1 1 1 15 61 228 920 2908 7504 16793 17002 11141 2691 229
+cap 23 shared 0 prefix 3 1 1 0 0 0 nodes 1413 leaves 681 by_step 1 1 1 1 1 1 1 3 5 9 16 30 57 253 517 431 77 8
+cap 23 shared 0 prefix 3 1 1 0 1 0 nodes 975 leaves 499 by_step 1 1 1 1 1 1 1 3 5 12 16 38 72 124 389 271 38
+cap 23 shared 0 prefix 3 1 1 0 1 1 nodes 20558 leaves 9047 by_step 1 1 1 1 1 1 1 3 5 46 152 759 2809 4998 5576 5008 1097 98
+cap 23 shared 0 prefix 3 1 1 1 0 0 nodes 1253 leaves 575 by_step 1 1 1 1 1 1 1 1 1 2 13 33 94 235 423 347 81 16
+cap 23 shared 0 prefix 3 1 1 1 0 1 nodes 3439 leaves 1734 by_step 1 1 1 1 1 1 1 7 8 9 22 70 273 734 1174 899 216 20
+cap 23 shared 0 prefix 3 1 1 1 1 0 nodes 1253 leaves 575 by_step 1 1 1 1 1 1 1 1 1 2 13 33 94 235 423 347 81 16
+cap 23 shared 0 prefix 3 1 1 1 1 1 nodes 7323 leaves 3622 by_step 1 1 1 1 1 1 1 4 7 14 39 102 269 728 1834 2393 1581 333 12
+cap 23 shared 0 prefix 3 1 1 1 2 0 nodes 3439 leaves 1734 by_step 1 1 1 1 1 1 1 7 8 9 22 70 273 734 1174 899 216 20
+cap 23 shared 0 prefix 3 1 1 1 2 1 nodes 7323 leaves 3622 by_step 1 1 1 1 1 1 1 4 7 14 39 102 269 728 1834 2393 1581 333 12
+cap 23 shared 0 prefix 3 1 1 1 2 2 nodes 15467 leaves 7385 by_step 1 1 1 1 1 1 1 6 39 89 185 471 1182 2742 4829 4200 1548 157 12
+cap 23 shared 0 prefix 3 1 1 1 3 0 nodes 212 leaves 101 by_step 1 1 1 1 1 1 1 1 2 3 3 8 18 76 57 33 4
+cap 23 shared 0 prefix 3 1 1 1 3 1 nodes 392 leaves 176 by_step 1 1 1 1 1 1 1 5 8 12 22 50 91 152 42 3
+cap 23 shared 0 prefix 3 1 1 1 3 2 nodes 967 leaves 460 by_step 1 1 1 1 1 1 1 3 6 16 25 52 167 347 260 75 9
+cap 23 shared 0 prefix 3 1 1 1 3 3 nodes 4307 leaves 1938 by_step 1 1 1 1 1 1 1 12 25 56 204 552 1047 1254 902 214 34
+cap 23 shared 0 prefix 3 1 1 1 4 0 nodes 1354 leaves 637 by_step 1 1 1 1 1 1 1 2 2 2 8 31 82 275 385 452 92 16
+cap 23 shared 0 prefix 3 1 1 1 4 1 nodes 3068 leaves 1471 by_step 1 1 1 1 1 1 1 4 7 13 25 94 224 627 984 783 272 28
+cap 23 shared 0 prefix 3 1 1 1 4 2 nodes 1115 leaves 558 by_step 1 1 1 1 1 1 1 3 6 10 25 52 169 360 383 91 9
+cap 23 shared 0 prefix 3 1 1 1 4 3 nodes 16033 leaves 7734 by_step 1 1 1 1 1 1 1 5 15 40 113 461 1577 3941 5680 3451 701 42
+cap 23 shared 0 prefix 3 1 1 1 5 0 nodes 1388 leaves 720 by_step 1 1 1 1 1 1 1 7 8 15 16 33 110 333 473 317 69
+cap 23 shared 0 prefix 3 1 1 1 5 1 nodes 4133 leaves 1997 by_step 1 1 1 1 1 1 1 4 7 17 47 94 232 564 1075 1328 631 126 1
+cap 23 shared 0 prefix 3 1 1 1 5 2 nodes 8311 leaves 3731 by_step 1 1 1 1 1 1 1 5 29 76 210 393 1292 2390 2275 1230 344 54 6
+cap 23 shared 0 prefix 3 1 1 1 5 3 nodes 4864 leaves 2232 by_step 1 1 1 1 1 1 1 12 25 72 157 552 1047 1381 1130 408 73
+cap 23 shared 0 prefix 3 1 1 1 5 4 nodes 17168 leaves 8139 by_step 1 1 1 1 1 1 1 5 15 52 181 519 1577 3949 5830 3908 1009 116
+cap 23 shared 0 prefix 3 1 1 1 5 5 nodes 125959 leaves 61139 by_step 1 1 1 1 1 1 1 6 63 193 976 3690 15429 39984 40495 20000 4676 419 21
+cap 23 shared 0 prefix 3 1 2 0 0 0 nodes 9217 leaves 4668 by_step 1 1 1 1 1 1 1 2 4 8 12 62 209 738 2170 3483 1914 578 30
+cap 23 shared 0 prefix 3 1 2 0 0 1 nodes 4354 leaves 2054 by_step 1 1 1 1 1 1 1 6 13 13 27 58 218 629 1235 1437 600 111
+cap 23 shared 0 prefix 3 1 2 0 0 2 nodes 18319 leaves 9157 by_step 1 1 1 1 1 1 1 8 21 54 68 280 940 3286 6298 5322 1736 262 37
+cap 23 shared 0 prefix 3 1 2 0 1 0 nodes 307 leaves 134 by_step 1 1 1 1 1 1 1 1 1 2 6 6 17 37 86 90 48 6
+cap 23 shared 0 prefix 3 1 2 0 1 1 nodes 394 leaves 165 by_step 1 1 1 1 1 1 1 2 2 2 3 9 25 50 100 113 60 21
+cap 23 shared 0 prefix 3 1 2 0 1 2 nodes 768 leaves 341 by_step 1 1 1 1 1 1 1 2 3 5 7 13 71 158 252 157 74 19
+cap 23 shared 0 prefix 3 1 2 0 1 3 nodes 2259 leaves 1076 by_step 1 1 1 1 1 1 1 2 4 8 22 50 136 383 745 703 176 23
+cap 23 shared 0 prefix 3 1 2 0 1 4 nodes 890 leaves 429 by_step 1 1 1 1 1 1 1 2 4 6 8 12 44 119 256 305 106 21
+cap 23 shared 0 prefix 3 1 2 0 1 5 nodes 3880 leaves 1929 by_step 1 1 1 1 1 1 1 3 14 27 57 93 188 735 1355 955 367 79
+cap 23 shared 0 prefix 3 1 2 0 2 0 nodes 3394 leaves 1672 by_step 1 1 1 1 1 1 1 2 6 14 38 40 149 389 834 1029 719 167
+cap 23 shared 0 prefix 3 1 2 0 2 1 nodes 1885 leaves 893 by_step 1 1 1 1 1 1 1 6 14 14 26 63 144 442 710 381 60 18
+cap 23 shared 0 prefix 3 1 2 0 2 2 nodes 10073 leaves 4696 by_step 1 1 1 1 1 1 1 8 22 61 175 286 949 2166 3435 2260 635 63 6
+cap 23 shared 0 prefix 3 1 2 0 2 3 nodes 490 leaves 209 by_step 1 1 1 1 1 1 1 2 4 5 9 12 41 108 164 110 25 3
+cap 23 shared 0 prefix 3 1 2 0 2 4 nodes 12585 leaves 6075 by_step 1 1 1 1 1 1 1 4 18 51 166 360 772 2292 4099 3583 1094 138 1
+cap 23 shared 0 prefix 3 1 2 0 2 5 nodes 11400 leaves 5304 by_step 1 1 1 1 1 1 1 12 37 68 197 408 1076 2460 4114 2503 510 8
+cap 23 shared 0 prefix 3 1 2 0 2 6 nodes 59499 leaves 27871 by_step 1 1 1 1 1 1 1 15 61 228 920 2908 7504 16793 17002 11141 2691 229
+cap 23 shared 0 prefix 3 1 2 1 0 0 nodes 1253 leaves 575 by_step 1 1 1 1 1 1 1 1 1 2 13 33 94 235 423 347 81 16
+cap 23 shared 0 prefix 3 1 2 1 0 1 nodes 3439 leaves 1734 by_step 1 1 1 1 1 1 1 7 8 9 22 70 273 734 1174 899 216 20
+cap 23 shared 0 prefix 3 1 2 1 1 0 nodes 1253 leaves 575 by_step 1 1 1 1 1 1 1 1 1 2 13 33 94 235 423 347 81 16
+cap 23 shared 0 prefix 3 1 2 1 1 1 nodes 7323 leaves 3622 by_step 1 1 1 1 1 1 1 4 7 14 39 102 269 728 1834 2393 1581 333 12
+cap 23 shared 0 prefix 3 1 2 1 2 0 nodes 3439 leaves 1734 by_step 1 1 1 1 1 1 1 7 8 9 22 70 273 734 1174 899 216 20
+cap 23 shared 0 prefix 3 1 2 1 2 1 nodes 7323 leaves 3622 by_step 1 1 1 1 1 1 1 4 7 14 39 102 269 728 1834 2393 1581 333 12
+cap 23 shared 0 prefix 3 1 2 1 2 2 nodes 15467 leaves 7385 by_step 1 1 1 1 1 1 1 6 39 89 185 471 1182 2742 4829 4200 1548 157 12
+cap 23 shared 0 prefix 3 1 2 1 3 0 nodes 212 leaves 101 by_step 1 1 1 1 1 1 1 1 2 3 3 8 18 76 57 33 4
+cap 23 shared 0 prefix 3 1 2 1 3 1 nodes 392 leaves 176 by_step 1 1 1 1 1 1 1 5 8 12 22 50 91 152 42 3
+cap 23 shared 0 prefix 3 1 2 1 3 2 nodes 967 leaves 460 by_step 1 1 1 1 1 1 1 3 6 16 25 52 167 347 260 75 9
+cap 23 shared 0 prefix 3 1 2 1 3 3 nodes 4307 leaves 1938 by_step 1 1 1 1 1 1 1 12 25 56 204 552 1047 1254 902 214 34
+cap 23 shared 0 prefix 3 1 2 1 4 0 nodes 1354 leaves 637 by_step 1 1 1 1 1 1 1 2 2 2 8 31 82 275 385 452 92 16
+cap 23 shared 0 prefix 3 1 2 1 4 1 nodes 3068 leaves 1471 by_step 1 1 1 1 1 1 1 4 7 13 25 94 224 627 984 783 272 28
+cap 23 shared 0 prefix 3 1 2 1 4 2 nodes 1115 leaves 558 by_step 1 1 1 1 1 1 1 3 6 10 25 52 169 360 383 91 9
+cap 23 shared 0 prefix 3 1 2 1 4 3 nodes 16033 leaves 7734 by_step 1 1 1 1 1 1 1 5 15 40 113 461 1577 3941 5680 3451 701 42
+cap 23 shared 0 prefix 3 1 2 1 5 0 nodes 1388 leaves 720 by_step 1 1 1 1 1 1 1 7 8 15 16 33 110 333 473 317 69
+cap 23 shared 0 prefix 3 1 2 1 5 1 nodes 4133 leaves 1997 by_step 1 1 1 1 1 1 1 4 7 17 47 94 232 564 1075 1328 631 126 1
+cap 23 shared 0 prefix 3 1 2 1 5 2 nodes 8311 leaves 3731 by_step 1 1 1 1 1 1 1 5 29 76 210 393 1292 2390 2275 1230 344 54 6
+cap 23 shared 0 prefix 3 1 2 1 5 3 nodes 4864 leaves 2232 by_step 1 1 1 1 1 1 1 12 25 72 157 552 1047 1381 1130 408 73
+cap 23 shared 0 prefix 3 1 2 1 5 4 nodes 17168 leaves 8139 by_step 1 1 1 1 1 1 1 5 15 52 181 519 1577 3949 5830 3908 1009 116
+cap 23 shared 0 prefix 3 1 2 1 5 5 nodes 125959 leaves 61139 by_step 1 1 1 1 1 1 1 6 63 193 976 3690 15429 39984 40495 20000 4676 419 21
+cap 23 shared 0 prefix 3 1 2 2 0 0 nodes 19881 leaves 9228 by_step 1 1 1 1 1 1 1 3 5 19 78 209 592 1834 4554 6457 4492 1416 215
+cap 23 shared 0 prefix 3 1 2 2 0 1 nodes 6933 leaves 3393 by_step 1 1 1 1 1 1 1 2 9 16 42 77 249 610 1592 2303 1433 494 99
+cap 23 shared 0 prefix 3 1 2 2 0 2 nodes 7495 leaves 3771 by_step 1 1 1 1 1 1 1 2 9 27 42 77 253 667 1767 2712 1599 329 4
+cap 23 shared 0 prefix 3 1 2 2 0 3 nodes 57365 leaves 27157 by_step 1 1 1 1 1 1 1 4 27 105 538 1119 2446 8433 16079 16841 8545 2786 435
+cap 23 shared 0 prefix 3 1 2 2 1 0 nodes 6933 leaves 3393 by_step 1 1 1 1 1 1 1 2 9 16 42 77 249 610 1592 2303 1433 494 99
+cap 23 shared 0 prefix 3 1 2 2 1 1 nodes 19180 leaves 9186 by_step 1 1 1 1 1 1 1 15 55 89 245 435 1402 3597 5976 5145 2030 175 9
+cap 23 shared 0 prefix 3 1 2 2 2 0 nodes 7495 leaves 3771 by_step 1 1 1 1 1 1 1 2 9 27 42 77 253 667 1767 2712 1599 329 4
+cap 23 shared 0 prefix 3 1 2 2 2 1 nodes 20093 leaves 9803 by_step 1 1 1 1 1 1 1 15 55 158 245 435 1402 3633 6266 5612 2093 163 9
+cap 23 shared 0 prefix 3 1 2 2 3 0 nodes 57365 leaves 27157 by_step 1 1 1 1 1 1 1 4 27 105 538 1119 2446 8433 16079 16841 8545 2786 435
+cap 23 shared 0 prefix 3 1 2 2 3 1 nodes 19180 leaves 9186 by_step 1 1 1 1 1 1 1 15 55 89 245 435 1402 3597 5976 5145 2030 175 9
+cap 23 shared 0 prefix 3 1 2 2 3 2 nodes 20093 leaves 9803 by_step 1 1 1 1 1 1 1 15 55 158 245 435 1402 3633 6266 5612 2093 163 9
+cap 23 shared 0 prefix 3 1 2 2 3 3 nodes 258039 leaves 119279 by_step 1 1 1 1 1 1 1 24 162 774 4538 10270 27049 68147 76630 50988 17540 1862 48
+cap 23 shared 0 prefix 3 1 2 2 4 0 nodes 631 leaves 273 by_step 1 1 1 1 1 1 1 3 3 4 8 18 36 101 189 207 46 9
+cap 23 shared 0 prefix 3 1 2 2 4 1 nodes 1000 leaves 460 by_step 1 1 1 1 1 1 1 4 8 12 25 44 87 267 311 210 21 4
+cap 23 shared 0 prefix 3 1 2 2 4 2 nodes 3200 leaves 1447 by_step 1 1 1 1 1 1 1 4 10 22 45 110 228 550 1054 924 223 23
+cap 23 shared 0 prefix 3 1 2 2 4 3 nodes 9342 leaves 4276 by_step 1 1 1 1 1 1 1 5 27 51 147 441 1112 1864 3006 1927 613 135 7
+cap 23 shared 0 prefix 3 1 2 2 5 0 nodes 652 leaves 288 by_step 1 1 1 1 1 1 1 3 3 6 8 18 36 99 200 218 45 9
+cap 23 shared 0 prefix 3 1 2 2 5 1 nodes 1032 leaves 482 by_step 1 1 1 1 1 1 1 4 8 16 25 44 87 267 338 215 17 4
+cap 23 shared 0 prefix 3 1 2 2 5 2 nodes 3485 leaves 1586 by_step 1 1 1 1 1 1 1 4 11 25 45 116 257 591 1206 1004 196 23
+cap 23 shared 0 prefix 3 1 2 2 5 3 nodes 9788 leaves 4513 by_step 1 1 1 1 1 1 1 5 27 62 147 441 1112 1883 3174 2138 649 136 7
+cap 23 shared 0 prefix 3 1 2 2 6 0 nodes 10463 leaves 4640 by_step 1 1 1 1 1 1 1 4 8 24 106 203 613 1225 2797 3151 1800 473 52
+cap 23 shared 0 prefix 3 1 2 2 6 1 nodes 2175 leaves 1001 by_step 1 1 1 1 1 1 1 3 9 15 38 55 126 342 565 694 298 23
+cap 23 shared 0 prefix 3 1 2 2 6 2 nodes 2486 leaves 1206 by_step 1 1 1 1 1 1 1 3 9 22 38 55 126 360 656 828 351 31
+cap 23 shared 0 prefix 3 1 2 2 6 3 nodes 26018 leaves 11613 by_step 1 1 1 1 1 1 1 5 26 103 526 1149 3213 6162 7944 4935 1744 202 2
+cap 23 shared 0 prefix 3 1 2 2 6 4 nodes 3316 leaves 1481 by_step 1 1 1 1 1 1 1 3 9 18 41 103 249 533 1026 892 356 78 1
+cap 23 shared 0 prefix 3 1 2 2 6 5 nodes 3642 leaves 1632 by_step 1 1 1 1 1 1 1 3 10 24 41 109 279 583 1206 982 329 68 1
+cap 23 shared 0 prefix 3 1 2 2 6 6 nodes 46171 leaves 21187 by_step 1 1 1 1 1 1 1 5 24 136 615 1593 4141 9424 14657 11193 3718 606 52
+cap 23 shared 0 prefix 3 1 2 2 6 7 nodes 2051 leaves 875 by_step 1 1 1 1 1 1 1 3 21 27 41 90 177 440 709 450 83 3
+cap 23 shared 0 prefix 3 1 2 2 6 8 nodes 17713 leaves 7684 by_step 1 1 1 1 1 1 1 5 40 103 385 959 1998 3755 5839 3563 1004 55
+cap 23 shared 0 prefix 3 1 2 2 6 9 nodes 18144 leaves 7955 by_step 1 1 1 1 1 1 1 5 40 158 385 959 1998 3727 5887 3887 1030 61
+cap 23 shared 0 prefix 3 1 2 2 6 10 nodes 163215 leaves 77384 by_step 1 1 1 1 1 1 1 6 65 401 2468 7101 23725 47497 42153 27770 10577 1425 20
+cap 23 shared 0 prefix 3 1 2 2 7 0 nodes 411 leaves 178 by_step 1 1 1 1 1 1 1 2 8 9 10 10 26 59 120 120 38 2
+cap 23 shared 0 prefix 3 1 2 2 7 1 nodes 1039 leaves 485 by_step 1 1 1 1 1 1 1 9 20 22 24 46 124 246 300 205 36
+cap 23 shared 0 prefix 3 1 2 2 7 2 nodes 2051 leaves 875 by_step 1 1 1 1 1 1 1 3 21 27 41 90 177 440 709 450 83 3
+cap 23 shared 0 prefix 3 1 2 2 7 3 nodes 17503 leaves 7969 by_step 1 1 1 1 1 1 1 18 73 112 311 955 2487 5128 5020 2834 530 28
+cap 23 shared 0 prefix 3 1 2 2 8 0 nodes 2327 leaves 1030 by_step 1 1 1 1 1 1 1 2 11 25 85 108 156 427 683 559 203 52 9
+cap 23 shared 0 prefix 3 1 2 2 8 1 nodes 8776 leaves 3802 by_step 1 1 1 1 1 1 1 15 62 132 442 612 1209 2394 2361 1312 225 5
+cap 23 shared 0 prefix 3 1 2 2 8 2 nodes 17567 leaves 7760 by_step 1 1 1 1 1 1 1 5 40 103 379 751 1997 3750 5811 3567 1065 92
+cap 23 shared 0 prefix 3 1 2 2 8 3 nodes 142896 leaves 68222 by_step 1 1 1 1 1 1 1 25 152 459 1892 6205 21230 44964 43209 19643 4778 322 10
+cap 23 shared 0 prefix 3 1 2 2 9 0 nodes 2387 leaves 1062 by_step 1 1 1 1 1 1 1 2 11 42 85 108 156 419 674 579 209 86 9
+cap 23 shared 0 prefix 3 1 2 2 9 1 nodes 8808 leaves 3767 by_step 1 1 1 1 1 1 1 15 62 226 442 612 1209 2394 2321 1304 211 5
+cap 23 shared 0 prefix 3 1 2 2 9 2 nodes 17998 leaves 8027 by_step 1 1 1 1 1 1 1 5 40 158 379 751 1997 3722 5859 3888 1097 95
+cap 23 shared 0 prefix 3 1 2 2 9 3 nodes 143149 leaves 68254 by_step 1 1 1 1 1 1 1 25 152 628 1892 6205 21230 44964 43144 19749 4821 322 10
+cap 23 shared 0 prefix 3 1 2 2 10 0 nodes 24996 leaves 10856 by_step 1 1 1 1 1 1 1 4 27 99 532 1531 2845 3966 6899 5591 2759 683 53
+cap 23 shared 0 prefix 3 1 2 2 10 1 nodes 6750 leaves 2907 by_step 1 1 1 1 1 1 1 11 41 65 209 435 712 1623 1899 1265 407 72 4
+cap 23 shared 0 prefix 3 1 2 2 10 2 nodes 7053 leaves 3100 by_step 1 1 1 1 1 1 1 11 41 120 209 435 712 1623 1977 1377 475 62 4
+cap 23 shared 0 prefix 3 1 2 2 10 3 nodes 109135 leaves 49951 by_step 1 1 1 1 1 1 1 19 117 588 3503 9647 18483 33791 28341 11512 2830 297
+cap 23 shared 0 prefix 3 1 2 2 10 4 nodes 9342 leaves 4276 by_step 1 1 1 1 1 1 1 5 27 51 147 441 1112 1864 3006 1927 613 135 7
+cap 23 shared 0 prefix 3 1 2 2 10 5 nodes 9788 leaves 4513 by_step 1 1 1 1 1 1 1 5 27 62 147 441 1112 1883 3174 2138 649 136 7
+cap 23 shared 0 prefix 3 1 2 2 10 6 nodes 163006 leaves 77254 by_step 1 1 1 1 1 1 1 6 65 401 2468 8140 20809 47497 42157 27828 11141 2377 110
+cap 23 shared 0 prefix 3 1 2 2 10 7 nodes 17503 leaves 7969 by_step 1 1 1 1 1 1 1 18 73 112 311 955 2487 5128 5020 2834 530 28
+cap 23 shared 0 prefix 3 1 2 2 10 8 nodes 163011 leaves 75480 by_step 1 1 1 1 1 1 1 25 152 459 2241 8952 27463 50891 47159 20563 4754 337 8
+cap 23 shared 0 prefix 3 1 2 2 10 9 nodes 163205 leaves 75485 by_step 1 1 1 1 1 1 1 25 152 628 2241 8952 27463 50891 47092 20619 4790 337 8
+cap 23 shared 0 prefix 3 1 2 2 10 10 nodes 975427 leaves 499121 by_step 1 1 1 1 1 1 1 28 263 1957 13421 62289 186094 368133 241302 81275 18768 1890
+cap 23 shared 0 prefix 3 1 3 0 0 0 nodes 4291 leaves 2053 by_step 1 1 1 1 1 1 1 3 3 15 36 74 168 507 1211 1422 719 120 6
+cap 23 shared 0 prefix 3 1 3 0 0 1 nodes 784 leaves 344 by_step 1 1 1 1 1 1 1 2 3 4 6 16 69 199 248 168 57 5
+cap 23 shared 0 prefix 3 1 3 0 0 2 nodes 5166 leaves 2536 by_step 1 1 1 1 1 1 1 4 14 49 107 130 416 1305 1983 984 158 9
+cap 23 shared 0 prefix 3 1 3 0 1 0 nodes 2228 leaves 1092 by_step 1 1 1 1 1 1 1 1 4 8 17 68 171 544 747 560 95 6
+cap 23 shared 0 prefix 3 1 3 0 1 1 nodes 673 leaves 325 by_step 1 1 1 1 1 1 1 1 4 8 8 43 119 272 156 49 6
+cap 23 shared 0 prefix 3 1 3 0 1 2 nodes 3716 leaves 1851 by_step 1 1 1 1 1 1 1 2 10 21 41 108 393 1063 1254 693 118 6
+cap 23 shared 0 prefix 3 1 3 0 1 3 nodes 5178 leaves 2421 by_step 1 1 1 1 1 1 1 4 18 37 174 426 955 1427 1462 583 85
+cap 23 shared 0 prefix 3 1 3 0 2 0 nodes 81 leaves 35 by_step 1 1 1 1 1 1 1 1 1 1 1 2 6 10 33 18 1
+cap 23 shared 0 prefix 3 1 3 0 2 1 nodes 371 leaves 162 by_step 1 1 1 1 1 1 1 2 4 8 14 14 32 81 127 70 12
+cap 23 shared 0 prefix 3 1 3 0 2 2 nodes 231 leaves 94 by_step 1 1 1 1 1 1 1 2 2 2 3 13 30 60 66 42 4
+cap 23 shared 0 prefix 3 1 3 0 2 3 nodes 2513 leaves 1146 by_step 1 1 1 1 1 1 1 2 4 12 24 149 436 873 628 341 37
+cap 23 shared 0 prefix 3 1 3 0 3 0 nodes 207 leaves 91 by_step 1 1 1 1 1 1 1 2 2 4 5 6 7 19 51 75 26 3
+cap 23 shared 0 prefix 3 1 3 0 3 1 nodes 135 leaves 61 by_step 1 1 1 1 1 1 1 1 1 1 1 2 11 34 61 16
+cap 23 shared 0 prefix 3 1 3 0 3 2 nodes 290 leaves 134 by_step 1 1 1 1 1 1 1 2 3 7 9 10 25 83 100 37 7
+cap 23 shared 0 prefix 3 1 3 0 3 3 nodes 724 leaves 312 by_step 1 1 1 1 1 1 1 4 6 11 16 32 65 157 251 152 22 1
+cap 23 shared 0 prefix 3 1 3 0 3 4 nodes 304 leaves 137 by_step 1 1 1 1 1 1 1 2 3 4 5 12 19 68 110 63 11
+cap 23 shared 0 prefix 3 1 3 0 3 5 nodes 3089 leaves 1340 by_step 1 1 1 1 1 1 1 4 13 28 56 203 436 768 1018 464 81 11
+cap 23 shared 0 prefix 3 1 3 0 4 0 nodes 1277 leaves 534 by_step 1 1 1 1 1 1 1 3 3 17 44 81 150 265 403 248 47 9
+cap 23 shared 0 prefix 3 1 3 0 4 1 nodes 497 leaves 240 by_step 1 1 1 1 1 1 1 2 5 6 12 26 55 161 179 43 1
+cap 23 shared 0 prefix 3 1 3 0 4 2 nodes 2625 leaves 1005 by_step 1 1 1 1 1 1 1 4 16 62 155 369 466 775 583 168 20
+cap 23 shared 0 prefix 3 1 3 0 4 3 nodes 221 leaves 101 by_step 1 1 1 1 1 1 1 4 4 4 7 18 41 64 61 11
+cap 23 shared 0 prefix 3 1 3 0 4 4 nodes 2311 leaves 1077 by_step 1 1 1 1 1 1 1 7 19 38 103 283 723 742 369 20
+cap 23 shared 0 prefix 3 1 3 0 4 5 nodes 7455 leaves 3315 by_step 1 1 1 1 1 1 1 5 17 76 191 444 1292 2327 2306 746 44
+cap 23 shared 0 prefix 3 1 3 0 4 6 nodes 2627 leaves 1151 by_step 1 1 1 1 1 1 1 5 15 27 60 161 481 812 875 179 5
+cap 23 shared 0 prefix 3 1 3 0 4 7 nodes 38918 leaves 19444 by_step 1 1 1 1 1 1 1 6 38 198 522 1690 8530 16054 9271 2348 245 9
+cap 23 shared 0 prefix 3 1 4 0 0 0 nodes 124 leaves 52 by_step 1 1 1 1 1 1 1 1 4 4 4 5 12 30 37 18 2
+cap 23 shared 0 prefix 3 1 4 0 0 1 nodes 552 leaves 248 by_step 1 1 1 1 1 1 1 1 4 4 9 56 149 186 105 26 5
+cap 23 shared 0 prefix 3 1 4 0 0 2 nodes 200 leaves 75 by_step 1 1 1 1 1 1 1 1 2 6 6 18 37 54 46 20 3
+cap 23 shared 0 prefix 3 1 4 0 0 3 nodes 1225 leaves 612 by_step 1 1 1 1 1 1 1 1 2 6 13 79 215 477 367 52 6
+cap 23 shared 0 prefix 3 1 4 0 0 4 nodes 2259 leaves 1046 by_step 1 1 1 1 1 1 1 3 10 18 29 80 308 641 686 390 75 12
+cap 23 shared 0 prefix 3 1 4 0 0 5 nodes 13863 leaves 6992 by_step 1 1 1 1 1 1 1 6 20 36 187 559 2646 4876 3854 1398 256 18
+cap 23 shared 0 prefix 3 1 4 0 1 0 nodes 671 leaves 300 by_step 1 1 1 1 1 1 1 2 2 8 8 13 61 161 216 142 44 7
+cap 23 shared 0 prefix 3 1 4 0 1 1 nodes 1126 leaves 509 by_step 1 1 1 1 1 1 1 3 5 9 16 36 112 233 421 211 69 4
+cap 23 shared 0 prefix 3 1 4 0 1 2 nodes 2714 leaves 1261 by_step 1 1 1 1 1 1 1 4 11 34 65 146 286 750 955 392 59 5
+cap 23 shared 0 prefix 3 1 4 0 2 0 nodes 3556 leaves 1715 by_step 1 1 1 1 1 1 1 4 8 16 16 48 125 536 1032 1035 582 132 15
+cap 23 shared 0 prefix 3 1 4 0 2 1 nodes 977 leaves 422 by_step 1 1 1 1 1 1 1 3 5 9 15 27 90 201 275 244 86 15
+cap 23 shared 0 prefix 3 1 4 0 2 2 nodes 12407 leaves 6081 by_step 1 1 1 1 1 1 1 14 47 83 158 389 1308 3003 5033 2177 185 3
+cap 23 shared 0 prefix 3 1 4 0 3 0 nodes 6654 leaves 3358 by_step 1 1 1 1 1 1 1 6 15 48 62 171 652 1587 2822 1203 81
+cap 23 shared 0 prefix 3 1 4 0 4 0 nodes 4549 leaves 2243 by_step 1 1 1 1 1 1 1 6 14 56 72 152 515 1171 1754 712 85 5
+cap 23 shared 0 prefix 3 1 4 0 4 1 nodes 3085 leaves 1470 by_step 1 1 1 1 1 1 1 4 11 31 64 136 278 814 1163 506 66 5
+cap 23 shared 0 prefix 3 1 4 0 4 2 nodes 6337 leaves 3204 by_step 1 1 1 1 1 1 1 6 15 23 62 171 652 1581 2700 1076 44
+cap 23 shared 0 prefix 3 1 4 0 4 3 nodes 12365 leaves 5969 by_step 1 1 1 1 1 1 1 14 47 99 182 494 1492 3588 4627 1662 153
+cap 23 shared 0 prefix 3 1 4 0 4 4 nodes 44958 leaves 21127 by_step 1 1 1 1 1 1 1 22 93 363 994 2777 7224 15407 13907 3987 177
+cap 23 shared 0 prefix 3 1 4 1 0 0 nodes 26781 leaves 13141 by_step 1 1 1 1 1 1 1 2 6 24 146 596 1157 4583 8368 7954 3244 648 46
+cap 23 shared 0 prefix 3 1 4 1 0 1 nodes 7121 leaves 3714 by_step 1 1 1 1 1 1 1 7 17 30 72 246 857 2303 2652 832 96 2
+cap 23 shared 0 prefix 3 1 4 1 0 2 nodes 105223 leaves 50698 by_step 1 1 1 1 1 1 1 11 40 154 1006 5276 10022 28361 34597 20833 4571 345
+cap 23 shared 0 prefix 3 1 4 1 1 0 nodes 1422 leaves 572 by_step 1 1 1 1 1 1 1 2 2 8 32 85 218 290 488 240 47 3
+cap 23 shared 0 prefix 3 1 4 1 1 1 nodes 416 leaves 201 by_step 1 1 1 1 1 1 1 2 2 4 7 16 55 163 125 34 1
+cap 23 shared 0 prefix 3 1 4 1 1 2 nodes 3773 leaves 1597 by_step 1 1 1 1 1 1 1 3 5 23 103 357 603 897 1251 460 56 8
+cap 23 shared 0 prefix 3 1 4 1 1 3 nodes 518 leaves 232 by_step 1 1 1 1 1 1 1 1 2 3 5 15 40 90 197 140 18
+cap 23 shared 0 prefix 3 1 4 1 1 4 nodes 11814 leaves 4941 by_step 1 1 1 1 1 1 1 3 11 49 231 749 1846 3094 3627 1834 341 22
+cap 23 shared 0 prefix 3 1 4 1 1 5 nodes 2190 leaves 939 by_step 1 1 1 1 1 1 1 3 14 24 69 176 405 610 652 206 24
+cap 23 shared 0 prefix 3 1 4 1 1 6 nodes 39357 leaves 18953 by_step 1 1 1 1 1 1 1 4 25 94 635 2286 7915 15190 9271 3219 640 71
+cap 23 shared 0 prefix 3 1 4 1 2 0 nodes 4483 leaves 2049 by_step 1 1 1 1 1 1 1 2 6 12 50 148 257 858 1389 1092 551 109 2
+cap 23 shared 0 prefix 3 1 4 1 2 1 nodes 15289 leaves 7374 by_step 1 1 1 1 1 1 1 8 27 51 217 879 1367 4239 5071 2922 455 46
+cap 23 shared 0 prefix 3 1 4 1 2 2 nodes 24567 leaves 11371 by_step 1 1 1 1 1 1 1 4 20 48 214 824 2458 5236 8779 5019 1743 199 16
+cap 23 shared 0 prefix 3 1 4 1 2 3 nodes 152297 leaves 72908 by_step 1 1 1 1 1 1 1 18 88 260 1180 5206 18939 42042 52105 25866 6066 467 53
+cap 23 shared 0 prefix 3 1 4 1 3 0 nodes 1675 leaves 774 by_step 1 1 1 1 1 1 1 2 6 24 47 81 97 316 565 457 73
+cap 23 shared 0 prefix 3 1 4 1 3 1 nodes 615 leaves 309 by_step 1 1 1 1 1 1 1 4 8 8 8 16 46 115 265 126 12
+cap 23 shared 0 prefix 3 1 4 1 3 2 nodes 4464 leaves 2076 by_step 1 1 1 1 1 1 1 7 16 64 136 305 579 1322 1216 700 112
+cap 23 shared 0 prefix 3 1 4 1 3 3 nodes 664 leaves 316 by_step 1 1 1 1 1 1 1 2 3 6 10 20 39 142 251 170 14
+cap 23 shared 0 prefix 3 1 4 1 3 4 nodes 11326 leaves 5007 by_step 1 1 1 1 1 1 1 4 19 79 206 546 1319 2474 4111 2206 339 16
+cap 23 shared 0 prefix 3 1 4 1 3 5 nodes 4760 leaves 2181 by_step 1 1 1 1 1 1 1 10 31 70 131 284 709 1572 1504 411 31
+cap 23 shared 0 prefix 3 1 4 1 3 6 nodes 58826 leaves 27630 by_step 1 1 1 1 1 1 1 18 75 322 995 3418 10228 18738 17213 6615 1118 79
+cap 23 shared 0 prefix 3 1 4 1 4 0 nodes 8552 leaves 3535 by_step 1 1 1 1 1 1 1 2 9 33 205 868 1863 1908 2470 930 197 58 2
+cap 23 shared 0 prefix 3 1 4 1 4 1 nodes 3035 leaves 1491 by_step 1 1 1 1 1 1 1 8 18 32 89 229 674 1210 652 114 2
+cap 23 shared 0 prefix 3 1 4 1 4 2 nodes 42336 leaves 18198 by_step 1 1 1 1 1 1 1 12 49 211 1269 6363 11884 11588 8243 2402 308
+cap 23 shared 0 prefix 3 1 4 1 4 3 nodes 2583 leaves 1159 by_step 1 1 1 1 1 1 1 3 14 22 67 201 417 709 864 261 18
+cap 23 shared 0 prefix 3 1 4 1 4 4 nodes 78153 leaves 37010 by_step 1 1 1 1 1 1 1 5 33 158 1172 5513 13199 28431 20805 7633 1128 69
+cap 23 shared 0 prefix 3 1 4 1 4 5 nodes 5428 leaves 2557 by_step 1 1 1 1 1 1 1 9 22 32 106 312 827 1947 1604 527 35
+cap 23 shared 0 prefix 3 1 4 1 4 6 nodes 65371 leaves 29778 by_step 1 1 1 1 1 1 1 13 52 177 1067 4241 12746 19950 19428 6788 882 20
+cap 23 shared 0 prefix 3 1 4 1 4 7 nodes 31259 leaves 14719 by_step 1 1 1 1 1 1 1 21 101 283 1060 3236 7947 11703 5988 883 30
+cap 23 shared 0 prefix 3 1 4 1 4 8 nodes 430312 leaves 216010 by_step 1 1 1 1 1 1 1 25 156 883 7116 35862 94583 172883 92528 23460 2711 98
+cap 23 shared 0 prefix 3 1 5 0 0 0 nodes 685 leaves 300 by_step 1 1 1 1 1 1 1 3 12 19 22 53 114 181 197 72 5
+cap 23 shared 0 prefix 3 1 5 0 1 0 nodes 980 leaves 443 by_step 1 1 1 1 1 1 1 3 8 21 24 60 188 324 249 83 13
+cap 23 shared 0 prefix 3 1 5 0 2 0 nodes 685 leaves 300 by_step 1 1 1 1 1 1 1 3 12 19 22 53 114 181 197 72 5
+cap 23 shared 0 prefix 3 1 5 0 2 1 nodes 980 leaves 443 by_step 1 1 1 1 1 1 1 3 8 21 24 60 188 324 249 83 13
+cap 23 shared 0 prefix 3 1 5 0 2 2 nodes 10407 leaves 4749 by_step 1 1 1 1 1 1 1 8 35 106 244 528 1337 2683 3488 1559 357 49 6
+cap 23 shared 0 prefix 3 1 5 0 3 0 nodes 507 leaves 225 by_step 1 1 1 1 1 1 1 3 5 9 24 61 115 190 69 22 2
+cap 23 shared 0 prefix 3 1 5 0 4 0 nodes 347 leaves 138 by_step 1 1 1 1 1 1 1 3 7 14 24 44 102 100 31 14 1
+cap 23 shared 0 prefix 3 1 5 0 4 1 nodes 267 leaves 112 by_step 1 1 1 1 1 1 1 4 5 6 14 22 47 96 57 9
+cap 23 shared 0 prefix 3 1 5 0 4 2 nodes 2935 leaves 1382 by_step 1 1 1 1 1 1 1 5 22 41 89 384 899 1024 396 61 7
+cap 23 shared 0 prefix 3 1 5 0 5 0 nodes 508 leaves 213 by_step 1 1 1 1 1 1 1 3 5 9 24 61 114 174 86 23 2
+cap 23 shared 0 prefix 3 1 5 0 6 0 nodes 314 leaves 131 by_step 1 1 1 1 1 1 1 3 7 13 22 41 80 90 39 10 2
+cap 23 shared 0 prefix 3 1 5 0 6 1 nodes 309 leaves 144 by_step 1 1 1 1 1 1 1 4 5 6 14 22 49 131 62 9
+cap 23 shared 0 prefix 3 1 5 0 6 2 nodes 3689 leaves 1768 by_step 1 1 1 1 1 1 1 5 19 42 88 410 1016 1250 736 105 11
+cap 23 shared 0 prefix 3 1 5 0 7 0 nodes 268 leaves 117 by_step 1 1 1 1 1 1 1 4 5 6 9 22 47 96 68 4
+cap 23 shared 0 prefix 3 1 5 0 7 1 nodes 6365 leaves 3017 by_step 1 1 1 1 1 1 1 6 20 36 76 238 1033 2472 1942 485 50
+cap 23 shared 0 prefix 3 1 5 0 8 0 nodes 310 leaves 149 by_step 1 1 1 1 1 1 1 4 5 6 9 22 49 131 73 4
+cap 23 shared 0 prefix 3 1 5 0 8 1 nodes 6392 leaves 3025 by_step 1 1 1 1 1 1 1 6 20 40 76 238 1033 2473 1949 496 54
+cap 23 shared 0 prefix 3 1 5 0 9 0 nodes 573 leaves 223 by_step 1 1 1 1 1 1 1 3 12 20 44 56 111 137 111 59 13
+cap 23 shared 0 prefix 3 1 5 0 9 1 nodes 798 leaves 342 by_step 1 1 1 1 1 1 1 3 8 21 48 60 140 254 153 83 21
+cap 23 shared 0 prefix 3 1 5 0 9 2 nodes 8523 leaves 3829 by_step 1 1 1 1 1 1 1 7 29 92 240 723 1458 2822 2061 818 195 62 9
+cap 23 shared 0 prefix 3 1 5 0 9 3 nodes 507 leaves 225 by_step 1 1 1 1 1 1 1 3 5 9 24 61 115 190 69 22 2
+cap 23 shared 0 prefix 3 1 5 0 9 4 nodes 2991 leaves 1384 by_step 1 1 1 1 1 1 1 5 22 44 153 355 899 1034 406 59 7
+cap 23 shared 0 prefix 3 1 5 0 9 5 nodes 508 leaves 213 by_step 1 1 1 1 1 1 1 3 5 9 24 61 114 174 86 23 2
+cap 23 shared 0 prefix 3 1 5 0 9 6 nodes 3741 leaves 1769 by_step 1 1 1 1 1 1 1 5 19 42 162 370 1016 1250 760 99 11
+cap 23 shared 0 prefix 3 1 5 0 9 7 nodes 7922 leaves 3442 by_step 1 1 1 1 1 1 1 6 20 36 109 507 1458 2808 2320 610 41
+cap 23 shared 0 prefix 3 1 5 0 9 8 nodes 7925 leaves 3463 by_step 1 1 1 1 1 1 1 6 20 40 109 507 1458 2808 2348 577 45
+cap 23 shared 0 prefix 3 1 5 0 9 9 nodes 96760 leaves 51152 by_step 1 1 1 1 1 1 1 8 41 182 612 3503 12836 37073 32996 8520 923 59
+cap 23 shared 0 prefix 3 1 5 1 0 0 nodes 3696 leaves 1544 by_step 1 1 1 1 1 1 1 1 4 23 81 226 471 861 1188 671 149 14
+cap 23 shared 0 prefix 3 1 5 1 0 1 nodes 9279 leaves 4120 by_step 1 1 1 1 1 1 1 8 29 148 451 832 2394 2812 1579 763 242 14
+cap 23 shared 0 prefix 3 1 5 1 1 0 nodes 3696 leaves 1544 by_step 1 1 1 1 1 1 1 1 4 23 81 226 471 861 1188 671 149 14
+cap 23 shared 0 prefix 3 1 5 1 1 1 nodes 2136 leaves 938 by_step 1 1 1 1 1 1 1 4 4 13 39 84 174 368 696 557 172 18
+cap 23 shared 0 prefix 3 1 5 1 1 2 nodes 27878 leaves 12384 by_step 1 1 1 1 1 1 1 6 15 63 325 1215 3286 6818 8776 5367 1673 320 7
+cap 23 shared 0 prefix 3 1 5 1 2 0 nodes 2136 leaves 938 by_step 1 1 1 1 1 1 1 4 4 13 39 84 174 368 696 557 172 18
+cap 23 shared 0 prefix 3 1 5 1 2 1 nodes 1581 leaves 729 by_step 1 1 1 1 1 1 1 3 6 17 23 29 75 267 581 450 109 14
+cap 23 shared 0 prefix 3 1 5 1 2 2 nodes 11308 leaves 5037 by_step 1 1 1 1 1 1 1 5 22 78 213 676 1299 2680 3971 1976 351 30
+cap 23 shared 0 prefix 3 1 5 1 3 0 nodes 9279 leaves 4120 by_step 1 1 1 1 1 1 1 8 29 148 451 832 2394 2812 1579 763 242 14
+cap 23 shared 0 prefix 3 1 5 1 3 1 nodes 27878 leaves 12384 by_step 1 1 1 1 1 1 1 6 15 63 325 1215 3286 6818 8776 5367 1673 320 7
+cap 23 shared 0 prefix 3 1 5 1 3 2 nodes 11308 leaves 5037 by_step 1 1 1 1 1 1 1 5 22 78 213 676 1299 2680 3971 1976 351 30
+cap 23 shared 0 prefix 3 1 5 1 3 3 nodes 149616 leaves 68770 by_step 1 1 1 1 1 1 1 8 79 278 2102 10352 25256 50573 41567 16162 3017 211 4
+cap 23 shared 0 prefix 3 1 5 1 4 0 nodes 137 leaves 50 by_step 1 1 1 1 1 1 1 1 2 6 9 9 23 31 35 14
+cap 23 shared 0 prefix 3 1 5 1 4 1 nodes 503 leaves 210 by_step 1 1 1 1 1 1 1 4 9 21 30 56 156 157 54 9
+cap 23 shared 0 prefix 3 1 5 1 4 2 nodes 895 leaves 381 by_step 1 1 1 1 1 1 1 3 12 32 53 70 162 310 184 56 6
+cap 23 shared 0 prefix 3 1 5 1 4 3 nodes 2879 leaves 1227 by_step 1 1 1 1 1 1 1 9 36 91 186 428 757 954 364 43 4
+cap 23 shared 0 prefix 3 1 5 1 5 0 nodes 719 leaves 280 by_step 1 1 1 1 1 1 1 1 2 18 66 114 138 238 119 16
+cap 23 shared 0 prefix 3 1 5 1 5 1 nodes 3000 leaves 1274 by_step 1 1 1 1 1 1 1 6 16 109 329 589 931 735 231 47
+cap 23 shared 0 prefix 3 1 5 1 5 2 nodes 795 leaves 336 by_step 1 1 1 1 1 1 1 2 3 15 44 83 174 291 167 9
+cap 23 shared 0 prefix 3 1 5 1 5 3 nodes 7054 leaves 3013 by_step 1 1 1 1 1 1 1 4 18 116 450 1087 1798 2299 1093 180 2
+cap 23 shared 0 prefix 3 1 5 1 5 4 nodes 2734 leaves 1048 by_step 1 1 1 1 1 1 1 7 14 83 256 605 722 817 203 20
+cap 23 shared 0 prefix 3 1 5 1 5 5 nodes 26720 leaves 12662 by_step 1 1 1 1 1 1 1 13 65 457 1876 4612 9920 7079 2373 304 14
+cap 23 shared 0 prefix 3 1 5 1 6 0 nodes 795 leaves 336 by_step 1 1 1 1 1 1 1 2 3 15 44 83 174 291 167 9
+cap 23 shared 0 prefix 3 1 5 1 6 1 nodes 11375 leaves 5390 by_step 1 1 1 1 1 1 1 5 10 24 114 459 1790 4610 3581 755 20
+cap 23 shared 0 prefix 3 1 5 1 7 0 nodes 3200 leaves 1309 by_step 1 1 1 1 1 1 1 2 8 40 128 209 504 770 804 537 177 14
+cap 23 shared 0 prefix 3 1 5 1 7 1 nodes 1407 leaves 545 by_step 1 1 1 1 1 1 1 3 5 17 45 126 179 309 396 238 74 8
+cap 23 shared 0 prefix 3 1 5 1 7 2 nodes 20858 leaves 9626 by_step 1 1 1 1 1 1 1 6 18 73 391 1437 3089 7501 5582 2198 529 25 2
+cap 23 shared 0 prefix 3 1 5 1 7 3 nodes 895 leaves 381 by_step 1 1 1 1 1 1 1 3 12 32 53 70 162 310 184 56 6
+cap 23 shared 0 prefix 3 1 5 1 7 4 nodes 6862 leaves 3002 by_step 1 1 1 1 1 1 1 4 18 116 450 896 1798 2299 1097 172 5
+cap 23 shared 0 prefix 3 1 5 1 7 5 nodes 10915 leaves 4874 by_step 1 1 1 1 1 1 1 7 22 72 237 639 1402 3422 3382 1483 234 8
+cap 23 shared 0 prefix 3 1 5 1 7 6 nodes 89463 leaves 46988 by_step 1 1 1 1 1 1 1 7 26 137 991 4306 11120 32502 29912 9079 1321 54 1
+cap 23 shared 0 prefix 3 1 5 1 8 0 nodes 6333 leaves 3005 by_step 1 1 1 1 1 1 1 4 10 30 94 315 959 2161 1776 858 119
+cap 23 shared 0 prefix 3 1 5 1 9 0 nodes 2476 leaves 1013 by_step 1 1 1 1 1 1 1 7 14 83 256 349 722 817 202 19
+cap 23 shared 0 prefix 3 1 5 1 9 1 nodes 40553 leaves 20903 by_step 1 1 1 1 1 1 1 6 41 159 843 2888 6895 16265 11313 2005 129 2
+cap 23 shared 0 prefix 3 1 5 1 10 0 nodes 1338 leaves 523 by_step 1 1 1 1 1 1 1 5 5 14 45 111 194 357 335 192 64 9
+cap 23 shared 0 prefix 3 1 5 1 10 1 nodes 1062 leaves 436 by_step 1 1 1 1 1 1 1 3 8 23 48 61 98 193 375 216 22 8
+cap 23 shared 0 prefix 3 1 5 1 10 2 nodes 7657 leaves 3154 by_step 1 1 1 1 1 1 1 6 28 94 302 842 1563 2350 1740 643 82
+cap 23 shared 0 prefix 3 1 5 1 10 3 nodes 11216 leaves 4870 by_step 1 1 1 1 1 1 1 7 22 72 237 709 1624 3430 3390 1465 241 12
+cap 23 shared 0 prefix 3 1 5 1 10 4 nodes 10320 leaves 4513 by_step 1 1 1 1 1 1 1 5 16 45 177 503 1453 3057 3299 1565 192 1
+cap 23 shared 0 prefix 3 1 5 1 10 5 nodes 83126 leaves 41595 by_step 1 1 1 1 1 1 1 7 60 235 952 3823 12040 28300 25797 9888 1900 117
+cap 23 shared 0 prefix 3 1 5 1 11 0 nodes 5017 leaves 2134 by_step 1 1 1 1 1 1 1 8 29 134 405 1092 1283 1386 524 109 40
+cap 23 shared 0 prefix 3 1 5 1 11 1 nodes 26429 leaves 11930 by_step 1 1 1 1 1 1 1 6 15 63 334 1471 4859 9553 6837 2597 577 108 2
+cap 23 shared 0 prefix 3 1 5 1 11 2 nodes 7536 leaves 3163 by_step 1 1 1 1 1 1 1 4 18 69 195 758 1668 2249 1642 784 133 9
+cap 23 shared 0 prefix 3 1 5 1 11 3 nodes 99421 leaves 46445 by_step 1 1 1 1 1 1 1 7 62 222 1686 8652 24950 32431 24458 6043 864 39
+cap 23 shared 0 prefix 3 1 5 1 11 4 nodes 2879 leaves 1227 by_step 1 1 1 1 1 1 1 9 36 91 186 428 757 954 364 43 4
+cap 23 shared 0 prefix 3 1 5 1 11 5 nodes 26115 leaves 12514 by_step 1 1 1 1 1 1 1 13 65 457 1904 5345 8558 7079 2372 295 20
+cap 23 shared 0 prefix 3 1 5 1 11 6 nodes 11375 leaves 5390 by_step 1 1 1 1 1 1 1 5 10 24 114 459 1790 4610 3581 755 20
+cap 23 shared 0 prefix 3 1 5 1 11 7 nodes 108200 leaves 53944 by_step 1 1 1 1 1 1 1 7 26 137 991 5220 20980 40491 29899 9061 1315 66
+cap 23 shared 0 prefix 3 1 5 1 11 8 nodes 6333 leaves 3005 by_step 1 1 1 1 1 1 1 4 10 30 94 315 959 2161 1776 858 119
+cap 23 shared 0 prefix 3 1 5 1 11 9 nodes 57989 leaves 29377 by_step 1 1 1 1 1 1 1 6 41 159 843 3691 14130 24565 12246 2162 139
+cap 23 shared 0 prefix 3 1 5 1 11 10 nodes 93241 leaves 45726 by_step 1 1 1 1 1 1 1 7 60 235 952 4164 15426 31118 28942 10366 1838 126
+cap 23 shared 0 prefix 3 1 5 1 11 11 nodes 551960 leaves 288720 by_step 1 1 1 1 1 1 1 8 111 570 5097 27696 116134 173913 168995 51069 7848 496 16
+cap 23 shared 0 prefix 3 1 6 0 0 0 nodes 4291 leaves 2053 by_step 1 1 1 1 1 1 1 3 3 15 36 74 168 507 1211 1422 719 120 6
+cap 23 shared 0 prefix 3 1 6 0 0 1 nodes 784 leaves 344 by_step 1 1 1 1 1 1 1 2 3 4 6 16 69 199 248 168 57 5
+cap 23 shared 0 prefix 3 1 6 0 0 2 nodes 5166 leaves 2536 by_step 1 1 1 1 1 1 1 4 14 49 107 130 416 1305 1983 984 158 9
+cap 23 shared 0 prefix 3 1 6 0 1 0 nodes 2228 leaves 1092 by_step 1 1 1 1 1 1 1 1 4 8 17 68 171 544 747 560 95 6
+cap 23 shared 0 prefix 3 1 6 0 1 1 nodes 673 leaves 325 by_step 1 1 1 1 1 1 1 1 4 8 8 43 119 272 156 49 6
+cap 23 shared 0 prefix 3 1 6 0 1 2 nodes 3716 leaves 1851 by_step 1 1 1 1 1 1 1 2 10 21 41 108 393 1063 1254 693 118 6
+cap 23 shared 0 prefix 3 1 6 0 1 3 nodes 5178 leaves 2421 by_step 1 1 1 1 1 1 1 4 18 37 174 426 955 1427 1462 583 85
+cap 23 shared 0 prefix 3 1 6 0 2 0 nodes 81 leaves 35 by_step 1 1 1 1 1 1 1 1 1 1 1 2 6 10 33 18 1
+cap 23 shared 0 prefix 3 1 6 0 2 1 nodes 371 leaves 162 by_step 1 1 1 1 1 1 1 2 4 8 14 14 32 81 127 70 12
+cap 23 shared 0 prefix 3 1 6 0 2 2 nodes 231 leaves 94 by_step 1 1 1 1 1 1 1 2 2 2 3 13 30 60 66 42 4
+cap 23 shared 0 prefix 3 1 6 0 2 3 nodes 2513 leaves 1146 by_step 1 1 1 1 1 1 1 2 4 12 24 149 436 873 628 341 37
+cap 23 shared 0 prefix 3 1 6 0 3 0 nodes 207 leaves 91 by_step 1 1 1 1 1 1 1 2 2 4 5 6 7 19 51 75 26 3
+cap 23 shared 0 prefix 3 1 6 0 3 1 nodes 135 leaves 61 by_step 1 1 1 1 1 1 1 1 1 1 1 2 11 34 61 16
+cap 23 shared 0 prefix 3 1 6 0 3 2 nodes 290 leaves 134 by_step 1 1 1 1 1 1 1 2 3 7 9 10 25 83 100 37 7
+cap 23 shared 0 prefix 3 1 6 0 3 3 nodes 724 leaves 312 by_step 1 1 1 1 1 1 1 4 6 11 16 32 65 157 251 152 22 1
+cap 23 shared 0 prefix 3 1 6 0 3 4 nodes 304 leaves 137 by_step 1 1 1 1 1 1 1 2 3 4 5 12 19 68 110 63 11
+cap 23 shared 0 prefix 3 1 6 0 3 5 nodes 3089 leaves 1340 by_step 1 1 1 1 1 1 1 4 13 28 56 203 436 768 1018 464 81 11
+cap 23 shared 0 prefix 3 1 6 0 4 0 nodes 1277 leaves 534 by_step 1 1 1 1 1 1 1 3 3 17 44 81 150 265 403 248 47 9
+cap 23 shared 0 prefix 3 1 6 0 4 1 nodes 497 leaves 240 by_step 1 1 1 1 1 1 1 2 5 6 12 26 55 161 179 43 1
+cap 23 shared 0 prefix 3 1 6 0 4 2 nodes 2625 leaves 1005 by_step 1 1 1 1 1 1 1 4 16 62 155 369 466 775 583 168 20
+cap 23 shared 0 prefix 3 1 6 0 4 3 nodes 221 leaves 101 by_step 1 1 1 1 1 1 1 4 4 4 7 18 41 64 61 11
+cap 23 shared 0 prefix 3 1 6 0 4 4 nodes 2311 leaves 1077 by_step 1 1 1 1 1 1 1 7 19 38 103 283 723 742 369 20
+cap 23 shared 0 prefix 3 1 6 0 4 5 nodes 7455 leaves 3315 by_step 1 1 1 1 1 1 1 5 17 76 191 444 1292 2327 2306 746 44
+cap 23 shared 0 prefix 3 1 6 0 4 6 nodes 2627 leaves 1151 by_step 1 1 1 1 1 1 1 5 15 27 60 161 481 812 875 179 5
+cap 23 shared 0 prefix 3 1 6 0 4 7 nodes 38918 leaves 19444 by_step 1 1 1 1 1 1 1 6 38 198 522 1690 8530 16054 9271 2348 245 9
+cap 23 shared 0 prefix 3 1 6 1 0 0 nodes 38341 leaves 18526 by_step 1 1 1 1 1 1 1 2 6 50 187 826 1503 5989 12144 11742 4926 940 19
+cap 23 shared 0 prefix 3 1 6 1 0 1 nodes 7234 leaves 3731 by_step 1 1 1 1 1 1 1 7 17 40 76 177 680 1689 2933 1348 259 1
+cap 23 shared 0 prefix 3 1 6 1 0 2 nodes 131049 leaves 62938 by_step 1 1 1 1 1 1 1 11 40 320 1506 6574 11576 33477 43176 27552 6291 519
+cap 23 shared 0 prefix 3 1 6 1 1 0 nodes 2229 leaves 876 by_step 1 1 1 1 1 1 1 2 2 11 35 145 353 446 738 410 76 4
+cap 23 shared 0 prefix 3 1 6 1 1 1 nodes 612 leaves 295 by_step 1 1 1 1 1 1 1 2 2 4 8 19 39 152 228 130 21
+cap 23 shared 0 prefix 3 1 6 1 1 2 nodes 5663 leaves 2403 by_step 1 1 1 1 1 1 1 3 5 32 120 552 892 1291 1922 741 81 17
+cap 23 shared 0 prefix 3 1 6 1 1 3 nodes 462 leaves 199 by_step 1 1 1 1 1 1 1 1 2 3 4 15 40 87 164 124 15
+cap 23 shared 0 prefix 3 1 6 1 1 4 nodes 17140 leaves 7548 by_step 1 1 1 1 1 1 1 3 15 82 291 977 2456 4374 5597 2882 438 18
+cap 23 shared 0 prefix 3 1 6 1 1 5 nodes 2465 leaves 1054 by_step 1 1 1 1 1 1 1 3 14 31 57 182 426 621 813 289 22
+cap 23 shared 0 prefix 3 1 6 1 1 6 nodes 47110 leaves 22235 by_step 1 1 1 1 1 1 1 4 25 207 689 2766 9024 17056 11260 4900 1049 123
+cap 23 shared 0 prefix 3 1 6 1 2 0 nodes 2229 leaves 1050 by_step 1 1 1 1 1 1 1 2 6 13 38 113 128 415 698 484 249 76
+cap 23 shared 0 prefix 3 1 6 1 2 1 nodes 513 leaves 263 by_step 1 1 1 1 1 1 1 4 8 8 8 16 46 113 228 75
+cap 23 shared 0 prefix 3 1 6 1 2 2 nodes 5934 leaves 2797 by_step 1 1 1 1 1 1 1 7 16 38 129 412 708 1656 1501 1061 354 45
+cap 23 shared 0 prefix 3 1 6 1 2 3 nodes 523 leaves 242 by_step 1 1 1 1 1 1 1 2 3 4 8 23 33 126 205 107 5
+cap 23 shared 0 prefix 3 1 6 1 2 4 nodes 11977 leaves 5306 by_step 1 1 1 1 1 1 1 4 19 52 173 581 1372 2534 4251 2310 556 114 4
+cap 23 shared 0 prefix 3 1 6 1 2 5 nodes 5097 leaves 2300 by_step 1 1 1 1 1 1 1 10 31 51 112 292 655 1563 1744 609 23
+cap 23 shared 0 prefix 3 1 6 1 2 6 nodes 60908 leaves 28623 by_step 1 1 1 1 1 1 1 18 75 238 880 3565 10615 19161 17680 6618 1766 267 18
+cap 23 shared 0 prefix 3 1 6 1 3 0 nodes 8049 leaves 3731 by_step 1 1 1 1 1 1 1 2 6 40 130 245 569 1672 2640 2120 541 72 5
+cap 23 shared 0 prefix 3 1 6 1 3 1 nodes 22797 leaves 10808 by_step 1 1 1 1 1 1 1 8 27 172 740 1260 2722 6932 7597 2947 377 8
+cap 23 shared 0 prefix 3 1 6 1 3 2 nodes 30995 leaves 14440 by_step 1 1 1 1 1 1 1 4 20 136 478 1153 3166 7169 10713 6324 1647 176 2
+cap 23 shared 0 prefix 3 1 6 1 3 3 nodes 153012 leaves 72770 by_step 1 1 1 1 1 1 1 18 88 584 2283 7090 22850 47663 47557 20870 3749 247 6
+cap 23 shared 0 prefix 3 1 6 1 4 0 nodes 14301 leaves 5839 by_step 1 1 1 1 1 1 1 2 9 79 377 1468 2822 2928 4145 1945 375 129 15
+cap 23 shared 0 prefix 3 1 6 1 4 1 nodes 3815 leaves 1799 by_step 1 1 1 1 1 1 1 8 18 48 136 271 573 1319 1050 346 39
+cap 23 shared 0 prefix 3 1 6 1 4 2 nodes 61603 leaves 25894 by_step 1 1 1 1 1 1 1 12 49 398 2275 9570 16895 16320 11944 3593 540
+cap 23 shared 0 prefix 3 1 6 1 4 3 nodes 2468 leaves 1055 by_step 1 1 1 1 1 1 1 3 14 26 73 217 431 655 790 228 22 2
+cap 23 shared 0 prefix 3 1 6 1 4 4 nodes 103654 leaves 47623 by_step 1 1 1 1 1 1 1 5 33 347 1675 7247 16730 35690 27872 11977 1900 165 6
+cap 23 shared 0 prefix 3 1 6 1 4 5 nodes 5449 leaves 2559 by_step 1 1 1 1 1 1 1 9 22 62 144 312 827 1963 1560 511 32
+cap 23 shared 0 prefix 3 1 6 1 4 6 nodes 34451 leaves 16055 by_step 1 1 1 1 1 1 1 21 101 283 1043 3304 8041 12628 7600 1369 54
+cap 23 shared 0 prefix 3 1 6 1 4 7 nodes 66565 leaves 29949 by_step 1 1 1 1 1 1 1 13 52 430 1719 4241 12746 19950 19414 7010 963 20
+cap 23 shared 0 prefix 3 1 6 1 4 8 nodes 535867 leaves 266922 by_step 1 1 1 1 1 1 1 25 156 1661 8637 43141 115182 211525 118991 31986 4359 197
+cap 23 shared 0 prefix 3 1 6 2 0 0 nodes 6375 leaves 2930 by_step 1 1 1 1 1 1 1 1 8 29 115 310 754 1574 2287 1087 202 1
+cap 23 shared 0 prefix 3 1 6 2 0 1 nodes 13814 leaves 6257 by_step 1 1 1 1 1 1 1 8 46 135 620 1076 2906 4004 3131 1409 466 6
+cap 23 shared 0 prefix 3 1 6 2 1 0 nodes 6375 leaves 2930 by_step 1 1 1 1 1 1 1 1 8 29 115 310 754 1574 2287 1087 202 1
+cap 23 shared 0 prefix 3 1 6 2 1 1 nodes 2122 leaves 889 by_step 1 1 1 1 1 1 1 4 4 12 34 89 183 396 639 568 172 14
+cap 23 shared 0 prefix 3 1 6 2 1 2 nodes 40001 leaves 17761 by_step 1 1 1 1 1 1 1 6 21 115 486 1638 4423 9466 12886 8432 2112 387 22
+cap 23 shared 0 prefix 3 1 6 2 2 0 nodes 2122 leaves 889 by_step 1 1 1 1 1 1 1 4 4 12 34 89 183 396 639 568 172 14
+cap 23 shared 0 prefix 3 1 6 2 2 1 nodes 1445 leaves 694 by_step 1 1 1 1 1 1 1 3 6 6 6 29 75 265 557 367 105 19
+cap 23 shared 0 prefix 3 1 6 2 2 2 nodes 11110 leaves 5014 by_step 1 1 1 1 1 1 1 5 22 58 207 693 1337 2722 3828 1898 313 20
+cap 23 shared 0 prefix 3 1 6 2 3 0 nodes 13814 leaves 6257 by_step 1 1 1 1 1 1 1 8 46 135 620 1076 2906 4004 3131 1409 466 6
+cap 23 shared 0 prefix 3 1 6 2 3 1 nodes 40001 leaves 17761 by_step 1 1 1 1 1 1 1 6 21 115 486 1638 4423 9466 12886 8432 2112 387 22
+cap 23 shared 0 prefix 3 1 6 2 3 2 nodes 11110 leaves 5014 by_step 1 1 1 1 1 1 1 5 22 58 207 693 1337 2722 3828 1898 313 20
+cap 23 shared 0 prefix 3 1 6 2 3 3 nodes 184277 leaves 83385 by_step 1 1 1 1 1 1 1 8 79 645 3057 12724 30609 62326 50837 20190 3469 326
+cap 23 shared 0 prefix 3 1 6 2 4 0 nodes 170 leaves 75 by_step 1 1 1 1 1 1 1 1 2 4 9 9 21 56 41 19 1
+cap 23 shared 0 prefix 3 1 6 2 4 1 nodes 480 leaves 213 by_step 1 1 1 1 1 1 1 4 8 13 29 50 154 153 58 4
+cap 23 shared 0 prefix 3 1 6 2 4 2 nodes 917 leaves 389 by_step 1 1 1 1 1 1 1 3 8 23 60 75 150 302 212 69 8
+cap 23 shared 0 prefix 3 1 6 2 4 3 nodes 3132 leaves 1335 by_step 1 1 1 1 1 1 1 9 24 72 198 478 826 1025 428 55 10
+cap 23 shared 0 prefix 3 1 6 2 5 0 nodes 939 leaves 382 by_step 1 1 1 1 1 1 1 1 9 27 80 136 167 317 173 22
+cap 23 shared 0 prefix 3 1 6 2 5 1 nodes 3673 leaves 1568 by_step 1 1 1 1 1 1 1 6 40 107 374 665 1115 982 313 64
+cap 23 shared 0 prefix 3 1 6 2 5 2 nodes 1043 leaves 495 by_step 1 1 1 1 1 1 1 2 9 21 49 96 214 442 192 11
+cap 23 shared 0 prefix 3 1 6 2 5 3 nodes 9847 leaves 4196 by_step 1 1 1 1 1 1 1 4 39 140 629 1496 2361 3151 1771 244 5
+cap 23 shared 0 prefix 3 1 6 2 5 4 nodes 2918 leaves 1121 by_step 1 1 1 1 1 1 1 7 47 122 320 658 825 757 163 12
+cap 23 shared 0 prefix 3 1 6 2 5 5 nodes 37753 leaves 17868 by_step 1 1 1 1 1 1 1 13 122 490 2465 5844 13325 10942 3942 582 21
+cap 23 shared 0 prefix 3 1 6 2 6 0 nodes 1043 leaves 495 by_step 1 1 1 1 1 1 1 2 9 21 49 96 214 442 192 11
+cap 23 shared 0 prefix 3 1 6 2 6 1 nodes 11939 leaves 5602 by_step 1 1 1 1 1 1 1 5 10 59 187 566 2051 4661 3553 805 35
+cap 23 shared 0 prefix 3 1 6 2 7 0 nodes 5404 leaves 2378 by_step 1 1 1 1 1 1 1 2 12 38 188 289 703 1283 1590 971 315 6
+cap 23 shared 0 prefix 3 1 6 2 7 1 nodes 1421 leaves 546 by_step 1 1 1 1 1 1 1 3 5 14 48 131 184 319 409 257 43 1
+cap 23 shared 0 prefix 3 1 6 2 7 2 nodes 29095 leaves 13148 by_step 1 1 1 1 1 1 1 6 22 130 598 1950 4201 10090 7993 3415 630 53
+cap 23 shared 0 prefix 3 1 6 2 7 3 nodes 917 leaves 389 by_step 1 1 1 1 1 1 1 3 8 23 60 75 150 302 212 69 8
+cap 23 shared 0 prefix 3 1 6 2 7 4 nodes 9528 leaves 4198 by_step 1 1 1 1 1 1 1 4 39 140 629 1163 2361 3151 1781 241 12
+cap 23 shared 0 prefix 3 1 6 2 7 5 nodes 11427 leaves 5162 by_step 1 1 1 1 1 1 1 7 23 72 249 670 1456 3484 3628 1594 231 6
+cap 23 shared 0 prefix 3 1 6 2 7 6 nodes 120784 leaves 62538 by_step 1 1 1 1 1 1 1 7 38 316 1542 5560 14622 43176 40998 12577 1817 124
+cap 23 shared 0 prefix 3 1 6 2 8 0 nodes 6125 leaves 2904 by_step 1 1 1 1 1 1 1 4 10 35 99 332 1028 2189 1673 666 82
+cap 23 shared 0 prefix 3 1 6 2 9 0 nodes 1454 leaves 586 by_step 1 1 1 1 1 1 1 5 5 14 40 119 205 390 386 215 60 8
+cap 23 shared 0 prefix 3 1 6 2 9 1 nodes 956 leaves 413 by_step 1 1 1 1 1 1 1 3 8 14 14 61 98 193 358 171 21 8
+cap 23 shared 0 prefix 3 1 6 2 9 2 nodes 7744 leaves 3244 by_step 1 1 1 1 1 1 1 6 28 83 255 875 1615 2472 1739 595 69
+cap 23 shared 0 prefix 3 1 6 2 9 3 nodes 11721 leaves 5169 by_step 1 1 1 1 1 1 1 7 23 72 249 733 1643 3484 3626 1613 250 14
+cap 23 shared 0 prefix 3 1 6 2 9 4 nodes 10336 leaves 4544 by_step 1 1 1 1 1 1 1 5 16 56 135 503 1453 3057 3300 1575 228 1
+cap 23 shared 0 prefix 3 1 6 2 9 5 nodes 82933 leaves 41448 by_step 1 1 1 1 1 1 1 7 60 231 1041 3972 12243 28588 25859 9130 1726 69
+cap 23 shared 0 prefix 3 1 6 2 10 0 nodes 2633 leaves 1079 by_step 1 1 1 1 1 1 1 7 47 122 280 418 825 755 160 12
+cap 23 shared 0 prefix 3 1 6 2 10 1 nodes 43436 leaves 22163 by_step 1 1 1 1 1 1 1 6 41 331 1299 3305 8445 17682 10754 1511 55
+cap 23 shared 0 prefix 3 1 6 2 11 0 nodes 7302 leaves 3054 by_step 1 1 1 1 1 1 1 8 38 109 560 1446 1751 1977 1002 312 92
+cap 23 shared 0 prefix 3 1 6 2 11 1 nodes 35179 leaves 15543 by_step 1 1 1 1 1 1 1 6 21 118 517 1991 6283 12033 9492 3615 899 178 19
+cap 23 shared 0 prefix 3 1 6 2 11 2 nodes 7569 leaves 3181 by_step 1 1 1 1 1 1 1 4 18 51 217 781 1715 2332 1634 723 85 2
+cap 23 shared 0 prefix 3 1 6 2 11 3 nodes 123219 leaves 57293 by_step 1 1 1 1 1 1 1 7 62 504 2539 10604 30099 40460 31295 6694 879 69
+cap 23 shared 0 prefix 3 1 6 2 11 4 nodes 3132 leaves 1335 by_step 1 1 1 1 1 1 1 9 24 72 198 478 826 1025 428 55 10
+cap 23 shared 0 prefix 3 1 6 2 11 5 nodes 36419 leaves 17322 by_step 1 1 1 1 1 1 1 13 122 490 2465 6791 11053 10942 3942 558 36
+cap 23 shared 0 prefix 3 1 6 2 11 6 nodes 11939 leaves 5602 by_step 1 1 1 1 1 1 1 5 10 59 187 566 2051 4661 3553 805 35
+cap 23 shared 0 prefix 3 1 6 2 11 7 nodes 145489 leaves 71572 by_step 1 1 1 1 1 1 1 7 38 316 1542 6992 27194 53959 40957 12579 1807 91
+cap 23 shared 0 prefix 3 1 6 2 11 8 nodes 6125 leaves 2904 by_step 1 1 1 1 1 1 1 4 10 35 99 332 1028 2189 1673 666 82
+cap 23 shared 0 prefix 3 1 6 2 11 9 nodes 93050 leaves 45557 by_step 1 1 1 1 1 1 1 7 60 231 1041 4348 15905 31579 28857 9362 1592 61
+cap 23 shared 0 prefix 3 1 6 2 11 10 nodes 62162 leaves 31249 by_step 1 1 1 1 1 1 1 6 41 331 1299 4701 16650 25934 11507 1633 53
+cap 23 shared 0 prefix 3 1 6 2 11 11 nodes 745698 leaves 387612 by_step 1 1 1 1 1 1 1 8 111 1307 7166 34997 145527 232727 235932 75621 11475 794 26
+cap 23 shared 0 prefix 3 1 6 3 0 0 nodes 140089 leaves 64728 by_step 1 1 1 1 1 1 1 3 5 60 270 1773 8175 24184 42084 42809 17568 2938 213
+cap 23 shared 0 prefix 3 1 6 3 0 1 nodes 32906 leaves 15585 by_step 1 1 1 1 1 1 1 2 11 35 163 817 3100 5967 12054 8035 2288 315 84 28
+cap 23 shared 0 prefix 3 1 6 3 0 2 nodes 42293 leaves 19759 by_step 1 1 1 1 1 1 1 2 11 105 499 1593 3953 8449 15211 9558 2471 315 101 18
+cap 23 shared 0 prefix 3 1 6 3 0 3 nodes 440533 leaves 204177 by_step 1 1 1 1 1 1 1 4 31 357 2004 14541 73633 141338 119434 68933 17289 2313 551 98
+cap 23 shared 0 prefix 3 1 6 3 1 0 nodes 32906 leaves 15585 by_step 1 1 1 1 1 1 1 2 11 35 163 817 3100 5967 12054 8035 2288 315 84 28
+cap 23 shared 0 prefix 3 1 6 3 1 1 nodes 15248 leaves 7533 by_step 1 1 1 1 1 1 1 8 26 26 26 194 1137 3520 5969 3832 499 4
+cap 23 shared 0 prefix 3 1 6 3 1 2 nodes 155235 leaves 71013 by_step 1 1 1 1 1 1 1 16 75 279 1577 7821 30083 42691 47605 20335 4455 291
+cap 23 shared 0 prefix 3 1 6 3 2 0 nodes 42293 leaves 19759 by_step 1 1 1 1 1 1 1 2 11 105 499 1593 3953 8449 15211 9558 2471 315 101 18
+cap 23 shared 0 prefix 3 1 6 3 2 1 nodes 17573 leaves 8070 by_step 1 1 1 1 1 1 1 8 26 126 421 778 1137 3520 6210 4501 835 4
+cap 23 shared 0 prefix 3 1 6 3 2 2 nodes 181705 leaves 81637 by_step 1 1 1 1 1 1 1 16 75 654 3488 12520 35426 53797 52290 20067 3259 106
+cap 23 shared 0 prefix 3 1 6 3 3 0 nodes 440533 leaves 204177 by_step 1 1 1 1 1 1 1 4 31 357 2004 14541 73633 141338 119434 68933 17289 2313 551 98
+cap 23 shared 0 prefix 3 1 6 3 3 1 nodes 155235 leaves 71013 by_step 1 1 1 1 1 1 1 16 75 279 1577 7821 30083 42691 47605 20335 4455 291
+cap 23 shared 0 prefix 3 1 6 3 3 2 nodes 181705 leaves 81637 by_step 1 1 1 1 1 1 1 16 75 654 3488 12520 35426 53797 52290 20067 3259 106
+cap 23 shared 0 prefix 3 1 6 3 3 3 nodes 2451545 leaves 1196439 by_step 1 1 1 1 1 1 1 24 192 2517 17259 134213 668285 863206 580443 159112 23705 2582
+cap 23 shared 0 prefix 3 1 6 3 4 0 nodes 3898 leaves 1698 by_step 1 1 1 1 1 1 1 3 3 7 30 135 400 1213 1232 727 134 7
+cap 23 shared 0 prefix 3 1 6 3 4 1 nodes 1339 leaves 647 by_step 1 1 1 1 1 1 1 2 3 3 3 23 106 247 568 344 33
+cap 23 shared 0 prefix 3 1 6 3 4 2 nodes 10320 leaves 4586 by_step 1 1 1 1 1 1 1 4 12 39 173 732 2204 3622 2527 886 112 2
+cap 23 shared 0 prefix 3 1 6 3 4 3 nodes 27924 leaves 12485 by_step 1 1 1 1 1 1 1 4 13 42 227 1165 3901 8449 9616 3934 543 23
+cap 23 shared 0 prefix 3 1 6 3 4 4 nodes 9582 leaves 4264 by_step 1 1 1 1 1 1 1 4 12 31 70 379 1524 3002 3136 1254 156 7
+cap 23 shared 0 prefix 3 1 6 3 4 5 nodes 86902 leaves 43229 by_step 1 1 1 1 1 1 1 5 35 134 757 4153 16199 32131 24591 7609 1181 100
+cap 23 shared 0 prefix 3 1 6 3 5 0 nodes 5211 leaves 2240 by_step 1 1 1 1 1 1 1 3 3 23 82 242 678 1516 1539 944 172 2
+cap 23 shared 0 prefix 3 1 6 3 5 1 nodes 1671 leaves 763 by_step 1 1 1 1 1 1 1 2 3 14 38 64 106 247 623 466 101
+cap 23 shared 0 prefix 3 1 6 3 5 2 nodes 12740 leaves 5476 by_step 1 1 1 1 1 1 1 4 12 89 356 1138 2841 4373 2875 956 87 2
+cap 23 shared 0 prefix 3 1 6 3 5 3 nodes 33770 leaves 14898 by_step 1 1 1 1 1 1 1 4 23 144 570 1801 4916 10380 10786 4494 632 13
+cap 23 shared 0 prefix 3 1 6 3 5 4 nodes 10195 leaves 4424 by_step 1 1 1 1 1 1 1 4 12 84 313 704 1797 3213 2880 1014 159 8
+cap 23 shared 0 prefix 3 1 6 3 5 5 nodes 104896 leaves 51112 by_step 1 1 1 1 1 1 1 5 35 343 1696 6323 20655 37828 27939 8588 1350 127
+cap 23 shared 0 prefix 3 1 6 3 6 0 nodes 101782 leaves 48152 by_step 1 1 1 1 1 1 1 4 8 84 411 2819 13254 23944 36200 17547 6573 903 28
+cap 23 shared 0 prefix 3 1 6 3 6 1 nodes 21479 leaves 9471 by_step 1 1 1 1 1 1 1 3 11 40 214 1058 4082 5718 6106 3378 813 49
+cap 23 shared 0 prefix 3 1 6 3 6 2 nodes 25101 leaves 10822 by_step 1 1 1 1 1 1 1 3 11 95 470 1716 4808 6961 6942 3382 672 34
+cap 23 shared 0 prefix 3 1 6 3 6 3 nodes 285747 leaves 137575 by_step 1 1 1 1 1 1 1 5 30 357 2113 15191 72147 97598 76828 19013 2247 211
+cap 23 shared 0 prefix 3 1 6 3 6 4 nodes 30407 leaves 13735 by_step 1 1 1 1 1 1 1 4 12 39 208 1113 3911 8730 10509 4730 1053 89 2
+cap 23 shared 0 prefix 3 1 6 3 6 5 nodes 37019 leaves 16322 by_step 1 1 1 1 1 1 1 4 22 150 620 1881 5061 10863 11879 5238 1198 96
+cap 23 shared 0 prefix 3 1 6 3 6 6 nodes 491905 leaves 236375 by_step 1 1 1 1 1 1 1 5 39 371 2705 19297 89469 174123 146096 49516 9181 1048 48
+cap 23 shared 0 prefix 3 1 6 3 6 7 nodes 16867 leaves 7220 by_step 1 1 1 1 1 1 1 5 25 111 392 1147 2648 4782 4844 2447 426 31 2
+cap 23 shared 0 prefix 3 1 6 3 6 8 nodes 158765 leaves 74402 by_step 1 1 1 1 1 1 1 6 52 234 1416 8398 33572 56566 42672 13451 2248 140 3
+cap 23 shared 0 prefix 3 1 6 3 6 9 nodes 194171 leaves 88597 by_step 1 1 1 1 1 1 1 6 52 659 3612 14105 41869 68330 48529 14842 2053 107
+cap 23 shared 0 prefix 3 1 6 3 6 10 nodes 1484746 leaves 765093 by_step 1 1 1 1 1 1 1 6 73 1163 7690 67607 332047 466764 434325 148285 24372 2385 22
+cap 23 shared 0 prefix 3 1 6 3 7 0 nodes 1654 leaves 692 by_step 1 1 1 1 1 1 1 2 8 28 65 143 226 350 545 249 31
+cap 23 shared 0 prefix 3 1 6 3 7 1 nodes 5591 leaves 2329 by_step 1 1 1 1 1 1 1 11 32 112 307 755 1307 1604 1091 313 49 3
+cap 23 shared 0 prefix 3 1 6 3 7 2 nodes 16867 leaves 7220 by_step 1 1 1 1 1 1 1 5 25 111 392 1147 2648 4782 4844 2447 426 31 2
+cap 23 shared 0 prefix 3 1 6 3 7 3 nodes 88735 leaves 42325 by_step 1 1 1 1 1 1 1 20 85 442 2005 6745 19649 30200 21033 7250 1150 136 13
+cap 23 shared 0 prefix 3 1 6 3 8 0 nodes 18622 leaves 8010 by_step 1 1 1 1 1 1 1 2 13 47 205 1198 4589 6391 3728 1892 446 68 28 8
+cap 23 shared 0 prefix 3 1 6 3 8 1 nodes 9008 leaves 3902 by_step 1 1 1 1 1 1 1 8 29 48 48 345 1881 2023 2999 1451 169
+cap 23 shared 0 prefix 3 1 6 3 8 2 nodes 83098 leaves 39018 by_step 1 1 1 1 1 1 1 16 81 335 1870 9653 30861 26342 11310 2416 207
+cap 23 shared 0 prefix 3 1 6 3 8 3 nodes 9614 leaves 4265 by_step 1 1 1 1 1 1 1 4 12 35 70 379 1524 3002 3136 1282 156 7
+cap 23 shared 0 prefix 3 1 6 3 8 4 nodes 151479 leaves 69981 by_step 1 1 1 1 1 1 1 6 52 234 1416 8407 33411 49314 42670 13444 2286 229 3
+cap 23 shared 0 prefix 3 1 6 3 8 5 nodes 127126 leaves 58255 by_step 1 1 1 1 1 1 1 18 90 361 1175 6834 30180 48248 30947 8597 626 43
+cap 23 shared 0 prefix 3 1 6 3 8 6 nodes 631125 leaves 322143 by_step 1 1 1 1 1 1 1 26 194 1065 8168 50564 182207 206953 144328 33589 3854 170
+cap 23 shared 0 prefix 3 1 6 3 9 0 nodes 24270 leaves 9889 by_step 1 1 1 1 1 1 1 2 13 146 717 2449 6011 7651 4424 2254 489 81 26
+cap 23 shared 0 prefix 3 1 6 3 9 1 nodes 10618 leaves 3959 by_step 1 1 1 1 1 1 1 8 29 152 516 1223 1881 2023 3000 1517 262
+cap 23 shared 0 prefix 3 1 6 3 9 2 nodes 105412 leaves 47495 by_step 1 1 1 1 1 1 1 16 81 793 4307 15725 38170 31355 12557 2264 133 4
+cap 23 shared 0 prefix 3 1 6 3 9 3 nodes 10360 leaves 4424 by_step 1 1 1 1 1 1 1 4 12 84 313 869 1797 3213 2880 1014 159 8
+cap 23 shared 0 prefix 3 1 6 3 9 4 nodes 186088 leaves 83919 by_step 1 1 1 1 1 1 1 6 52 659 3612 14105 41514 60379 48536 14914 2177 127
+cap 23 shared 0 prefix 3 1 6 3 9 5 nodes 129057 leaves 56931 by_step 1 1 1 1 1 1 1 18 90 792 3669 13032 33918 46380 25660 5189 302
+cap 23 shared 0 prefix 3 1 6 3 9 6 nodes 762557 leaves 382413 by_step 1 1 1 1 1 1 1 26 194 2522 15889 73102 214467 251527 163220 37494 3973 136
+cap 23 shared 0 prefix 3 1 6 3 10 0 nodes 365075 leaves 184904 by_step 1 1 1 1 1 1 1 4 31 345 2034 14697 72957 145112 103980 21210 4261 417 20
+cap 23 shared 0 prefix 3 1 6 3 10 1 nodes 88222 leaves 41069 by_step 1 1 1 1 1 1 1 12 57 219 1386 6867 25988 31513 15168 6029 928 40 8
+cap 23 shared 0 prefix 3 1 6 3 10 2 nodes 99360 leaves 45944 by_step 1 1 1 1 1 1 1 12 57 476 2588 9844 30241 33717 16586 5142 637 45 8
+cap 23 shared 0 prefix 3 1 6 3 10 3 nodes 1243085 leaves 644018 by_step 1 1 1 1 1 1 1 19 139 1886 13879 105490 420685 457928 180360 57020 5254 410 8
+cap 23 shared 0 prefix 3 1 6 3 10 4 nodes 86902 leaves 43229 by_step 1 1 1 1 1 1 1 5 35 134 757 4153 16199 32131 24591 7609 1181 100
+cap 23 shared 0 prefix 3 1 6 3 10 5 nodes 104896 leaves 51112 by_step 1 1 1 1 1 1 1 5 35 343 1696 6323 20655 37828 27939 8588 1350 127
+cap 23 shared 0 prefix 3 1 6 3 10 6 nodes 1600052 leaves 844384 by_step 1 1 1 1 1 1 1 6 73 1163 7690 67607 336601 609917 401592 148284 24383 2503 226
+cap 23 shared 0 prefix 3 1 6 3 10 7 nodes 88735 leaves 42325 by_step 1 1 1 1 1 1 1 20 85 442 2005 6745 19649 30200 21033 7250 1150 136 13
+cap 23 shared 0 prefix 3 1 6 3 10 8 nodes 717188 leaves 381961 by_step 1 1 1 1 1 1 1 26 194 1065 8168 50654 196958 286277 134541 35175 3919 202 2
+cap 23 shared 0 prefix 3 1 6 3 10 9 nodes 864290 leaves 453507 by_step 1 1 1 1 1 1 1 26 194 2522 15889 73102 241573 328644 159586 38664 3925 150 8
+cap 23 shared 0 prefix 3 1 6 3 10 10 nodes 4558199 leaves 2528065 by_step 1 1 1 1 1 1 1 28 305 5231 40968 359068 1305597 1718742 773497 310018 41815 2917 6
+cap 23 shared 1 prefix 0 0 0 0 0 0 nodes 30228 leaves 15012 by_step 1 1 1 1 1 1 1 3 5 19 54 240 813 2230 5485 10638 7598 2718 418
+cap 23 shared 1 prefix 0 0 0 1 0 0 nodes 3418 leaves 1641 by_step 1 1 1 1 1 1 1 2 11 32 50 68 161 349 783 1071 697 187
+cap 23 shared 1 prefix 0 0 0 1 1 0 nodes 18467 leaves 9378 by_step 1 1 1 1 1 1 1 4 12 43 150 425 993 3076 5479 5919 1965 394
+cap 23 shared 1 prefix 0 0 1 0 0 0 nodes 16427 leaves 8327 by_step 1 1 1 1 1 1 1 1 3 19 59 253 767 2468 5465 4933 2078 374
+cap 23 shared 1 prefix 0 0 1 1 0 0 nodes 9894 leaves 5177 by_step 1 1 1 1 1 1 1 2 2 10 57 168 749 1821 3802 2342 822 112
+cap 23 shared 1 prefix 0 0 1 1 1 0 nodes 57504 leaves 29615 by_step 1 1 1 1 1 1 1 2 3 12 48 374 1468 6934 13813 18872 11822 3847 302
+cap 23 shared 1 prefix 0 0 1 1 2 0 nodes 11557 leaves 6225 by_step 1 1 1 1 1 1 1 2 2 13 30 192 822 1980 4477 2969 939 124
+cap 23 shared 1 prefix 0 0 1 1 2 1 nodes 24178 leaves 12696 by_step 1 1 1 1 1 1 1 2 3 21 42 238 1246 3444 8354 6330 3436 952 103
+cap 23 shared 1 prefix 0 0 1 1 2 2 nodes 132285 leaves 71319 by_step 1 1 1 1 1 1 1 2 3 33 180 1526 7007 26135 35808 41737 16474 3165 208
+cap 23 shared 1 prefix 1 0 0 0 0 0 nodes 30228 leaves 15012 by_step 1 1 1 1 1 1 1 3 5 19 54 240 813 2230 5485 10638 7598 2718 418
+cap 23 shared 1 prefix 1 0 0 1 0 0 nodes 3418 leaves 1641 by_step 1 1 1 1 1 1 1 2 11 32 50 68 161 349 783 1071 697 187
+cap 23 shared 1 prefix 1 0 0 1 1 0 nodes 18467 leaves 9378 by_step 1 1 1 1 1 1 1 4 12 43 150 425 993 3076 5479 5919 1965 394
+cap 23 shared 1 prefix 1 0 1 0 0 0 nodes 59673 leaves 29444 by_step 1 1 1 1 1 1 1 1 2 14 48 405 1962 6650 13304 19000 13228 4660 392
+cap 23 shared 1 prefix 1 0 1 1 0 0 nodes 15132 leaves 7249 by_step 1 1 1 1 1 1 1 2 10 29 59 291 1238 3419 4285 4084 1468 236 4
+cap 23 shared 1 prefix 1 0 1 2 0 0 nodes 21863 leaves 11374 by_step 1 1 1 1 1 1 1 2 2 8 70 238 1382 4270 7621 4400 2892 910 61
+cap 23 shared 1 prefix 1 0 1 2 1 0 nodes 12837 leaves 6374 by_step 1 1 1 1 1 1 1 4 9 35 69 270 790 2603 3786 3713 1328 215 8
+cap 23 shared 1 prefix 1 0 1 2 2 0 nodes 7810 leaves 4034 by_step 1 1 1 1 1 1 1 4 8 28 76 230 962 2510 2930 794 219 42
+cap 23 shared 1 prefix 1 0 1 2 2 1 nodes 6127 leaves 2630 by_step 1 1 1 1 1 1 1 4 12 57 173 418 990 1424 1796 873 310 59 4
+cap 23 shared 1 prefix 1 0 1 2 2 2 nodes 86540 leaves 45142 by_step 1 1 1 1 1 1 1 4 12 57 214 1889 6985 21715 27665 20670 5934 1354 34
+cap 23 shared 1 prefix 2 0 0 0 0 0 nodes 9452 leaves 4551 by_step 1 1 1 1 1 1 1 2 3 13 36 188 676 1772 2924 2975 776 80
+cap 23 shared 1 prefix 2 0 0 0 1 0 nodes 1354 leaves 631 by_step 1 1 1 1 1 1 1 1 1 2 14 42 95 169 440 376 182 25
+cap 23 shared 1 prefix 2 0 0 0 1 1 nodes 17830 leaves 9286 by_step 1 1 1 1 1 1 1 2 7 18 106 420 1310 3379 6835 4583 1088 75
+cap 23 shared 1 prefix 2 0 0 1 0 0 nodes 10864 leaves 5288 by_step 1 1 1 1 1 1 1 1 2 10 29 110 320 968 2026 3736 2872 744 37 2
+cap 23 shared 1 prefix 2 0 0 1 1 0 nodes 6565 leaves 3095 by_step 1 1 1 1 1 1 1 1 1 3 19 59 253 747 1762 2320 1181 212
+cap 23 shared 1 prefix 2 0 0 1 1 1 nodes 20300 leaves 9890 by_step 1 1 1 1 1 1 1 1 1 2 7 61 271 1355 3891 7130 5185 2018 371
+cap 23 shared 1 prefix 2 0 0 1 1 2 nodes 71312 leaves 37241 by_step 1 1 1 1 1 1 1 3 3 17 58 343 1651 7761 23820 24425 10749 2199 274 2
+cap 23 shared 1 prefix 2 0 1 0 0 0 nodes 3076 leaves 1736 by_step 1 1 1 1 1 1 1 1 2 3 3 14 45 274 764 1281 603 79
+cap 23 shared 1 prefix 2 0 1 0 1 0 nodes 1417 leaves 731 by_step 1 1 1 1 1 1 1 1 1 2 3 12 21 151 468 531 172 48
+cap 23 shared 1 prefix 2 0 1 0 1 1 nodes 4284 leaves 2097 by_step 1 1 1 1 1 1 1 3 3 9 17 81 340 1028 1519 990 258 29
+cap 23 shared 1 prefix 2 0 1 1 0 0 nodes 1519 leaves 730 by_step 1 1 1 1 1 1 1 1 1 2 3 16 60 257 468 532 157 15
+cap 23 shared 1 prefix 2 0 1 1 1 0 nodes 3076 leaves 1736 by_step 1 1 1 1 1 1 1 1 2 3 3 14 45 274 764 1281 603 79
+cap 23 shared 1 prefix 2 0 1 1 1 1 nodes 5900 leaves 3176 by_step 1 1 1 1 1 1 1 3 6 8 17 81 366 1366 2137 1482 400 27
+cap 23 shared 1 prefix 2 0 1 2 0 0 nodes 226 leaves 116 by_step 1 1 1 1 1 1 1 1 1 2 3 4 10 44 76 76 2
+cap 23 shared 1 prefix 2 0 1 2 0 1 nodes 1383 leaves 722 by_step 1 1 1 1 1 1 1 1 2 4 13 27 67 427 488 310 37
+cap 23 shared 1 prefix 2 0 1 2 1 0 nodes 1599 leaves 848 by_step 1 1 1 1 1 1 1 1 2 7 13 29 71 461 588 389 31
+cap 23 shared 1 prefix 2 0 1 2 1 1 nodes 11022 leaves 6327 by_step 1 1 1 1 1 1 1 4 9 34 86 247 651 3636 3711 2295 330 12
+cap 23 shared 1 prefix 2 1 0 0 0 0 nodes 116 leaves 34 by_step 1 1 1 1 1 1 1 3 5 10 15 23 27 17 8 1
+cap 23 shared 1 prefix 2 1 0 0 1 0 nodes 291 leaves 112 by_step 1 1 1 1 1 1 1 3 8 13 17 26 41 86 70 20
+cap 23 shared 1 prefix 2 1 0 0 1 1 nodes 379 leaves 164 by_step 1 1 1 1 1 1 1 4 11 23 42 76 89 79 45 3
+cap 23 shared 1 prefix 2 1 0 1 0 0 nodes 3002 leaves 1553 by_step 1 1 1 1 1 1 1 1 2 3 21 63 291 717 1266 540 91
+cap 23 shared 1 prefix 2 1 0 1 1 0 nodes 227 leaves 101 by_step 1 1 1 1 1 1 1 1 1 1 2 3 19 61 83 43 6
+cap 23 shared 1 prefix 2 1 0 1 2 0 nodes 718 leaves 351 by_step 1 1 1 1 1 1 1 1 1 2 7 18 60 124 289 165 40 4
+cap 23 shared 1 prefix 2 1 0 1 2 1 nodes 1125 leaves 545 by_step 1 1 1 1 1 1 1 1 4 7 14 48 107 305 353 237 41 1
+cap 23 shared 1 prefix 2 1 0 2 0 0 nodes 3002 leaves 1553 by_step 1 1 1 1 1 1 1 1 2 3 21 63 291 717 1266 540 91
+cap 23 shared 1 prefix 2 1 0 2 1 0 nodes 516 leaves 254 by_step 1 1 1 1 1 1 1 1 1 2 3 3 19 79 134 192 68 7
+cap 23 shared 1 prefix 2 1 0 2 2 0 nodes 1919 leaves 930 by_step 1 1 1 1 1 1 1 2 5 9 35 88 167 429 657 398 110 12
+cap 23 shared 1 prefix 2 1 0 3 0 0 nodes 1518 leaves 808 by_step 1 1 1 1 1 1 1 1 5 14 23 37 72 411 538 355 53 2
+cap 23 shared 1 prefix 2 1 0 3 1 0 nodes 1785 leaves 917 by_step 1 1 1 1 1 1 1 1 5 14 28 60 81 472 672 411 34
+cap 23 shared 1 prefix 2 1 0 3 2 0 nodes 200 leaves 87 by_step 1 1 1 1 1 1 1 1 2 4 6 9 17 53 68 26 7
+cap 23 shared 1 prefix 2 1 0 3 2 1 nodes 293 leaves 145 by_step 1 1 1 1 1 1 1 1 2 3 3 3 5 41 95 103 27 3
+cap 23 shared 1 prefix 2 1 0 3 2 2 nodes 786 leaves 338 by_step 1 1 1 1 1 1 1 3 8 18 38 69 114 165 231 118 15
+cap 23 shared 1 prefix 2 1 0 3 3 0 nodes 781 leaves 365 by_step 1 1 1 1 1 1 1 1 5 14 23 62 160 244 214 47 4
+cap 23 shared 1 prefix 2 1 0 3 3 1 nodes 2262 leaves 1127 by_step 1 1 1 1 1 1 1 1 6 14 34 72 129 550 759 558 110 22
+cap 23 shared 1 prefix 2 1 0 3 3 2 nodes 6204 leaves 2796 by_step 1 1 1 1 1 1 1 3 20 65 144 574 1472 2214 1338 321 46
+cap 23 shared 1 prefix 2 1 1 0 0 0 nodes 15254 leaves 7546 by_step 1 1 1 1 1 1 1 4 9 28 56 235 855 3023 5251 4020 1549 212 5
+cap 23 shared 1 prefix 2 1 1 0 1 0 nodes 739 leaves 332 by_step 1 1 1 1 1 1 1 1 1 2 4 10 56 152 200 229 65 12
+cap 23 shared 1 prefix 2 1 1 0 1 1 nodes 3040 leaves 1510 by_step 1 1 1 1 1 1 1 1 2 11 36 74 275 901 1170 477 85 1
+cap 23 shared 1 prefix 2 1 1 0 2 0 nodes 2990 leaves 1487 by_step 1 1 1 1 1 1 1 2 3 3 12 61 211 760 1284 488 142 17
+cap 23 shared 1 prefix 2 1 1 0 2 1 nodes 6185 leaves 3420 by_step 1 1 1 1 1 1 1 3 5 5 29 81 432 1470 2972 1137 44
+cap 23 shared 1 prefix 2 1 1 0 3 0 nodes 5274 leaves 2796 by_step 1 1 1 1 1 1 1 4 9 28 28 106 583 1506 2171 739 91 2
+cap 23 shared 1 prefix 2 1 1 0 3 1 nodes 3209 leaves 1698 by_step 1 1 1 1 1 1 1 3 5 12 12 61 303 809 1240 611 145 1
+cap 23 shared 1 prefix 2 1 1 0 3 2 nodes 12484 leaves 6580 by_step 1 1 1 1 1 1 1 5 13 70 70 454 1508 4386 4304 1437 226 4
+cap 23 shared 1 prefix 2 1 1 1 0 0 nodes 605 leaves 305 by_step 1 1 1 1 1 1 1 2 3 4 5 6 29 89 145 183 99 33
+cap 23 shared 1 prefix 2 1 1 1 1 0 nodes 605 leaves 305 by_step 1 1 1 1 1 1 1 2 3 4 5 6 29 89 145 183 99 33
+cap 23 shared 1 prefix 2 1 1 1 1 1 nodes 4398 leaves 2189 by_step 1 1 1 1 1 1 1 3 6 21 34 102 329 1123 1411 998 307 55 2
+cap 23 shared 1 prefix 2 1 1 1 2 0 nodes 512 leaves 216 by_step 1 1 1 1 1 1 1 1 2 6 10 48 118 169 130 21
+cap 23 shared 1 prefix 2 1 1 1 2 1 nodes 3354 leaves 1625 by_step 1 1 1 1 1 1 1 2 11 31 125 304 1098 1191 473 102 10
+cap 23 shared 1 prefix 2 1 1 1 3 0 nodes 255 leaves 136 by_step 1 1 1 1 1 1 1 2 3 4 4 10 18 77 109 20 1
+cap 23 shared 1 prefix 2 1 1 1 3 1 nodes 400 leaves 175 by_step 1 1 1 1 1 1 1 1 2 4 10 44 105 117 88 22
+cap 23 shared 1 prefix 2 1 1 1 3 2 nodes 4138 leaves 2010 by_step 1 1 1 1 1 1 1 3 4 12 28 129 490 1013 1497 740 172 43
+cap 23 shared 1 prefix 2 1 1 1 4 0 nodes 370 leaves 180 by_step 1 1 1 1 1 1 1 2 3 4 10 14 20 74 138 65 24 9
+cap 23 shared 1 prefix 2 1 1 1 4 1 nodes 3071 leaves 1438 by_step 1 1 1 1 1 1 1 3 6 17 58 90 393 839 1105 449 99 5
+cap 23 shared 1 prefix 2 1 1 1 4 2 nodes 3658 leaves 1794 by_step 1 1 1 1 1 1 1 2 11 36 74 331 1086 1269 645 177 20
+cap 23 shared 1 prefix 2 1 1 1 4 3 nodes 5522 leaves 2633 by_step 1 1 1 1 1 1 1 3 4 12 55 166 553 1108 1834 1198 547 35
+cap 23 shared 1 prefix 2 1 1 1 4 4 nodes 36996 leaves 19470 by_step 1 1 1 1 1 1 1 5 10 64 284 965 4520 12442 12194 5601 838 66
+cap 23 shared 1 prefix 2 1 1 2 0 0 nodes 930 leaves 448 by_step 1 1 1 1 1 1 1 2 3 5 7 19 46 177 353 229 68 14
+cap 23 shared 1 prefix 2 1 1 2 0 1 nodes 4103 leaves 2012 by_step 1 1 1 1 1 1 1 4 9 15 50 107 386 1096 1766 593 70
+cap 23 shared 1 prefix 2 1 1 2 1 0 nodes 4103 leaves 2012 by_step 1 1 1 1 1 1 1 4 9 15 50 107 386 1096 1766 593 70
+cap 23 shared 1 prefix 2 1 1 2 1 1 nodes 19019 leaves 10129 by_step 1 1 1 1 1 1 1 4 12 48 253 647 2198 6747 6697 2229 175 2
+cap 23 shared 1 prefix 2 1 1 2 2 0 nodes 233 leaves 94 by_step 1 1 1 1 1 1 1 2 3 3 5 9 34 50 68 47 5
+cap 23 shared 1 prefix 2 1 1 2 2 1 nodes 312 leaves 149 by_step 1 1 1 1 1 1 1 1 1 3 5 9 24 75 132 53 2
+cap 23 shared 1 prefix 2 1 1 2 2 2 nodes 1669 leaves 799 by_step 1 1 1 1 1 1 1 2 6 11 30 80 167 457 733 160 16
+cap 23 shared 1 prefix 2 1 1 2 3 0 nodes 226 leaves 97 by_step 1 1 1 1 1 1 1 2 3 3 5 9 24 54 73 42 4
+cap 23 shared 1 prefix 2 1 1 2 3 1 nodes 797 leaves 367 by_step 1 1 1 1 1 1 1 2 3 8 21 67 130 305 217 35 2
+cap 23 shared 1 prefix 2 1 1 2 3 2 nodes 2284 leaves 1154 by_step 1 1 1 1 1 1 1 2 6 9 31 75 228 601 1016 281 28
+cap 23 shared 1 prefix 2 1 1 2 3 3 nodes 8298 leaves 3918 by_step 1 1 1 1 1 1 1 2 7 32 156 456 1696 2886 2203 791 62
+cap 23 shared 1 prefix 2 1 1 2 4 0 nodes 537 leaves 255 by_step 1 1 1 1 1 1 1 2 3 5 7 20 65 136 236 54 2
+cap 23 shared 1 prefix 2 1 1 2 4 1 nodes 1821 leaves 918 by_step 1 1 1 1 1 1 1 4 9 15 43 86 263 668 613 112 1
+cap 23 shared 1 prefix 2 1 1 2 4 2 nodes 305 leaves 146 by_step 1 1 1 1 1 1 1 1 1 2 5 9 24 75 132 47 2
+cap 23 shared 1 prefix 2 1 1 2 4 3 nodes 2365 leaves 1190 by_step 1 1 1 1 1 1 1 2 6 9 31 78 231 643 1062 283 13
+cap 23 shared 1 prefix 2 1 1 2 4 4 nodes 6568 leaves 3166 by_step 1 1 1 1 1 1 1 4 7 24 71 240 671 1936 2345 1155 108
+cap 23 shared 1 prefix 2 1 1 2 4 5 nodes 33941 leaves 17075 by_step 1 1 1 1 1 1 1 8 21 66 298 998 4439 9954 12749 4801 589 11
+cap 23 shared 1 prefix 2 1 1 2 5 0 nodes 3187 leaves 1490 by_step 1 1 1 1 1 1 1 4 9 15 50 202 345 855 1109 558 33
+cap 23 shared 1 prefix 2 1 1 2 5 1 nodes 8152 leaves 3971 by_step 1 1 1 1 1 1 1 4 12 43 186 843 1192 2465 2494 800 103 3
+cap 23 shared 1 prefix 2 1 1 2 5 2 nodes 1669 leaves 799 by_step 1 1 1 1 1 1 1 2 6 11 30 80 167 457 733 160 16
+cap 23 shared 1 prefix 2 1 1 2 5 3 nodes 10576 leaves 4915 by_step 1 1 1 1 1 1 1 2 7 32 156 618 1634 3661 3128 1226 105
+cap 23 shared 1 prefix 2 1 1 2 5 4 nodes 40468 leaves 20124 by_step 1 1 1 1 1 1 1 8 21 66 304 1437 4587 11364 15360 6407 867 40
+cap 23 shared 1 prefix 2 1 1 2 5 5 nodes 114690 leaves 59266 by_step 1 1 1 1 1 1 1 8 28 185 1455 6562 17781 41380 32316 12943 1971 54

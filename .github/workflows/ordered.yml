@@ -5,6 +5,8 @@ on:
     paths:
       - 'research/boundary014/**'
       - 'research/boundary015/**'
+      - 'research/boundary016/**'
+      - 'evidence/replay_boundary016.py'
       - 'evidence/replay_boundary015.py'
       - 'evidence/replay_boundary014.py'
       - '.github/workflows/ordered.yml'
@@ -12,6 +14,8 @@ on:
     paths:
       - 'research/boundary014/**'
       - 'research/boundary015/**'
+      - 'research/boundary016/**'
+      - 'evidence/replay_boundary016.py'
       - 'evidence/replay_boundary015.py'
       - 'evidence/replay_boundary014.py'
       - '.github/workflows/ordered.yml'
@@ -24,7 +28,7 @@ jobs:
   ordered:
     name: Rebuild certificates and exhaust finite states
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Check out the exact source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -32,10 +36,12 @@ jobs:
         run: python3 evidence/replay_boundary014.py --output verification/current/boundary014.json
       - name: Verify packet 015 forest and short-block cases
         run: python3 evidence/replay_boundary015.py --output verification/current/boundary015.json
+      - name: Rebuild the order-23 frontier and verify packet 016
+        run: python3 evidence/replay_boundary016.py --output verification/current/boundary016.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: ordered-evidence-${{ github.sha }}
-          path: verification/current/boundary01[45].json
+          path: verification/current/boundary01[456].json
           if-no-files-found: error
