@@ -1,10 +1,67 @@
-# Continuation record, 12 December 2026
+# Continuation record, 13 December 2026
 
 **Open here.** For every nonempty finite simple graph $G$ of minimum
 degree at least three, does some vertex $v$ have a Mathlib walk from $v$
 to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
+
+## Continuation after the pentagon theorem
+
+Work began on `research/triangle-free` from
+[537b60e](https://github.com/Bropdrop/erdos64-lean/commit/537b60eee1d4c09b3af030b81ee5104fbb321193).
+The [formal theorem](../Erdos64/PentagonCover.lean) ultimately allows
+triangles and arbitrary degrees. It forces a simple dyadic cycle
+from a local system of linked pentagons. In particular it gives the
+terminal path for any spanning pentagon factor and deficit at most
+one when the root deletion is dyadic-free. [Packet 010](../research/boundary010/README.md)
+separates this proof from additional written results.
+
+**Exact remaining goal.** In a connected dyadic-free graph $K$ with
+two degree-two terminals and all other degrees at least three, or
+three degree-two terminals and all other degrees three, force a
+simple path of length $2^k-2$ between some two distinct terminals,
+$k\ge2$. The [equivalence](TERMINAL_SELECTION.md) explains why one
+may assume the one-exception minimum for a proof by contradiction.
+Writing $B$ for the graph with the root restored, every usable
+decomposition must either supply a dyadic cycle in $B$ or yield a
+contradiction with that minimality.
+
+**No supplied blocks.** Under the size and local sparsity inequalities
+of [extraction](../research/boundary010/heptagon/EXTRACTION.md) we
+can construct the cycles and connectors in $B$ itself. Opening the
+result at the root is justified by the absence of any dyadic cycle
+in $K$. Applying the argument inside $K$ gives the packing constraint
+in section 5. The first version used only an additive allowance on
+edge excess. [Small-radius pieces](../research/boundary010/heptagon/THRESHOLD.md)
+show that version was vacuous. The revised linear allowance is
+[attained by typical cubic graphs](../research/boundary010/heptagon/NONVACUOUS.md).
+The constants do not settle all orders below that asymptotic regime.
+
+**Next structural step.** [Minimal violations](../research/boundary010/heptagon/CORES.md)
+already give connected induced subdivisions with chain lengths
+$O(\log\log n)$ in every sufficiently large failure. Each component
+in the terminal graph has at least two degree-two vertices. In the
+cubic case each such vertex has exactly one third edge in the graph
+with the root restored. In R it may have several. For a selected pair
+of attachments, use the actual set of lengths $A$ of simple internal
+paths and the set $B'$ of simple exterior paths with the same ends.
+Forcing any power of two in $A+B'$ gives a simple cycle. The exterior
+paths must use no internal edges and meet the component only at their
+ends. For multiple paths the pairing must be one circuit. A connected
+cubic graph with each edge replaced by three edges shows that even a
+minimal density violation can have only cycles divisible by three.
+The exterior incidences are indispensable in that example.
+
+**Other constraints.** At girth at least ten the [ball repair
+test](../research/boundary010/patch/MATCHINGS.md) reduces simultaneous
+coverage to the pairs supporting both shifts and to systems of
+disjoint paths. A repair defeating every single record still needs
+to exclude every multiple-path record at every power. At girth at
+least six in C there are [more than $n$ uncovered turns](../research/boundary010/shell/STRICT.md).
+They force detours of length $P\ge8$ in root deletions. Their
+lengths are two too large for the desired terminal closure at that
+power. The exact remaining goal therefore still requires a new argument.
 
 ## Continuation after terminal transfer
 

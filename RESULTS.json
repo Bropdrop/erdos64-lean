@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "full_erdos64_solution": false,
   "lean_version": "4.35.0",
   "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
@@ -22,7 +22,9 @@
     "Three-terminal finite and spectral arguments",
     "Full terminal equivalence and minimal graph selection",
     "Marking at hexagons, block shortening, residual row and matching identities",
-    "Applications to overlapping triangles, cubic uncovered vertices and further terminal and hexagon restrictions"
+    "Applications to overlapping triangles, cubic uncovered vertices and further terminal and hexagon restrictions",
+    "Overlapping pentagons, hexagon and heptagon results, ball repairs and cut obstructions in packet 010",
+    "Extraction and packing from local edge counts without supplied blocks"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -211,14 +213,29 @@
     {
       "declaration": "Erdos64.triangle_terminal_path",
       "scope": "Under the same hypotheses, if deleting r leaves a dyadic-free graph, its induced graph contains a Mathlib simple path between distinct neighbors of r of length 2^k minus two for k at least two."
+    },
+    {
+      "declaration": "Erdos64.PentagonSystem.linked",
+      "scope": "A finite disjoint pentagon system, each corner linked to another member except at one pentagon with at least one link, forces a Mathlib simple dyadic cycle.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.pentagon_cover",
+      "scope": "A finite nonempty simple graph with a spanning pentagon factor and total positive deficit from degree three at most one has a simple cycle of length 2^k for k at least two.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.pentagon_terminal_path",
+      "scope": "Under the same hypotheses, if deleting r leaves no dyadic cycle, the induced graph has a simple path of length 2^k minus two between distinct neighbors of r, for k at least two.",
+      "external_mathematical_hypotheses": []
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 1912,
-    "mathematical_proof_modules": 71,
-    "report": "verification/research010/result.json",
-    "private_declarations": 807
+    "audited_declarations": 2322,
+    "mathematical_proof_modules": 86,
+    "report": "verification/research011/result.json",
+    "private_declarations": 1079
   },
   "independent_comparisons": [
     {
@@ -229,7 +246,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research010/comparator-result.json"
+      "report": "verification/research011/comparator-result.json"
     },
     {
       "target": "affine",
@@ -239,7 +256,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research010/affine-comparator-result.json"
+      "report": "verification/research011/affine-comparator-result.json"
     },
     {
       "target": "contraction",
@@ -249,7 +266,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research010/contraction-comparator-result.json"
+      "report": "verification/research011/contraction-comparator-result.json"
     },
     {
       "target": "paths",
@@ -259,7 +276,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research010/paths-comparator-result.json"
+      "report": "verification/research011/paths-comparator-result.json"
     },
     {
       "target": "residual",
@@ -269,7 +286,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research010/residual-comparator-result.json"
+      "report": "verification/research011/residual-comparator-result.json"
     },
     {
       "target": "transfer",
@@ -279,12 +296,22 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research010/transfer-comparator-result.json"
+      "report": "verification/research011/transfer-comparator-result.json"
+    },
+    {
+      "target": "pentagon",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research011/pentagon-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research010/boundary005.json",
+    "report": "verification/research011/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -304,7 +331,7 @@
       16
     ],
     "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
-    "matching_and_density": "verification/research010/boundary006.json",
+    "matching_and_density": "verification/research011/boundary006.json",
     "subcubic_bipartite_deficit_at_most_three": {
       "order": [
         2,
@@ -317,21 +344,29 @@
       ],
       "cap44_states": 6110318,
       "paths_checked": 231149764,
-      "report": "verification/research010/boundary007.json"
+      "report": "verification/research011/boundary007.json"
     },
     "residual_controls": {
-      "report": "verification/research010/boundary008.json",
+      "report": "verification/research011/boundary008.json",
       "graphs": [
         15,
         53
       ],
       "synthetic_equation_systems": 77824,
       "graph_classification": false
+    },
+    "local_turn_checks": {
+      "report": "verification/research011/boundary010.json",
+      "checkers": 8,
+      "graph_classification": false,
+      "lean_checked": false
     }
   },
   "continuation": "docs/CONTINUATION.md",
   "contraction_baseline": "e7881308bf74d375198f9098f63f085a9deff232",
   "paths_baseline": "990a179cec0950ed605397e30ba26405d921ecf4",
   "residual_baseline": "1a73b028732da0409b1cf7c3541fbcebd7db024a",
-  "transfer_baseline": "3bb8f9ca73dd979917e512544d21da951228d294"
+  "transfer_baseline": "3bb8f9ca73dd979917e512544d21da951228d294",
+  "pentagon_baseline": "537b60eee1d4c09b3af030b81ee5104fbb321193",
+  "written_extraction": "research/boundary010/heptagon/EXTRACTION.md"
 }

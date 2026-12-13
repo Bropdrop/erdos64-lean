@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Local path extensions, cycle switches, routes, and arithmetic only",
+  "source_sha256": {
+    "evidence/replay_boundary010.py": "e4240761b4eac343c0054fcd9baa26b4767d5424db9b4e8456073b5b887a555c",
+    "research/boundary010/README.md": "1d7134d2fd160ae1ef08f2f1efe3eae4d2305a00c969a7b930dc463add54219e",
+    "research/boundary010/heptagon/CORES.md": "c43ea1f8418b22616d6db62e90d70729938fc87cdbe813580a7ff7c52ae5269b",
+    "research/boundary010/heptagon/EXPANSION.md": "7d93fe26bc5e053e25dff86ea4609c5125cf3f3c95ed49c3940025c803fb6c1e",
+    "research/boundary010/heptagon/EXTRACTION.md": "b22b2ae4d609e0f39ee1758b3ba4fff6488c542341a7734e84f24fdfc7b5770e",
+    "research/boundary010/heptagon/NONVACUOUS.md": "5f4ca671a2d8568fbe89611d246559f7b63157b2804e5fe336210e91fe7a931d",
+    "research/boundary010/heptagon/README.md": "713663884b1ac0b97633f56db517f385b748228aa37f97415a5773a312089158",
+    "research/boundary010/heptagon/SCATTERED.md": "a77692b099e3758f6b32ad71c1022d705e00b4ddabd07b74690b6d795152daa9",
+    "research/boundary010/heptagon/THRESHOLD.md": "79eca24d1da588e6350d7fa0d35de01c3ce20440a9f24eba013dd5c2b2abb7e2",
+    "research/boundary010/hexagon/README.md": "9643dcfc2c427ddb5a2506f1cb99b508ed8e37273bcaf3fd7254bd60427e09e7",
+    "research/boundary010/hexagon/TWO_RETURNS.md": "a6e31488f3b161aa330644cec5b9beaa1edce70e29192590f2d3a6db9211195d",
+    "research/boundary010/hexagon/check.py": "1ec978591ecec47d72a05467183bdbfcbda409f2651f4010dd41b3d672247c02",
+    "research/boundary010/patch/MATCHINGS.md": "1f4b9a18299205220ee4cc6d87d06ea46b2d58d41a75afa33597c67425d2debc",
+    "research/boundary010/patch/PAIR.md": "c18042fb0485bf534e46e306476c341f0d109932d0db9b548a50935aff8f54a3",
+    "research/boundary010/patch/README.md": "0e5a0b948717e9931caa8dc995019ed258f3cec529febaacc5c7c853859e72b8",
+    "research/boundary010/patch/SINGLETON.md": "48d2f60028fdd8edcb51a9bfc7f0b34f71530a7aeb0537047384394f7b9a16e9",
+    "research/boundary010/patch/check.py": "d458d46c4c4a4b1c606500f5941e014e130a67064a28e46fd7f46cdcae9231f5",
+    "research/boundary010/patch/pair.py": "9d33f7b4a7ddcdabf152ec64beffd8c567a92f31edc948e906ab65762ad52f7a",
+    "research/boundary010/patch/singleton.py": "5cc7dba40a6f9fed7f9861cac021e693961b0f5cc203daf5b4cd3746f954a4d4",
+    "research/boundary010/periodic/BUNDLES.md": "5f41944f7511f7e305ac72d9badaa7b5b51bf52a09b654efe64e4c271af4dc30",
+    "research/boundary010/periodic/IRREGULAR.md": "9ae612d86a8e87259794b69125eedb0edf0be8866c88cb24d420855a4a5f9742",
+    "research/boundary010/periodic/README.md": "6067f5c393f499bbe8ddca00428562844c3055e744fc1668d503ba19d0f59bf5",
+    "research/boundary010/periodic/SMALL_ROOT.md": "64c88f85087b535f4f2f66d9fc26de4fb75c6c0a3887cfe79e6e3568a7f18539",
+    "research/boundary010/shell/HUB.md": "6c26c21e9d8288e99fce91ef61089c475047fb5b1693afc2770d27c4712ce170",
+    "research/boundary010/shell/MIXED.md": "debdc05ade57c37ac03f40f7e11fe40523f906816b818a872b8f8a95ea3c8633",
+    "research/boundary010/shell/PARALLEL.md": "5ee8e38f08c5a3f03b211c4e091496618f091306669bf277ed035f7b72006b75",
+    "research/boundary010/shell/README.md": "75ff0e3fe23630a84563a944545dde3f55c376db7710d1b67318028c10ef537b",
+    "research/boundary010/shell/STRICT.md": "ef4cfc68474ba77499707c75a696b446f05ed2eda4da52490336b6a683fe7cb8",
+    "research/boundary010/shell/TURNS.md": "1ba7d9ed1b8a288f503073f38d56ac7e59c5964232936768eb8e4c01b5fd0790",
+    "research/boundary010/shell/hub.py": "da5188fa2f8b46ad89002817c8347d809f34dc614c2c734c0fd339d8fb4a0aa9",
+    "research/boundary010/shell/local.py": "cbc103837efd4652424af2943566a706ca1f57a2662c656a043f727e060cac55",
+    "research/boundary010/shell/mixed.py": "d83cd1b9e096ab437a8ff49adefe3d22cb0836f3582a190ff90e709382a3e2e2",
+    "research/boundary010/shell/switches.py": "f8b968f41ebe1905740a4f540c875db445e1b50284ae3f04af0c833859c2f04c",
+    "research/boundary010/switch/CORE.md": "5e86e7a7409ceaed68989f2248677f46c6cfb5c0e3097c4c950ca853eb8289dd",
+    "research/boundary010/switch/README.md": "0b7ba50a52a678ba6953ab0390622d2568ffb0b7823621c89dabbe522d6cc6e1"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/patch/check.py"
+      ],
+      "exit_code": 0,
+      "log": "All ten theta turn pairs and 21 two-link tests passed.\nReduced multisets checked 31077 exceptional multisets [(3, 0, 0, 0, 1, 0), (4, 0, 0, 0, 0, 1)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/shell/mixed.py"
+      ],
+      "exit_code": 0,
+      "log": "All three U contact pairs checked.\nChecked 4224 multisets with closing row. Exceptions [('00', 0), ('12', 1), ('000', 4), ('0001', 0), ('0002', 0), ('01122', 1)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/patch/singleton.py"
+      ],
+      "exit_code": 0,
+      "log": "Ordered strings 88569 singleton exceptions [(2, 4), (5, 24), (6, 7)]\nJoint exceptions [('001000', 0, 3, 0), ('001000', 0, 5, 0), ('300100', 0, 3, 0), ('300100', 0, 5, 0)] redirects [(5, 7), (6, 1)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/patch/pair.py"
+      ],
+      "exit_code": 0,
+      "log": "Checked 12 merged return menus.\nChecked both new closures on 88569 strings. Exceptions ['00', '0010', '0020', '0200', '03', '30', '33']\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/shell/hub.py"
+      ],
+      "exit_code": 0,
+      "log": "Checked chain with 2 outer edges\nChecked chain with 3 outer edges\nCrossing sums checked 3218 exceptions [('00011', (5, 6, 7)), ('00113', (5, 6, 7))]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/hexagon/check.py"
+      ],
+      "exit_code": 0,
+      "log": "checked 544 short records with 4 exceptional even profiles\n((0, 0, 2, 1), 10, 14) 4\n((0, 1, 4, 1), 18, 30) 2\n((0, 2, 2, 2), 18, 30) 1\n((0, 4, 6, 2), 34, 62) 1\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/shell/local.py"
+      ],
+      "exit_code": 0,
+      "log": "Theta extensions excluded\nOnly near extension [(1, 13, 14, 15, 11, 0)]\nOnly far extension [(1, 13, 6, 7, 14, 2)] with no near extension or other far turn\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary010/shell/switches.py"
+      ],
+      "exit_code": 0,
+      "log": "Short positive cycles checked 508\n"
+    }
+  ]
+}
