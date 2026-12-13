@@ -3,6 +3,13 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 033](boundary033/README.md) proves the graph of whole
+  components in the cubic girth-ten contact setting has girth at
+  most 40 if simple and the original graph has no dyadic cycle.
+  The result allows the specified groupings. For clean components
+  there must be a short eligible circuit even after grouping
+  triangles. The evidence also covers overlapping doubled links.
+  Lean checks the four-path identity for all edge weights.
 * [Packet 032](boundary032/README.md) proves disjointness and
   separation of internal returns on arbitrarily long degree-two
   intervals, and a quadratic packing bound for rings under the

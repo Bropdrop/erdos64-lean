@@ -6,6 +6,60 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the compatibility bounds
+
+[Packet 033](../research/boundary033/README.md) resumes at
+`f8f490bb04281a8091f979415366312d63e1b7b0`. The earlier affine
+cover theorem and its independent target are unchanged. The new
+Lean result `Erdos64.terminal_identity` proves the weighted identity
+for four simple paths under the specified ordering. Its length
+equation alone cannot force a terminal length $2^k-2$. For example
+the integers $8,9,9,12$ satisfy it and none is such a length.
+This is only an arithmetic example. The general task is still to
+exploit path compatibility and the other constraints in the
+[terminal reduction](TERMINAL_SELECTION.md). No reduction of
+minimum degree three to cubic girth ten is known here.
+
+**Restricted problem.** Under the cubic girth-ten hypotheses of
+[packet 033](../research/boundary033/README.md), rule out a
+dyadic-free graph when $H$ has both an isolated pair and adjacent
+degree-two faces. The new proofs give the following more precise
+targets.
+
+1. When every component of $H$ is clean and the graph of links
+   is simple, every eligible triangle or square uses the listed
+   small components. Group the balanced triangles. If the graph
+   stays simple, the shortest eligible circuit now has four to
+   seven blocks. Prove that every such circuit forces a simple
+   dyadic cycle or admits a further merger preserving the
+   hypotheses needed by the length argument. In particular,
+   a square could involve a triangle group opposite a long path.
+   At order seven equal-sign returns may be three apart. The
+   argument using unique antipodes on eight positions no longer
+   applies. Shortestness must control actual extra meetings.
+2. If contacts can be parallel, the new two-double bounds leave
+   spans meeting in just a face, exterior neighbors that also
+   meet each other, and separated spans. The girth theorem
+   permits clean groups with up to two marks per constituent
+   used internally. A possible next step is to allow three.
+   A one-face interval with two wide partners could lose all
+   three marks to the group. One would need simultaneous
+   detours through omitted wide partners, including at branches
+   and positions reserved to fill the length interval.
+3. For unrestricted internal links with a simple graph of whole
+   components, some circuit has order at most 40. It need not
+   be balanced. The proof uses a minimum theta to select a
+   compatible pair of arms. At small girth, two exterior trees
+   of choices can touch. A way forward is to prove that such
+   a collision supplies a shorter balanced route, or otherwise
+   pay for the loss of those two detours.
+
+The previous construction realizing arbitrary long components
+while passing the selection tests cannot be made dyadic-free
+by merely changing its planted cycle and keeping the large
+grouped girth. This follows from the new seven-block bound.
+The unresolved cases require genuinely different contact patterns.
+
 ## After the chain and ring bounds
 
 [Packet 032](../research/boundary032/README.md) works under the
@@ -19,7 +73,7 @@ at least $3m-86$ exterior faces on any exterior path joining
 distinct marks. The proof also controls parts attached at only
 one mark using terminal paths.
 
-**Current target.** Force a dyadic length for arbitrary paths
+**Target at packet 032.** Force a dyadic length for arbitrary paths
 and separated odd rings alongside the required isolated pairs.
 In particular, after grouping the short balanced configurations
 on isolated pairs, control the shortest circuit using several

@@ -9,6 +9,43 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Compatible detours through long chains and rings
+
+[Packet 033](research/boundary033/README.md) assumes a finite
+simple cubic graph of girth ten with each edge on one to three
+ten-cycles and some turn missing at every vertex. Count all
+ten-cycles as faces and join faces in $H$ when they meet in
+a path of exactly three edges. Suppose there is no simple
+power-of-two cycle.
+
+* Keep the components of $H$ as blocks. If the graph of links
+  between blocks is simple, its [girth is at most 40](research/boundary033/high/README.md).
+  This allows arbitrary internal links. One may also merge
+  clean components using up to two marks of each inside its
+  group, including pairs joined twice.
+* If the components have no internal links, group all balanced
+  triangles of isolated pairs. If the link graph is simple both
+  before and after grouping, there is a [circuit on four to seven
+  blocks](research/boundary033/clean/README.md) containing a ring
+  or admitting consistent alternating colors. The bounds concern
+  the auxiliary graph. The proof builds simple cycles in the
+  original graph when these restrictions fail.
+* For two doubled links from one clean path to disjoint neighbors,
+  with opposite signs in each double, [overlap on a spine edge
+  forces an isolated pair](research/boundary033/doubles/README.md)
+  and combined incidence order at most thirteen.
+
+These are written proofs with external checks. The
+[continuation record](docs/CONTINUATION.md#after-the-compatibility-bounds)
+describes the remaining short configurations and the limits of
+the reduction.
+
+Separately, [Lean](Erdos64/TerminalIdentity.lean) proves the
+four-path identity under an explicit terminal ordering with
+internal degree at least three. The same four simple paths and
+edge work for every additive commutative monoid of edge weights.
+See the [verification record](verification/research033/README.md).
+
 ## Long chains and rings
 
 [Packet 032](research/boundary032/README.md) investigates how
@@ -404,8 +441,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research032/README.md)
-covers 2,795 declarations in 112 proof modules and twenty-one independent
+The [current verification record](verification/research033/README.md)
+covers 2,810 declarations in 113 proof modules and twenty-two independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -731,6 +768,7 @@ python3 scripts/verify_comparator.py --target joins
 python3 scripts/verify_comparator.py --target residues
 python3 scripts/verify_comparator.py --target marks
 python3 scripts/verify_comparator.py --target return
+python3 scripts/verify_comparator.py --target identity
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -740,7 +778,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-one commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-two commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -794,7 +832,9 @@ covers independent triples and the simultaneous replacement of
 three edges of a simple cycle.
 The twenty-first pair, `ReturnChallenge.lean` and `ReturnSolution.lean`,
 covers two returns, the definition of a return and the 32-cycle criterion.
-The proof audit excludes all twenty-one independent challenges.
+The twenty-second pair, `IdentityChallenge.lean` and `IdentitySolution.lean`,
+covers the four simple terminal paths and the weighted identity.
+The proof audit excludes all twenty-two independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -812,7 +852,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research032/check_records.py
+python3 verification/research033/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -828,6 +868,7 @@ python3 evidence/replay_boundary029.py
 python3 evidence/replay_boundary030.py
 python3 evidence/replay_boundary031.py
 python3 evidence/replay_boundary032.py
+python3 evidence/replay_boundary033.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -865,6 +906,8 @@ Packet 031 checks three-face paths, the resulting groups and
 circuits, overlapping links and four-face paths with intersecting ends.
 Packet 032 checks chain separation, rings, parallel links, the
 extended deletion test and the fixed-cutoff construction.
+Packet 033 checks local exits, circuit lengths, triangles, squares,
+ring cuts and interactions between doubled links.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
