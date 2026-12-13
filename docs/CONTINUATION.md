@@ -6,6 +6,29 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Direct returns and exterior paths
+
+[Packet 018](../research/boundary018/README.md) proves that
+every shortest cycle and every original optimized block has a
+direct edge to a disjoint cycle and a return avoiding both ends
+of the edge. This forces four simultaneous cycle lengths locally.
+The disjoint cycles can depend on the first block. They need
+not belong to one common packing.
+
+For a shortest cycle and a component of its deletion, the
+[split test](../research/boundary018/README.md#2-all-partitions-of-the-contacts-of-a-component)
+is another concrete target. For a split without a central edge,
+cut every dyadic extended path and avoid cutting both members
+of every disjoint pair with dyadic total. An admissible split
+doing this contradicts minimality. The triangle case forces one
+path for each contact pair in a cubic minimum. The
+[control](../research/boundary018/control.py) shows why three
+different powers and the existence of returns alone do not
+suffice. It loses the exterior degree bound. A next step is to
+use the two extra edges required at each contact of a cubic
+triangle after deletion and degree three at every noncontact
+to constrain intersections of the three paths.
+
 ## Continuation after simultaneous replacements
 
 [Packet 017](../research/boundary017/README.md) continues from

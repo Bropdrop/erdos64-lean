@@ -7,6 +7,7 @@ on:
       - 'research/boundary015/**'
       - 'research/boundary016/**'
       - 'research/boundary017/**'
+      - 'research/boundary018/**'
       - 'evidence/replay_boundary017.py'
       - 'evidence/replay_boundary016.py'
       - 'evidence/replay_boundary015.py'
@@ -18,6 +19,7 @@ on:
       - 'research/boundary015/**'
       - 'research/boundary016/**'
       - 'research/boundary017/**'
+      - 'research/boundary018/**'
       - 'evidence/replay_boundary017.py'
       - 'evidence/replay_boundary016.py'
       - 'evidence/replay_boundary015.py'
@@ -44,6 +46,8 @@ jobs:
         run: python3 evidence/replay_boundary016.py --output verification/current/boundary016.json
       - name: Rebuild the order-24 frontier and check cluster expansions
         run: python3 evidence/replay_boundary017.py --output verification/current/boundary017.json
+      - name: Traverse both triangle controls
+        run: python3 research/boundary018/control.py
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

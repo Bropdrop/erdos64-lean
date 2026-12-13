@@ -21,6 +21,13 @@ The [explicit version](research/boundary017/FINITE_LINKS.md) applies
 also to graphs of maximum degree four with the same deficit bound
 and no 4-, 8- or 16-cycle, without any minimality hypothesis.
 
+[Packet 018](research/boundary018/README.md) gives a direct edge
+and a disjoint return at each original optimized block separately.
+For a triangle in a cubic minimum all three pairs of outside
+contacts must admit paths whose lengths plus two are powers of
+two. A checked example shows why these path lengths alone do
+not settle the question when the exterior degree bound is lost.
+
 The [finite result](research/boundary017/cuts/README.md) forces
 a 4-, 8- or 16-cycle through order 24 with total deficit at most two
 and through order 25 with deficit at most one. These are written

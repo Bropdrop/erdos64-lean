@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 018](boundary018/README.md) gives a direct edge and a
+  disjoint return at each optimized block separately, and a
+  simultaneous test on partitions of exterior contacts. A triangle
+  in a cubic minimum forces dyadic extensions for all three pairs.
+  The control shows the role of degrees outside the triangle.
 * [Packet 017](boundary017/README.md) obtains disjoint paths of one
   bounded power-of-two length joining different cycles after
   simultaneous short-cycle replacements. Maximum packing cardinality
