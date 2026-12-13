@@ -6,6 +6,81 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the three-path construction
+
+[Packet 041](../research/boundary041/README.md) starts at
+`b8fc7471999c1940a7aed244c4b2b25f96f7afeb`. The
+[common-power lift and bounds](../Erdos64/BoundaryLift.lean)
+are formal. The following deductions are written proofs.
+
+**A route that now works.** It suffices to have one long
+geodesic whose neighboring vertices admit
+[uniform short detours](../research/boundary041/corridor/README.md)
+after two deletions. Three disjoint paths allow the unused
+one to change. Four total lengths with signed difference
+two give an independent physical increase of two on pairing
+two equal quadruples. Closing both ends removes the need
+to preserve which path reaches which end. This works in
+the limit for [large vertex-transitive graphs](../research/boundary041/transitive/README.md)
+and, separately, when a geodesic has a
+[small neighborhood](../research/boundary041/corridor/GROWTH.md)
+in a graph that can be made 3-connected by adding few edges.
+
+**The surviving graph.** In any failure, take the
+[packet 039 choice](../research/boundary039/pairs/REDUCTION.md)
+$K=J-e$ with $J$ 3-connected. For large order it has all
+the following properties, without a degree ceiling.
+
+* It has [uniformly small pieces after few vertex deletions](../research/boundary041/recursive/README.md).
+  A linear packing of [bounded even cycles](../research/boundary041/recursive/UNIVERSAL.md)
+  is required even in the original minimum.
+* Its diameter is sublinear. Balls reaching radius $r$
+  have order superlinear in $r$. At each fixed detour
+  bound $L$ every sufficiently long geodesic segment
+  encounters nearby vertices whose distance after at
+  most two deletions exceeds $L$. Away from the missing
+  edge these are genuine finite long detours in $J$.
+* At bounded degree, [many neighborhood types](../research/boundary041/transitive/QUASI.md)
+  are necessary. For each fixed $k$ the cost of reducing
+  [pathwidth to $k$](../research/boundary041/corridor/PATHWIDTH.md)
+  is linear. This is consistent with the small-piece upper
+  bound, whose deletion fraction depends on the piece size.
+
+**Precise remaining proposition.** Keep the actual return
+in $B$ for $H$, or the three exterior routes for the real
+side $F$ when $K=F+z$. Force an internal dyadic cycle
+or a power in $L_{ij}+T_{ij}$ for at least one available
+pair of terminals. Here $L_{ij}$ is the set of internal
+simple path lengths and $T_{ij}$ consists of simple exterior
+returns at the **same** two ends, with no internal vertex
+or edge of the real side. The proposition includes small
+$K$. There is no guarantee that its order grows with $B$.
+
+**Next test.** Use separators from the splitting theorem to
+locate disjoint short even cycles in different pieces.
+Seek two simultaneous simple paths through many of the pieces,
+with short connections permitting a change of which path
+is unused. The [unbounded-gap argument](../research/boundary041/corridor/STATIONARY.md)
+only requires a positive density of ordered operations
+relative to the total length between the outer caps. A
+bounded number of visits per piece has to be justified,
+including where a high-degree vertex sees many pieces.
+On detouring around a local two-vertex obstruction, an
+excursion can consume the contacts for all later changes.
+The count of cycles alone gives no ordering or cost control.
+
+A [larger comparison family](../research/boundary041/powers/SELECTION.md)
+enforces three simultaneous sums for any two sufficiently
+small real regions. Its selected graph can differ from
+the packet 039 choice. The comparison can even use two
+copies of one region. Use [actual disjoint regions](../research/boundary041/repairs/ACTUAL.md)
+when transferring both passages back. Counting only the
+weights and these numerical shifts fails on a
+[family with degree-two subdivisions](../research/boundary041/levels/PRIVATE.md).
+It obeys all those tests and has almost $nL$ private
+positions at $L$ available levels on $n$ shared positions.
+It is not a minimum-degree-three counterexample.
+
 ## After forcing placement at large treewidth
 
 [Packet 040](../research/boundary040/README.md) starts at

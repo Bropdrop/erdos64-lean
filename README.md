@@ -9,6 +9,41 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Three disjoint paths and two choices of power
+
+[Packet 041](research/boundary041/README.md) gives three
+written results with no practical size cutoff.
+
+* [Every sufficiently large connected vertex-transitive
+  graph of degree at least three](research/boundary041/transitive/README.md)
+  has a simple cycle of length $2^j$, $j\ge2$. This includes
+  all sufficiently large finite Cayley graphs with symmetric
+  generating sets of at least three nonidentity elements.
+* For **arbitrary degrees**, [sufficiently large even
+  girth](research/boundary041/recursive/UNIVERSAL.md) forces
+  such a cycle at minimum degree three. More precisely, for
+  absolute $\eta>0$ and $s\ge4$, any graph avoiding these
+  powers with at most $\eta n$ vertices below degree three
+  has more than $\eta n/s$ disjoint even cycles of length
+  at most $s$, for $n>0$.
+* A connected graph avoiding all these powers that becomes
+  3-connected by adding at most one edge has
+  [diameter $o(n)$ and superlinear ball growth](research/boundary041/corridor/GROWTH.md).
+  The result allows unbounded degrees.
+
+The [three-path construction](research/boundary041/corridor/README.md)
+changes which two paths are used, then closes both ends.
+Two repeated configurations give an actual change of two
+edges. Choosing the closing positions then handles parity.
+[Uniform splitting](research/boundary041/recursive/README.md)
+and [placement with unbounded gaps](research/boundary041/corridor/STATIONARY.md)
+supply separate applications.
+
+[Lean](Erdos64/BoundaryLift.lean) verifies the common-power
+lifting lemma and two smaller-order bounds used in counting
+paths on a boundary. See the [formal verification record](verification/research041/README.md)
+and [what is still needed](docs/CONTINUATION.md#after-the-three-path-construction).
+
 ## Placing a power and forcing small separators
 
 [Packet 040](research/boundary040/README.md) proves a
@@ -668,8 +703,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research040/README.md)
-covers 3,061 declarations in 123 proof modules and thirty independent
+The [current verification record](verification/research041/README.md)
+covers 3,072 declarations in 124 proof modules and 31 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1004,6 +1039,7 @@ python3 scripts/verify_comparator.py --target bridge
 python3 scripts/verify_comparator.py --target crossing
 python3 scripts/verify_comparator.py --target collapse
 python3 scripts/verify_comparator.py --target placement
+python3 scripts/verify_comparator.py --target boundary
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1013,7 +1049,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last thirty commands run Lean's sandboxed comparator with the release's bundled
+The last 31 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1087,7 +1123,10 @@ predicate, deficit and smaller-order bound.
 The thirtieth pair, `PlacementChallenge.lean` and `PlacementSolution.lean`,
 covers the subset sums, simple cycle from selected passages and
 automatic choice of a dyadic length.
-The proof audit excludes all thirty independent challenges.
+The thirty-first pair, `BoundaryChallenge.lean` and `BoundarySolution.lean`,
+covers common-power lifting, the deficit and edge bounds, and
+the cycle predicate, deficit and smaller-order assumption.
+The proof audit excludes all 31 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1105,7 +1144,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research040/check_records.py
+python3 verification/research041/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py

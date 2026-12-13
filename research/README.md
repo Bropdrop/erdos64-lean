@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 041](boundary041/README.md) proves the conclusion
+  for sufficiently large connected vertex-transitive graphs
+  of degree at least three. It forces a linear packing of
+  short even cycles in a hypothetical counterexample, and
+  rules out linear diameter under 3-connectivity. Lean checks
+  the common-power lift and two smaller-order bounds.
 * [Packet 040](boundary040/README.md) constructs independent
   changes and selects the return contacts to reach a power in
   graphs with sufficient expansion or treewidth. It bounds
