@@ -1,0 +1,14 @@
+{
+  "challenge_module": "MarksChallenge",
+  "solution_module": "MarksSolution",
+  "theorem_names": [
+    "Erdos64.independent_marks",
+    "Erdos64.three_mark_detours"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
