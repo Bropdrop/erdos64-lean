@@ -1,0 +1,13 @@
+{
+  "challenge_module": "FanChallenge",
+  "solution_module": "FanSolution",
+  "theorem_names": [
+    "Erdos64.forced_overlap"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
