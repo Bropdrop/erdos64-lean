@@ -128,6 +128,9 @@ def main():
     expect(sum(int(r[7]) for r in cases) == 1445543, "17 alternating")
     expect((HERE / "five.log").read_text().strip() ==
            "verified 25 simple core cycles, lengths 4h-4 or 8h-8 for every h >= 5", "packet 022")
+    expect((HERE / "five-face.log").read_text().strip() ==
+           "degrees [(2, 18), (3, 8)] cycles [(10, 8), (12, 4), (14, 3), (18, 8), (20, 5), (26, 1)] "
+           "ten-cycles through a-p-q-b 5", "packet 023")
     expect(len(report["source_hashes"]) == 149 and len(report["proof_modules"]) == 104 and
            len(rows) == 2563, "formal inventory")
     print("Verified 13 comparisons, 2563 declarations, source digests and recorded evidence exits.")

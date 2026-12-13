@@ -8,7 +8,7 @@
   "hosted_formal_run": 49106133493,
   "full_conjecture": false,
   "log_and_report_sha256": {
-    "README.md": "044d472cf04f805891ddf17f930349dc93287c84862f8ef413a6aab54863735d",
+    "README.md": "5be7d582ee539860c8f1567e3d2cbda44d6cbc1ed3fc6056c137a678a73fa49d",
     "affine-comparator-result.json": "3083eb7fd1a2aa7e272c2668eb0f3b81e64c0ec47829de4c79846328242a5f31",
     "affine-comparator.log": "340f7921ce6391c48fc2290bf17611bd6cb4808ec5440a4b1373f7f5a4fc589f",
     "axiom-audit.log": "71f9327ffa75ab1f8ffe1eaf47cc11e12ba026cc2698682b1b2aa15ddfb97337",
@@ -17,7 +17,7 @@
     "boundary017.json": "f75e4737d965f50e438161be9122cf76c7d74fe9f779fc377b0585bf02205fa9",
     "boundary020.json": "3977d548b6722c5df5d5056a7f5783b4da9ba93653792f39e898a007da2f705c",
     "boundary021.json": "fc0026b01c5650234ae0e558aeb1fb7e56c01e52bde62099a9479b5331caa8fc",
-    "check_records.py": "f4737d14870d5f5b655331bcc15f20f6f9888f0cd95f3ba0e5da6bf161d54998",
+    "check_records.py": "8e9a0d5f20b2796836ee4f2e27c39ce07fa5dda34c226d69a35b7c802261863d",
     "comparator-result.json": "bd2a5f2ccf4e4eccafdc9d2a816b91fac9c75b31765b036b6bc8a8b6a9452bdb",
     "comparator.log": "7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526",
     "contact-comparator-result.json": "9edfcfee8e8fd1373a287b45f38e7ece37390fcbb5de9eb88a5789a0962f455f",
@@ -46,13 +46,14 @@
     "transfer-comparator-result.json": "9c08eb27502c7155fea97ae0cd8d66ca910d7408086f4d43504a0200b10c244a",
     "transfer-comparator.log": "1ae59ebc524e0ef066ee27d08d91c065c76213461645b9f27d81d6985a60a4a9",
     "turn-comparator-result.json": "16ec468585c9030c7722093ad626945f726d0ffd32eb174a87838401a56e39c7",
-    "turn-comparator.log": "df99e5c8d5e5a2381f5f214b752093914bdf1bf5d99cbc0618193e4020c0cc86"
+    "turn-comparator.log": "df99e5c8d5e5a2381f5f214b752093914bdf1bf5d99cbc0618193e4020c0cc86",
+    "five-face.log": "b92b28f8a150ff569632e44d46f8b177f4d8469819c8903270638bee08d62019"
   },
   "additional_source_sha256": {
-    "README.md": "7c61886827dc9379793896a9eff790b2c0dbd300250511cc87968a36542adde3",
-    "docs/CONTINUATION.md": "ff7124b849d9f23335b5a88f2f3cf9488060dc9f1e96e55cb8d064b5d7a6393f",
-    "research/README.md": "e769b68d48dbe205971c4b63673f515f756fe39f5f91252c074e374d1c3d918a",
-    ".github/workflows/ordered.yml": "5cb7352ddbf5c0a955c967b1ba35dd0ea3d4c25c825428d9007576a0e146bb44",
+    "README.md": "1392a5212bb2a8ce58918cc4e0f4cbc5fbc9a6d0eee817641eefe9107dfb0b87",
+    "docs/CONTINUATION.md": "43a6ad2f8beb4e0c35499674aae1bcb912c35f38e962dc58a94e2a0fcd9a228d",
+    "research/README.md": "9f4c57929729ac57270caa9ed52386db0b329e25c6aad62c2e2b47e4f373fb16",
+    ".github/workflows/ordered.yml": "4e38ed8bade6953edb0a8e4a4ada4de851a99fc74325075764aed7fa43bce918",
     ".github/workflows/verify.yml": "909e6f4eaaf10786f10089cef246324eaecff0b43168394625497479e7c1f943",
     "evidence/verify_preservation.py": "f78ace66c9e21243a879c76caa68dbd5c9c3a69ebe419e14192a5bddb9d3c8f1",
     "evidence/replay_boundary004.py": "f4695355263bb0f000d9c36384785f3c2de169b8244b7e8bc4cacb8887ce0fd8",
@@ -82,7 +83,9 @@
     "research/boundary022/general/FACES.md": "8a0bec9835074515a6bc8306f5fc3086f53241c4d491a76ed3873515f30651eb",
     "research/boundary022/general/FIVE.md": "76b7a5dc0344310af6cc5bc2985d0aa9f881489b2115a1d75a06b86d9b384ab9",
     "research/boundary022/general/README.md": "114f81e8efcf795bccde260904d38ab43292061a991aa76fcd8d660bd89a96ae",
-    "research/boundary022/general/five.py": "8003b4e45d8d89249dc29f7b21355d1e0b3af14e4464a23e8632c0378ce5d981"
+    "research/boundary022/general/five.py": "8003b4e45d8d89249dc29f7b21355d1e0b3af14e4464a23e8632c0378ce5d981",
+    "research/boundary023/README.md": "d20bf92a0e70f648e66e09e0acbe5e052a06255dab651f3dfda892f042b87360",
+    "research/boundary023/five.py": "564375ee7b4a635fa2105fb173e74f6f334c21943604e4a7f76f07e8f4f4edfe"
   },
   "commands": [
     {
@@ -184,6 +187,18 @@
       "input_revision": "ea4eef47f8645847655272307907083c60e4c5fd",
       "command": "python3 research/boundary022/general/five.py",
       "exit_code": 0
+    },
+    {
+      "input_revision": "a88e7503b5df43a5b4e2237b1bebf0a8b0705bb4",
+      "command": "python3 research/boundary022/general/five.py",
+      "exit_code": 0
+    },
+    {
+      "input_revision": "a88e7503b5df43a5b4e2237b1bebf0a8b0705bb4",
+      "command": "python3 research/boundary023/five.py",
+      "exit_code": 0
     }
-  ]
+  ],
+  "original_archive": "627c74c500c4882da38cf92eb3edbfe6921b81d3",
+  "supplement_revision": "a88e7503b5df43a5b4e2237b1bebf0a8b0705bb4"
 }

@@ -56,3 +56,17 @@ Run `python3 verification/research021/check_records.py` at the archive
 revision for consistency and source checks. For fresh verification run
 the commands in the record from the repository root with the pinned
 Lean tools, the comparator sandbox, Python 3 and a C++17 compiler.
+
+## Shortest-cycle multiplicity supplement
+
+[Packet 023](../../research/boundary023/README.md) was checked at
+[a88e750](https://github.com/Bropdrop/erdos64-lean/commit/a88e7503b5df43a5b4e2237b1bebf0a8b0705bb4).
+The general weighted obstruction and the $n/21$ missing-turn bound
+at girth ten are written proofs. The packet 022 symbolic calculation
+passed again. [The additional check](five-face.log) enumerates each
+simple cycle of a 26-vertex control once. The control has 18 vertices
+of degree two and illustrates the local bound of five faces per turn.
+This supplement updates the status and workflow hashes in the
+record. The [original archive](https://github.com/Bropdrop/erdos64-lean/tree/627c74c500c4882da38cf92eb3edbfe6921b81d3/verification/research021)
+preserves their earlier versions. The 149 formal input hashes and
+all earlier verification logs are unchanged.
