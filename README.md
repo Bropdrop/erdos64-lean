@@ -9,6 +9,39 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Shared components and compatible routes
+
+[Packet 037](research/boundary037/README.md) controls how many
+long-bridge contacts can concentrate in one component. Take a
+dyadic-free finite simple 3-connected graph, allowing one edge
+deleted, and a longest even cycle of length $D$. Fix a span
+cutoff $a\ge5$. For a component $Z$ off the cycle, let $R_Z$
+be its contact vertices and $W$ the vertices touching neither
+$Z$ nor any bridge of span at most $a$. With no degree ceiling,
+[the concentration theorem](research/boundary037/metric/UNBOUNDED.md)
+gives absolute $A,c>0$ with
+$$
+               |R_Z|\le Aa|W|+Aa^2D^{1-c/\log a}.
+$$
+Thus if a positive fraction touches $Z$, a positive fraction
+must lack both options for large $D$. The proof builds a
+return path in $Z$ and varies length on disjoint intervals
+away from it. [The terminal estimate](research/boundary037/metric/GAPS.md)
+needs no exterior return.
+
+In bounded degree [a simultaneous version](research/boundary037/metric/MANY.md)
+forces $\Omega(\log D/\log\log D)$ **distinct** long bridges
+at fixed cutoff, including chords. The [order bound](research/boundary037/metric/ORDER.md)
+relates $D$ to the size of the subgraph in the one-deficit
+reduction. A [family with degree-two positions](research/boundary037/tree/EXAMPLE.md)
+shows the limitation of contact density alone.
+
+These are written proofs. Lean verifies [simple return paths,
+cycles and their length identity](Erdos64/BridgeReturns.lean)
+for disjoint paths joined by arms with arbitrary landing order.
+See the [verification record](verification/research037/README.md)
+and [remaining problem](docs/CONTINUATION.md#after-the-shared-component-bounds).
+
 ## Counting separating pairs and forcing long bridges
 
 [Packet 036](research/boundary036/README.md) addresses the two
@@ -542,8 +575,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research036/README.md)
-covers 2,953 declarations in 117 proof modules and twenty-six independent
+The [current verification record](verification/research037/README.md)
+covers 2,964 declarations in 118 proof modules and twenty-seven independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -874,6 +907,7 @@ python3 scripts/verify_comparator.py --target series
 python3 scripts/verify_comparator.py --target spacing
 python3 scripts/verify_comparator.py --target sumset
 python3 scripts/verify_comparator.py --target chain
+python3 scripts/verify_comparator.py --target bridge
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -883,7 +917,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-six commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-seven commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -946,7 +980,9 @@ The twenty-fifth pair, `SumsetChallenge.lean` and `SumsetSolution.lean`,
 covers growth of finite sums and consecutive simple cycle lengths.
 The twenty-sixth pair, `ChainChallenge.lean` and `ChainSolution.lean`,
 covers dyadic hits and gaps in runs of even simple cycle lengths.
-The proof audit excludes all twenty-six independent challenges.
+The twenty-seventh pair, `BridgeChallenge.lean` and `BridgeSolution.lean`,
+covers simple returns, cycles and the three-contact length identity.
+The proof audit excludes all twenty-seven independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -964,7 +1000,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research036/check_records.py
+python3 verification/research037/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py

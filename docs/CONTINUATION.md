@@ -6,6 +6,59 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the shared component bounds
+
+[Packet 037](../research/boundary037/README.md) resumes from
+`ae54ace3cb2851d29f87edb9d45b67b071c6032f`. Keep the
+[one-deficit minimum and actual return](../research/boundary034/rotations/BRIDGE.md).
+For any resulting $H=J-xy$, let $L$ be its simple terminal
+path lengths, $T$ its exterior return lengths and $D$ the
+length of a longest even cycle in $H$. In this section $D$
+refers to the cycle. It is at least a constant times
+$(\log |V(H)|)^{1/4}$ by [the order argument](../research/boundary037/metric/ORDER.md).
+
+**What is ruled out.** At any fixed integer cutoff $a\ge5$
+and sufficiently large $D$, even after deleting the contacts
+of any one component from consideration, $\Omega_a(D)$ vertices
+still touch long bridges. [This estimate](../research/boundary037/metric/UNBOUNDED.md)
+allows high degrees. For $k\le c\log D/\log\log D$ chosen
+long components admitting contact trees of bounded degree,
+[the simultaneous bound](../research/boundary037/metric/MANY.md)
+leaves $\Omega(D/(k+1))$ long positions outside their union.
+The constants then depend on $a$ and the tree degree bound.
+This holds on **every** longest even cycle. The terminal path
+versions distinguish the concentration result from consequences
+requiring a short return and a parity hypothesis.
+
+**Remaining proposition.** Force a simple dyadic cycle inside
+$H$ or $(L+T)\cap\{2^j:j\ge2\}\ne\varnothing$ for some
+eligible choice. A concentration upper bound permits many
+different long bridges, including long chords, and does not
+give the required contradiction. Even a single component with
+many contacts can consume all the proposed internal exchanges
+on the path used to close the cycle. In the
+[caterpillar control](../research/boundary037/tree/EXAMPLE.md)
+this happens with a linear contact count and no dyadic cycle.
+Degree two on the original rail is essential to that example.
+
+**Next test.** For each pair of proposed closing contacts keep
+only interval changes disjoint from that specific return.
+The [relative tree estimate](../research/boundary037/metric/GAPS.md)
+needs all even savings from a fixed threshold up to a fixed
+fraction of the separation, for a sufficiently dense set of
+contacts with the parity condition. First try to remove the
+degree bound for several repeated components. In
+[the repeated-component proof](../research/boundary037/order/REPEAT.md)
+it controls the number of conflicting supports through one
+tree vertex. Test whether a large family of conflicts at
+several such vertices instead provides compatible closures
+using two different components. Even success here leaves
+sparse contacts across many components and long chords.
+The [overlapping-interval matching](../research/boundary037/hubs/OVERLAP.md)
+uses the ordinary minimum and controls one end of each edge.
+It gives no ordering of the other ends and cannot simply be
+assumed in the one-deficit minimum.
+
 ## After counting separating pairs
 
 [Packet 036](../research/boundary036/README.md) resumes from

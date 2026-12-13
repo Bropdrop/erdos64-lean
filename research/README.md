@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 037](boundary037/README.md) bounds the concentration
+  of long contacts at one exterior component without a degree
+  ceiling. With bounded degree it forces a growing number of
+  distinct long bridges. Lean checks the return path, simple
+  cycles and a three-contact identity in the two-path setting.
 * [Packet 036](boundary036/README.md) bounds all separating
   pairs in the return reduction and forces many long-bridge
   attachments on longest even cycles. It gives simultaneous
