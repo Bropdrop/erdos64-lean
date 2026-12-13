@@ -17,6 +17,8 @@ on:
       - 'evidence/replay_boundary028.py'
       - 'research/boundary029/**'
       - 'evidence/replay_boundary029.py'
+      - 'research/boundary030/**'
+      - 'evidence/replay_boundary030.py'
       - 'research/boundary027/**'
       - 'evidence/replay_boundary027.py'
       - 'research/boundary026/**'
@@ -49,6 +51,8 @@ on:
       - 'evidence/replay_boundary028.py'
       - 'research/boundary029/**'
       - 'evidence/replay_boundary029.py'
+      - 'research/boundary030/**'
+      - 'evidence/replay_boundary030.py'
       - 'research/boundary027/**'
       - 'evidence/replay_boundary027.py'
       - 'research/boundary026/**'
@@ -110,6 +114,8 @@ jobs:
         run: python3 evidence/replay_boundary028.py --output verification/current/boundary028.json
       - name: Verify balanced circuits and isolated pairs of ten-cycles
         run: python3 evidence/replay_boundary029.py --output verification/current/boundary029.json
+      - name: Verify the grouped circuit proof and global selection constraints
+        run: python3 evidence/replay_boundary030.py --output verification/current/boundary030.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -125,4 +131,5 @@ jobs:
             verification/current/boundary027.json
             verification/current/boundary028.json
             verification/current/boundary029.json
+            verification/current/boundary030.json
           if-no-files-found: error
