@@ -10,6 +10,8 @@ public import Mathlib.Data.Int.ModEq
 namespace Erdos64
 open Finset
 
+section Arithmetic
+
 variable {ι : Type*}
 
 theorem dyadic_subset (S : Finset ι) (d w : ι → ℕ) (s : ℕ)
@@ -29,6 +31,8 @@ theorem half_residue (S : Finset ι) (d : ι → ℤ) (w : ι → ℕ) (s : ℕ)
     ∃ T ⊆ S, (∑ i ∈ T, 2 ^ w i : ℕ) < 2^(s+1) ∧
       (∑ i ∈ T, d i) ≡ 2 ^ s [ZMOD 2 ^ (s+1)] := by
   sorry
+
+end Arithmetic
 
 def HasDyadicCycle {V : Type*} (G : SimpleGraph V) : Prop :=
   ∃ (k : ℕ) (v : V) (p : G.Walk v v), 2 ≤ k ∧ p.IsCycle ∧ p.length = 2^k
