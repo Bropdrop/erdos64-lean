@@ -105,6 +105,7 @@ import all Erdos64.ContactTriangle
 import all Erdos64.TurnSums
 import all Erdos64.ExteriorBarrier
 import all Erdos64.TurnFan
+import all Erdos64.JointExit
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -382,6 +383,8 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.pentagon_turn_cycle
 #check Erdos64.forced_overlap
 #print axioms Erdos64.forced_overlap
+#check Erdos64.joint_exit
+#print axioms Erdos64.joint_exit
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -613,7 +616,8 @@ run_cmd do
     `Erdos64.ContactTriangle,
     `Erdos64.TurnSums,
     `Erdos64.ExteriorBarrier,
-    `Erdos64.TurnFan]
+    `Erdos64.TurnFan,
+    `Erdos64.JointExit]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
