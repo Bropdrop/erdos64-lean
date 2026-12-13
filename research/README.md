@@ -3,6 +3,15 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 017](boundary017/README.md) obtains disjoint paths of one
+  bounded power-of-two length joining different cycles after
+  simultaneous short-cycle replacements. Maximum packing cardinality
+  is preserved. The [uncapped proof](boundary017/FINITE_LINKS.md)
+  allows lengths 1, 2, 4 and 8. It also gives an unconditional version
+  for maximum degree four with three short cycle lengths excluded.
+  [Mixed blocks](boundary017/window/README.md) permit some missing
+  contacts, and [finite exhaustion](boundary017/cuts/README.md)
+  advances the two-deficit bound through order 24.
 * [Packet 016](boundary016/README.md) excludes arbitrary-degree
   dyadic-free graphs with total degree deficit at most two through
   order 23. Its [finite certificate](boundary016/finite/README.md)

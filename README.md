@@ -9,6 +9,25 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Disjoint paths between different cycles
+
+[Packet 017](research/boundary017/README.md) gives a simultaneous
+choice of linearly many disjoint paths of **one common power-of-two
+length joining different cycles** in a hypothetical minimum of total
+degree deficit at most one. The argument works with unbounded degrees
+by allowing some short cycles to change while preserving the maximum
+number packed. Without a cutoff, the length is 1, 2, 4 or 8.
+The [explicit version](research/boundary017/FINITE_LINKS.md) applies
+also to graphs of maximum degree four with the same deficit bound
+and no 4-, 8- or 16-cycle, without any minimality hypothesis.
+
+The [finite result](research/boundary017/cuts/README.md) forces
+a 4-, 8- or 16-cycle through order 24 with total deficit at most two
+and through order 25 with deficit at most one. These are written
+and computer-assisted proofs. The [remaining step](docs/CONTINUATION.md#continuation-after-simultaneous-replacements)
+is to force compatible choices around a ring with power-of-two
+total length.
+
 ## What forces the graph to provide the paths?
 
 [Weighted descent in Lean](DescentChallenge.lean) turns compatible

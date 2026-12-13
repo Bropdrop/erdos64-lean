@@ -6,6 +6,40 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Continuation after simultaneous replacements
+
+[Packet 017](../research/boundary017/README.md) continues from
+[be86e2d](https://github.com/Bropdrop/erdos64-lean/commit/be86e2dcde3b96bdaeb49603dca588765c8a2093).
+High-degree endpoints no longer prevent a linear matching of
+dyadic links between distinct cycles if short cycles can be changed
+while preserving the number packed. The [exchange proof](../research/boundary017/EXCHANGES.md)
+does not preserve minimal total length among maximum packings.
+For a fixed sufficiently large cutoff it gives disjoint linked
+pairs of bounded cycles. A maximal collection of such pairs has
+a spanning forest attached at its individual vertices, with an
+exponential tail on tree sizes.
+
+**Sufficient proposition still open.** In the one-deficit minimum,
+choose this partition into connected pieces, each containing two
+cycles and their joining path. Force a cyclic list of distinct pieces
+with a connecting edge per transition and a simple path inside each
+piece joining the actual incoming and outgoing contacts. Require
+the edge count plus the sum of those path lengths to equal a power
+of two at least four. For two pieces use different connecting edges.
+All the paths will then lift simultaneously by disjointness.
+
+**Next test.** For a fixed joining path, delete its vertices and
+test connectivity between the residual cycles. The
+[separation inequalities](../research/boundary017/RETURNS.md) force
+a disjoint return at length one, and at length two unless a particular
+separation around the exceptional vertex occurs. At lengths four
+and eight the intermediate contacts can miss a whole side. Apply
+the inequalities to both sides, varying the path and the replacements.
+Even when a return exists, its length and its two actual contacts
+must give a dyadic total for some joint choice. Taking a matching
+alone gives no such ring. The [mixed-block proof](../research/boundary017/window/README.md)
+uses more linked contacts per block than are currently forced.
+
 ## Continuation after weighted descent
 
 Branch `research/odd-descent` starts at

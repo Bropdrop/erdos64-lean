@@ -6,6 +6,8 @@ on:
       - 'research/boundary014/**'
       - 'research/boundary015/**'
       - 'research/boundary016/**'
+      - 'research/boundary017/**'
+      - 'evidence/replay_boundary017.py'
       - 'evidence/replay_boundary016.py'
       - 'evidence/replay_boundary015.py'
       - 'evidence/replay_boundary014.py'
@@ -15,6 +17,8 @@ on:
       - 'research/boundary014/**'
       - 'research/boundary015/**'
       - 'research/boundary016/**'
+      - 'research/boundary017/**'
+      - 'evidence/replay_boundary017.py'
       - 'evidence/replay_boundary016.py'
       - 'evidence/replay_boundary015.py'
       - 'evidence/replay_boundary014.py'
@@ -38,10 +42,12 @@ jobs:
         run: python3 evidence/replay_boundary015.py --output verification/current/boundary015.json
       - name: Rebuild the order-23 frontier and verify packet 016
         run: python3 evidence/replay_boundary016.py --output verification/current/boundary016.json
+      - name: Rebuild the order-24 frontier and check cluster expansions
+        run: python3 evidence/replay_boundary017.py --output verification/current/boundary017.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: ordered-evidence-${{ github.sha }}
-          path: verification/current/boundary01[456].json
+          path: verification/current/boundary01[4567].json
           if-no-files-found: error
