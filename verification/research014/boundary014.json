@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Marked forest states, link orders, two-path certificates, small crossing graphs and sharpness examples",
+  "source_sha256": {
+    "evidence/replay_boundary014.py": "c80f769b680a8f17749cad703aee9ff16e25adbdd43704b7e91f1ad35cab4e5c",
+    "research/boundary014/CIRCUITS.md": "6669c651937217370fc6179b08c165ee9ac5a690e499ed431cf2feebc6eba4da",
+    "research/boundary014/CROSSINGS.md": "101ffd3c77552ca1b283916b9c649c2f92376d2efe91d3eb54da4ce6513ea85f",
+    "research/boundary014/README.md": "7fc554886dedffd47f4247fe9226f863e44123e823d7f9c281f3341f53784104",
+    "research/boundary014/THETA.md": "4dfebe67bcdbb10aa4e3d936a3e078fa7c09d033bdb92ccc2d7f8f65c898a9ca",
+    "research/boundary014/WINDOWS.md": "8cc294a40c1f0a72522cb598e2f8419fe4f905df8a4c48fa4c6e649c3aeb4e4d",
+    "research/boundary014/bands/README.md": "6fb0bf65b3f477f05d877c237de5b433b19f2abcb7bc736398966155f4221960",
+    "research/boundary014/bands/check.py": "a80d5ce7d43b65c246d28690618c5f91243f1179218806fe203842f53873f47c",
+    "research/boundary014/bands/generate.cpp": "bb03f2a537ea5ceea55bc339115ffa380436bc400213bef8102f493060530b3a",
+    "research/boundary014/crosscheck.py": "906392c667f4b61bcc5ca1c663b9cffeca7156112975c3662cfac2359ddad9de",
+    "research/boundary014/forest/README.md": "1ebe7056cbabf6fdafc6a6c1cacdedf6f41051b0250b2119c056d5a76ed21cc1",
+    "research/boundary014/forest/check.py": "cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0",
+    "research/boundary014/orders/README.md": "efb856c4d3d0086c4e74a4d360b7d385745b59b3d2c4961986a77fece750af86",
+    "research/boundary014/orders/check.py": "96d465f2e65fbc7990e47ca6c028b39579d88cc5298bbcac88cf50b26d985d92"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary014/forest/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Fringe shapes, masks and maximum size 25 21 12\nClosed shapes rooted opposite one leaf [2, 10, 10]\nEight-step lower masks [(25, 102), (51, 76), (76, 51), (102, 25)]\nTwo-sided possibilities 4\nSurviving ordered lists, 0 through 5 [1, 11, 29, 16, 6, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary014/orders/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Survivors at eight [(0, 3, 6, 1, 4, 7, 2, 5), (0, 5, 2, 7, 4, 1, 6, 3)]\nSurvivor counts from one through nine [1, 1, 2, 6, 24, 90, 116, 2, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary014/bands/check.py"
+      ],
+      "exit_code": 0,
+      "log": "18-18-1-0-1 {0: 22698, 4: 61733, 8: 109896, 16: 161324} 2308cc03e0ccb6b571bf80777dd0b8862173441b9bd7fde360ee192441d52bd4\n9-13-1-1-0 {0: 34864, 4: 18934, 8: 109760, 16: 98642} c2a0cc2543910ab788fb94c8e6dccc530686c8ca667e4375f33d1083015e37a7\n13-10-1-0-0 {0: 27841, 4: 45494, 8: 137621, 16: 67455} cf311fe6aeb38002eda08aa3a6cc67904d00b16351e5db3ca4154075ae3118e2\n11-11-2-1-0 {0: 17822, 8: 24966, 16: 54348} 1c5b4bc86641919d272ed078684a139ac5c2f558ca21e8f697ecb23a58fcd7c5\n3-3-3-1-0 {0: 6, 8: 6} 8fb2ab65872978125f226df7c0a97abe62ec99d0f7cb76aabc23892d43492304\n4-4-3-1-0 {0: 15, 8: 16, 16: 2} 6df9bb91609ff3d6532ab5a03a72e13a13bb35e7180ea2460da7791cb69bc008\n5-5-3-1-0 {0: 44, 8: 44, 16: 18} 5daff0eaa3005f9270d54bfcc24c89712daa9d6762d8c302a4a5108f7b01626f\n6-6-3-1-0 {0: 151, 8: 138, 16: 108} 30b55b4fe2d6d1b52151be931a4018e3d63c6e0ab9fd84f649c3fcf488fe6eb0\n7-7-3-1-0 {0: 586, 8: 480, 16: 610} ed5488d1d093ceabb5de02c71d03519b4436a30f6bb87ae8efb9f47c9ef6a0bc\n8-8-3-1-0 {0: 2135, 8: 1564, 16: 3140, 32: 10} f87bc50ba408a68bc3247de5e2481a46961151e836a892e1c3c5f3d46977a8ae\n9-9-3-1-0 {0: 7490, 8: 4688, 16: 13953, 32: 263} ed327dc577c615b3ef2486af02a1346ce88cace69d892c4ddff20d3ec92339ed\n10-10-3-1-0 {0: 25685, 8: 14194, 16: 57289, 32: 1953} d6345e051b82705125b532485320e9b99bdd59b62fa1d3875b2a72570a20dfaf\n2-2-1-1-0 {0: 3, 4: 2} 677bba1e22c19b0e475838aa1b5e18b4b73d76b6b78c37ad228dd1496413c9f3\n3-3-1-1-0 {0: 6, 4: 6} 8fb2ab65872978125f226df7c0a97abe62ec99d0f7cb76aabc23892d43492304\n4-4-1-1-0 {0: 15, 4: 16, 8: 2} 6df9bb91609ff3d6532ab5a03a72e13a13bb35e7180ea2460da7791cb69bc008\n5-5-1-1-0 {0: 38, 4: 34, 8: 26} 30718d7b035f113b02da0911de5620b06e138b1851e824c8a6b925300e4d3b33\n6-6-1-1-0 {0: 81, 4: 64, 8: 108} 354352e45ebe6af96f1f6957df54864d43b880b736512f67410c8d99b2c0b91c\n7-7-1-1-0 {0: 216, 4: 152, 8: 384} 91bc7b15b15bc278cdc363b90b0094e9e38f60e4f80f476d1c2be9333beb694f\n8-8-1-1-0 {0: 565, 4: 356, 8: 1304} 323b36ed313b1b3ab860a6292a2df399dc3e313422fbd49b17c01095f00df1fe\n11-12-3-1-0 {0: 282891, 8: 138148, 16: 804313, 32: 153317} 0fb39ce99c2412d8281645bc5136da4002cfc58d462743d3158134a43403a033\nTotals (0 nodes, remaining keys cycle lengths) {0: 423152, 4: 126791, 8: 543345, 16: 1261202, 32: 155543}\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary014/crosscheck.py"
+      ],
+      "exit_code": 0,
+      "log": "Ordered crossing instances 7594\nM 8 chords 2 dyadic lengths []\nM 8 chords 3 dyadic lengths [16]\nM 16 chords 6 dyadic lengths []\nM 16 chords 7 dyadic lengths [32]\nM 32 chords 14 dyadic lengths []\nM 32 chords 15 dyadic lengths [64]\n"
+    }
+  ]
+}

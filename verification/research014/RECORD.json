@@ -1,0 +1,18 @@
+{
+  "branch": "research/odd-descent",
+  "baseline": "f430d8b2d7d4223e220e57d2fb89af4b6b6ae3fb",
+  "packet_commit": "d95865b35258070a1eae1b0cc3e98b60625a2edf",
+  "command": "python3 evidence/replay_boundary014.py --output verification/research014/boundary014.json",
+  "exit_code": 0,
+  "lean_inputs_unchanged": 135,
+  "new_lean_theorem": false,
+  "full_conjecture": false,
+  "sha256": {
+    "verification/research013/result.json": "eea90c0dd2415faf599bc8349aaa225669e62645bd47bec28d3be7e03f1cf6da",
+    "verification/research014/README.md": "849705c785ea8695af1f554f720372a0e49a93cf04dd46969aa27848440731aa",
+    "verification/research014/boundary014.json": "9353ca7b22599eafd260084f478b888889c7a2c2ef127182f0478ddb5da0a3be",
+    "research/README.md": "8d9711474f1e3b636e3c09e634394644a080dccc059364c4b0e05bff52d4f522",
+    ".github/workflows/ordered.yml": "5f673f205e6cc026861c7378845e03b2292996312e7858ecd09a3da23c37d6b7",
+    "research/boundary013/README.md": "9cd7e2f41cbbe969afcece753a49d3f86c0ab0748503964d479f12c711bb2fc3"
+  }
+}
