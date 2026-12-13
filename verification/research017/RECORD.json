@@ -1,0 +1,62 @@
+{
+  "branch": "research/odd-descent",
+  "baseline": "be86e2dcde3b96bdaeb49603dca588765c8a2093",
+  "packet017": "ef2f0ddc00ec43b76e77e9a93762b7eb5d1b037a",
+  "packet018": "cdacc2125cf973f3530cceac46d1fabc34cd9e8f",
+  "lean_inputs_unchanged": 135,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "previously_audited": 2476,
+  "new_lean_theorem": false,
+  "full_conjecture": false,
+  "hosted_at_packet017": {
+    "lean_and_evidence": 49093153572,
+    "ordered_replay": 49093153568
+  },
+  "sha256": {
+    "research/boundary018/README.md": "29be787bb087047aff9dcbd3e8b5bd0c4bc49a3cf6c9483cb02728a5febc5099",
+    "research/boundary018/TRIPLES.md": "adef0988265707892fd32a8c5d1509d0bc6862ead878067427a5e677e4d56247",
+    "research/boundary018/control.py": "3e0b54484d040ae26583a894d89307744fee29656c27fbe1e2e1571fc7bc2d1d",
+    "verification/research013/result.json": "eea90c0dd2415faf599bc8349aaa225669e62645bd47bec28d3be7e03f1cf6da",
+    "verification/research017/README.md": "bb9bf4d4c51d0441fea9e4675982a250093b2c01c56103e10bc469ea3ec2f260",
+    "verification/research017/boundary017.json": "f75e4737d965f50e438161be9122cf76c7d74fe9f779fc377b0585bf02205fa9",
+    "verification/research017/control.log": "572e03521cf81db19a44ed18270cf4cb0398cf4a7a6bdf2c7701ac7ff59402cc",
+    "README.md": "49ca13c540286e73b47a0677dcc8ad06f7371d7b52d7b13aee1e5881f7a8a613",
+    "docs/CONTINUATION.md": "36ceed4339ce90d834656a9bf156d339404020580250e364bc220667c4090466",
+    "research/README.md": "5981ccded04807ab6191e1d61694fba01c33e29bc31ef6d676e439cdc3bd9b96",
+    ".github/workflows/ordered.yml": "dfb5afaa91fe32bd45c98ddb887b03b2d7a2bfe3bd6159a99335ca9b63ca12f0"
+  },
+  "commands": [
+    {
+      "command": "python3 research/boundary017/cuts/check.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 evidence/replay_boundary017.py --output /tmp/boundary017.json",
+      "exit_code": 0
+    },
+    {
+      "command": "cmp verification/research017/boundary017.json /tmp/boundary017.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 evidence/verify_preservation.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 evidence/replay_boundary004.py --output /tmp/b004-017.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 research/boundary018/control.py > /tmp/triangle018.log",
+      "exit_code": 0
+    },
+    {
+      "command": "cmp verification/research017/control.log /tmp/triangle018.log",
+      "exit_code": 0
+    }
+  ]
+}
