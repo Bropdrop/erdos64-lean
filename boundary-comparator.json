@@ -1,0 +1,19 @@
+{
+  "challenge_module": "BoundaryChallenge",
+  "solution_module": "BoundarySolution",
+  "theorem_names": [
+    "Erdos64.boundary_lift",
+    "Erdos64.boundary_deficit",
+    "Erdos64.boundary_edges"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle",
+    "Erdos64.degreeDeficit",
+    "Erdos64.OneDeficitBound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
