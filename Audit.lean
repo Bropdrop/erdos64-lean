@@ -86,6 +86,9 @@ import all Erdos64.NoTwo
 import all Erdos64.NearExit
 import all Erdos64.FarExit
 import all Erdos64.PentagonCover
+import all Erdos64.RouteRing
+import all Erdos64.RouteArithmetic
+import all Erdos64.RouteChoice
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -329,6 +332,19 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.pentagon_terminal_path
 #print axioms Erdos64.pentagon_terminal_path
 
+#print Erdos64.RouteRing
+#print Erdos64.RouteRing.route
+#check Erdos64.route_sum
+#print axioms Erdos64.route_sum
+#check Erdos64.RouteRing.realize
+#print axioms Erdos64.RouteRing.realize
+#check Erdos64.RouteRing.target
+#print axioms Erdos64.RouteRing.target
+#check Erdos64.RouteRing.force
+#print axioms Erdos64.RouteRing.force
+#check Erdos64.RouteRing.terminal
+#print axioms Erdos64.RouteRing.terminal
+
 #print Erdos64.TurnExpansion
 #print Erdos64.DetourExpansion
 #print Erdos64.TriangleFibers
@@ -506,7 +522,10 @@ run_cmd do
     `Erdos64.NoTwo,
     `Erdos64.NearExit,
     `Erdos64.FarExit,
-    `Erdos64.PentagonCover]
+    `Erdos64.PentagonCover,
+    `Erdos64.RouteRing,
+    `Erdos64.RouteArithmetic,
+    `Erdos64.RouteChoice]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

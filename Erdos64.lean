@@ -72,3 +72,6 @@ public import Erdos64.NoTwo
 public import Erdos64.NearExit
 public import Erdos64.FarExit
 public import Erdos64.PentagonCover
+public import Erdos64.RouteRing
+public import Erdos64.RouteArithmetic
+public import Erdos64.RouteChoice

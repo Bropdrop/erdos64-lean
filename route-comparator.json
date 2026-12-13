@@ -1,0 +1,12 @@
+{
+  "challenge_module": "RouteChallenge",
+  "solution_module": "RouteSolution",
+  "theorem_names": [
+    "Erdos64.RouteRing.realize",
+    "Erdos64.RouteRing.target",
+    "Erdos64.RouteRing.force",
+    "Erdos64.RouteRing.terminal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

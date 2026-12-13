@@ -40,7 +40,7 @@ def mountpoint_fixture():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--target", choices=("abelian", "affine", "contraction", "paths", "residual", "transfer", "pentagon"), default="abelian",
+    parser.add_argument("--target", choices=("abelian", "affine", "contraction", "paths", "residual", "transfer", "pentagon", "route"), default="abelian",
                         help="independent statement and solution to compare (default: abelian)")
     parser.add_argument("--output", type=Path, default=ROOT / "verification/current")
     args = parser.parse_args()
@@ -63,7 +63,7 @@ def main():
     source_files += [ROOT / name for name in
                      ["comparator.json", "affine-comparator.json", "contraction-comparator.json", "paths-comparator.json",
                       "residual-comparator.json", "transfer-comparator.json", "pentagon-comparator.json",
-                      "formalization.yaml", "lean-toolchain",
+                      "route-comparator.json", "formalization.yaml", "lean-toolchain",
                       "lakefile.toml", "lake-manifest.json"]]
     source_hashes = {str(p.relative_to(ROOT)): digest(p) for p in source_files}
     config["external_kernels"] = {name: [str(path)] for name, path in kernels.items()}
