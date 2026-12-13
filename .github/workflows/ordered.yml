@@ -13,6 +13,8 @@ on:
       - 'research/boundary021/**'
       - 'research/boundary022/**'
       - 'research/boundary023/**'
+      - 'research/boundary025/**'
+      - 'evidence/replay_boundary025.py'
       - 'research/boundary024/**'
       - 'evidence/replay_boundary024.py'
       - 'evidence/replay_boundary021.py'
@@ -35,6 +37,8 @@ on:
       - 'research/boundary021/**'
       - 'research/boundary022/**'
       - 'research/boundary023/**'
+      - 'research/boundary025/**'
+      - 'evidence/replay_boundary025.py'
       - 'research/boundary024/**'
       - 'evidence/replay_boundary024.py'
       - 'evidence/replay_boundary021.py'
@@ -80,6 +84,8 @@ jobs:
         run: python3 research/boundary023/five.py
       - name: Verify ten-cycle contacts, missing turns and exterior growth
         run: python3 evidence/replay_boundary024.py --output verification/current/boundary024.json
+      - name: Check simultaneous repairs and exterior path choices
+        run: python3 evidence/replay_boundary025.py --output verification/current/boundary025.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -90,4 +96,5 @@ jobs:
             verification/current/boundary020.json
             verification/current/boundary021.json
             verification/current/boundary024.json
+            verification/current/boundary025.json
           if-no-files-found: error
