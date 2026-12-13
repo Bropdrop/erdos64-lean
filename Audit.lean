@@ -86,6 +86,14 @@ import all Erdos64.NoTwo
 import all Erdos64.NearExit
 import all Erdos64.FarExit
 import all Erdos64.PentagonCover
+import all Erdos64.RouteRing
+import all Erdos64.RouteArithmetic
+import all Erdos64.RouteChoice
+import all Erdos64.ParitySelection
+import all Erdos64.ParityTrim
+import all Erdos64.ParityDegree
+import all Erdos64.ParityLift
+import all Erdos64.ParityReduction
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -329,6 +337,32 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.pentagon_terminal_path
 #print axioms Erdos64.pentagon_terminal_path
 
+#print Erdos64.RouteRing
+#print Erdos64.RouteRing.route
+#check Erdos64.route_sum
+#print axioms Erdos64.route_sum
+#check Erdos64.RouteRing.realize
+#print axioms Erdos64.RouteRing.realize
+#check Erdos64.RouteRing.target
+#print axioms Erdos64.RouteRing.target
+#check Erdos64.RouteRing.force
+#print axioms Erdos64.RouteRing.force
+#check Erdos64.RouteRing.terminal
+#print axioms Erdos64.RouteRing.terminal
+
+#check Erdos64.parity_selection
+#print axioms Erdos64.parity_selection
+#check Erdos64.parity_trim
+#print axioms Erdos64.parity_trim
+#check Erdos64.parity_degree
+#print axioms Erdos64.parity_degree
+#check Erdos64.parity_lift
+#print axioms Erdos64.parity_lift
+#check Erdos64.parity_reduction
+#print axioms Erdos64.parity_reduction
+#check Erdos64.parity_terminal_path
+#print axioms Erdos64.parity_terminal_path
+
 #print Erdos64.TurnExpansion
 #print Erdos64.DetourExpansion
 #print Erdos64.TriangleFibers
@@ -506,7 +540,15 @@ run_cmd do
     `Erdos64.NoTwo,
     `Erdos64.NearExit,
     `Erdos64.FarExit,
-    `Erdos64.PentagonCover]
+    `Erdos64.PentagonCover,
+    `Erdos64.RouteRing,
+    `Erdos64.RouteArithmetic,
+    `Erdos64.RouteChoice,
+    `Erdos64.ParitySelection,
+    `Erdos64.ParityTrim,
+    `Erdos64.ParityDegree,
+    `Erdos64.ParityLift,
+    `Erdos64.ParityReduction]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

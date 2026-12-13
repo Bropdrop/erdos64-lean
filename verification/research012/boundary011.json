@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Joint trees, one irreducible graph, incidence counts, and block turns only",
+  "source_sha256": {
+    "evidence/replay_boundary011.py": "134d9d15a4fa166349995f7d751bf24cfe94298a4eed609c848554cb26437cda",
+    "research/boundary011/DENSITY.md": "9cde1317df1d10cd74c69cf0beceded3047dc97de2997f24bdad3ac546f18762",
+    "research/boundary011/DETOURS.md": "a67aa629ed68c5596dd803c415b1f18f7e2ce1d59f7d0924f33149846a0ab11f",
+    "research/boundary011/HUBS.md": "ee915ef7eae367e336a324090c268e252d696ac2df6b835da4ea220bb5429983",
+    "research/boundary011/ODD_PART.md": "7be66b4b4307872e065af7699ea07747aee677e8e2c6369dacfc8420d3f0a119",
+    "research/boundary011/ONE_VERTEX.md": "27348c0631b01530494f7aa5b149d787dde26cf71c4cdd5cf104851ef2b11563",
+    "research/boundary011/PARITY.md": "bb331e2ed19790c5bab66e0dc23bdf271fdc1fe2c04afaf5709d7ae3fe4eada1",
+    "research/boundary011/POLYNOMIAL.md": "89e95817c2d51b3c78306cfbfe082ef091c6032eceb5ddf89b741af594f88cf4",
+    "research/boundary011/README.md": "34ebf15d2c7992138a10f864d33880bce5341422c4a2cc8409ddca49b6cea9ba",
+    "research/boundary011/TERMINALS.md": "957fdf0da4d8915ec34f3f4447238d61186111cd7f4940ef0e22a8b51c2afb20",
+    "research/boundary011/THREE_BLOCKS.md": "40378e0d4c569b30f1868573f25a14690658e829b6b2e3cbfc945353176ed7b2",
+    "research/boundary011/bands/BOUNDED.md": "5505424497c844cf8b1205b590acf4de7809a8eab66937adf5c22d089168bc3f",
+    "research/boundary011/bands/CHUNKS.md": "cd2e563b8da01ef74ded409f401b07659ca22558dc0f1846cf56b1ac4e5a89dc",
+    "research/boundary011/bands/DIRECT.md": "5fdf673af2b50b944058bbfc2774c4883b177e20f327e68dfcf2cc301ba88735",
+    "research/boundary011/bands/EXCESS.md": "502e6c082713583dc44ec0bc4c1997663e47b4f8d6e565bee34c7905383186cf",
+    "research/boundary011/bands/FRACTIONAL.md": "0fce8b5d37499d97b4037984649b001a90bc401d4ee8d0f293da365aa047e7fd",
+    "research/boundary011/bands/ITERATED.md": "1a862e35bc2f1c38fec6b18ff1413946178ec213bbe223f2aac93fbe74c38425",
+    "research/boundary011/bands/README.md": "8cb357146f90acb1fdbf6511ba69c1c4844f25d04c3e184a64601184cbdec5db",
+    "research/boundary011/bands/WEIGHTED.md": "7762fae1657ca5373859a9242b8ec98500be9fa3337abb493cca6588b2e25e81",
+    "research/boundary011/forest/DEGREES.md": "7cf2ed8b7f67278bec6c6e55a0fc90de7cced76679e2d975d96258053fd2087e",
+    "research/boundary011/forest/README.md": "4e97948027de7bb8f23d33b8f7dc3dff894267c012104efe4f170b11a23f7284",
+    "research/boundary011/forest/TRANSIT.md": "cea5d7142f03e52f04f7a2369536a699fcf6dc7487b97ce1c2b62cb669e7021d",
+    "research/boundary011/forest/WIDE.md": "fdd73b720feb32f270a668e76ba784f26b277b9187969cacf2645df73e881787",
+    "research/boundary011/irreducible.py": "e685a244e7fdb00871d9bf9a14627614e542af3aec4d879cbe7e14ec15049d08",
+    "research/boundary011/orientations.py": "825b188d325328d00a6a2740d5d38be53ff938ca69a0c4a03b81923511672f04",
+    "research/boundary011/reroute/HIGH.md": "36962cd6b159583aca7a58c7e0bcaeca621022cb06b832e87496bdd22762e484",
+    "research/boundary011/reroute/ODD.md": "61d240c79170df8b927155b8c7db51722fcb5b06b1efe650349d85346dbffd33",
+    "research/boundary011/reroute/PARALLEL.md": "0d10ac3c379bbe9efcc235d8d596d22b89f32c0e855b4616a7b5c5e4520ecb22",
+    "research/boundary011/reroute/README.md": "76e5906aef46ea53743529d688354d9e15c036350df00f46fc09804fa323632b",
+    "research/boundary011/reroute/SWAPS.md": "277fd02e3014d97f7bc273aec84ed635b77da59d310d872ac94df3c4b7014317",
+    "research/boundary011/reroute/check.py": "5b5fe6386e79951d77d4ccd106d9f2c9696dc3ade52fd45a97dae0d1b644e2ea",
+    "research/boundary011/reroute/high.py": "244a9467b0f378d4a5ad039fcbea0528a7c5518519479cbc63d8ee4360f99556",
+    "research/boundary011/reroute/swaps.py": "71eb9af7679f1315114ab128a32822eb420b387eae21074e34e4874f4cd8cc8f",
+    "research/boundary011/scales/FLOW.md": "989ca99e8e30736e5ca2da29389be56c08bf3c5893457f8341ef68f15c8a6b3a",
+    "research/boundary011/scales/RANGES.md": "414671c47f6ebf251f1ab7a1d60ea3c320ff641256962c57358fe9b6bbb5140f",
+    "research/boundary011/scales/RETURNS.md": "c46dc7ddabaa9f8743e7f8e3ffc0f12e07f2426eeea8bb29239937701367a3ab",
+    "research/boundary011/scales/WEIGHTED.md": "9d32f6a32ae0214bce8542afa36dbad12a5707158cac5a9f2084538e30b63d42",
+    "research/boundary011/trees/GATES.md": "acbf9db5d468257ab564d126c1e821d12525a8bb31624623238cf1766b6fd788",
+    "research/boundary011/trees/JOINT.md": "680579468519982a9a19562025786cf3751ee125049b67d2e810da7051df848e",
+    "research/boundary011/trees/joint.py": "0647997fbbf2ca703fe3cb0b0a32bb02fc2e1505305f889b57c0ad05a2822e63",
+    "research/boundary011/twelve.py": "fa14527cec7881172454eb9615e7510b9459488b4f7155a202558f7354ace928"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/trees/joint.py"
+      ],
+      "exit_code": 0,
+      "log": "shared True order 27 minimum degree 2 parent maps 18 distances [(5, 5), (5, 7), (7, 5)] cycles [5, 6, 10, 12, 14] exterior cycles [10, 12]\nshared False order 28 minimum degree 2 parent maps 9 distances [(5, 5), (5, 7), (7, 5), (7, 7)] cycles [5, 6, 10, 12, 14, 16] exterior cycles [12]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/irreducible.py"
+      ],
+      "exit_code": 0,
+      "log": "Order 20 degrees [3] cycles through 8 [(6, 8), (7, 28), (8, 21)]\nNonempty independent sets 6060 odd neighbor counts [(2, 12), (3, 124), (4, 326), (5, 616), (6, 1048), (7, 1288), (8, 1156), (9, 808), (10, 432), (11, 180), (12, 54), (13, 16)]\nCommon lengths >= 4 excluded by order. Common length 1 excluded by the spanning cycle.\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/orientations.py"
+      ],
+      "exit_code": 0,
+      "log": "Qualifying matrices up to permutations of rows 4209\nChecks {'square': 2257, 'subdivision': 1952, 'tight': 2678}\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/twelve.py"
+      ],
+      "exit_code": 0,
+      "log": "All even single returns checked through 59 scheduled turns\nChild turn 0 candidate layouts 4 compatible 0\nChild turn 1 candidate layouts 108 compatible 0\nChild turn 3 candidate layouts 184 compatible 0\nDistinct fixed lists checked 21\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/reroute/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Fixed turns [2] additional length 0 gaps [1, 4, 10]\nFixed turns [2, 1] additional length 0 gaps [3]\nFixed turns [2, 2] additional length 0 gaps [0, 3, 9]\nFixed turns [2, 1, 1] additional length 0 gaps [2]\nFixed turns [2, 2, 2] additional length 0 gaps [2, 8]\nFixed turns [2] additional length 4 gaps [0, 2, 3, 9]\nNew final block 0 detour exceptions [(4, 2), (10, 3)]\nNew final block 1 detour exceptions [(3, 2), (9, 3)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/reroute/swaps.py"
+      ],
+      "exit_code": 0,
+      "log": "Single-return exceptions [('AA', 'A'), ('BB', 'C')]\nFixed turns B additional length 0 gaps [1, 4, 10]\nFixed turns BA additional length 0 gaps [3]\nFixed turns BB additional length 0 gaps [0, 3, 9]\nFixed turns BAA additional length 0 gaps [2]\nFixed turns BBB additional length 0 gaps [2, 8]\nFixed turns B additional length 4 gaps [0, 2, 3, 9]\nOdd detour 0 exceptions [(4, 2), (10, 3)]\nOdd detour 1 exceptions [(3, 1), (3, 2), (3, 3), (9, 2), (9, 3)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary011/reroute/high.py"
+      ],
+      "exit_code": 0,
+      "log": "Single return exceptions [((1, 1), 1), ((2, 2), 3)]\nFixed turns B extra (0,) gaps [1, 4, 10]\nFixed turns BA extra (0,) gaps [3, 9]\nFixed turns BB extra (0,) gaps [0, 3, 9]\nFixed turns BAA extra (0,) gaps [2]\nFixed turns BBB extra (0,) gaps [2, 3, 8]\nFixed turns B extra (4,) gaps [0, 1, 2, 3, 4, 9, 21]\nFixed turns B extra (4, 6) gaps [2, 3, 9]\nCandidate collision layouts [((1, 1), (0, 1, 2, 3)), ((1, 1), (0, 1, 3, 4)), ((1, 4), (0, 1, 2, 4)), ((1, 4), (0, 2, 3, 4))]\nOdd detour 0 exceptions [(4, 2), (10, 3)]\nOdd detour 1 exceptions [(3, 1), (3, 2), (3, 3), (9, 2), (9, 3)]\nStar root tests 1620\n"
+    }
+  ]
+}
