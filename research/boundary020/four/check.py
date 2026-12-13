@@ -1,5 +1,6 @@
 """Finite cases for the four-position switching theorem. Standard library only."""
 
+from fractions import Fraction
 from functools import cache
 from itertools import combinations, combinations_with_replacement, product
 
@@ -55,7 +56,22 @@ def check_stars():
     print("star multisets", count, "remaining cases", failures)
 
 
+def check_averages():
+    floors = []
+    for s in range(15, 30):
+        b = 0 if s % 2 or s < 20 else 1 if s == 20 else 5 if s == 22 else 4
+        n = s - b
+        factor = 1 - Fraction(2, n - 1)
+        degree = Fraction(5*(85-s), 4) - Fraction(5*s, n)
+        bound = s + factor * degree
+        if not (factor > 0 and degree > 0 and bound > 85):
+            raise ValueError(("averaging", s, n, bound))
+        floors.append(bound // 1)
+    print("six-circuit lower bounds rounded down", floors)
+
+
 if __name__ == "__main__":
     check_cycles(3, 8)
     check_cycles(4, 5)
     check_stars()
+    check_averages()

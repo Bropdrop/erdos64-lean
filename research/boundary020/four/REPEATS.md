@@ -1,8 +1,8 @@
 # A local test allowing repeated pentagon visits
 
 Use the four occupied positions, two-edge links and prescribed
-pairing $12,34$ of the [switching theorem](README.md). Drop both
-restrictions on the resulting circuits. A circuit may visit both
+pairing $12,34$ of the [switching theorem](README.md). Allow repeated
+visits within a circuit as well. A circuit may visit both
 pairs at a pentagon, and two circuits may meet many times.
 
 **Theorem.** Take one circuit of length $s$ in links and five

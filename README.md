@@ -23,8 +23,9 @@ are unrestricted.
 [Many positions may be missing](research/boundary020/missing/README.md)
 under explicit spacing or girth conditions. A separate
 [switching argument](research/boundary020/four/README.md)
-allows one missing position on **every** pentagon when the prescribed
-circuits are simple and any two share at most one pentagon.
+allows one missing position on **every** pentagon for a simple
+graph of two-edge links with disjoint interiors when each prescribed
+circuit visits distinct pentagons. Different circuits may meet repeatedly.
 [Two Lean theorems](TurnChallenge.lean) verify the exact arithmetic
 and simple-cycle lift for a given ring. The arguments producing the
 rings are written proofs, with finite checks for the switching theorem.

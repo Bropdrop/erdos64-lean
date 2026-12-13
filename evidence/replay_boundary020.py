@@ -8,7 +8,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "research" / "boundary020"
-CHECKS = ("control/check.py", "four/check.py")
+CHECKS = ("control/check.py", "four/check.py", "four/small.py")
 
 
 def digest(path):

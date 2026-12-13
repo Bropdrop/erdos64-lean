@@ -16,18 +16,36 @@ position between 4 and 1. Pair 1 with 2 and 3 with 4. Following these
 pairs partitions the links into circuits. Each pentagon appears
 twice in total, once for each pair.
 
-**Theorem.** Suppose each circuit visits distinct pentagons and
-two distinct circuits have at most one pentagon in common. Then
+**Theorem.** If each prescribed circuit visits distinct pentagons,
 the host contains a simple cycle of power-of-two length at least
-four.
+four. Different circuits may meet any number of times.
 
-These are checkable conditions on a single prescribed pairing. They
-allow arbitrarily many consecutive blocks with a missing contact.
-Call the intersection graph of the circuits $K$, with a vertex
-per circuit and an edge per shared pentagon. The hypotheses make
-$K$ simple and the degree of each vertex is its circuit length
+Let $K$ have a vertex per circuit and an edge per pentagon, joining
+the two circuits that visit it. Each degree is the circuit length
 in links, at least three by simplicity of $J$. No connectedness
-is needed.
+is needed. The theorem allows parallel edges in $K$, while $J$
+itself is simple.
+
+1. In a failure, [two circuits meet at most twice](DOUBLE.md).
+   Three meetings would give an even ring with one or two far
+   turns. A double forces even degrees with sum 10 modulo 16.
+2. [Large maximum degree](LARGE.md) uses a switch along a spanning
+   tree and averages the number of positions still available.
+3. [Small maximum degree](SMALL.md) eliminates triangles including
+   those with a double and settles the remaining stars. This part
+   uses the short-ring and star calculations below and the
+   [double-pair check](small.py).
+
+The [local result](REPEATS.md) also covers some circuits visiting
+both pairs at a single pentagon. Removing the restriction on such
+visits in general remains open here.
+
+## Proof for simple intersection graphs
+
+The following special case gives the switch and the small-degree
+calculations used above. Throughout the rest of this page assume
+in addition that two circuits share at most one pentagon, so $K$
+is simple.
 
 ## Joining circuits
 
@@ -171,7 +189,4 @@ adjacent. This connected set has $19\le N\le20$ and $e\le10$.
 In fact $e\le5$ by girth, since the added vertex can be adjacent
 to at most one of the four. Again (1) gives 64.
 
-This proves the theorem. The pairing can in general revisit a
-block within a circuit, or two circuits can meet repeatedly.
-The proof does not assume either issue away in a general
-counterexample.
+This proves the special case with $K$ simple.

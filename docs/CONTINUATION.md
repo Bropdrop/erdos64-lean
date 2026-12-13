@@ -20,12 +20,15 @@ less one if the exceptional vertex occurs on them.
 occupied positions on each, and two-edge links between distinct
 pentagons using distinct positions and disjoint interiors off the
 blocks. Is a dyadic cycle forced even when the circuits formed
-by pairing positions $12,34$ repeat blocks or meet each other
-many times? Begin with a simple graph of links. For every connected
+by pairing positions $12,34$ revisit the same pentagon? Begin
+with a simple graph of links. For every connected
 set of $r$ circuits of total length $N$ touching $e$ blocks twice,
 [the switch](../research/boundary020/four/REPEATS.md) attains
-$3N+r-1+3k$ for $0\le k\le N-2e$. Simple circuits meeting more
-than once must both be even in a failure. A center meeting five
+$3N+r-1+3k$ for $0\le k\le N-2e$. The [switching theorem](../research/boundary020/four/README.md)
+settles every case where each circuit visits distinct pentagons,
+including repeated meetings between different circuits. Even in
+the remaining graphs, two individually simple circuits can meet
+at most twice in a failure. A center meeting five
 other circuits with lengths and multiplicities in the stated
 range is already excluded. When $N=2e$ the progression is a
 singleton. Look for a partial traversal of a repeated circuit

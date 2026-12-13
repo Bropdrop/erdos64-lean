@@ -5,8 +5,9 @@ is simple and has length a power of two at least four.
 
 * [Packet 020](boundary020/README.md) handles parallel links,
   shared neighbors and separated missing positions on pentagons.
-  A circuit switch permits a missing position at every block under
-  intersection hypotheses. The two new Lean theorems check the
+  A circuit switch permits a missing position at every block when
+  the link graph is simple, the two-edge links have disjoint interiors
+  and each paired circuit visits distinct pentagons. The two new Lean theorems check the
   arithmetic and lift when a qualifying ring is supplied.
 * [Packet 019](boundary019/README.md) formalizes four exterior
   path tests, including a degree exception. The written results

@@ -47,8 +47,11 @@ assumption. Take four occupied positions on every pentagon,
 one two-edge link per occupied position, disjoint interiors and
 a simple graph of links. Pair the first two and last two occupied
 positions in order starting after the missing one. If the resulting
-circuits each visit distinct blocks and any two share at most one
-block, the host has a dyadic cycle.
+circuits each visit distinct blocks, the host has a dyadic cycle.
+Different circuits may share arbitrarily many blocks. In a failure,
+[three meetings](four/DOUBLE.md) would give an even ring with one
+or two far turns. Two meetings force even circuit lengths with sum
+10 modulo 16.
 
 The key is an actual lift even through a pentagon visited twice.
 Select a connected set of $r$ circuits of total length $N$ in links,
@@ -58,10 +61,10 @@ $$
                    3N+r-1+3k,\qquad 0\le k\le N-2e.
 $$
 This formula survives repeated visits, yielding a
-[local extension and parity test](four/REPEATS.md). The proof with
-simple intersections uses two finite checks of short rings and
-one finite check of degree patterns. The large-degree argument is
-analytic. Two [infinite control families](control/README.md) show
+[local extension and parity test](four/REPEATS.md). The [small case](four/SMALL.md)
+uses three finite checks of short rings and one finite check of
+degree patterns. The [large case](four/LARGE.md) uses averaging
+with fifteen rational inequalities. Two [infinite control families](control/README.md) show
 why counting two assignments on a single block as sufficient, or
 allowing two consecutive missing positions everywhere with parallel
 links, can fail. Both families contain vertices of degree two.
