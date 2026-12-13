@@ -9,6 +9,39 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Three-face paths and the next forced contacts
+
+[Packet 031](research/boundary031/README.md) extends the matching
+result below. In a nonempty finite simple cubic graph of girth ten,
+count all ten-cycles as faces. Suppose each edge is on one to three
+faces and at each vertex some pair of incident edges occurs on no
+face. Form $H$ by joining faces whose intersection is exactly a path
+of three edges.
+
+**If every component of $H$ has at most three vertices, the graph
+contains a simple cycle of power-of-two length.** The proof allows
+arbitrary mixtures of isolated faces, isolated pairs and three-face
+paths, including multiple links between pieces. It combines a
+written proof with twelve external checks.
+
+Under the same coverage and turn hypotheses a failure would require
+an isolated pair and two adjacent degree-two faces in $H$ in every
+connected component of the original graph. For every selection
+of faces there, $n+80\le24(U+E)$, where $n$ counts vertices, $U$
+counts uncovered edges and $E$ sums excess multiplicity above two.
+[Four-face paths with intersecting ends](research/boundary031/chains/four.md)
+each require six distinct neighbors among isolated faces and
+isolated pairs. None of those neighbors can serve two such paths.
+
+Separately, [Lean](Erdos64/MarkSelection.lean) proves that a
+$K_4$-free conflict graph on at least nine marks admits three
+independent marks. For distinct marked edges of a simple $n$-cycle
+with alternative paths of length $d+1$ whose interiors avoid the
+cycle and are disjoint for nonconflicting marks, the three changes
+give a simple cycle of length $n+3d$. This includes 40 to 64.
+See the [verification record](verification/research031/README.md)
+and [remaining cases](docs/CONTINUATION.md#after-three-face-paths).
+
 ## When three-edge intersections form a matching
 
 [Packet 030](research/boundary030/README.md) proves the following
@@ -335,8 +368,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research030/README.md)
-covers 2,770 declarations in 110 proof modules and nineteen independent
+The [current verification record](verification/research031/README.md)
+covers 2,784 declarations in 111 proof modules and twenty independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -660,6 +693,7 @@ python3 scripts/verify_comparator.py --target switch
 python3 scripts/verify_comparator.py --target selection
 python3 scripts/verify_comparator.py --target joins
 python3 scripts/verify_comparator.py --target residues
+python3 scripts/verify_comparator.py --target marks
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -669,7 +703,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last nineteen commands run Lean's sandboxed comparator with the release's bundled
+The last twenty commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -718,7 +752,10 @@ The eighteenth pair, `JoinsChallenge.lean` and `JoinsSolution.lean`,
 covers six free arc choices and the definition of an odd-width join.
 The nineteenth pair, `ResiduesChallenge.lean` and `ResiduesSolution.lean`,
 covers residue growth modulo $2n$, the join and the total length.
-The proof audit excludes all nineteen independent challenges.
+The twentieth pair, `MarksChallenge.lean` and `MarksSolution.lean`,
+covers independent triples and the simultaneous replacement of
+three edges of a simple cycle.
+The proof audit excludes all twenty independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -736,7 +773,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research030/check_records.py
+python3 verification/research031/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -750,6 +787,7 @@ python3 evidence/replay_boundary027.py
 python3 evidence/replay_boundary028.py
 python3 evidence/replay_boundary029.py
 python3 evidence/replay_boundary030.py
+python3 evidence/replay_boundary031.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -783,6 +821,8 @@ Packet 029 verifies the contact placements, exterior partners, length
 bounds, and the additional constraints on multiple intersections.
 Packet 030 checks the grouped circuits, simultaneous detours,
 chain restrictions and selection arguments.
+Packet 031 checks three-face paths, the resulting groups and
+circuits, overlapping links and four-face paths with intersecting ends.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

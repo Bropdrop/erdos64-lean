@@ -3,6 +3,15 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 031](boundary031/README.md) extends the matching
+  theorem below to all components of up to three faces.
+  A failure needs an isolated pair and adjacent degree-two
+  faces per connected component of the original graph.
+  Every selection satisfies $n+80\le24(U+E)$. Four-face paths
+  whose ends meet require six distinct isolated faces or pairs
+  apiece. These are written proofs with external checks.
+  Lean verifies a general independent triple and the simple
+  cycle formed by three compatible detours.
 * [Packet 030](boundary030/README.md) proves the dyadic conclusion
   in cubic girth ten when all edges belong to one to three
   ten-cycles, every vertex has a missing turn, and the graph

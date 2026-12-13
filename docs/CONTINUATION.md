@@ -6,6 +6,55 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After three-face paths
+
+[Packet 031](../research/boundary031/README.md) settles the
+first mixed case below for arbitrary numbers of each piece.
+In a finite simple cubic graph of girth ten suppose all ten-cycles
+cover each edge one to three times and at each vertex some turn
+is missing. Assume that there is no simple dyadic cycle. In each
+connected component the graph $H$ of exact three-edge intersections
+of ten-cycles must contain an isolated edge and two adjacent
+degree-two vertices. Every selection must satisfy
+$n+80\le24(U+E)$ in the notation below.
+
+**Remaining proposition.** Rule out such a connected graph
+with an isolated pair alongside paths on at least four faces
+or rings of at least seven faces. The first target is to allow
+four-face paths in any mixture with shorter ones. Four consecutive
+faces admit just two situations by the [return test](../research/boundary031/chains/four.md).
+
+* With disjoint ends the four faces have 28 vertices and eleven
+  marks, three centers, two inner singletons and six outer
+  singletons. Both relative positions of the short gaps matter.
+  In a longer path a mark can lie inside the next wide contact.
+  The grouping rules require a fresh proof at a cut of this kind.
+* With intersecting ends they form a whole component on 26
+  vertices. Only four twist assignments survive. Each such
+  component forces six exterior neighbors among isolated faces
+  and isolated pairs, with no reuse. If there are $C$ of these
+  components and all others are isolated faces or pairs,
+  $4T\ge3C+8+(e+h)/2$ in the selection notation. This still
+  allows sufficiently many isolated pairs.
+
+For components of order four, first control all multiple links
+incident to the new pieces and the new short balanced circuits.
+Counting a single promising detour per position is insufficient
+when another part of the lift can meet its interior. In packet
+031 the [square proof](../research/boundary031/squares/) keeps
+both incident choices at the same position and the [long proof](../research/boundary031/segments/)
+bounds interference with an entire chain of detours.
+[Lean](../Erdos64/MarkSelection.lean) supplies a general way to
+choose and realize three detours given the conflict and freshness
+hypotheses. Establish those hypotheses on the actual lift.
+
+In longer components, [overlapping link spans](../research/boundary031/chains/)
+in an interval of degree-two faces require at least sixteen faces
+and four links. On rings the interval must omit at least two
+faces. This restriction does not cover arbitrary intervals that
+include path endpoints. The general problem also requires a
+separate argument outside the degree, girth and contact assumptions.
+
 ## After grouping isolated pairs
 
 [Packet 030](../research/boundary030/README.md) closes the case
@@ -18,7 +67,7 @@ component of $H$ of order two and a face of degree two in $H$.
 The latter belongs to a path on at least three faces or a ring
 of length at least seven, never eight.
 
-**Next proposition.** Exclude such a connected graph when $H$
+**Target at packet 030.** Exclude such a connected graph when $H$
 has a degree-two vertex. The first mixed case is a single path
 on three faces together with isolated vertices and isolated pairs.
 The middle face has two disjoint wide runs and one singleton.
