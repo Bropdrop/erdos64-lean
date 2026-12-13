@@ -15,7 +15,8 @@ $u,z_1,\ldots,z_k$ with no other edges to $C$, using allowed
 exits at each step after the first. We can reach
 
 * $k=m-2$ if $m\ge9$,
-* $k=4$ if $m=8$.
+* $k=4$ if $m=8$,
+* $k=3$ if $m=7$.
 
 Here and below, a candidate next vertex is the neighbor across
 an allowed exit. All candidates are off $C$ and the earlier
@@ -90,3 +91,29 @@ therefore internally disjoint, and their targets must be at
 distance at least two to avoid a shorter balanced circuit.
 At most two such targets fit among $3,4,5$. An unblocked
 choice remains and the fourth step follows.
+
+## Seven vertices
+
+Number the vertices modulo seven with $u=0$. At $k=1$ every
+return has bit one since $3+3<7$. The targets of distinct
+returning candidates must be at distance at least three, so
+at most two candidates return. At $k=2$ a bit-zero target must
+be 3 or 4, by the same shorter-arc argument. Thus if blocked
+after two steps, exactly three candidates remain after the
+earlier-path discard. Two have bit one with targets at distance
+three and one has bit zero.
+
+If two candidates at the first step returned to the circuit,
+their bit-one targets at distance three exclude six vertices
+for the later bit-one targets. Indeed the latter must be at
+least two away from each former target, by comparing the
+two- and three-step routes from $z_1$. Their interiors are
+disjoint since a remaining candidate at $z_2$ does not meet
+$z_1$, and $z_2$ is fresh relative to the circuit. This leaves
+only one vertex, so no choice of $z_2$ is blocked.
+
+Otherwise at least three choices of $z_2$ exist. If all
+were blocked two would give bit-zero routes to the same
+target in $\{3,4\}$. As at order eight this yields a balanced
+four- or six-cycle. An unblocked choice therefore exists,
+giving three steps.

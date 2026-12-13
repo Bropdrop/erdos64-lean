@@ -39,10 +39,10 @@ def forced(table, s, k, fixed, ordinary):
     return bound
 
 
-def sweep(table, s, k, fixed, ordinary):
+def sweep(table, s, k, fixed, ordinary, gain=32):
     count = 0
     pairs = 0
-    for t in range(4, 37, 4):
+    for t in range(4, gain + 5, 4):
         pairs |= DYADIC >> t
     direct = DYADIC | (DYADIC >> 8)
     for z, (lo, hi) in forced(table, s, k, fixed, ordinary).items():

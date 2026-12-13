@@ -21,7 +21,7 @@ mark. Call a simple circuit eligible if it contains a ring block
 or its link signs sum to zero modulo two.
 
 **Theorem.** Each component of $J$ has an eligible circuit on
-at most **seven** blocks. This applies with arbitrarily long
+at most **six** blocks. This applies with arbitrarily long
 paths, arbitrarily many rings and arbitrarily many triangle
 groups. In particular a construction with just one grouped R
 and large remaining girth as in the
@@ -39,7 +39,7 @@ The minimum degree in $J$ is at least five by the
 at rings. Taking three neighbors of the end of a longest path
 gives a theta, two of whose arms have equal parity. Thus an
 eligible circuit exists. Choose a shortest one $C$ and suppose
-its order $m$ is at least eight.
+its order $m$ is at least seven.
 
 The [meeting argument](../../boundary030/long/README.md#meeting-restrictions)
 uses only simplicity, signs and minimality. Thus $C$ has at
@@ -118,6 +118,11 @@ identifications between visited faces occur at contacts.
 Consequently every lift is a simple cycle in the original graph.
 
 ## Forcing a fresh edge without losing the length choices
+
+For $m=7$ use the refinements in the
+[seven-block calculation](../lengths/SEVEN.md), including
+the direct test without detours if $s=7$ and the separate
+start choices at $s=8,9$. Otherwise proceed as follows.
 
 Choose a starting block $u$ away from the chord ends, the block
 of $p$ and the designated ring, if present. Normally choose a
@@ -211,7 +216,9 @@ collapsing the pair if present leaves one position per block.
 Thus both strings of free positions have even size by the
 choice of $u$. The exclusion at $k=12$ was checked above.
 
-In every case one obtains a simple cycle of power-of-two length,
+For $m=7$ the sequence reaches at least 24, and the
+[seven-block calculation](../lengths/SEVEN.md) gives the
+same conclusion. In every case one obtains a simple cycle of power-of-two length,
 contrary to assumption. This proves the theorem.
 
 ## After grouping every balanced triangle
@@ -222,7 +229,7 @@ The [short-circuit classification](../short/README.md), including
 eligible triangle is one of the specified triangles of T pieces.
 They are pairwise disjoint. Group all of them. If the resulting
 graph is still simple, the shortest eligible circuit has order
-**four through seven**. Indeed a triangle of unmerged blocks
+**four through six**. Indeed a triangle of unmerged blocks
 would already have been grouped. A new triangle must use a
 group, whose two neighbors can only be O or T by the return
 tests above. This is impossible by the
@@ -231,3 +238,14 @@ on these three blocks alone. There are no extra meetings to
 protect in this product. Simplicity after grouping is an
 additional condition, as a pair of different T pieces might
 have had links to the same exterior O.
+
+
+The [square test](../square/README.md) excludes an eligible
+square using a triangle group too. Thus if the minimum is
+four, it is precisely the Q configuration of three O and one
+T with the specified chord. If the minimum is five or six,
+the [face count](../lengths/SEVEN.md#the-residual-orders-five-and-six)
+gives at most thirteen faces in the chosen incidence circuit.
+Its proof uses the route, parity and protection arguments
+above at orders five and six, where the one-chord bound still
+holds. It gives no bound on the unvisited portions of the blocks.

@@ -40,15 +40,19 @@ on a circuit** in this link graph, not edges of a cycle in $G$.
   allowing other connected groups of at most $B\ge7$ faces and
   requiring minimum link degree three, the bound is $4B+21$,
   improved to 45 for $B=7$.
-* **An eligible circuit of at most seven blocks.** Suppose all
+* **An eligible circuit of at most six blocks.** Suppose all
   components are clean. Keep them as blocks, optionally grouping
   disjoint balanced triangles of isolated wide pairs of the five
   specified types. Assume the resulting graph is simple. An
   eligible circuit contains a ring or has consistent alternating
   colors round the circuit. [Every connected component has such
-  a circuit of order at most seven](clean/README.md). If the
+  a circuit of order at most six](clean/README.md). If the
   initial graph is also simple and all balanced triangles are
-  grouped, the order can be taken between four and seven.
+  grouped, the order can be taken between four and six.
+  At order four there is only the chorded configuration Q,
+  by the [square test](square/README.md). At five and six
+  the [selected incidence circuit](lengths/SEVEN.md) has at
+  most thirteen faces, with no bound on unvisited faces.
   On clean components before grouping, every eligible triangle
   or square uses only isolated faces and isolated pairs, with
   [the six old types](short/README.md) and
@@ -81,15 +85,15 @@ cycles. Protect one position and choose a fresh detour start.
 An [induced path of blocks](clean/chain.md) gives increments of
 four or eight between successive attainable gains. The
 [length calculation](lengths/README.md) and its
-[eight-block case](lengths/EIGHT.md) handle all sufficiently
-long circuits, including the shifted costs for a detour start
+[eight-block](lengths/EIGHT.md) and [seven-block](lengths/SEVEN.md)
+cases handle all orders from seven upwards, including the shifted costs for a detour start
 on an omitted wide partner. Each lift and each replacement
 preserves simplicity. Thus the [fixed-cutoff construction](../boundary032/control/README.md)
 would require a dyadic cycle even without the specified long
 witness, provided its grouped graph still has large girth.
 
 Run `python3 evidence/replay_boundary033.py` from the repository
-root with Python 3 and g++ supporting C++17. The seven programs
+root with Python 3 and g++ supporting C++17. The ten programs
 and their helper sources are listed in the [driver](../../evidence/replay_boundary033.py).
 The linked notes describe the enumeration spaces, pruning and
 the bounds beyond the finite calculations. The

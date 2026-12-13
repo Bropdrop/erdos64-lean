@@ -11,8 +11,8 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "research/boundary033"
 CHECKS = [
-    "exits/check.py", "lengths/check.py", "lengths/eight.py",
-    "short/verify.py", "short/ring.py", "doubles/check.py", "doubles/overlap.cpp",
+    "exits/check.py", "lengths/check.py", "lengths/eight.py", "lengths/seven.py", "lengths/medium.py",
+    "short/verify.py", "short/ring.py", "square/verify.py", "doubles/check.py", "doubles/overlap.cpp",
 ]
 HELPERS = {"short/extend.cpp", "short/diagonal.cpp", "short/ring.cpp"}
 
