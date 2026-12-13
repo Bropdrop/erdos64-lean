@@ -9,6 +9,45 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## How far can the odd part fall?
+
+[Packet 011](research/boundary011/README.md) studies how to change a
+cycle while preserving simplicity. Uniformly multiplying all edge
+lengths by a power of two leaves the odd part unchanged. A
+[checked cubic graph](research/boundary011/PARITY.md#a-concrete-stop-for-uniform-compression)
+on 20 vertices admits no further such reduction with total degree
+deficit at most one. Its shortest cycle has length six, yet it has
+21 eight-cycles. [Compatible detours](research/boundary011/DETOURS.md)
+give a way to decrease the odd part by changing the cycle.
+
+**In Lean**, [two route choices per region](RouteChallenge.lean)
+force an actual simple dyadic cycle under a subset-sum condition
+on the path lengths. [Parity selection](ParityChallenge.lean) gives
+a different test using incidences between disjoint vertex sets.
+The selection itself is unconditional under its size and column
+hypotheses. The graph conclusion assumes the conjecture for all
+smaller nonempty graphs with total degree deficit at most one and
+requires at most three incidences in each row. Both approaches
+give the exact terminal path when the root deletion has no dyadic cycle.
+
+**Written results.** In a [minimum failure](docs/TERMINAL_SELECTION.md)
+with total deficit at most one, deleting a single edge cannot make
+the graph bipartite, even with vertices of high degree. A cubic
+minimum would require at least four deletions. The
+[incidence proof](research/boundary011/POLYNOMIAL.md) uses a
+polynomial count at equality and a further three-color argument.
+[Hexagon factors at girth six](research/boundary011/reroute/HIGH.md)
+force a dyadic cycle for deficit at most one without any minimum
+assumption. [Linked twelve-cycles](research/boundary011/THREE_BLOCKS.md)
+give another sufficient condition. [Uniform reduction](research/boundary011/ODD_PART.md)
+bounds the least odd part in general. See the
+[prior large-girth report](research/boundary011/README.md#relation-to-the-large-girth-report)
+for a stronger reported bound.
+
+The [current verification record](verification/research012/README.md)
+covers 2,398 declarations in 94 proof modules and nine independent
+comparisons. See [the remaining obstruction](docs/CONTINUATION.md#continuation-after-the-odd-part-reduction).
+
 ## Forcing cycles and terminal paths
 
 **Lean theorem.** Every finite nonempty simple graph with a partition
@@ -23,7 +62,8 @@ of pentagons can suffice without covering the whole graph.
 **When no partition is given.** A [written decomposition theorem](research/boundary010/heptagon/ANCHORS.md)
 forces every hypothetical counterexample to have a spanning set of
 disjoint cycles with trees attached. The cycles have lengths
-$O((\log\log n)^2)$ and mean attachment depth is $O(\log\log n)$.
+$O((\log\log n)^2)$ and [mean attachment depth](research/boundary011/DENSITY.md)
+has an absolute bound.
 At maximum degree three, for sufficiently large orders a constant
 fraction of the cycle vertices can be paired by disjoint paths of
 length $O(\log\log\log n)$. Forcing a dyadic sum of actual lengths
@@ -43,10 +83,6 @@ of girth at least six with every edge on a hexagon. The
 [matching argument](research/boundary010/patch/MATCHINGS.md) gives one
 choice against all single-path witnesses under a port-pair bound.
 Several disjoint paths can still witness the same repair.
-
-The [current verification record](verification/research011/README.md)
-covers 2,322 declarations in 86 proof modules and seven independent
-comparisons. See [the remaining obstruction](docs/CONTINUATION.md#continuation-after-the-pentagon-theorem).
 
 ## When minimality forces the missing terminal path
 
@@ -283,6 +319,8 @@ python3 scripts/verify_comparator.py --target paths
 python3 scripts/verify_comparator.py --target residual
 python3 scripts/verify_comparator.py --target transfer
 python3 scripts/verify_comparator.py --target pentagon
+python3 scripts/verify_comparator.py --target route
+python3 scripts/verify_comparator.py --target parity
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -292,7 +330,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last seven commands run Lean's sandboxed comparator with the release's bundled
+The last nine commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -316,7 +354,11 @@ selection and deletion results. The sixth pair, `TransferChallenge.lean`
 and `TransferSolution.lean`, covers exact doubling, triangle reduction
 and terminal paths. The seventh pair, `PentagonChallenge.lean` and
 `PentagonSolution.lean`, covers the linked collection, spanning partition
-and terminal path. The proof audit excludes all seven independent challenges.
+and terminal path. The eighth pair, `RouteChallenge.lean` and
+`RouteSolution.lean`, covers the exact cycle length and two route choices.
+The ninth pair, `ParityChallenge.lean` and `ParitySolution.lean`, covers
+the incidence selection and its application using smaller-order minimality.
+The proof audit excludes all nine independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -332,7 +374,8 @@ python3 evidence/replay_boundary006.py --rebuild
 python3 evidence/replay_boundary007.py --full
 python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
-python3 verification/research011/check_records.py
+python3 evidence/replay_boundary011.py
+python3 verification/research012/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -345,6 +388,7 @@ density certificates and checks their bytes. Packet 007 checks the
 path controls and generates and verifies both cap-44 proof streams.
 Packet 008 checks two specific graphs and 77,824 small systems of equations.
 Packet 010 reruns eight local and arithmetic checks for the written proofs.
+Packet 011 reruns seven checks of trees, incidence counts and cycle choices.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

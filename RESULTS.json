@@ -25,7 +25,10 @@
     "Applications to overlapping triangles, cubic uncovered vertices and further terminal and hexagon restrictions",
     "Overlapping pentagons, hexagon and heptagon results, ball repairs and cut obstructions in packet 010",
     "Extraction and packing from local edge counts without supplied blocks",
-    "Forced short cycles with attached trees, exact weighted lifting and the matching of short links"
+    "Forced short cycles with attached trees, exact weighted lifting and the matching of short links",
+    "Joint parent compatibility, density, transport, two-distance estimates and asymptotic odd-part bound",
+    "Signed detours, hexagon factors at girth six and longer linked blocks of odd part three",
+    "Polynomial incidence selection for arbitrary columns, color pairs and restrictions on bipartization"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -229,14 +232,39 @@
       "declaration": "Erdos64.pentagon_terminal_path",
       "scope": "Under the same hypotheses, if deleting r leaves no dyadic cycle, the induced graph has a simple path of length 2^k minus two between distinct neighbors of r, for k at least two.",
       "external_mathematical_hypotheses": []
+    },
+    {
+      "declarations": [
+        "Erdos64.RouteRing.realize",
+        "Erdos64.RouteRing.target",
+        "Erdos64.RouteRing.force",
+        "Erdos64.RouteRing.terminal"
+      ],
+      "scope": "Simple cycles of the summed route weights and dyadic cycles under the interval and congruence hypotheses in RouteChallenge.lean. The terminal statement adds dyadic avoidance after deletion.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "Erdos64.parity_selection",
+      "scope": "Finite nonempty rows and columns, three incidences per column and at most one more row than columns. Some nonempty subset of columns has at most one odd row.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declarations": [
+        "Erdos64.parity_reduction",
+        "Erdos64.parity_terminal_path"
+      ],
+      "scope": "Disjoint injective sets of vertices with the indicated incidences, row size at most three and the parity selection hypotheses. Simple dyadic cycle, or exact terminal path if deletion is dyadic-free.",
+      "external_mathematical_hypotheses": [
+        "OneDeficitBound at the order of the host graph"
+      ]
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 2322,
-    "mathematical_proof_modules": 86,
-    "report": "verification/research011/result.json",
-    "private_declarations": 1079
+    "audited_declarations": 2398,
+    "mathematical_proof_modules": 94,
+    "report": "verification/research012/result.json",
+    "private_declarations": 1123
   },
   "independent_comparisons": [
     {
@@ -247,7 +275,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/comparator-result.json"
+      "report": "verification/research012/comparator-result.json"
     },
     {
       "target": "affine",
@@ -257,7 +285,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/affine-comparator-result.json"
+      "report": "verification/research012/affine-comparator-result.json"
     },
     {
       "target": "contraction",
@@ -267,7 +295,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/contraction-comparator-result.json"
+      "report": "verification/research012/contraction-comparator-result.json"
     },
     {
       "target": "paths",
@@ -277,7 +305,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/paths-comparator-result.json"
+      "report": "verification/research012/paths-comparator-result.json"
     },
     {
       "target": "residual",
@@ -287,7 +315,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/residual-comparator-result.json"
+      "report": "verification/research012/residual-comparator-result.json"
     },
     {
       "target": "transfer",
@@ -297,7 +325,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/transfer-comparator-result.json"
+      "report": "verification/research012/transfer-comparator-result.json"
     },
     {
       "target": "pentagon",
@@ -307,12 +335,32 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research011/pentagon-comparator-result.json"
+      "report": "verification/research012/pentagon-comparator-result.json"
+    },
+    {
+      "target": "route",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research012/route-comparator-result.json"
+    },
+    {
+      "target": "parity",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research012/parity-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research011/boundary005.json",
+    "report": "verification/research012/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -332,7 +380,7 @@
       16
     ],
     "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
-    "matching_and_density": "verification/research011/boundary006.json",
+    "matching_and_density": "verification/research012/boundary006.json",
     "subcubic_bipartite_deficit_at_most_three": {
       "order": [
         2,
@@ -345,10 +393,10 @@
       ],
       "cap44_states": 6110318,
       "paths_checked": 231149764,
-      "report": "verification/research011/boundary007.json"
+      "report": "verification/research012/boundary007.json"
     },
     "residual_controls": {
-      "report": "verification/research011/boundary008.json",
+      "report": "verification/research012/boundary008.json",
       "graphs": [
         15,
         53
@@ -357,8 +405,14 @@
       "graph_classification": false
     },
     "local_turn_checks": {
-      "report": "verification/research011/boundary010.json",
+      "report": "verification/research012/boundary010.json",
       "checkers": 8,
+      "graph_classification": false,
+      "lean_checked": false
+    },
+    "joint_and_local_checks": {
+      "report": "verification/research012/boundary011.json",
+      "checkers": 7,
       "graph_classification": false,
       "lean_checked": false
     }
@@ -370,5 +424,8 @@
   "transfer_baseline": "3bb8f9ca73dd979917e512544d21da951228d294",
   "pentagon_baseline": "537b60eee1d4c09b3af030b81ee5104fbb321193",
   "written_extraction": "research/boundary010/heptagon/EXTRACTION.md",
-  "written_decomposition": "research/boundary010/heptagon/ANCHORS.md"
+  "written_decomposition": "research/boundary010/heptagon/ANCHORS.md",
+  "anchor_choices_baseline": "b6a28e5b66a6fdcaaeb2aa209b6714f720369575",
+  "written_incidence": "research/boundary011/POLYNOMIAL.md",
+  "written_odd_part": "research/boundary011/ODD_PART.md"
 }

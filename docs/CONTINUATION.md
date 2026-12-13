@@ -6,6 +6,59 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Continuation after the odd part reduction
+
+Branch `research/anchor-choices` starts at
+[b6a28e5](https://github.com/Bropdrop/erdos64-lean/commit/b6a28e5b66a6fdcaaeb2aa209b6714f720369575).
+[Packet 011](../research/boundary011/README.md) and the
+[verification record](../verification/research012/README.md) separate
+the two Lean developments from the new written arguments.
+
+**Exact goal.** Take the [minimum with deficit at most one](TERMINAL_SELECTION.md).
+After deleting its degree-two vertex, or any vertex if it is cubic,
+force a simple path of length $2^k-2$, $k\ge2$, between two distinct
+terminals. The alternative is to contradict the existence of this
+minimum directly. A triangle or a six-cycle alone leaves odd part
+three, regardless of the number of uniform doublings.
+
+**What a minimum must avoid.** It has no bipartite subgraph on at
+least two vertices with deficit at most three. A subcubic bipartite
+subgraph containing a cycle has deficit at least six, with equal
+part sizes required at six. Thus making a cubic minimum bipartite
+needs at least four edge deletions. Making any minimum bipartite by
+deleting one vertex requires degree at least seven, with the
+[neighbor constraints](../research/boundary011/ONE_VERTEX.md).
+This supersedes the remaining single-edge branch in older notes.
+The [arbitrary-degree polynomial proof](../research/boundary011/POLYNOMIAL.md)
+and the three-color step are written mathematics. The
+[formal parity test](../ParityChallenge.lean) covers cubic columns
+and explicitly assumes `OneDeficitBound` for its graph conclusion.
+
+**What fails.** Minimizing the order of a graph represented by
+uniform subdivisions need not make its shortest cycle dyadic,
+as [the cubic control](../research/boundary011/PARITY.md#a-concrete-stop-for-uniform-compression)
+shows. Also, two individual tree distances can each be attained
+without being [jointly attainable](../research/boundary011/trees/JOINT.md).
+These objections survive taking the best separate total. The
+shared-vertex example has minimum degree two. It cannot disprove
+a degree-three theorem. A six-cycle alone shows why the balanced
+deficit-six boundary needs additional information.
+
+**Next structural test.** In the minimum choose a longest cycle $C$
+among cycles whose length has least odd part $m>1$, and write
+$|C|=mM$ with $M$ a power of two. Examine paths between contacts
+of $C$ with interior off $C$. A disjoint set of replacements of
+edge-disjoint arcs, all shortening them by $d_i>0$, would contradict
+minimality of $m$ if $\sum 2^{v_2(d_i)}\ge M$. The [signed
+version](../research/boundary011/DETOURS.md) also allows increases.
+For $m=3$ test the mixed bound first, including longer replacements
+whose increment has odd part one or three. To finish this way one
+would need to force sufficient **compatible** changes or show that
+every failure gives a smaller graph with a uniform lift. Other
+sufficient tests include the [Lean route theorem](../RouteChallenge.lean)
+and [hexagon and larger block arguments](../research/boundary011/THREE_BLOCKS.md).
+No result here forces that disjunction.
+
 ## Continuation after the pentagon theorem
 
 Work began on `research/triangle-free` from
