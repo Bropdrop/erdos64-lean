@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Forest states, mixed triangle/pentagon returns, heptagon and nonagon pivots",
+  "source_sha256": {
+    "evidence/replay_boundary015.py": "99d7a841cd10a390cff9a9ddbfe41eeeda45a16ec512db6cf3b24264d50adbaa",
+    "research/boundary014/forest/check.py": "cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0",
+    "research/boundary014/forest/README.md": "1ebe7056cbabf6fdafc6a6c1cacdedf6f41051b0250b2119c056d5a76ed21cc1",
+    "research/boundary014/orders/README.md": "efb856c4d3d0086c4e74a4d360b7d385745b59b3d2c4961986a77fece750af86",
+    "research/boundary014/orders/check.py": "96d465f2e65fbc7990e47ca6c028b39579d88cc5298bbcac88cf50b26d985d92",
+    "research/boundary013/README.md": "9cd7e2f41cbbe969afcece753a49d3f86c0ab0748503964d479f12c711bb2fc3",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary015/CONTACTS.md": "0a3a190ac5b031a49bb15fd5a1fe381b77fca60e8282763af7cadf96cb8cc97c",
+    "research/boundary015/DENSITY.md": "cea4b66a82e4df340ab8bad79073d89d2ea34ddd724308b06ec298e28b73c0ac",
+    "research/boundary015/LOCAL.md": "9dd99f0210ad3943ddec6ec0a3d55ffe0effaec9852e71a316769b7fd803d1ca",
+    "research/boundary015/QUOTIENT.md": "f9b0bd633c531e685cda8fa728b46bcea4259cd40a5acb55dcf4e3cd5af99f72",
+    "research/boundary015/README.md": "f91cc4ecdc386d40836808f3edd338d1fb8cef1ce76d7fadabc179a1e9942c99",
+    "research/boundary015/RETURNS.md": "cb4edcf8435c3c60a8ef29fdaab35586177cfe52861ace39da70c67604655e80",
+    "research/boundary015/controls/README.md": "6f29dd9fe89a6f2b29938ec1126b8a8d54028f8ef096382b450c563bcf728607",
+    "research/boundary015/controls/TWO_TURNS.md": "12996223413a392584c490772924dc8c60227808c8b5e7930f4d7eb44f08d822",
+    "research/boundary015/forest/README.md": "792a74376444339128a5b0e240057d0541e64b928524f4369646f23ebabcd8bc",
+    "research/boundary015/forest/check.py": "3a222df52d511fc226648ca0c8395018bcdda70fc7708003d09227ecfc0a115e",
+    "research/boundary015/mixed/README.md": "9bae4bd3d8179bdac75d3c4de4bb60cb8949cfe5eebf0e5974c32f7ceb924971",
+    "research/boundary015/mixed/check.py": "397fde5a63b8ae7e9ae09d3f7d6cb53aec5ab357674682e9e137435447622194",
+    "research/boundary015/pivot/GIRTH9.md": "c8875762be655f1140f82175d05f58b87be3560cfedc9b2cf22a95b021183fee",
+    "research/boundary015/pivot/README.md": "6a14541b00c47bf0f6bbe9b511855287827c3d4d73a0552918c793e70fdee207",
+    "research/boundary015/pivot/check.py": "dd04a5b490cb6c3a19658f918fe50913e05ffb4f1e78824bb81d3d4372a12b0e",
+    "research/boundary015/pivot/girth9.py": "5664294d38dd30881214cf6e43ad3583b8f4cdf8088750be9f3e220069fa763d"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary015/forest/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Source SHA-256 for boundary014/forest/check.py cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0\nClosed shapes rooted opposite one leaf [2, 10, 10]\nChain length, masks, size, unused M 1 43 13 3\nChain length, masks, size, unused M 2 73 22 4\nChain length, masks, size, unused M 3 77 19 5\nChain length, masks, size, unused M 4 48 14 6\nChain length, masks, size, unused M 5 33 16 6\nChain length, masks, size, unused M 6 17 18 6\nChain length, masks, size, unused M 7 6 13 6\nChain length, masks, size, unused M 8 4 8 4\nSurviving ordered lists, 0 through 5 [1, 117, 1848, 3118, 6, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary015/mixed/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Long failures by order [(3, 4), (4, 1), (5, 5), (6, 1), (8, 1), (9, 4), (10, 3), (12, 1)]\nClosing words checked [('long tested', 3215), ('short tested', 133), ('third tested', 28)]\nNo surviving pair\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary015/pivot/check.py"
+      ],
+      "exit_code": 0,
+      "log": "7 phase 0 prefixes 1 joint search nodes 33\n7 phase 1 prefixes 1 joint search nodes 25\n7 phase 2 prefixes 1 joint search nodes 9\n7 phase 3 prefixes 1 joint search nodes 9\n7 phase 4 prefixes 1 joint search nodes 14\n7 phase 5 prefixes 1 joint search nodes 17\n9 phase 0 prefixes 8 joint search nodes 366\n9 phase 1 prefixes 8 joint search nodes 164\n9 phase 2 prefixes 8 joint search nodes 592\n9 phase 3 prefixes 8 joint search nodes 141\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary015/pivot/girth9.py"
+      ],
+      "exit_code": 0,
+      "log": "phase 0 corners (1, 2) prefixes 8 joint search nodes 20\nphase 0 corners (2, 1) prefixes 8 joint search nodes 8\nphase 1 corners (4,) prefixes 8 joint search nodes 8\nphase 2 corners (2, 3, -2, -3) prefixes 8 joint search nodes 692\nphase 2 corners (3, 2, -2, -3) prefixes 8 joint search nodes 352\nphase 3 corners (1,) prefixes 8 joint search nodes 8\n"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "branch": "research/odd-descent",
+  "baseline": "5314bafa8bc1f0fee12039ccf501ec7de44afcf6",
+  "packet_commit": "dac817845790734544d45f9f7f74b9c2ba0d5ac4",
+  "lean_inputs_unchanged": 135,
+  "new_lean_theorem": false,
+  "full_conjecture": false,
+  "sha256": {
+    "verification/research013/result.json": "eea90c0dd2415faf599bc8349aaa225669e62645bd47bec28d3be7e03f1cf6da",
+    "verification/research014/boundary014.json": "9353ca7b22599eafd260084f478b888889c7a2c2ef127182f0478ddb5da0a3be",
+    "verification/research015/README.md": "4e590baa7bfd6275ac1c8451580037c93e6d4d8a816ba9f46c15db430503b0bd",
+    "verification/research015/boundary015.json": "0403ee77449c03b6f175e74fbba3debd50b00192b5a5d31944b4a8e377b96600",
+    "research/README.md": "71f5bfefacbc16102ed23f77245cfd811157cd98aa0ccd8ada925a3847c79342",
+    ".github/workflows/ordered.yml": "0877b9d98ee32dc48a677ed4b20a641dcde8bcbca8adec8d9c1a8bcfdfe6878a"
+  },
+  "commands": [
+    {
+      "command": "python3 evidence/replay_boundary015.py --output /tmp/boundary015.json",
+      "exit_code": 0
+    },
+    {
+      "command": "cmp verification/research015/boundary015.json /tmp/boundary015.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 evidence/replay_boundary014.py --output /tmp/boundary014.json",
+      "exit_code": 0
+    },
+    {
+      "command": "cmp verification/research014/boundary014.json /tmp/boundary014.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 verification/research013/check_records.py",
+      "exit_code": 0
+    }
+  ]
+}
