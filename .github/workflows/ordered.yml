@@ -10,6 +10,8 @@ on:
       - 'research/boundary018/**'
       - 'research/boundary019/**'
       - 'research/boundary020/**'
+      - 'research/boundary021/**'
+      - 'evidence/replay_boundary021.py'
       - 'evidence/replay_boundary020.py'
       - 'evidence/replay_boundary019.py'
       - 'evidence/replay_boundary017.py'
@@ -26,6 +28,8 @@ on:
       - 'research/boundary018/**'
       - 'research/boundary019/**'
       - 'research/boundary020/**'
+      - 'research/boundary021/**'
+      - 'evidence/replay_boundary021.py'
       - 'evidence/replay_boundary020.py'
       - 'evidence/replay_boundary019.py'
       - 'evidence/replay_boundary017.py'
@@ -60,6 +64,8 @@ jobs:
         run: python3 evidence/replay_boundary019.py --output verification/current/boundary019.json
       - name: Verify the four-position cases and paired pentagon controls
         run: python3 evidence/replay_boundary020.py --output verification/current/boundary020.json
+      - name: Verify 17-link extensions, exterior balls and simultaneous returns
+        run: python3 evidence/replay_boundary021.py --output verification/current/boundary021.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -68,4 +74,5 @@ jobs:
           path: |
             verification/current/boundary01[45679].json
             verification/current/boundary020.json
+            verification/current/boundary021.json
           if-no-files-found: error
