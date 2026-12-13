@@ -3,6 +3,16 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 015](boundary015/README.md) proves that a fixed positive
+  density of disjoint links of a common power-of-two length between
+  sufficiently long cycles, with bounded multiplicity per pair, forces
+  a simple dyadic cycle. A minimum failure must contain many bounded
+  cycles in every region with a small external boundary. The new
+  [contact bounds](boundary015/CONTACTS.md) and the
+  [remaining problem](boundary015/README.md#continuation) concern
+  simultaneous choices through short cycles and their attached trees.
+  The heptagon and nonagon factor cases at the corresponding girth
+  bounds are settled by written proofs and finite checks.
 * [Packet 014](boundary014/README.md) addresses cyclic order. It
   forces many vertex-disjoint links of one length in the set
   1, 2, 4, 8. Choosing the most disjoint cycles and minimizing
