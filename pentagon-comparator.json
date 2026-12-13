@@ -1,0 +1,11 @@
+{
+  "challenge_module": "PentagonChallenge",
+  "solution_module": "PentagonSolution",
+  "theorem_names": [
+    "Erdos64.PentagonSystem.linked",
+    "Erdos64.pentagon_cover",
+    "Erdos64.pentagon_terminal_path"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

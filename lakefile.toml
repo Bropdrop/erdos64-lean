@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution"]
 
 [[require]]
 name = "mathlib"
@@ -90,3 +90,9 @@ name = "TransferChallenge"
 
 [[lean_lib]]
 name = "TransferSolution"
+
+[[lean_lib]]
+name = "PentagonChallenge"
+
+[[lean_lib]]
+name = "PentagonSolution"
