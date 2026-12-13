@@ -23,9 +23,9 @@ theorem collapse_contacts {α : Type} [Fintype α] [DecidableEq α]
     (H : SimpleGraph α) [DecidableRel H.Adj] (inside contacts : Finset α)
     (free : ¬ HasDyadicCycle H) (minimal : OneDeficitBound (Fintype.card α))
     (separate : Disjoint inside contacts) (room : inside.card + 2 ≤ Fintype.card α)
-    (incidences : 3 ≤ ∑ v : inside, (contacts.filter (H.Adj v.val)).card)
+    (incidences : 3 ≤ ∑ v : inside, (contacts.filter fun w => H.Adj v.val w).card)
     (shortfall : (∑ v : inside, (3 - ((H.induce (↑inside : Set α)).degree v +
-      (contacts.filter (H.Adj v.val)).card))) ≤ 1) :
+      (contacts.filter fun w => H.Adj v.val w).card))) ≤ 1) :
     ∃ (j : ℕ) (x y : α) (R : H.Walk x y), 1 ≤ j ∧ x ∈ contacts ∧ y ∈ contacts ∧
       x ≠ y ∧ R.IsPath ∧ R.length = 2^j ∧
       ∀ w ∈ R.support, w = x ∨ w = y ∨ w ∈ inside := by
