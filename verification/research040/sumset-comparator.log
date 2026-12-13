@@ -1,0 +1,19 @@
+Resolving dependencies
+Building SumsetChallenge
+⚠ [1018/1019] Replayed SumsetChallenge
+warning: SumsetChallenge.lean:14:8: declaration uses `sorry`
+warning: SumsetChallenge.lean:28:8: declaration uses `sorry`
+warning: SumsetChallenge.lean:39:8: declaration uses `sorry`
+Build completed successfully (1019 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.terminal_sumset_seed, Erdos64.terminal_sumset, Erdos64.terminal_sumset_cycles, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from SumsetChallenge
+Building SumsetSolution
+Build completed successfully (1204 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.terminal_sumset_seed, Erdos64.terminal_sumset, Erdos64.terminal_sumset_cycles, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from SumsetSolution
+Running con-ron kernel on solution
+con-ron: accepted 5831 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
