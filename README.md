@@ -9,6 +9,39 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Counting separating pairs and forcing long bridges
+
+[Packet 036](research/boundary036/README.md) addresses the two
+structural alternatives in the preceding packet. In the
+[return reduction](research/boundary034/rotations/BRIDGE.md)
+write $D$ for the longest terminal path length. The
+[number of all separating pairs](research/boundary036/poles/COUNT.md)
+is $O(D\exp(-c\sqrt{\log D}))$ for some absolute $c>0$.
+The proof includes crossing pairs and shared vertices.
+
+The key step controls the **combined** lengths of two disjoint
+paths across a piece with two vertices at each end. The
+[gcd of their differences](research/boundary036/double/EIGHT.md)
+belongs to $\{1,2,3,4,6\}$ under the four-terminal hypotheses.
+[Joining the pieces](research/boundary036/path/README.md) and
+closing the two paths at both ends produces actual simple cycles.
+In particular a dyadic-free chain cannot have bounded average
+maximum linkage length and arbitrarily many pieces.
+
+The [local version](research/boundary036/path/LOCAL.md) forces
+at least $n^{1-\epsilon}$ vertices touching bridges of span
+above $\exp(c_\epsilon\sqrt{\log n})$ on every sufficiently long
+longest even cycle of length $n$ in a dyadic-free 3-connected
+graph, also allowing one edge deleted. Here $0<\epsilon<1$.
+[Independent shortenings](research/boundary036/long/HAMILTON.md)
+give arithmetic progressions in the Hamiltonian case.
+
+These are written graph proofs. Lean checks
+[dyadic coverage and gap counts for chains of even lengths](Erdos64/IntervalChain.lean)
+under explicit simple-cycle hypotheses. See the
+[verification record](verification/research036/README.md)
+and the [remaining obstruction](docs/CONTINUATION.md#after-counting-separating-pairs).
+
 ## Long detours and separating pairs
 
 [Packet 035](research/boundary035/README.md) works inside the
@@ -509,8 +542,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research035/README.md)
-covers 2,921 declarations in 116 proof modules and twenty-five independent
+The [current verification record](verification/research036/README.md)
+covers 2,953 declarations in 117 proof modules and twenty-six independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -840,6 +873,7 @@ python3 scripts/verify_comparator.py --target identity
 python3 scripts/verify_comparator.py --target series
 python3 scripts/verify_comparator.py --target spacing
 python3 scripts/verify_comparator.py --target sumset
+python3 scripts/verify_comparator.py --target chain
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -849,7 +883,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-five commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-six commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -910,7 +944,9 @@ cover series of simple paths, Fibonacci spacing and the two
 corresponding cycle criteria.
 The twenty-fifth pair, `SumsetChallenge.lean` and `SumsetSolution.lean`,
 covers growth of finite sums and consecutive simple cycle lengths.
-The proof audit excludes all twenty-five independent challenges.
+The twenty-sixth pair, `ChainChallenge.lean` and `ChainSolution.lean`,
+covers dyadic hits and gaps in runs of even simple cycle lengths.
+The proof audit excludes all twenty-six independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -928,7 +964,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research035/check_records.py
+python3 verification/research036/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py

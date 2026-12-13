@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 036](boundary036/README.md) bounds all separating
+  pairs in the return reduction and forces many long-bridge
+  attachments on longest even cycles. It gives simultaneous
+  shortenings under Hamiltonian and partition hypotheses.
+  Lean checks dyadic coverage and jumps for chains of even lengths.
 * [Packet 035](boundary035/README.md) forces long bridges or
   many separated marks when an actual return is short. It bounds
   the distribution of chords on even cycles and improves the

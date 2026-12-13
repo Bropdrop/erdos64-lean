@@ -6,6 +6,50 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After counting separating pairs
+
+[Packet 036](../research/boundary036/README.md) resumes from
+`42b479a84a3429b30a0be13df651432aab4118fa`. Keep the one-deficit
+minimum and return subgraph $H$ below. Write $D$ for its longest
+terminal length, $L$ for the set of simple terminal lengths
+and $T$ for the actual return lengths. For some absolute $c>0$
+we have
+$$
+        \#\{\text{separating pairs in }H\}
+                        = O(D\exp(-c\sqrt{\log D})).
+$$
+This is the [new counting theorem](../research/boundary036/poles/COUNT.md).
+It applies even if a longest path omits many vertices. In
+particular the option of $\Omega(D)$ well-separated obstructions
+from packet 035 is impossible. For $\min T\le D/6$ every
+longest terminal path has a bridge of span at least
+$\Omega(\exp(c\sqrt{\log D}))$, after decreasing $c$ if needed.
+
+**Remaining proposition.** Prove that some eligible choice
+satisfies $(L+T)\cap\{2^j:j\ge2\}\ne\varnothing$, or construct a
+dyadic cycle wholly inside $H$. The new [local theorem](../research/boundary036/path/LOCAL.md)
+forces many long-bridge attachments on a longest even cycle.
+It also works on a longest terminal path with a sufficiently
+short return and the stated parity condition. Multiple contacts
+can still enter one large component. They need not provide
+independent switches. Sparse separating pairs are also possible.
+
+**Next test.** For a longest even cycle, separate long chords
+from components with many attachments. Try to extract disjoint
+paths through those components ordered along the cycle, or
+prove a small separator when a large disjoint collection fails.
+Control the lengths and the attachment order together.
+The [ordered-contact examples](../research/boundary036/long/DENSITY.md)
+show a limit of purely numerical spacing. Those examples have
+degree-two vertices. Minimum degree three should enter any
+stronger argument. The [Hamiltonian argument](../research/boundary036/long/HAMILTON.md)
+already forces simultaneous shortenings on one cycle, but the
+resulting progression can have an unsuitable stride or location.
+For runs of consecutive even lengths the
+[Lean criterion](../ChainChallenge.lean) isolates the exact jump
+needed to miss a power. Existence of those runs at the requisite
+scales is still a graph problem.
+
 ## Inside a single layer
 
 [Packet 035](../research/boundary035/README.md) resumes from
