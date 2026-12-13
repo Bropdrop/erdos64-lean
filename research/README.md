@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 035](boundary035/README.md) forces long bridges or
+  many separated marks when an actual return is short. It bounds
+  the distribution of chords on even cycles and improves the
+  density gap in ordinary and one-deficit minima. Lean checks
+  the sumset theorem and its application to simple cycles.
 * [Packet 034](boundary034/README.md) gives a return path in
   every one-deficit minimum, a terminal interval from sufficiently
   many bounded layers, and a polynomial gap in the number of

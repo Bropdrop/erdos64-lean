@@ -6,6 +6,58 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Inside a single layer
+
+[Packet 035](../research/boundary035/README.md) resumes from
+`c1b164c2fcc1fc17c535ff9e92163c7f5aa72bfd`. Keep the minimum $B$,
+the least-order subgraph $H$ with a return, its simple terminal
+path lengths $L$ and the actual return lengths $T$ defined below.
+The missing result is still that some eligible choice has a power
+of two at least four in $L+T$. In a hypothetical failure **every**
+choice of a longest terminal path $P$ and every $t\in T$ must
+evade the new conclusions.
+
+Let $D=|E(P)|$, $d=\min L$ and $a\ge2$ be the maximum bridge
+span, rounded up to two if necessary. With $s$ as in the
+[separating pair theorem](../research/boundary035/path/SEPARATORS.md),
+we now have
+$$
+ \begin{aligned}
+ d &\le D/3+8a(s+1),\\
+ D &<108a^2+48a(s+1)+3\min T .
+ \end{aligned}
+$$
+If $D\ge24a^2$, the full integer interval
+$[d+12a^2,D-12a^2]$ lies in $L$. This is obtained from sums
+of simultaneously realizable path choices. The
+[Lean result](../SumsetChallenge.lean) checks the arithmetic
+and the simple-cycle conclusion for suitable ordered regions.
+The construction of the regions and the graph bounds are written.
+
+**Residual alternatives.** When $D\ge216a^2+6\min T$, more than
+$D/(96a)-1$ well-separated marks are forced. With only one
+interior layer, these marks must all involve high-degree vertices
+belonging to separating pairs. When $H$ spans and has one layer,
+there are no such marks and $\min T=1$. The sharper
+[cubic argument](../research/boundary035/path/README.md) requires
+$D<108a^2+12a+3$. Thus even that case requires control of a
+long bridge. The [global density estimate](../research/boundary035/flow/CHANNELS.md)
+does not restrict cubic graphs.
+
+**Next test.** For a long bridge with several separated contacts,
+try to reserve exchanges in the gaps between contacts while
+excluding that bridge itself. A useful sufficient condition is a
+run of compatible choices at least as wide as the largest jump
+of the remaining shortest-path interpolation. Track which bridges
+the interpolating paths use. Two disjoint index intervals can
+send detours through the same component, and independent choices
+there can repeat a vertex. For a chain of separating pairs, seek
+two disjoint paths through each successive piece whose total lengths
+can be varied while preserving their endpoints. Closing such a chain
+would give cycles inside $H$ even if $T$ is long. Three residues
+modulo four, a short interval of lengths in the wrong place, or a
+cycle using an artificial completion edge alone do not suffice.
+
 ## After the return path reduction
 
 [Packet 034](../research/boundary034/README.md) starts from

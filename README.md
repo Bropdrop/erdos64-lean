@@ -9,6 +9,38 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Long detours and separating pairs
+
+[Packet 035](research/boundary035/README.md) works inside the
+two-terminal graph guaranteed by the return reduction. Write $D$
+for the length of any longest simple terminal path, $a\ge2$ for
+a bound on the span of each of its bridges, and $t$ for the length
+of any actual return. Mark the crossings of nontrivial two-edge
+cuts and the positions of high-degree vertices in separating
+pairs, projecting an off-path vertex to an attachment of its
+bridge. Let $s$ be the maximum number of marks one can select
+at mutual distances at least $a$.
+
+* A [written proof](research/boundary035/path/SEPARATORS.md)
+  forces a simple dyadic cycle using that return when
+  $D\ge108a^2+48a(s+1)+3t$. The proof allows arbitrary degrees
+  away from the terminals. Long bridges, many separated marks,
+  or long returns can still evade the bound.
+* [Every sufficiently long even cycle](research/boundary035/path/CYCLES.md)
+  leaves many vertices uncovered by short chords with cubic ends.
+  In a 3-connected cubic dyadic-free graph, every Hamilton cycle
+  of length $n\ge160000$ has more than $n/2048$ chords of span
+  greater than $\sqrt n/200$.
+* The [density bound](research/boundary035/flow/CHANNELS.md)
+  for ordinary and one-deficit minima improves to
+  $n-3h=\Omega(n^{7/19})$, with $h$ the number of vertices
+  of degree at least four.
+
+Lean checks the [sumset theorem and its simple cycle application](Erdos64/TerminalSumset.lean)
+under explicit path and arithmetic hypotheses. See the
+[comparison and declaration audit](verification/research035/README.md)
+and the [remaining cases](docs/CONTINUATION.md#inside-a-single-layer).
+
 ## Uniform constraints and actual returns
 
 [Packet 034](research/boundary034/README.md) works directly with
@@ -477,8 +509,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research034/README.md)
-covers 2,857 declarations in 115 proof modules and twenty-four independent
+The [current verification record](verification/research035/README.md)
+covers 2,921 declarations in 116 proof modules and twenty-five independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -807,6 +839,7 @@ python3 scripts/verify_comparator.py --target return
 python3 scripts/verify_comparator.py --target identity
 python3 scripts/verify_comparator.py --target series
 python3 scripts/verify_comparator.py --target spacing
+python3 scripts/verify_comparator.py --target sumset
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -816,7 +849,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-four commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-five commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -875,7 +908,9 @@ covers the four simple terminal paths and the weighted identity.
 The twenty-third and twenty-fourth pairs, named Series and Spacing,
 cover series of simple paths, Fibonacci spacing and the two
 corresponding cycle criteria.
-The proof audit excludes all twenty-four independent challenges.
+The twenty-fifth pair, `SumsetChallenge.lean` and `SumsetSolution.lean`,
+covers growth of finite sums and consecutive simple cycle lengths.
+The proof audit excludes all twenty-five independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -893,7 +928,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research034/check_records.py
+python3 verification/research035/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
