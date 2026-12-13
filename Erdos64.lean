@@ -75,3 +75,8 @@ public import Erdos64.PentagonCover
 public import Erdos64.RouteRing
 public import Erdos64.RouteArithmetic
 public import Erdos64.RouteChoice
+public import Erdos64.ParitySelection
+public import Erdos64.ParityTrim
+public import Erdos64.ParityDegree
+public import Erdos64.ParityLift
+public import Erdos64.ParityReduction

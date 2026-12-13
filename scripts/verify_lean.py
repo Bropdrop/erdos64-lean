@@ -35,7 +35,8 @@ def main():
     wrappers = {"Audit", "Erdos64", "Challenge", "Solution", "AffineChallenge", "AffineSolution",
                 "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution",
                 "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution",
-                "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution"}
+                "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution",
+                "ParityChallenge", "ParitySolution"}
     audit_text = (ROOT / "Audit.lean").read_text()
     owned = set(re.findall(r"`([A-Za-z0-9_.]+)", audit_text.split("let owned :")[1].split("let allowed")[0]))
     imports_all = set(re.findall(r"(?m)^import all ([A-Za-z0-9_.]+)$", audit_text))
@@ -55,7 +56,8 @@ def main():
                                              ROOT / "affine-comparator.json", ROOT / "contraction-comparator.json",
                                              ROOT / "paths-comparator.json", ROOT / "residual-comparator.json",
                                              ROOT / "transfer-comparator.json", ROOT / "pentagon-comparator.json",
-                                             ROOT / "route-comparator.json", ROOT / "formalization.yaml"]}
+                                             ROOT / "route-comparator.json", ROOT / "parity-comparator.json",
+                                             ROOT / "formalization.yaml"]}
     commands = []
 
     def run(label, command):

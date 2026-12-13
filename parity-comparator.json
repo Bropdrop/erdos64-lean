@@ -1,0 +1,11 @@
+{
+  "challenge_module": "ParityChallenge",
+  "solution_module": "ParitySolution",
+  "theorem_names": [
+    "Erdos64.parity_selection",
+    "Erdos64.parity_reduction",
+    "Erdos64.parity_terminal_path"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
