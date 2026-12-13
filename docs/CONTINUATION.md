@@ -6,6 +6,71 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After choosing both contacts
+
+[Packet 039](../research/boundary039/README.md) starts at
+`d75f1df11713adf9749280a8b59625d5a498e9dd`. In a hypothetical
+one-deficit minimum $B$ keep the [actual-return subgraph](../research/boundary034/rotations/BRIDGE.md)
+$H$. A component with only one contact outside a small set
+$T$ either gives a power-length path on $T$ or has a
+[three-port subgraph](../research/boundary039/minimum/README.md).
+Lean verifies [collapsing the contacts](../Erdos64/CollapseContacts.lean).
+The local two-path spacing fact is covered by
+[Chiba, Ota and Yamashita, Theorem 3](https://arxiv.org/abs/2008.09783).
+We include a [direct proof and its application](../research/boundary039/minimum/SPACING.md).
+
+**One choice of region.** The [descent](../research/boundary039/pairs/REDUCTION.md)
+gives $K=H$ or $K=F+z$ for an induced $F\subset H$ with
+ports $a,b,w$ and a vertex $z$ adjacent to $a,b$ only.
+Here $F+z$ denotes that two-edge addition. The actual outside
+tree has three arms, possibly of different lengths. In this
+$K$ the shared-pair alternative of packet 038 is eliminated
+for the purpose of [packing complete paths](../research/boundary039/pairs/PACKING.md).
+Use the size of $K$ itself in asymptotic arguments. No lower
+bound growing with $|B|$ has been shown for $|K|$.
+
+**Outstanding proposition.** Force a simple dyadic cycle
+inside the real region or in the following sets of sums.
+For $K=H$ use $L+T$ with the terminal paths and actual returns
+of packet 034. In the other case use
+$$
+                \bigcup_{ij\in\{ab,aw,bw\}}(L_{ij}+T_{ij}),
+$$
+where $L_{ij}$ consists of simple paths in $F$ measured in
+edges, and $T_{ij}$ consists of actual simple outside return
+lengths in $B$ for **that pair**, using no interior vertex
+or edge of $F$. Either conclusion contradicts dyadic exclusion.
+Using the artificial two-edge section as though it had that
+cost in $B$ would lose the length guarantee.
+
+**What to try next.** For a cycle with many nontrivial
+three-edge attachments, the [ordering theorem](../research/boundary039/pairs/RUN.md)
+gives a single cyclic order with independent changes.
+Minimize the fixed cost $f$ over such orders while retaining
+enough passages to reach the [placement test](../research/boundary039/pairs/PLACEMENT.md).
+For total extremes $d_-,d_+$ and seed cost $b$, after the
+gap test succeeds it suffices that
+$$
+      d_+-b\ \ge\ 2^{\lceil\log_2(\max(4,d_-+b))\rceil}.
+$$
+When a large gap prevents the next extension, vary the
+corresponding passage first and test the translated intervals
+separately. A width bound alone does not imply this inequality.
+
+**Complementary cases.** The full-path packing may consist
+of chords, singletons or components with higher incidence.
+The [24-cycle control](../research/boundary039/pairs/RUN.md#why-the-incidence-condition-matters)
+has two cubic outside vertices, yet a change between fixed
+ends needs the shared third vertex. This rules out dropping
+the incidence condition from that local argument. It leaves
+21 vertices of degree two. Seek disjoint changes using
+neighboring components together, for example by the
+[four-detour identity](../research/boundary039/routes/FOUR.md)
+or an [odd cycle of allowable pairs](../research/boundary039/pairs/ODD.md).
+A proof must also cover bounded selected regions and graphs
+without these attachment patterns. No general contradiction
+or verified counterexample is recorded.
+
 ## After the distinct-bridge matching
 
 [Packet 038](../research/boundary038/README.md) starts at

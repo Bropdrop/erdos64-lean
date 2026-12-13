@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 039](boundary039/README.md) selects a region with
+  disjoint complete paths on distinct long bridges and combines
+  independent route changes in a single cycle for three-edge
+  attachments. An odd-cycle version gives consecutive integer
+  lengths. Lean checks the path forced by collapsing contacts.
 * [Packet 038](boundary038/README.md) forces polynomially many
   vertex-disjoint attachment edges or chords on distinct long
   bridges of a longest even cycle, allowing arbitrary degrees.

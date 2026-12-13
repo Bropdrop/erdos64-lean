@@ -9,6 +9,39 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Choosing both contacts and changing many lengths at once
+
+[Packet 039](research/boundary039/README.md) advances the
+long-bridge argument. A hypothetical counterexample gives a
+dyadic-free [region](research/boundary039/pairs/REDUCTION.md)
+$K=J-e$ with $J$ 3-connected. The reduction keeps the actual
+outside return lengths. The region may be smaller than the
+earlier subgraph $H$.
+
+On **every** sufficiently long longest even cycle of this
+$K$, at fixed span cutoff $a\ge5$, one can pack polynomially
+many [vertex-disjoint complete paths](research/boundary039/pairs/PACKING.md)
+on distinct long bridges. More generally two different ends
+can be assigned to all exterior components at once with
+logarithmic load, except for components containing an end of
+$e$. There is no upper degree bound.
+
+For $r$ components of order at least two with exactly three
+attachment edges to distinct positions and two disjoint
+designated ends per component, [one cyclic order](research/boundary039/pairs/RUN.md)
+allows $s\ge(r/48)^{1/8}$ independent changes. It supplies
+$\lfloor(s-1)/2\rfloor+1$ consecutive even simple cycle lengths.
+The [placement theorem](research/boundary039/pairs/PLACEMENT.md)
+gives conditions for these choices to reach a power of two.
+A [second interval theorem](research/boundary039/pairs/ODD.md)
+applies to odd cycles attached directly to a common cycle.
+
+Lean verifies the [power-length contact path](Erdos64/CollapseContacts.lean)
+under the explicit one-deficit bound. The selection and
+interval results are written proofs. See the
+[verification record](verification/research039/README.md)
+and [remaining problem](docs/CONTINUATION.md#after-choosing-both-contacts).
+
 ## A matching on different long bridges
 
 [Packet 038](research/boundary038/README.md) removes the degree
@@ -604,8 +637,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research038/README.md)
-covers 3,037 declarations in 121 proof modules and twenty-eight independent
+The [current verification record](verification/research039/README.md)
+covers 3,047 declarations in 122 proof modules and twenty-nine independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -938,6 +971,7 @@ python3 scripts/verify_comparator.py --target sumset
 python3 scripts/verify_comparator.py --target chain
 python3 scripts/verify_comparator.py --target bridge
 python3 scripts/verify_comparator.py --target crossing
+python3 scripts/verify_comparator.py --target collapse
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -947,7 +981,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-eight commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-nine commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1015,7 +1049,10 @@ covers simple returns, cycles and the three-contact length identity.
 The twenty-eighth pair, `CrossingChallenge.lean` and `CrossingSolution.lean`,
 covers the two complementary cycles, tree parities, the switching
 criterion and the mixed-interval bound.
-The proof audit excludes all twenty-eight independent challenges.
+The twenty-ninth pair, `CollapseChallenge.lean` and `CollapseSolution.lean`,
+covers the power-length path between contacts, including the cycle
+predicate, deficit and smaller-order bound.
+The proof audit excludes all twenty-nine independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1033,7 +1070,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research038/check_records.py
+python3 verification/research039/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
