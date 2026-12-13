@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Three alternating shared slots per face and cubic ten-cycle edge covers",
+  "source_sha256": {
+    "evidence/replay_boundary027.py": "6a0799d3254b6fb52707cf20cfe41c9cf48b1ba99739d7932ebeeb79b9662e6a",
+    "research/boundary026/README.md": "6e0c782b91fb59b5a7f759e1da9d6c8571c86d3752f2089390efb3f6b5766536",
+    "Erdos64/DecagonSwitch.lean": "3ce848989ee7c20a41505624ac1acfa55380177fd5c87f73fe53da343be555a5",
+    "research/boundary024/density/README.md": "e3b2ea412c8239debb430318c85596771a1db67e7d2aabf8f5ef9ff4abf507c0",
+    "research/boundary027/README.md": "c9040b3b7676299c95d70e5b6f3e141006e98abdf33c402f3468bb5f8e3cb79a",
+    "research/boundary027/clusters/README.md": "a4a3117ad01de9ecebf4fc5c39e8a3149ce25b2ce058a26160dc28cbf7a0e54d",
+    "research/boundary027/clusters/SMALL.md": "f7226708975429a862cde0d46efc3fc9da954dd5eaf56ee7b08cd7c069d4821e",
+    "research/boundary027/clusters/check.py": "8b38a2f94abbd46190556b0bfb911582ce208d6dde0e8bbe95b9b67d4544d900",
+    "research/boundary027/isolated/README.md": "2c6ade72dfd8fab414b21c8ac09fdb7d234a3dfdcdd5af0889981f43c67e1e9f",
+    "research/boundary027/isolated/check.py": "7cd7bad69bd1174a7065c91d14db1fa8c305a830c1b2ee4e928328a28b334465",
+    "research/boundary027/pair/README.md": "d27621490819175ed61ad188b8d13f35a379d29fd870b6195742c23dd2742809",
+    "research/boundary027/pair/check.py": "0f92841f9775084f1d9ad8cdea88d67b553c11af69e36c666a82a74771f905d8",
+    "research/boundary027/ports/README.md": "31d2745636c8ccd8c929563424c9f22579e1d6c3304aad9ec7f4cc02c4195f2d",
+    "research/boundary027/ports/check.py": "ea2d13c01db8b39c433c93acb05eea5d26940bbe9052f922e0b322c145efcd15",
+    "research/boundary027/projection/README.md": "b53bc7c57b24450afa832452010405e18ffa6b151cddba1059bb67db90f0e8d6",
+    "research/boundary027/projection/check.py": "82a4bbb2d0c9141a0587257acab931a0eb4639fb0a7ec100b93b6eb6e9ca4c61",
+    "research/boundary027/rim/README.md": "10a3e14306731451866b80e89ac5a33464d055cd3a96be3d4ec78fddb1155f4a",
+    "research/boundary027/rim/check.py": "326c654027b418a33bc912fbe7733efe816238a4e20ee9188d6ef7c4c417fb77",
+    "research/boundary027/rim/count.md": "acd227a008b643efd54d8244ac3c4d1c2af6b0eba66a05d0e1c99668c9b3a161",
+    "research/boundary027/sharp.md": "63742516982d170529adbfb61237faa7db859bcde5294b2f27947a6db0e71a6b",
+    "research/boundary027/tail/README.md": "c2a01fc7ab01e4267281c1a28f1944e7533b22fd261ad552e9baa6b5bc532e93",
+    "research/boundary027/tail/check.py": "36fae503303258111f9f332a4dbeb655c1c5340733405ec3095dd815cdce54f1"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/projection/check.py"
+      ],
+      "exit_code": 0,
+      "log": "four pairwise intersecting faces 82944 first witnesses [(4, 511), (8, 6725), (16, 75708)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/pair/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order chords total direct-survivors min3 min4 min5\nFour-ten-cycle diamond girths [(3, 2), (5, 1)]\nDiamond girths [(7, 8), (9, 8), (10, 2)]\n4 1 2304 47 18 0 0\n4 0 128 8 8 0 0\n5 1 9216 0 0 0 0\n4 2 41472 0 0 0 0\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/clusters/check.py"
+      ],
+      "exit_code": 0,
+      "log": "diamonds without a direct witness by unbalanced count [(1, 288), (2, 47)]\ntwo unbalanced triangles with uncovered slots 18\nbook assignments 36864\nsquare assignments {'square': 8, 3: 7776, 4: 46656, 'three left': 54}\nbalanced central triangle 27648 without direct witness 35\nunbalanced fan 27648 without direct witness 2\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/ports/check.py"
+      ],
+      "exit_code": 0,
+      "log": "diamond placements 18\nport lengths [9, 11, 13, 17, 19, 21, 25, 29] avoiding other port [9, 11, 17, 21]\nreturn patterns {2: 576, 3: 2304, 4: 9216, 5: 36864}\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/isolated/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order 5 gap, patterns, requiring detour, margin two [(0, 512, 16, 0), (2, 1152, 98, 14)]\norder 6 gap, patterns, requiring detour, margin two [(0, 2048, 1, 0), (2, 4608, 27, 0), (3, 4608, 21, 0)]\norder 7 gap, patterns, requiring detour, margin two [(0, 8192, 0, 0), (2, 18432, 0, 0), (3, 18432, 0, 0)]\norder 8 gap, patterns, requiring detour, margin two [(0, 32768, 0, 0), (2, 73728, 0, 0), (3, 73728, 0, 0), (4, 73728, 0, 0)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/tail/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order 9 fixed 3 detour limit 3 closed sets with fixed sums tested 9230\norder 10 fixed 3 detour limit 3 closed sets with fixed sums tested 10960\norder 11 fixed 3 detour limit 4 closed sets with fixed sums tested 11330\norder 12 fixed 3 detour limit 4 closed sets with fixed sums tested 13180\norder 13 fixed 3 detour limit 5 closed sets with fixed sums tested 14140\norder 14 fixed 1 detour limit 0 closed sets with fixed sums tested 3188\norder 15 fixed 3 detour limit 6 closed sets with fixed sums tested 17400\norder 16 fixed 3 detour limit 6 closed sets with fixed sums tested 20000\norder 17 fixed 3 detour limit 7 closed sets with fixed sums tested 21130\norder 18 fixed 3 detour limit 7 closed sets with fixed sums tested 23970\norder 19 fixed 3 detour limit 8 closed sets with fixed sums tested 25290\norder 20 fixed 3 detour limit 8 closed sets with fixed sums tested 28340\norder 21 fixed 3 detour limit 9 closed sets with fixed sums tested 29770\norder 22 fixed 3 detour limit 9 closed sets with fixed sums tested 33210\norder 23 fixed 3 detour limit 10 closed sets with fixed sums tested 34690\norder 24 fixed 3 detour limit 10 closed sets with fixed sums tested 38200\norder 25 fixed 3 detour limit 11 closed sets with fixed sums tested 40020\norder 26 fixed 3 detour limit 11 closed sets with fixed sums tested 43890\norder 27 fixed 3 detour limit 12 closed sets with fixed sums tested 45660\norder 28 fixed 3 detour limit 12 closed sets with fixed sums tested 49780\norder 29 fixed 3 detour limit 13 closed sets with fixed sums tested 51750\norder 30 fixed 3 detour limit 13 closed sets with fixed sums tested 56070\norder 31 fixed 3 detour limit 14 closed sets with fixed sums tested 58230\norder 32 fixed 3 detour limit 14 closed sets with fixed sums tested 62780\norder 33 fixed 3 detour limit 15 closed sets with fixed sums tested 65040\norder 34 fixed 3 detour limit 15 closed sets with fixed sums tested 69970\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary027/rim/check.py"
+      ],
+      "exit_code": 0,
+      "log": "rim edges, runs, patterns [((2, 1), 3), ((2, 2), 168), ((3, 3), 6)]\ncompatible contacts at edges 1 and 2 0\ndepth and calls [(0, 1), (1, 6), (2, 9), (3, 18), (4, 64), (5, 145), (6, 166), (7, 56)] no cover\ntested nonalternating face words 646\ngirth-nine local control (((0, 23), ((1, 23, 8),)), ((6, 19), ((7, 19, 3), (20, 6, 5))), ((9, 17), ((10, 17, 4), (18, 9, 4))), ((4, 14), ((5, 14, 2), (15, 4, 6))), ((2, 11), ((3, 11, 3), (12, 2, 5))), ((12, 21), ((13, 21, 3), (22, 12, 5))))\n"
+    }
+  ]
+}
