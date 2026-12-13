@@ -39,7 +39,7 @@ def main():
                 "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution",
                 "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution",
                 "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution",
-                "SelectionChallenge", "SelectionSolution"}
+                "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution"}
     audit_text = (ROOT / "Audit.lean").read_text()
     owned = set(re.findall(r"`([A-Za-z0-9_.]+)", audit_text.split("let owned :")[1].split("let allowed")[0]))
     imports_all = set(re.findall(r"(?m)^import all ([A-Za-z0-9_.]+)$", audit_text))
@@ -65,6 +65,7 @@ def main():
                                              ROOT / "fan-comparator.json",
                                              ROOT / "exit-comparator.json", ROOT / "switch-comparator.json",
                                              ROOT / "selection-comparator.json",
+                                             ROOT / "joins-comparator.json",
                                              ROOT / "formalization.yaml"]}
     commands = []
 
