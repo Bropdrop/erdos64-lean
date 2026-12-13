@@ -9,6 +9,27 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Parallel links and missing contacts
+
+[Packet 020](research/boundary020/README.md) removes the restriction
+on parallel two-edge links between pentagons. In the
+[shared-neighbor theorem](research/boundary020/HUBS.md), choose an
+outside neighbor at every position on disjoint pentagons, except
+possibly on one pentagon. There must be at least one assignment and
+every chosen neighbor must serve at least two different pentagons.
+Then the original graph has a simple dyadic cycle. Outside degrees
+are unrestricted.
+
+[Many positions may be missing](research/boundary020/missing/README.md)
+under explicit spacing or girth conditions. A separate
+[switching argument](research/boundary020/four/README.md)
+allows one missing position on **every** pentagon when the prescribed
+circuits are simple and any two share at most one pentagon.
+[Two Lean theorems](TurnChallenge.lean) verify the exact arithmetic
+and simple-cycle lift for a given ring. The arguments producing the
+rings are written proofs, with finite checks for the switching theorem.
+An arbitrary minimum counterexample need not have a pentagon system.
+
 ## Contacts and short cycle blocks
 
 [Four exterior path theorems in Lean](ContactChallenge.lean) compare
@@ -90,8 +111,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research019/README.md)
-covers 2,531 declarations in 102 proof modules and eleven independent
+The [current verification record](verification/research020/README.md)
+covers 2,559 declarations in 103 proof modules and twelve independent
 comparisons. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
 when each minimum-odd-part cycle has vertices with other contacts.
@@ -406,6 +427,7 @@ python3 scripts/verify_comparator.py --target route
 python3 scripts/verify_comparator.py --target parity
 python3 scripts/verify_comparator.py --target descent
 python3 scripts/verify_comparator.py --target contact
+python3 scripts/verify_comparator.py --target turn
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -415,7 +437,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last eleven commands run Lean's sandboxed comparator with the release's bundled
+The last twelve commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -447,7 +469,9 @@ The tenth pair, `DescentChallenge.lean` and `DescentSolution.lean`,
 covers the nine weighted selection and simple cycle theorems.
 The eleventh pair, `ContactChallenge.lean` and `ContactSolution.lean`,
 covers both replacements and the two triangle contact theorems.
-The proof audit excludes all eleven independent challenges.
+The twelfth pair, `TurnChallenge.lean` and `TurnSolution.lean`,
+covers turn counts and the simple-cycle lift on marked pentagons.
+The proof audit excludes all twelve independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -465,8 +489,9 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research019/check_records.py
+python3 verification/research020/check_records.py
 python3 evidence/replay_boundary019.py
+python3 evidence/replay_boundary020.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the

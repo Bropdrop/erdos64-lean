@@ -9,6 +9,8 @@ on:
       - 'research/boundary017/**'
       - 'research/boundary018/**'
       - 'research/boundary019/**'
+      - 'research/boundary020/**'
+      - 'evidence/replay_boundary020.py'
       - 'evidence/replay_boundary019.py'
       - 'evidence/replay_boundary017.py'
       - 'evidence/replay_boundary016.py'
@@ -23,6 +25,8 @@ on:
       - 'research/boundary017/**'
       - 'research/boundary018/**'
       - 'research/boundary019/**'
+      - 'research/boundary020/**'
+      - 'evidence/replay_boundary020.py'
       - 'evidence/replay_boundary019.py'
       - 'evidence/replay_boundary017.py'
       - 'evidence/replay_boundary016.py'
@@ -54,10 +58,14 @@ jobs:
         run: python3 research/boundary018/control.py
       - name: Check the contact extensions and block sums
         run: python3 evidence/replay_boundary019.py --output verification/current/boundary019.json
+      - name: Verify the four-position cases and paired pentagon controls
+        run: python3 evidence/replay_boundary020.py --output verification/current/boundary020.json
       - name: Preserve outputs and input digests
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: ordered-evidence-${{ github.sha }}
-          path: verification/current/boundary01[45679].json
+          path: |
+            verification/current/boundary01[45679].json
+            verification/current/boundary020.json
           if-no-files-found: error

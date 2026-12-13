@@ -6,6 +6,41 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After parallel links and the circuit switch
+
+[Packet 020](../research/boundary020/README.md) closes the parallel
+two-edge case and allows outside vertices shared by arbitrarily many
+blocks. Its [deletion rule](../research/boundary020/BOUNDARY.md)
+applies to **every** choice of one neighbor at each position
+on separated pentagons. In a triangle-free minimum, any $p\ge3$
+such pentagons require at least $p+8$ distinct outside neighbors,
+less one if the exceptional vertex occurs on them.
+
+**Next local proposition.** Take disjoint pentagons, exactly four
+occupied positions on each, and two-edge links between distinct
+pentagons using distinct positions and disjoint interiors off the
+blocks. Is a dyadic cycle forced even when the circuits formed
+by pairing positions $12,34$ repeat blocks or meet each other
+many times? Begin with a simple graph of links. For every connected
+set of $r$ circuits of total length $N$ touching $e$ blocks twice,
+[the switch](../research/boundary020/four/REPEATS.md) attains
+$3N+r-1+3k$ for $0\le k\le N-2e$. Simple circuits meeting more
+than once must both be even in a failure. A center meeting five
+other circuits with lengths and multiplicities in the stated
+range is already excluded. When $N=2e$ the progression is a
+singleton. Look for a partial traversal of a repeated circuit
+that frees positions for length changes while keeping its paths
+disjoint. The [controls](../research/boundary020/control/README.md)
+show that two missing positions everywhere with parallel links
+can fail.
+
+**Global obstruction.** Force suitable pieces and routes from
+minimum degree and minimality. The pentagon proofs require actual
+positions, a supply of usable contacts and control of intersections.
+Triangle-free graphs with no pentagons still occur among the graphs
+to be treated. A local exclusion cannot by itself give the global
+proposition below.
+
 ## After the contact tests
 
 [Packet 019](../research/boundary019/README.md) adds
@@ -27,16 +62,6 @@ penultimate vertex, the [three-cycle argument](../research/boundary019/plain/TUR
 forces three comparisons of even total order. This settles that
 whole system with a simple link graph and the stated coverage.
 It gives no automatic partition of a minimum.
-
-**Next local proposition.** Allow parallel two-edge links between
-ordinary pentagons under the same position and interior restrictions.
-A parallel pair must use adjacent positions on both blocks, since a
-far turn would give an eight-cycle. Three parallel links are then
-impossible. A terminal exit can now go straight back to the
-predecessor along a second link. The three-cycle proof needs a
-third comparison whose projection does not revisit a block. A
-second direction is to vary the occupied positions when adjacent
-exits are missing.
 
 **Next global proposition.** In the one-deficit minimum force a
 ring of distinct pieces of the partition below, with simultaneously
