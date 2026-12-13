@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution"]
 
 [[require]]
 name = "mathlib"
@@ -144,3 +144,9 @@ name = "ExitChallenge"
 
 [[lean_lib]]
 name = "ExitSolution"
+
+[[lean_lib]]
+name = "SwitchChallenge"
+
+[[lean_lib]]
+name = "SwitchSolution"

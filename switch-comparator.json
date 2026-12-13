@@ -1,0 +1,16 @@
+{
+  "challenge_module": "SwitchChallenge",
+  "solution_module": "SwitchSolution",
+  "theorem_names": [
+    "Erdos64.decagon_four",
+    "Erdos64.decagon_eight"
+  ],
+  "definition_names": [
+    "Erdos64.decagon_arc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
