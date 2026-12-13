@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ResiduesChallenge",
+  "solution_module": "ResiduesSolution",
+  "theorem_names": [
+    "Erdos64.odd_joins_residues"
+  ],
+  "definition_names": [
+    "Erdos64.odd_join",
+    "Erdos64.joined_length"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
