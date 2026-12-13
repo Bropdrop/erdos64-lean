@@ -6,6 +6,54 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the isolated-pair theorem
+
+In cubic girth ten, count **all** simple ten-cycles as faces. Assume
+they cover every edge, every vertex has a missing turn and the
+graph contains no dyadic cycle. [Packet 029](../research/boundary029/README.md)
+forces an isolated double edge in each connected component, even
+without a multiplicity cap. Both ends have two other incident edges
+used by just one face each. With edge counts at most three there
+must be at least ten such double edges per component. Moreover in
+the graph $H$ joining faces with exact three-edge intersection, each
+component of the original graph must contain an isolated pair.
+
+**Next proposition for the capped case.** Rule out finite closure
+of the following contact system in the absence of a dyadic cycle.
+The nonprivate edges form single double edges or paths with counts
+$2,3,2$. Every face of degree $i$ in $H$ has $5-i$ contacts.
+A shortest balanced incidence circuit has order three through six
+and forces a component of $H$ of size two. Its two faces form a theta
+with paths of lengths $3,7,7$. There are six marks on the long paths
+and one central mark. The [two possible multiple links](../research/boundary029/pieces/README.md)
+between such pieces are constrained simultaneously. Seek a balanced
+circuit after grouping each isolated pair, accounting for both
+kinds of multiple links and for the remaining paths and cycles in
+$H$. A lift has to use disjoint arcs at each visit. The
+[six-choice residue theorem](../Erdos64/OddJoins.lean) handles odd
+widths and unrestricted binary choices. It does not guarantee such
+choices after grouping.
+
+**Failed local approach.** The [short models](../research/boundary029/small/README.md#what-local-tests-cannot-exclude)
+allow a boundary of degree-two vertices at unbounded distance and
+have infinite cubic extensions. Merely checking a larger fixed
+neighborhood of these patterns cannot exclude them. In the other
+direction, individual extensions can give false positives. All
+eight exceptional six-face rows allow the two required partners
+separately, but [none simultaneously](../research/boundary029/six/README.md).
+
+**Other cases.** With missing turns but unbounded multiplicities,
+the [center trees](../research/boundary029/exits/higher.md) have
+groups of size one, two or four. Groups of four force isolated pairs.
+Without such pairs it remains to handle centers with two groups of
+two. With edge counts at most three but no missing-turn assumption,
+[triple paths](../research/boundary029/mixed/README.md) and
+[centers with all three turns](../research/boundary029/hubs/README.md)
+are constrained without eliminating them. The absence of a
+ten-cycle cover, other girths and higher degrees still require
+separate arguments. No reduction from arbitrary minimum degree
+three to this contact system has been proved.
+
 ## After the global selection inequality
 
 In a nonempty finite simple cubic graph of girth ten without

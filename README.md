@@ -9,6 +9,31 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Isolated pairs and isolated double edges
+
+[Packet 029](research/boundary029/README.md) treats a nonempty
+finite simple cubic graph of girth ten. Count all ten-cycles.
+Suppose they cover every edge and at each vertex some pair of
+incident edges occurs in no ten-cycle. Call an edge **an isolated
+double edge** if exactly two ten-cycles use it and exactly one
+uses each of the four other edges incident at its ends.
+
+**If there is no simple dyadic cycle, every component must have
+an isolated double edge.** This has no multiplicity cap. If each
+edge lies on at most three ten-cycles, every component must have
+at least **ten** isolated double edges. It must also contain a
+pair of ten-cycles meeting in exactly three edges, neither of
+which has another such partner.
+
+Consequently the dyadic conclusion holds if any of these necessary
+conditions fails under the corresponding hypotheses. The proof
+combines [balanced circuits](research/boundary029/long/README.md),
+finite checks of simultaneous extensions and an
+[uncapped counting argument](research/boundary029/exits/count.md).
+[Lean](Erdos64/OddJoins.lean) separately verifies that six free
+arc choices with arbitrary odd join widths attain every residue
+modulo eight of the forced parity.
+
 ## Global selection and ten-cycles sharing a three-edge path
 
 [Packet 028](research/boundary028/README.md) proves a new
@@ -278,8 +303,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research028/README.md)
-covers 2,709 declarations in 108 proof modules and seventeen independent
+The [current verification record](verification/research029/README.md)
+covers 2,731 declarations in 109 proof modules and eighteen independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -601,6 +626,7 @@ python3 scripts/verify_comparator.py --target fan
 python3 scripts/verify_comparator.py --target exit
 python3 scripts/verify_comparator.py --target switch
 python3 scripts/verify_comparator.py --target selection
+python3 scripts/verify_comparator.py --target joins
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -610,7 +636,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last seventeen commands run Lean's sandboxed comparator with the release's bundled
+The last eighteen commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -655,7 +681,9 @@ covers the four- and eight-face arithmetic and the concrete arc definition.
 The seventeenth pair, `SelectionChallenge.lean` and `SelectionSolution.lean`,
 covers simultaneous pruning, the conditional obstruction and the
 three definitions of gaps, excess and unique turns.
-The proof audit excludes all seventeen independent challenges.
+The eighteenth pair, `JoinsChallenge.lean` and `JoinsSolution.lean`,
+covers six free arc choices and the definition of an odd-width join.
+The proof audit excludes all eighteen independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -673,7 +701,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research028/check_records.py
+python3 verification/research029/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -685,6 +713,7 @@ python3 evidence/replay_boundary025.py
 python3 evidence/replay_boundary026.py
 python3 evidence/replay_boundary027.py
 python3 evidence/replay_boundary028.py
+python3 evidence/replay_boundary029.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -714,6 +743,8 @@ Packet 027 checks small circuits, diamond exits, attainable lengths,
 triple contacts and the selection count for girth ten.
 Packet 028 verifies the new weights and checks four-edge overlaps,
 rail thetas, short circuits, chain lengths and multiplicity controls.
+Packet 029 verifies the contact placements, exterior partners, length
+bounds, and the additional constraints on multiple intersections.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

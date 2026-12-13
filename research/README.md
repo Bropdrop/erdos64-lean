@@ -3,6 +3,13 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 029](boundary029/README.md) proves that in cubic
+  girth ten with all edges on ten-cycles and some missing turn
+  at each vertex, a dyadic-free component needs an isolated
+  double edge. A multiplicity cap of three forces ten such edges
+  and an isolated pair in the graph of three-edge intersections.
+  The graph arguments use finite checks. Lean separately proves
+  the six-choice residue theorem for arbitrary odd widths.
 * [Packet 028](boundary028/README.md) proves the dyadic
   conclusion for cubic girth ten with every edge on a ten-cycle
   and no pair of ten-cycles meeting along exactly three edges.
