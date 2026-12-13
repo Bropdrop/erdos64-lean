@@ -66,7 +66,10 @@ requires disjoint sets of at most
 $O((\log n)^3(\log\log n)^3)$ vertices each, with the explicit
 edge excess and boundary or volume requirement in section 5 of
 the extraction proof. In case C these sets must cover
-$\Omega(n/\log\log n)$ vertices. The proof has large constants.
+$\Omega(n/\log\log n)$ vertices. [Minimal violations](heptagon/CORES.md) force a collection
+of induced subdivisions with chain lengths $O(\log\log n)$. A
+three-edge subdivision control shows why keeping the exterior edges
+matters. The proof has large constants.
 It does not supply a small-order bound.
 
 **Simultaneous witnesses.** [Ball exteriors](patch/MATCHINGS.md)
