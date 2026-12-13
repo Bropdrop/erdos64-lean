@@ -114,6 +114,25 @@ def control():
     raise ValueError("missing control")
 
 
+def weights():
+    tested = 0
+    for x in product((0, 1), repeat=10):
+        hub = [x[i-1]*x[i] for i in range(10)]
+        if any(hub[i] and hub[i-3] for i in range(10)):
+            continue
+        y = sum(hub)
+        z = sum(not (x[i-1] or x[i]) for i in range(10))
+        b = sum(x[i] and not x[i-1] and not x[(i+1) % 10] for i in range(10))
+        if not y and not z:
+            continue
+        tested += 1
+        if z:
+            require(10*(1+b) + 39*y <= 147*z, (x, y, z, b))
+        else:
+            require(1+b <= 2*y, (x, y, b))
+    print("tested nonalternating face words", tested)
+
+
 def main():
     patterns = list(candidates(10))
     counts = Counter((len(e), len(a)) for e, a in patterns)
@@ -128,6 +147,11 @@ def main():
             if compatible(candidate, patterns[j], 10):
                 neighbors[i].add(j)
                 neighbors[j].add(i)
+    # A second hub at distance three on one of the three faces would
+    # require simultaneous contacts at edges 1 and 2.
+    require(not marks[1] & marks[2], "duplicate on one sector")
+    require(all(not neighbors[i] & marks[2] for i in marks[1]), "two hubs")
+    print("compatible contacts at edges 1 and 2", 0)
     needed = [marks[j] | marks[j-1] for j in range(24) if j not in SPOKES]
     calls = Counter()
 
@@ -143,6 +167,7 @@ def main():
 
     reject(needed, set(range(len(patterns))), [])
     print("depth and calls", sorted(calls.items()), "no cover")
+    weights()
     control()
 
 

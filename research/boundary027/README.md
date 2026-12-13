@@ -16,7 +16,9 @@ $2^k$ for some integer $k\ge2$**.
 **Cubic consequence.** A nonempty finite simple cubic graph of
 girth ten has a dyadic cycle whenever a selection of ten-cycles
 covers every edge once or twice. The [rim lemma](rim/README.md)
-removes the previous perfect-matching hypothesis.
+removes the previous perfect-matching hypothesis. In a failure
+every selection without repeated turns [misses at least
+$n/148$ edges](rim/count.md), where $n$ is the host order.
 
 There is no restriction on triangles, girth, orientability, ambient
 degrees or order. The three neighbors are neighbors in the face
