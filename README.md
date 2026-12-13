@@ -9,6 +9,35 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## A matching on different long bridges
+
+[Packet 038](research/boundary038/README.md) removes the degree
+bound from the simultaneous counting argument and gives a
+polynomial matching. Let $G$ be finite, simple, 3-connected
+with at most one edge deleted and have no dyadic cycle.
+Take any longest even cycle on $n$ vertices. A bridge is a
+chord or a component off the cycle with its attachment edges.
+It is long if its attachments fit in no arc of $a$ edges.
+
+For absolute $b,c>0$, sufficiently large $n$ and each integer
+$5\le a\le\exp(b(\log n)^{1/3})$, there are at least
+$\lfloor n^{c/\log a}/2\rfloor$ vertex-disjoint edges on
+**distinct long bridges**, each a chord or an attachment edge.
+The [written proof](research/boundary038/metric/CONSEQUENCES.md)
+uses [changes at the ends of a segment](research/boundary038/metric/ENDPOINTS.md)
+to correct the cycle length modulo the gcd of the available
+interior savings. It includes a terminal path version under
+explicit return and parity hypotheses.
+
+Lean verifies [the quadratic packing bound](Erdos64/MixedIntervals.lean)
+for one- and two-edge intervals joining different connected
+sets off a longest even cycle, with no eight-cycle. The
+[verification record](verification/research038/README.md)
+separates the five formal theorems from the written results.
+The [remaining problem](docs/CONTINUATION.md#after-the-distinct-bridge-matching)
+includes choosing the second contact in each exterior component
+and controlling the resulting simple cycle lengths.
+
 ## Shared components and compatible routes
 
 [Packet 037](research/boundary037/README.md) controls how many
@@ -575,8 +604,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research037/README.md)
-covers 2,964 declarations in 118 proof modules and twenty-seven independent
+The [current verification record](verification/research038/README.md)
+covers 3,037 declarations in 121 proof modules and twenty-eight independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -908,6 +937,7 @@ python3 scripts/verify_comparator.py --target spacing
 python3 scripts/verify_comparator.py --target sumset
 python3 scripts/verify_comparator.py --target chain
 python3 scripts/verify_comparator.py --target bridge
+python3 scripts/verify_comparator.py --target crossing
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -917,7 +947,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-seven commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-eight commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -982,7 +1012,10 @@ The twenty-sixth pair, `ChainChallenge.lean` and `ChainSolution.lean`,
 covers dyadic hits and gaps in runs of even simple cycle lengths.
 The twenty-seventh pair, `BridgeChallenge.lean` and `BridgeSolution.lean`,
 covers simple returns, cycles and the three-contact length identity.
-The proof audit excludes all twenty-seven independent challenges.
+The twenty-eighth pair, `CrossingChallenge.lean` and `CrossingSolution.lean`,
+covers the two complementary cycles, tree parities, the switching
+criterion and the mixed-interval bound.
+The proof audit excludes all twenty-eight independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1000,7 +1033,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research037/check_records.py
+python3 verification/research038/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py

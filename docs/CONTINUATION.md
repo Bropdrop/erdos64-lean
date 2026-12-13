@@ -6,6 +6,64 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the distinct-bridge matching
+
+[Packet 038](../research/boundary038/README.md) starts at
+`29c0664ed5cba84aa533fee9826fba882f214e1f`. In the
+[return reduction](../research/boundary034/rotations/BRIDGE.md)
+let $L$ be the terminal path lengths in $H$ and $T$ the
+actual exterior return lengths. The exact outstanding
+proposition is still to force a simple dyadic cycle in $H$
+or $(L+T)\cap\{2^k:k\ge2\}\ne\varnothing$ for an eligible
+choice. The following restrictions apply inside $H$ even
+if the exterior return is long.
+
+On every longest even cycle $P$ of $H$ with $n$ vertices,
+at fixed cutoff $a\ge5$ and sufficiently large $n$,
+[the matching theorem](../research/boundary038/metric/CONSEQUENCES.md)
+forces polynomially many vertex-disjoint contact edges
+from **different** long bridges. No degree bound or ordering
+of the contacts is assumed. The old simultaneous-coverage
+obstruction for a few high-degree components is resolved.
+[Changing the ends of the segment](../research/boundary038/metric/ENDPOINTS.md)
+is what removes the exceptional component from the estimate.
+For a longest terminal path, keep the stated return and parity
+conditions when invoking the global lower bound.
+
+**Next target.** Work with the two cases of the
+[full-path alternative](../research/boundary038/metric/CONSEQUENCES.md#extending-to-full-paths).
+At the first contact the matching fixes a single edge.
+At the second contact it might have no freedom outside a
+small set of vertices on $P$.
+
+1. If there are many disjoint complete paths, sort their
+   endpoint intervals. Disjoint intervals give separate
+   cycles. A monotone list crossing one cut also gives many
+   disjoint cycles by pairing consecutive entries. Their
+   lengths can still miss all powers. Seek simultaneous
+   changes **inside** these cycles, with the unused positions
+   and short bridges retained. The matching itself does
+   not provide a lower bound on the span of a chosen pair
+   inside a long component.
+2. Otherwise two fixed vertices $u,v$ on $P$ are adjacent
+   to many distinct long components. Each has its own third
+   contact $x_i$ and no other contact outside a small set
+   containing $u,v$. The three arms inside each component
+   can be chosen disjointly up to a median. Compare the
+   possible $u$–$v$ lengths in **different** components.
+   Complementary lengths adding to a power are forbidden.
+   Also test the lengths of arcs between $x_i,x_j$ closed
+   through $u$ or $v$, avoiding any repeated endpoint.
+   The private arms and the common pair must satisfy both
+   tests at once. Equal-length packing alone only forbids
+   two copies of the same dyadic length.
+
+The [treewidth argument](../research/boundary038/distributed/WIDTH.md)
+gives a further test when long contacts are spread among
+chords and many other exterior routes. It allows low
+treewidth and many nearby positions with no short bridge.
+It does not by itself contradict minimality.
+
 ## After the shared component bounds
 
 [Packet 037](../research/boundary037/README.md) resumes from

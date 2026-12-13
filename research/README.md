@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 038](boundary038/README.md) forces polynomially many
+  vertex-disjoint attachment edges or chords on distinct long
+  bridges of a longest even cycle, allowing arbitrary degrees.
+  Lean checks the two complementary cycles and a quadratic
+  packing bound for short intervals joining different sets.
 * [Packet 037](boundary037/README.md) bounds the concentration
   of long contacts at one exterior component without a degree
   ceiling. With bounded degree it forces a growing number of
