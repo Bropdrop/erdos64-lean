@@ -9,6 +9,40 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Uniform constraints and actual returns
+
+[Packet 034](research/boundary034/README.md) works directly with
+hypothetical minimum counterexamples, allowing arbitrary degrees.
+
+* Every [one-deficit minimum](docs/TERMINAL_SELECTION.md) contains
+  a [two-terminal subgraph with an actual return](research/boundary034/rotations/BRIDGE.md).
+  Adding the terminal edge gives a 3-connected graph. Deleting that
+  edge leaves a nonbipartite graph with a canonical sequence of
+  layers. Let $d,D$ be the shortest and longest terminal lengths.
+  With at least $9a+2$ interior layers each of order at most $a$,
+  every integer from $d+F$ through $D-F$ occurs, where
+  $F=(9a+6)(a-1)$. Any actual return of length $t$ shifts these
+  values to simple cycle lengths in the original graph.
+* For both the ordinary and one-deficit minima, if $h$ counts
+  vertices of degree at least four, the [density argument](research/boundary034/surgery/README.md)
+  gives $n-3h=\Omega(n^{0.234})$. This improves a fixed additive
+  gap at large orders. Cubic graphs satisfy the bound automatically.
+* [Rank bounds](research/boundary034/matching/README.md),
+  [simultaneous pairing](research/boundary034/matching/SWITCHES.md),
+  [shortest-cycle bounds](research/boundary034/extremal/README.md)
+  and [two incidence enumerations](research/boundary034/parity/peel.md)
+  give further restrictions. The last application distinguishes
+  the stronger two-deficit problem from the original conjecture.
+
+These graph arguments are written proofs with external checks
+where indicated. Lean checks [series composition](Erdos64/TerminalSeries.lean)
+and [Fibonacci spacing](Erdos64/DyadicSpacing.lean), including their
+criteria for simple dyadic cycles. See the [verification record](verification/research034/README.md).
+The [remaining problem](docs/CONTINUATION.md#after-the-return-path-reduction)
+includes a single large layer and the possible gaps near either
+end of the terminal length range.
+
+
 ## Compatible detours through long chains and rings
 
 [Packet 033](research/boundary033/README.md) assumes a finite
@@ -443,8 +477,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research033/README.md)
-covers 2,810 declarations in 113 proof modules and twenty-two independent
+The [current verification record](verification/research034/README.md)
+covers 2,857 declarations in 115 proof modules and twenty-four independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -771,6 +805,8 @@ python3 scripts/verify_comparator.py --target residues
 python3 scripts/verify_comparator.py --target marks
 python3 scripts/verify_comparator.py --target return
 python3 scripts/verify_comparator.py --target identity
+python3 scripts/verify_comparator.py --target series
+python3 scripts/verify_comparator.py --target spacing
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -780,7 +816,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-two commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-four commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -836,7 +872,10 @@ The twenty-first pair, `ReturnChallenge.lean` and `ReturnSolution.lean`,
 covers two returns, the definition of a return and the 32-cycle criterion.
 The twenty-second pair, `IdentityChallenge.lean` and `IdentitySolution.lean`,
 covers the four simple terminal paths and the weighted identity.
-The proof audit excludes all twenty-two independent challenges.
+The twenty-third and twenty-fourth pairs, named Series and Spacing,
+cover series of simple paths, Fibonacci spacing and the two
+corresponding cycle criteria.
+The proof audit excludes all twenty-four independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -854,7 +893,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research033/check_records.py
+python3 verification/research034/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -871,6 +910,7 @@ python3 evidence/replay_boundary030.py
 python3 evidence/replay_boundary031.py
 python3 evidence/replay_boundary032.py
 python3 evidence/replay_boundary033.py
+python3 evidence/replay_boundary034.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -910,6 +950,7 @@ Packet 032 checks chain separation, rings, parallel links, the
 extended deletion test and the fixed-cutoff construction.
 Packet 033 checks local exits, circuit lengths, triangles, squares,
 ring cuts and interactions between doubled links.
+Packet 034 checks binary incidence labels and reverse peeling histories.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

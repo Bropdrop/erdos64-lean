@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 034](boundary034/README.md) gives a return path in
+  every one-deficit minimum, a terminal interval from sufficiently
+  many bounded layers, and a polynomial gap in the number of
+  high-degree vertices. Lean checks series of simple paths and
+  Fibonacci spacing. Two external enumerations check the binary
+  incidence labels and reverse deletion histories.
 * [Packet 033](boundary033/README.md) proves the graph of whole
   components in the cubic girth-ten contact setting has girth at
   most 40 if simple and the original graph has no dyadic cycle.

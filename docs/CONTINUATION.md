@@ -6,6 +6,69 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the return path reduction
+
+[Packet 034](../research/boundary034/README.md) starts from
+`b76efa191775998ac23dc321e1e2064e9e6cca40`. We use the
+[one-deficit minimum](TERMINAL_SELECTION.md), whose existence
+is equivalent to failure of the original conjecture.
+
+**Remaining proposition.** In that minimum choose $H,x,y$ of
+least order subject to the [return condition](../research/boundary034/rotations/BRIDGE.md).
+Let $L$ be the actual lengths of simple $x$–$y$ paths in $H$
+and $T$ those of returns using no edge or internal vertex of
+$H$. Prove that some such choice satisfies
+$$
+                     (L+T)\cap\{2^j:j\ge2\}\ne\varnothing .
+$$
+This would be a contradiction in the original graph. The
+existence of the subgraph and a return is proved. The assertion
+about the sumset remains open. If $H$ spans then the original
+graph is cubic and $T=\{1\}$. Otherwise $L$ has a shifted power
+$P-1$ and an even power of two, possibly two. These can have
+different scales, and the returns need not cost one.
+
+**What is forced.** The completion $H+xy$ is 3-connected, even
+when the original graph has a separating pair. Reversible edges
+of $H$ give the [integer path lattice](../research/boundary034/rotations/README.md).
+For $\ell$ interior layers of orders bounded by $a\ge2$, set
+$d=\min L$, $D=\max L$ and $F=(9a+6)(a-1)$. When $\ell\ge9a+2$,
+any return length $t$ forces a full interval $[d+t+F,D+t-F]$
+of cycle lengths. More strongly, for every power $Q\ge2a$ with
+$d\ge Q+1$, the interval $[Q+a+F,2Q-F]$ cannot contain $d+t$.
+This uses smaller graphs of deficit at most **one** and the
+original return. Invoking global minimality at deficit two for
+this $H$ would be unjustified.
+
+**Next tests.**
+
+1. In the many-layer case, exploit *all* return lengths together.
+   The forbidden windows restrict them simultaneously. When the
+   exterior also has short disjoint exchanges, quantify its span
+   and largest gap, using the [separator bounds](../research/boundary034/separators/README.md).
+   The present bounds allow lengths near the ends of each scale.
+2. Inside a single layer, the signed four-path identities alone
+   only determine a lattice. A subtraction of path vectors need
+   not be a path. Seek disjoint portions with fixed ends on which
+   the changes can be made independently. A sufficient input is
+   the progression criterion in [TerminalSeries](../Erdos64/TerminalSeries.lean).
+   Test the single-layer cubic branch first. If a cubic graph has
+   no nontrivial three-edge cut, repeating the cut argument cannot
+   produce the requisite layers.
+3. The independent [density result](../research/boundary034/surgery/README.md)
+   uses disjoint paths and a count of positions avoiding dyadic
+   intervals. Deleting two paired triangles works in the
+   [specified auxiliary triangle](../research/boundary034/surgery/triangle.md).
+   The same shortcut on an arbitrary two-edge auxiliary path may
+   require replacing three edges by four, losing exact length.
+   A linear bound on the number of events in terms of the number
+   of labels would improve the density exponent. Even a linear
+   improvement alone would allow cubic graphs.
+
+The previous contact restrictions below apply under their own
+hypotheses. The return path argument uses none of those partitions.
+
+
 ## After the compatibility bounds
 
 [Packet 033](../research/boundary033/README.md) resumes at
