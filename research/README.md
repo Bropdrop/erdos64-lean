@@ -3,6 +3,18 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 022](boundary022/README.md) restricts overlapping shortest
+  cycles without assuming any decomposition. It proves dyadic cycles
+  for cubic graphs of girth $P+1$ with all edges covered and cubic
+  bipartite graphs of girth $P+2$ with all turns covered by shortest
+  cycles, for powers of two $P\ge4$ and $P\ge8$ respectively.
+* [Packet 021](boundary021/README.md) uses exterior path separation
+  to force at least 355 vertices in any minimum-degree-three extension
+  of the 17-link control avoiding the first six dyadic lengths.
+  With four occupied positions per pentagon and simple two-edge links
+  with separate interiors, it excludes all nonalternating systems.
+  In a failure a repeated 17-link circuit forces a meeting circuit
+  with at least 244 links and 23 repetitions simultaneously.
 * [Packet 020](boundary020/README.md) handles parallel links,
   shared neighbors and separated missing positions on pentagons.
   A circuit switch permits a missing position at every block when

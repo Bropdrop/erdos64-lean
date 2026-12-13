@@ -6,6 +6,43 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the exterior and shortest-cycle tests
+
+**General problem.** Can the paths forced at uncovered turns in a
+minimum be made compatible? A turn is a pair of incident edges.
+For a power of two $P\ge8$ and girth $g=P+2$, the
+[local theorem](../research/boundary022/general/CONTACTS.md) shows
+that in a cubic failure every vertex outside all $(g+1)$-cycles
+lies within three steps of a turn on no shortest cycle. In a cubic
+[one-deficit minimum](../research/boundary022/README.md) each such
+turn is on cycles of lengths $Q+2$ and $R+1$, for powers of two
+$Q,R\ge2P$. The two paths outside the turn may intersect and their
+powers may differ. Test the first and last intersections against
+[forced continuations](../research/boundary022/general/README.md)
+on neighboring shortest cycles. A proof for this case would still
+need extensions to other girths and degrees.
+
+**The 17-link problem.** Prove that every finite simple graph of
+minimum degree three containing either 92-vertex configuration has a
+dyadic cycle, without a bound on its order. The isolated configuration
+itself fails this conclusion and leaves 58 degrees missing.
+[The ball estimate](../research/boundary021/reduce/README.md)
+excludes orders below 355. To remove that cutoff, one needs an
+argument about returns from the exterior beyond the guaranteed
+disjoint balls. Merely counting the forced vertices permits larger hosts.
+
+**Four occupied positions.** Under the simple two-edge link hypotheses
+of [packet 021](../research/boundary021/README.md), a failure requires
+a paired circuit with visits $x,y,x,y$ in cyclic order, for distinct
+pentagons $x,y$. Such a circuit has at least 18 links. A repeated
+17-link circuit would force an alternating one meeting it with at
+least 244 links and 23 distinct repeated pentagons. The
+[overlapping return test](../research/boundary021/surround/CLEAN.md)
+handles a chain with otherwise disjoint interiors. The next step is
+to permit intersections across the chain while retaining a **simple**
+cycle of the calculated length. These link hypotheses are additional
+structure and have not been deduced from minimum degree three.
+
 ## After parallel links and the circuit switch
 
 [Packet 020](../research/boundary020/README.md) closes the parallel

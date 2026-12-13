@@ -9,6 +9,37 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## What the 58 missing degrees force
+
+[Packet 021](research/boundary021/README.md) proves a computer-assisted
+bound for **any** finite simple graph of minimum degree at least three
+containing the 92-vertex, 17-link configuration, including either
+placement of the two leaves. If the graph avoids cycles of lengths
+4, 8, 16, 32, 64 and 128, **it has at least 355 vertices**.
+[Two Lean theorems](BarrierChallenge.lean) prove when outgoing walks
+cannot meet and how many vertices disjoint outgoing paths require.
+The counts for this particular subgraph use external certificates.
+
+For disjoint pentagons with a simple graph of two-edge links, disjoint
+link interiors off the blocks and exactly four occupied positions per
+block, pair the positions $12,34$ after the missing position. Each
+occupied position carries one link. A [dyadic cycle is forced](research/boundary021/surround/ALL.md)
+at arbitrary orders if no paired circuit visits two blocks in
+alternating order $x,y,x,y$. In a failure, any repeated 17-link
+circuit must [meet another circuit](research/boundary021/returns/README.md)
+with at least **244 links and 23 repeated blocks** on that same circuit.
+
+## Shortest cycles without a pentagon partition
+
+[Packet 022](research/boundary022/README.md) gives written proofs for
+cubic graphs with specified shortest-cycle coverage. For a power of
+two $P\ge4$, girth $P+1$ and every edge on a shortest cycle force
+a simple $2P$-cycle. For $P\ge8$, a cubic bipartite graph of girth
+$P+2$ in which every pair of incident edges lies on a shortest cycle
+has a simple $2P$- or $4P$-cycle. Neither theorem has an order bound.
+The [continuation argument](research/boundary022/general/README.md)
+also restricts shortest cycles at arbitrary degrees.
+
 ## Parallel links and missing contacts
 
 [Packet 020](research/boundary020/README.md) removes the restriction
@@ -114,8 +145,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research020/README.md)
-covers 2,559 declarations in 103 proof modules and twelve independent
+The [current verification record](verification/research021/README.md)
+covers 2,563 declarations in 104 proof modules and thirteen independent
 comparisons. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
 when each minimum-odd-part cycle has vertices with other contacts.
@@ -431,6 +462,7 @@ python3 scripts/verify_comparator.py --target parity
 python3 scripts/verify_comparator.py --target descent
 python3 scripts/verify_comparator.py --target contact
 python3 scripts/verify_comparator.py --target turn
+python3 scripts/verify_comparator.py --target barrier
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -440,7 +472,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twelve commands run Lean's sandboxed comparator with the release's bundled
+The last thirteen commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -474,7 +506,9 @@ The eleventh pair, `ContactChallenge.lean` and `ContactSolution.lean`,
 covers both replacements and the two triangle contact theorems.
 The twelfth pair, `TurnChallenge.lean` and `TurnSolution.lean`,
 covers turn counts and the simple-cycle lift on marked pentagons.
-The proof audit excludes all twelve independent challenges.
+The thirteenth pair, `BarrierChallenge.lean` and `BarrierSolution.lean`,
+covers exterior walk separation and path packing.
+The proof audit excludes all thirteen independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -492,9 +526,12 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research020/check_records.py
+python3 verification/research021/check_records.py
+python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
+python3 evidence/replay_boundary021.py
+python3 research/boundary022/general/five.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -510,6 +547,9 @@ Packet 010 reruns eight local and arithmetic checks for the written proofs.
 Packet 011 reruns seven checks of trees, incidence counts and cycle choices.
 Packet 012 regenerates 35 short-chord certificates and checks linked
 twelve-cycle turns and binary line configurations.
+Packet 021 rebuilds both exterior certificates and checks the paired
+circuits and return lengths. The final command verifies 25 symbolic
+cycle lengths for packet 022.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
