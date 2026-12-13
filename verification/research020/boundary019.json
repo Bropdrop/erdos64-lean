@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Local extensions of the 59-vertex control, path alternatives and finite turn sums",
+  "source_sha256": {
+    "evidence/replay_boundary019.py": "56a47446139ea4de09d82559f629384f65bd25011e1d4c42851a08f15363c3e4",
+    "ContactChallenge.lean": "fffc4dd8fccdb9e7b1cfc9ff146917928c4bcdd9394cc6667daa235934994277",
+    "research/boundary018/README.md": "29be787bb087047aff9dcbd3e8b5bd0c4bc49a3cf6c9483cb02728a5febc5099",
+    "research/boundary018/TRIPLES.md": "adef0988265707892fd32a8c5d1509d0bc6862ead878067427a5e677e4d56247",
+    "research/boundary018/control.py": "3e0b54484d040ae26583a894d89307744fee29656c27fbe1e2e1571fc7bc2d1d",
+    "research/boundary017/cuts/README.md": "b88b9cbe1cee06d5bdd65c9cf58f200dcdb751f4a9229bbf9555ef0bd2555947",
+    "research/boundary014/orders/README.md": "efb856c4d3d0086c4e74a4d360b7d385745b59b3d2c4961986a77fece750af86",
+    "research/boundary011/POLYNOMIAL.md": "89e95817c2d51b3c78306cfbfe082ef091c6032eceb5ddf89b741af594f88cf4",
+    "research/boundary004/gadgets/interval_theorem.txt": "14b3cd5f0f396764a06623ddcd4b40f379e6af24b6bf578cd5a297fdc172197b",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary019/README.md": "44d215a0f9e82b32c6dba363a9de3a425a4c523b1edc245cd8d5a29810d5d939",
+    "research/boundary019/bridge/README.md": "0847041ba0ff271dcfb08f97ef904087d2788d45680e6c7173b375089580130e",
+    "research/boundary019/control/HIGH.md": "d662fc24e0191c98489ba146f607c0ace3049c1ad4ee7aa40620e4a96c934f47",
+    "research/boundary019/control/README.md": "574bba91c3750ee623498c7d714dc2fa34b49e428b31bafeb25ebda94c991bf2",
+    "research/boundary019/control/check.py": "ec5ff6a7679ecae7a23cf8c40206bfad11d4a8bc12334b031d93c07fa852cdee",
+    "research/boundary019/control/high.py": "080b06ba33cd3f9f060ee35893d29310b9599cd8e2a011a7308f14efe24f0796",
+    "research/boundary019/high/GROUPS.md": "975ce6c1fa6279d271a273d23a38b6bbc8f0f6e1dfe367be9cfc0fdf98fde251",
+    "research/boundary019/high/LINKS.md": "dbdf62fc337679b375e2250f0f8122b4ff69993e776922c77d870c40a33438a7",
+    "research/boundary019/high/LOCAL.md": "aee097eb1eddc02c685d75bb35486fcd0a70f54f73e62a52b96dcbaabd749b2e",
+    "research/boundary019/high/MATCHINGS.md": "c0717f240ad2a26c94f2eb54e849e4cd1ea0f32429cfaa5ceb6f25ea32dfb1e4",
+    "research/boundary019/many/BOUNDARY.md": "1b1eaaccb50cbf4926805c177876f16ec73cc0f73d8a6f14b54f1f5a04594e41",
+    "research/boundary019/many/CODES.md": "32480cd72341b41bb3245399ac8b8b43a3740418cbaf530c32c1eb7440ec22ca",
+    "research/boundary019/many/LONGER.md": "b7e74fa864d2d75d701fb67c484c02e01ff897dea1de6cfe13334246ded00e3d",
+    "research/boundary019/many/POLY.md": "b6024f7d9a9d2d5930b1c53c0ed547926a8bb3a9842cc9b31119853641904e37",
+    "research/boundary019/many/README.md": "67c09dbee72e3eaa608fc54ae85b720a8f5c4a8c067c9fc351a44a8e592308c2",
+    "research/boundary019/many/SCALES.md": "7cd09a523d082cb87eb2fa0ff795662668df989af5af39436498906aa2aaceab",
+    "research/boundary019/many/longer.py": "8cf0f1fe1320b11cac3aaae6096726e76bc887ea985c31701418d9809bd036ad",
+    "research/boundary019/many/scales.py": "c9eaaab3a6a2289022e27950ca5ae4a3e98ab16266c4b2901167d78c2b90cf4b",
+    "research/boundary019/plain/PERMUTATIONS.md": "8b6f4bd69dc9192de4a8aa99ac2e26b58c17914a475b1a2926e9fb50f963d782",
+    "research/boundary019/plain/README.md": "49aaa097e598e712c31c919d0fbebbaa7c3276a977e04f8b381b035cd3baf1a6",
+    "research/boundary019/plain/TURNS.md": "b53d9cf1c7abc6b3d0a6cccf965774024fbcb95c75e5b006308e854a7c80bdd2",
+    "research/boundary019/turn/README.md": "105c0b65543caf865039901446dd33e458a32f8676212fd38ba99f27b27c520c",
+    "research/boundary019/turn/check.py": "7c4df4dc4ce1ca0e07d36ea7db7da6da78ae839fb7fbc7ef72cad253005d58cb"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary018/control.py"
+      ],
+      "exit_code": 0,
+      "log": "(4, 8, 16) degrees [(2, 19), (3, 6)] cycles [(3, 1), (5, 1), (6, 1), (9, 1), (10, 1), (11, 1), (12, 1), (17, 1), (18, 1), (19, 1), (20, 1), (22, 1), (23, 1), (24, 1)] dyadic []\n(4, 4, 8) degrees [(2, 7), (3, 6)] cycles [(3, 1), (5, 2), (6, 2), (7, 1), (8, 1), (9, 1), (10, 2), (11, 2), (12, 2)] dyadic [8]\nexterior pair 0 6 [6, 7, 8, 44, 45, 46, 47, 48]\nexterior pair 6 20 [14, 15, 16, 36, 37, 38, 39, 40]\nexterior pair 20 0 [20, 21, 22, 23, 24, 30, 31, 32]\nstrengthened (8, 16, 32) degrees [(2, 41), (3, 18)] cycles 191 [(3, 7), (9, 1), (10, 3), (11, 3), (12, 1), (17, 1), (18, 3), (19, 3), (20, 1), (23, 1), (24, 5), (25, 10), (26, 10), (27, 5), (28, 1), (33, 1), (34, 3), (35, 3), (36, 1), (39, 1), (40, 5), (41, 10), (42, 10), (43, 5), (44, 1), (47, 1), (48, 5), (49, 10), (50, 11), (51, 11), (52, 16), (53, 20), (54, 15), (55, 6), (56, 1)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary019/control/check.py"
+      ],
+      "exit_code": 0,
+      "log": "edges, other pairs, adjacent pairs 82 133 32\nstars by contact count [(3, 173), (4, 54), (5, 1)]\ninternal matchings [(0, 1), (1, 82), (2, 908), (3, 813), (4, 130)]\nexterior nodes 109625 maximum savings at most 15 outside neighbors at least 26\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary019/control/high.py"
+      ],
+      "exit_code": 0,
+      "log": "eligible edges 154 retained internal sets by coverage [(0, 1), (1, 84), (2, 1278), (3, 7164), (4, 21824), (5, 43939), (6, 62459), (7, 62821), (8, 44953), (9, 23241), (10, 9254)]\noutgoing edges at least 31 distinct outside neighbors at least 21\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary019/turn/check.py"
+      ],
+      "exit_code": 0,
+      "log": "chords {'nodes': 2885, 'depth': 0, 'cycle': 23589, 'end_path': 2377}\nshorter {'nodes': 2610, 'depth': 3338, 'cycle': 24138, 'end_path': 4534}\nlonger {'nodes': 1760, 'depth': 3260, 'cycle': 13490, 'end_path': 4554}\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary019/many/longer.py"
+      ],
+      "exit_code": 0,
+      "log": "2 turns, 45 multisets checked\n4 turns, 495 multisets checked\n18 mixed pairs checked\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary019/many/scales.py"
+      ],
+      "exit_code": 0,
+      "log": "16 scale, 31 turns, 348 pairs, 108 minimal, 5886 tests\n32 scale, 130 turns, 3420 pairs, 960 minimal, 461280 tests\n"
+    }
+  ]
+}
