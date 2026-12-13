@@ -1,0 +1,17 @@
+{
+  "challenge_module": "CrossingChallenge",
+  "solution_module": "CrossingSolution",
+  "theorem_names": [
+    "Erdos64.two_bridges",
+    "Erdos64.two_bridges_complement",
+    "Erdos64.contact_tree",
+    "Erdos64.crossing_eight",
+    "Erdos64.mixed_interval_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

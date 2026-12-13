@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution", "CrossingChallenge", "CrossingSolution"]
 
 [[require]]
 name = "mathlib"
@@ -216,3 +216,9 @@ name = "BridgeChallenge"
 
 [[lean_lib]]
 name = "BridgeSolution"
+
+[[lean_lib]]
+name = "CrossingChallenge"
+
+[[lean_lib]]
+name = "CrossingSolution"
