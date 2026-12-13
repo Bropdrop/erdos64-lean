@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 043](boundary043/README.md) forces any fixed
+  number of independent two-edge increases on simple
+  cycles, through almost every prescribed edge or turn
+  in the bounded-degree 3-connected setting. The closing
+  paths work on all intervals, with a quantitative lower
+  bound on travel or closing costs in a dyadic-free graph.
 * [Packet 042](boundary042/README.md) forces ordered choices
   on a path and, under stronger connectivity, on actual
   cycles. Bounded mean local bypass cost on a long geodesic

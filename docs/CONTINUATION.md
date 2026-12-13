@@ -6,6 +6,65 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After forcing all intervals
+
+[Packet 043](../research/boundary043/README.md) continues
+from `0b5a44ba162089f3c683211669856fab18ad2d7d`.
+It resolves the issue of repeating four costs in the
+bounded-degree 3-connected setting of packet 042. This
+is a written argument. The entire graph is still assumed
+dyadic-free to obtain the limit used in the finite result.
+
+**What changed.** The [piece lemma](../research/boundary043/PIECE.md)
+supplies four paths with signed length difference two at
+every pair of landings. In the [ray construction](../research/boundary043/ROUTING.md)
+two copies with the same landing type allow an actual
+increase of two. Only the passages change. The intervening
+costs disappear in taking their difference even when
+large and unrelated. The number of vertices affected
+by one change can be bounded independently of the number
+of changes requested.
+
+**Exact input now forced.** Given any fixed $m$ and
+arbitrarily small fixed exception fraction, in sufficiently
+large graphs in this setting we can start at almost every
+specified edge or two-edge path. We obtain $m+1$ actual
+closing paths and all [simple cycle lengths](../research/boundary043/CAPS.md)
+$$
+          z_j-z_i+r_i+r_j+2t,\qquad i<j\le m,\quad 0\le t\le j-i .
+$$
+They are even. This gives the cycle hypothesis of
+[`cap_dyadic`](../Erdos64/CapPlacement.lean). Its bounds
+on $r_i$ and $z_{i+1}-z_i$ are still missing.
+
+**Next quantitative target.** Try to find arbitrarily long
+runs of $h$ sections with mean travel below
+$\exp(0.01\sqrt{\log h})$ and a fixed positive fraction
+of closing costs at most $\sqrt h$. The [interval
+estimate](../research/boundary043/CAPS.md#either-expensive-travel-or-expensive-closing-paths)
+proves this would contradict dyadic exclusion, without
+requiring a uniform bound on every cost. One possible
+place to look is the choice of the rays and the moves
+between successive pieces. Repetition of finite patterns
+alone gives no bound on their separation.
+
+**Failed shortcut.** [Two controls](../research/boundary043/CONTROL.md)
+give the whole interval family and avoid all powers. One
+attains the travel lower bound up to constants in the
+exponent with all closing costs one. The other has constant
+travel cost and long closing paths. Both rely on degree-two
+vertices. A stronger argument has to exploit the neighbors
+missing from these controls or some other feature of the
+ambient graph.
+
+**Unrestricted cases.** The argument covers sequences of
+the selected $K$ with uniformly integrable degrees. It
+does not rule out positive incident edge mass concentrated
+on $o(n)$ vertices. It also leaves individual small orders
+unresolved. The return in the original graph must still
+use a common pair of terminals as described below. A fixed
+congruence condition cannot replace reaching an actual power.
+
 ## After forcing ordered choices
 
 [Packet 042](../research/boundary042/README.md) starts at

@@ -9,6 +9,27 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Independent increases of two on actual cycles
+
+[Packet 043](research/boundary043/README.md) resolves the
+repetition step for hypothetical large counterexamples
+of bounded degree and 3-connectivity. For any fixed $m$,
+almost every edge and almost every two-edge path can
+individually be prescribed on a family of simple cycles of
+lengths $a,a+2,\ldots,a+2m$ with $a$ even. Each change
+alters only two bounded pieces. The order bound on the
+pieces can be chosen independently of $m$.
+
+The [same construction](research/boundary043/CAPS.md)
+gives all the simple cycles required by the Lean placement
+criterion between **every** pair of ordered closing positions.
+Travel and closing costs still have to meet the numerical
+bounds. [Explicit degree-two controls](research/boundary043/CONTROL.md)
+demonstrate the need for more structure. This written proof
+includes a version for
+[uniformly integrable degrees](research/boundary043/README.md#allowing-some-unbounded-degrees).
+See the [remaining cases](docs/CONTINUATION.md#after-forcing-all-intervals).
+
 ## Forcing ordered choices on paths and cycles
 
 [Packet 042](research/boundary042/README.md) proves the
