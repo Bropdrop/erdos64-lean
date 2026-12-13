@@ -48,6 +48,8 @@ jobs:
         run: python3 scripts/verify_comparator.py --target contact
       - name: Compare turn arithmetic and the simple pentagon ring lift
         run: python3 scripts/verify_comparator.py --target turn
+      - name: Compare the exterior walk barrier and path packing theorem
+        run: python3 scripts/verify_comparator.py --target barrier
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "BarrierChallenge",
+  "solution_module": "BarrierSolution",
+  "theorem_names": [
+    "Erdos64.exterior_barrier",
+    "Erdos64.exterior_packing"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
