@@ -27,8 +27,9 @@ There are three ways to use the freedom of choice.
   $D\le3$. With the [global order minimum](../../docs/TERMINAL_SELECTION.md)
   this excludes even a spanning such subgraph. The proof handles
   arbitrary degrees. A second selection using three colors excludes
-  subcubic bipartite subgraphs with $D\le4$ on at least three
-  vertices. If deleting a single vertex makes the minimum bipartite,
+  subcubic bipartite subgraphs containing a cycle with $D\le5$,
+  and also those with $D=6$ and unequal part sizes. Thus a cubic
+  minimum needs at least four edges deleted to become bipartite. If deleting a single vertex makes the minimum bipartite,
   [its degree is at least seven](ONE_VERTEX.md).
 * [Changing turns](reroute/HIGH.md) forces odd part one in a
   nonempty finite graph with $D\le1$, girth at least six and a

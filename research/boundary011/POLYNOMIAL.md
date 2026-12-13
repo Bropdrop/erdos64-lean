@@ -174,39 +174,55 @@ two-orientation equalities above. The argument does not force
 every hypothetical minimum to admit a bipartizing edge or supply
 a general solution of Erdős 64.
 
-## Excluding deficit four in the subcubic case
+## Subcubic graphs through deficit five and an unbalanced sixth case
 
-**Theorem.** In the same one-exception minimum $B$, every bipartite
-subgraph $H$ on at least three vertices of maximum degree at most
-three satisfies $D(H)\ge5$. In particular, **a cubic minimum cannot
-be made bipartite by deleting two edges**. The ambient minimum in
-the first assertion may have unbounded degree.
+**Theorem.** Let a finite simple bipartite graph $H$ of maximum
+degree at most three contain a cycle. Suppose either
 
-Suppose $D(H)\le4$. A forest on $h\ge3$ vertices has deficit at
-least $3h-2(h-1)=h+2>4$, so $H$ has a cycle. If there is an isolated
-vertex or a leaf, deleting it reduces the deficit by at least one
-and preserves a cycle. This contradicts the preceding deficit-three
-result. We can therefore assume that $H$ has exactly four degree-two
-vertices, called terminals, and all other degrees are three.
+1. $D(H)\le5$, or
+2. $D(H)=6$ and the two parts have unequal sizes.
 
-Write $U,V$ for its parts. Equality of the degree sums gives
-$3(|U|-|V|)=T_U-T_V$. The difference on the right belongs to
-$\{-4,-2,0,2,4\}$ and must be divisible by three. Thus each side
-has two terminals and $|U|=|V|=n$. Since $H$ has a cycle and
-no four-cycle, $n\ge3$.
+Then $H$ contains a cycle of length four, eight or sixteen, or a
+uniform subdivision of a nonempty simple graph of deficit at most
+one with every edge replaced by a path of length two, four or eight.
+In case 1 only lengths four and eight for the cycles and two and
+four for the paths are needed.
+
+Delete any isolated vertices and leaves. Each deletion reduces the
+deficit by at least one and preserves a cycle. Thus if any deletion
+was needed, case 1 applies to the remainder. We can assume all
+degrees are two or three. Call degree-two vertices terminals.
+We can also assume there is no four-cycle. Write $U,V$ for the
+parts. Each has at least three vertices since some cycle remains.
+
+Let $T_U,T_V$ count the terminals. With $U$ as columns the number
+of rows minus the number of cubic columns is
+$$
+                    d_U=|V|-|U|+T_U.
+$$
+Since $d_U+d_V=D(H)$, in case 1 we may arrange $d_U\le2$.
+In case 2 equality of the degree sums gives
+$3(|U|-|V|)=T_U-T_V$. The only possible nonzero differences on
+the right are $6,-6$. Take $U$ with no terminals, so
+$|V|=|U|+2$ and again $d_U=2$. In either case there is a cubic
+column since $|V|-d_U\ge1$.
 
 ### A coloring forced by failure of the first subdivision
 
 Take the incidence vectors in $\mathbb F_2^V$ of the neighborhoods
-of the $n-2$ cubic vertices in $U$. They are linearly independent
+of the $|V|-d_U$ cubic vertices in $U$. They are linearly independent
 and their span $L$ contains no unit vector. Indeed a dependence or
 a unit vector in the span would give a nonempty selection of those
 cubic vertices with at most one odd row in $V$. Select all edges of
 the chosen columns and discard one edge in the odd row if necessary.
 As before this gives a double subdivision with deficit at most one,
-impossible by minimum order.
+which would prove the theorem. We may assume it does not occur.
 
-The quotient $\mathbb F_2^V/L$ has dimension two. Color each
+The quotient $\mathbb F_2^V/L$ has dimension $d_U\le2$. It is
+nonzero as it contains the nonzero class of each unit vector. In
+dimension one the three neighbors of a cubic column all have the
+same nonzero class, contradicting that the sum is zero. Thus the
+dimension is two. Color each
 $v\in V$ by the class of its unit vector. All colors are nonzero,
 so there are just three possibilities. Each cubic vertex of $U$
 sees all three colors since its neighbors' colors sum to zero, and
@@ -215,7 +231,7 @@ $U$ sees two different colors. Otherwise its two neighbors' unit
 vectors sum to an element of $L$. Select the two edges of that
 terminal and all edges of a set of cubic columns representing this
 element. All rows then have even selected degree. The selected
-terminal is the only deficient branch vertex, again a contradiction.
+terminal is the only deficient branch vertex, again giving the desired subdivision.
 
 ### Pairing colors gives a smaller bipartite graph
 
@@ -238,22 +254,50 @@ color was chosen, it sees exactly one of the two chosen colors and
 costs one incidence there. All losses add exactly since $H$ is
 subcubic and no edges are duplicated.
 
-Over the three possible pairs of colors, each of the four terminals
-contributes twice. The sum of deficits is eight, so for some pair
-$D(Q)\le2$. Apply the bipartite deficit-three corollary **to $Q$**.
-A four-cycle in $Q$ already gives an eight-cycle in $H$. Otherwise
-$Q$ contains a double subdivision of a nonempty graph $Q'$ with
-$D(Q')\le1$. Its order is at most $|V(Q)|\le n<|V(B)|$, so
-minimum order gives a simple dyadic cycle in $Q'$. Its two successive
-expansions are simple and multiply its length by four. This final
-contradiction proves the theorem.
+Over the three possible pairs of colors, each terminal contributes
+twice. Thus there is a pair with $D(Q)\le\lfloor 2D(H)/3\rfloor$.
+In case 1 this is at most three. Apply the bipartite deficit-three
+corollary **to $Q$**. This gives a four-cycle or a double
+subdivision inside $Q$. Expansion gives an eight-cycle or a
+uniform subdivision of length four in $H$, proving case 1.
 
-If $B$ is cubic, deleting two edges leaves maximum degree at most
-three and costs four units of deficit, even when they share an
-endpoint. The resulting spanning graph cannot be bipartite.
-The argument uses the subcubic assumption on $H$ in constructing
-the coloring and counting the losses. An irregular bipartite
-subgraph with deficit four is a separate case.
+In case 2, $D(Q)\le4$. All six terminals are in $V$, so $|V|\ge6$
+and at least four cubic columns contribute edges to $Q$. Since
+$Q$ is simple it has at least four vertices. A forest on $h$
+vertices has deficit at least $3h-2(h-1)=h+2$, so $Q$ contains
+a cycle. It is subcubic. Applying case 1 to $Q$ and expanding
+proves case 2. At each expansion, distinct edge paths have disjoint
+interiors outside the old vertex set. This preserves simplicity of
+every lifted cycle and the required disjointness for every composed
+subdivision, multiplying all lengths by two.
+
+### Consequences for the minimum
+
+Neither case can occur as a subgraph of the order minimum $B$
+above. The graph represented by a subdivision is strictly smaller
+because at least one edge has a fresh interior vertex. Minimum
+order supplies a dyadic cycle there, which expands to a simple
+dyadic cycle in $B$. The ambient minimum need not be subcubic for
+this exclusion.
+
+In particular **a subcubic minimum cannot be made bipartite by
+deleting two edges**. Its order is at least four since $D(B)\le1$.
+Deleting at most two edges leaves deficit at most five. The forest
+bound then guarantees a cycle, so case 1 applies.
+
+**A cubic minimum cannot be made bipartite by deleting even three
+edges.** It has even order at least six since the only cubic graph
+of order four is $K_4$. Restore any deleted edges crossing the
+chosen bipartition. If three deletions are still needed, each
+deleted edge is internal to a part, so each part has even deficit.
+The total is six. Equal part sizes would require deficit three
+on each side, impossible. The forest bound guarantees a cycle
+and case 2 applies.
+
+Irregular bipartite subgraphs of deficit four and balanced
+subcubic ones of deficit six are separate cases. For example the
+six-cycle itself has deficit six and no dyadic cycle. A universal
+extension at that boundary would need some further hypothesis.
 
 ## Finite checks of the proof
 
