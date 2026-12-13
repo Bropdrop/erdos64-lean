@@ -9,6 +9,32 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Global selection and ten-cycles sharing a three-edge path
+
+[Packet 028](research/boundary028/README.md) proves a new
+restricted case. **In a nonempty finite simple cubic graph
+of girth ten, if every edge lies on a ten-cycle and no two
+ten-cycles meet in exactly a three-edge path, there is a simple
+cycle of power-of-two length.** There is no multiplicity cap.
+The proof handles four-edge overlaps by a periodic sequence of
+detours and five-edge overlaps by working with whole theta
+subgraphs, including thetas that share an edge.
+
+For an arbitrary selection of ten-cycles let $U$ count uncovered
+edges and $E$ sum the edge multiplicities in excess of two.
+In a cubic graph of girth ten on $n$ vertices with no dyadic
+cycle, [every selection satisfies](research/boundary028/pruning.md)
+$n\le190U+152E$. Without repeated turns the bound is $n\le38U$.
+[Examples](research/boundary028/incidence/control.md) show why
+full edge coverage alone cannot guarantee a selection beating
+these bounds, even when every edge is on at most three ten-cycles.
+
+These results use written proofs and external checks.
+[Lean](Erdos64/FaceSelection.lean) separately proves a pruning
+theorem for general edge families and an explicit conditional
+bound. The [verification record](verification/research028/README.md)
+identifies the exact hypotheses and checks.
+
 ## Three shared edges per ten-cycle suffice
 
 [Packet 027](research/boundary027/README.md) removes the
@@ -252,8 +278,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research027/README.md)
-covers 2,680 declarations in 107 proof modules and sixteen independent
+The [current verification record](verification/research028/README.md)
+covers 2,709 declarations in 108 proof modules and seventeen independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -574,6 +600,7 @@ python3 scripts/verify_comparator.py --target barrier
 python3 scripts/verify_comparator.py --target fan
 python3 scripts/verify_comparator.py --target exit
 python3 scripts/verify_comparator.py --target switch
+python3 scripts/verify_comparator.py --target selection
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -583,7 +610,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last sixteen commands run Lean's sandboxed comparator with the release's bundled
+The last seventeen commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -625,7 +652,10 @@ The fifteenth pair, `ExitChallenge.lean` and `ExitSolution.lean`,
 covers joint endpoint choices in a one-deficit minimum.
 The sixteenth pair, `SwitchChallenge.lean` and `SwitchSolution.lean`,
 covers the four- and eight-face arithmetic and the concrete arc definition.
-The proof audit excludes all sixteen independent challenges.
+The seventeenth pair, `SelectionChallenge.lean` and `SelectionSolution.lean`,
+covers simultaneous pruning, the conditional obstruction and the
+three definitions of gaps, excess and unique turns.
+The proof audit excludes all seventeen independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -643,7 +673,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research027/check_records.py
+python3 verification/research028/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -654,6 +684,7 @@ python3 evidence/replay_boundary024.py
 python3 evidence/replay_boundary025.py
 python3 evidence/replay_boundary026.py
 python3 evidence/replay_boundary027.py
+python3 evidence/replay_boundary028.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -681,6 +712,8 @@ Packet 026 checks the length residues and the number of
 available detours in the alternating ten-cycle family.
 Packet 027 checks small circuits, diamond exits, attainable lengths,
 triple contacts and the selection count for girth ten.
+Packet 028 verifies the new weights and checks four-edge overlaps,
+rail thetas, short circuits, chain lengths and multiplicity controls.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

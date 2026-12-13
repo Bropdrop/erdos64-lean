@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 028](boundary028/README.md) proves the dyadic
+  conclusion for cubic girth ten with every edge on a ten-cycle
+  and no pair of ten-cycles meeting along exactly three edges.
+  Every selection in a failure satisfies $n\le190U+152E$.
+  The graph proof uses finite checks. Lean verifies a separate
+  pruning theorem and a conditional obstruction.
 * [Packet 027](boundary027/README.md) proves the alternating
   ten-cycle result with three shared slots per face, including
   triangle and diamond intersections. Its cubic application

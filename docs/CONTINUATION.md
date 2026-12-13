@@ -6,6 +6,59 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the global selection inequality
+
+In a nonempty finite simple cubic graph of girth ten without
+a dyadic cycle, [packet 028](../research/boundary028/README.md)
+improves the necessary inequality for **every** selection to
+$$
+                  n\le190U+152E .
+$$
+Here $U$ counts uncovered edges and $E$ is total excess over
+two on the covered edges. With no repeated turns the new bound
+is $n\le38U$. With full coverage $n\le152E$. All three are
+written theorems using an integer certificate for neighboring
+hubs. Lean separately checks a more general pruning argument
+and the old implication conditional on the old unique-turn bound.
+
+**Failed stronger target.** There are arbitrarily large
+[cubic graphs](../research/boundary028/incidence/control.md) of
+girth ten, with every edge on one to three ten-cycles, in which
+every selection satisfies $U+E\ge n/4$. They have dyadic cycles.
+Any argument from full coverage alone that guarantees the
+strict reverse inequality everywhere is therefore false.
+
+**A necessary overlap.** With every edge on a ten-cycle, a
+failure requires two ten-cycles meeting in exactly a three-edge
+path. Four-edge contacts alone lead to a periodic sequence of
+forced pairs. In the remaining one- and five-edge case, choosing
+just one face per theta does not preserve alternation of the
+marks. The successful argument colors the whole theta, chooses
+the circuit, then uses all three rails when needed. It allows
+adjacent thetas and exhausts the circuit lengths.
+
+**Next proposition.** Suppose every edge lies on a ten-cycle
+and some pair meets exactly in a three-edge path. Prove a
+dyadic cycle exists or find one selection with $190U+152E<n$.
+This closes the full-coverage case by contradiction. The shared
+path and the two complementary paths have lengths $3,7,7$.
+Replacing a shared edge by nine edges still adds eight, but a
+replacement across the three-edge path adds four and requires
+a check on both interior vertices.
+
+Start with the [multiplicity-three case](../research/boundary028/triple/README.md)
+where all ten-cycles are counted and every vertex misses a turn.
+The only shared components in a failure are single double edges
+and double–triple–double paths. By the [incidence argument](../research/boundary028/incidence/chain.md)
+there must be an incidence circuit of length at most eight or
+a balanced one of length at most 16. The short circuits must
+allow contacts shared by **three** faces, two using a whole
+path and the third using the middle edge. Test all actual
+intersections when joining the paths, since treating the three
+faces as an ordinary triangle creates a spurious circuit.
+This still leaves vertices using all turns, multiplicities above
+three, uncovered edges, other girths and higher degrees.
+
 ## After the three-contact theorem
 
 The next proposition in the previous entry is settled.
