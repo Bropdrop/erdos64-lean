@@ -1,0 +1,15 @@
+{
+  "challenge_module": "SumsetChallenge",
+  "solution_module": "SumsetSolution",
+  "theorem_names": [
+    "Erdos64.terminal_sumset_seed",
+    "Erdos64.terminal_sumset",
+    "Erdos64.terminal_sumset_cycles"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
