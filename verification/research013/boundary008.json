@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "source_sha256": {
+    "evidence/replay_boundary008.py": "6c5ac3d185dfbd1c024d34f29e4c910bcd095a8a5d62d482ae8e3d5639a438d7",
+    "research/boundary008/README.md": "1dfd7a15208ec71aae5e37ad0923984949bc9db9b1b0d41bd1565d9be3e21e66",
+    "research/boundary008/TRANSVERSAL.md": "2ef7711023b5df2e75b306d62f4c770cb0dc046f3e618967e535b1b8d9a51619",
+    "research/boundary008/capture_example/README.md": "54ba4900da11edd59355a96e75f0a7e1cbd5ab50e449d54fe7de68261116fd53",
+    "research/boundary008/capture_example/verify.py": "7a4674f4ea41f60943b4e8b2e554899de3e7321ef3ad153a45a4cff4db73f3c5",
+    "research/boundary008/controls/README.md": "ec0c41173196044507b2942e75a591432c48a84508f5d74dda65a0d97ddb1a7f",
+    "research/boundary008/controls/verify.py": "0a5682e63f56f99ba69ad3edec68bbc5cf646eac48db82170615431838614059",
+    "research/boundary008/layers/README.md": "d66b0e6b27a112188151aba01d8398ddcf6c7cb7922a36748a56736a2804c6c4",
+    "research/boundary008/layers/check.py": "185b5632ce355b49b38a3bde5fa36512fb377a9d810aa15345757037953f65cf",
+    "research/boundary008/ports/MARKING.md": "df56025fa91229932a0400483d764a618dc626bf08afcc962364c67f149e1bc4",
+    "research/boundary008/ports/README.md": "1d62577b0184695d05f75c16df746eb3022c9dec3e7e7c1603db1dbfa31ed15d",
+    "research/boundary008/ports/SHORT.md": "59ac89dfc7d0e5751c1210e9ef390f79861946133dc274cba8dc6d9f323284b2",
+    "research/boundary008/routes/BLOCKS.md": "725bea606d916c10194f8da3192d6e7ae903aaae108ee20f520a8ccb819876a5",
+    "research/boundary008/routes/JOINS.md": "db80fa8af6a6e6d8f45ffba05adeeb2f86880a74db7b2697621b64a51640d1b7",
+    "research/boundary008/routes/README.md": "518dbc6ffbb9b2d8703b9f75bb632d5948dd0827f730efe06d5e3300e1f759ff",
+    "research/boundary008/routes/RINGS.md": "ca36808c46704b8a2bfc6b8576b0447e62048e89047d11d2a742a6dd4251c0b9"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary008/controls/verify.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.094,
+      "log": "Au Bu Ac Bc [5, 6, 7, 10, 11, 12, 13, 14]\nAu Bu Ac Bd [7, 8, 9, 10, 11]\nAu Bu Ad Bc [7, 8, 9, 10, 11]\nAu Bu Ad Bd [6, 7, 8, 9, 10, 11, 12, 13]\nAu Z Ac Aw [5, 6, 7]\nAu Z Ac Bw [7, 8, 9, 10, 11]\nAu Z Ad Aw [3, 4]\nAu Z Ad Bw [9, 10, 11, 12, 13, 14]\nBu Z Bc Aw [7, 8, 9, 10, 11]\nBu Z Bc Bw [5, 6, 7]\nBu Z Bd Aw [9, 10, 11, 12, 13, 14]\nBu Z Bd Bw [3, 4]\ncycles Counter({12: 20, 11: 15, 13: 15, 10: 6, 14: 6, 6: 4, 3: 4, 5: 2, 7: 2, 9: 1, 15: 1})\nmatchings 215 qualifying 160\nmatching cuts 26 qualifying 20\npreselections by (h,q,all cuts) [((0, 1, False), 860), ((0, 1, True), 24), ((0, 2, False), 580), ((0, 3, False), 64), ((1, 1, False), 144), ((1, 2, False), 488), ((1, 3, False), 244), ((1, 4, False), 24)]\npositive h by (q,distinct top vectors) [((1, 1), 144), ((2, 3), 180), ((2, 4), 260), ((2, 5), 48), ((3, 4), 24), ((3, 5), 32), ((3, 6), 188), ((4, 6), 24)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary008/capture_example/verify.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.027,
+      "log": "matching [('u0', 'v0'), ('u1', 'v1'), ('u2', 'v2'), ('B2B0.1B2B0.3.1', 'B2B0.1B2B0.3.2')]\n79 cycles, possible witness rows [(5, 1, [3], []), (17, 1, [0], [1]), (17, 1, [1], [2]), (33, 1, [2], [0]), (34, 2, [2, 3], [0])]\n14 of 15 selections covered, all four unit rows realized on distinct layers.\nNo joint capture. Unique nonempty escape is {0, 1, 2}.\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary008/layers/check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.555,
+      "log": "q=2 max=2 rows=10 {'tested': 4096, 'covered': 3735, 'tight': 886, 'covers': 908}\nq=3 max=1 rows=12 {'tested': 73728, 'covered': 67938, 'tight': 3504, 'covers': 3839}\n"
+    }
+  ],
+  "scope": "Two specified graphs and small integer systems. No graph census or proof of the written reductions."
+}

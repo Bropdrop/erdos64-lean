@@ -6,6 +6,75 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## Continuation after weighted descent
+
+Branch `research/odd-descent` starts at
+[2c3c4d2](https://github.com/Bropdrop/erdos64-lean/commit/2c3c4d2521461087fef6efc1c902861df33a84b1).
+See [packet 012](../research/boundary012/README.md) and the
+[verification record](../verification/research013/README.md).
+
+**The missing proposition.** In the [one-deficit minimum](TERMINAL_SELECTION.md)
+take the specified root $r$ and terminals $N(r)$. The required
+contradiction is a simple path of length $2^k-2$ for $k\ge2$
+between distinct terminals in the deletion. It suffices to
+force a dyadic cycle in the minimum, since any such cycle avoiding
+$r$ would contradict dyadic avoidance in the deletion.
+One can also work towards a stronger assertion in a minimum with
+total deficit at most **two**. An ordinary counterexample would
+ensure existence of both minima. Properties proved by comparing
+orders with the latter allowance cannot simply be assumed for
+the one-deficit minimum.
+
+**A concrete sufficient step.** In a hypothetical minimum, choose
+a cycle of least odd part $m$ and largest length $mM$ for that
+odd part, with $M=2^s$. If a family of edge-disjoint arcs admits
+independent simple shortenings with savings $d_i$ and
+$\sum 2^{v_2(d_i)}\ge M$, the [Lean theorem](../DescentChallenge.lean)
+gives a simple cycle with smaller odd part. The alternatives must
+satisfy the tag and minimum length conditions. In particular,
+outside interiors must be disjoint. For $m=3$ the signed theorem
+also works with changes of either sign, exact weights at most $M$
+totaling at least $2M-1$, and every increase at most three times
+its weight. The alternative of a $6M$-cycle contradicts maximal
+length at odd part three. All of these tests apply to a single
+compatible family. Separate choices attaining the best lengths
+at incompatible contacts cannot be combined.
+
+**New restrictions on any failure.** On every cycle minimizing
+the odd part there is a vertex with no incident chord of span
+two through nine, lying outside all shorter arcs of chords of
+span $1+2^j$ with $j\ge4$. There are
+[quantitative lower bounds](../research/boundary012/FORCING.md#how-many-vertices-must-have-other-contacts)
+on the number of these vertices. At a vertex of degree at least
+three some other chord or edge leaving the cycle is compulsory.
+The [sharp bound](../research/boundary012/CROSSING_LOG.md) on
+coverage by chords saving powers of two of at least four is
+attained with degree-two vertices. Any improvement there must
+use additional information.
+
+**Next test.** For every component off the chosen cycle, keep
+all its edges to the cycle. For two contacts in one component
+a simple path inside it, with the two attachment edges, offers
+a replacement. Paths chosen in different components have disjoint
+interiors. Optimize jointly over the arcs, those paths, direct
+chords and the choice among tied cycles. If the available changes
+remain below the thresholds, seek a smaller graph of the same
+deficit allowance with a uniform power-of-two subdivision inside
+the minimum, or force the terminal path directly. Neither the
+existence of this reduction nor enough changes has been proved.
+The [random construction](../research/boundary012/parity/RANDOM.md)
+shows why testing only a fixed neighborhood of a short cycle or
+requiring a uniform double from local avoidance cannot suffice.
+Those examples do contain longer dyadic cycles.
+
+In the [two-deficit minimum](../research/boundary012/parity/MINIMUM.md)
+every bipartite subgraph of order at least ten has deficit at
+least eight, and every deletion of one vertex or two edges leaves
+an odd cycle. [Rotations](../research/boundary012/bridges/README.md)
+give additional simultaneous constraints on longest paths starting
+at a terminal, including for degrees above three. They do not yet
+rule out every terminal configuration.
+
 ## Continuation after the odd part reduction
 
 Branch `research/anchor-choices` starts at

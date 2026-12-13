@@ -9,6 +9,45 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## What forces the graph to provide the paths?
+
+[Weighted descent in Lean](DescentChallenge.lean) turns compatible
+shortenings of a simple cycle of length $mM$, with $M=2^s$, into a
+simple cycle of length $qM$ for $0<q<m$. Each saving $d_i>0$
+contributes a power of two dividing it. It suffices that the sum
+of weights reach $M$. When $m=3$ this gives a dyadic cycle.
+The [signed version](Erdos64/SignedDetours.lean) also permits
+lengthening some paths, with different hypotheses.
+
+**A graph supplying the input.** If every vertex of a $3M$-cycle
+has a chord of span two through nine or one more than a power of
+two, the graph contains a simple dyadic cycle. In particular, for
+a Hamilton cycle of this length, minimum degree three suffices
+when all chord spans belong to the list. The
+[written proof](research/boundary012/FORCING.md) uses
+[certified short paths](research/boundary012/contacts/README.md).
+A run of 21 vertices with short chords on a cycle of order at
+least 39 provides either a short dyadic cycle or paths with all
+ten savings from zero through nine on the same segment. Longer
+chords can overlap. There is also a
+[sharp coverage bound](research/boundary012/CROSSING_LOG.md) for
+chord arcs saving powers of two of at least four.
+
+[Packet 012](research/boundary012/README.md) also proves a
+[linked twelve-cycle theorem](research/boundary012/block/README.md).
+It implies the dyadic conclusion for a nonempty graph of girth at
+least twelve with a spanning twelve-cycle factor and total degree
+deficit at most one. In a [minimum failure with deficit at most
+two](research/boundary012/parity/MINIMUM.md), deleting any one
+vertex or any two edges still leaves an odd cycle. This last
+minimum is for a stronger problem.
+
+The [current verification record](verification/research013/README.md)
+covers 2,476 declarations in 99 proof modules and ten independent
+comparisons. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
+is to force compatible choices or another contradiction even
+when each minimum-odd-part cycle has vertices with other contacts.
+
 ## How far can the odd part fall?
 
 [Packet 011](research/boundary011/README.md) studies how to change a
@@ -43,10 +82,6 @@ give another sufficient condition. [Uniform reduction](research/boundary011/ODD_
 bounds the least odd part in general. See the
 [prior large-girth report](research/boundary011/README.md#relation-to-the-large-girth-report)
 for a stronger reported bound.
-
-The [current verification record](verification/research012/README.md)
-covers 2,398 declarations in 94 proof modules and nine independent
-comparisons. See [the remaining obstruction](docs/CONTINUATION.md#continuation-after-the-odd-part-reduction).
 
 ## Forcing cycles and terminal paths
 
@@ -321,6 +356,7 @@ python3 scripts/verify_comparator.py --target transfer
 python3 scripts/verify_comparator.py --target pentagon
 python3 scripts/verify_comparator.py --target route
 python3 scripts/verify_comparator.py --target parity
+python3 scripts/verify_comparator.py --target descent
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -330,7 +366,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last nine commands run Lean's sandboxed comparator with the release's bundled
+The last ten commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -358,7 +394,9 @@ and terminal path. The eighth pair, `RouteChallenge.lean` and
 `RouteSolution.lean`, covers the exact cycle length and two route choices.
 The ninth pair, `ParityChallenge.lean` and `ParitySolution.lean`, covers
 the incidence selection and its application using smaller-order minimality.
-The proof audit excludes all nine independent challenges.
+The tenth pair, `DescentChallenge.lean` and `DescentSolution.lean`,
+covers the nine weighted selection and simple cycle theorems.
+The proof audit excludes all ten independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -375,7 +413,8 @@ python3 evidence/replay_boundary007.py --full
 python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
-python3 verification/research012/check_records.py
+python3 evidence/replay_boundary012.py
+python3 verification/research013/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -389,6 +428,8 @@ path controls and generates and verifies both cap-44 proof streams.
 Packet 008 checks two specific graphs and 77,824 small systems of equations.
 Packet 010 reruns eight local and arithmetic checks for the written proofs.
 Packet 011 reruns seven checks of trees, incidence counts and cycle choices.
+Packet 012 regenerates 35 short-chord certificates and checks linked
+twelve-cycle turns and binary line configurations.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
