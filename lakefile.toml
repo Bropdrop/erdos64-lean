@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution"]
 
 [[require]]
 name = "mathlib"
@@ -180,3 +180,9 @@ name = "ReturnChallenge"
 
 [[lean_lib]]
 name = "ReturnSolution"
+
+[[lean_lib]]
+name = "IdentityChallenge"
+
+[[lean_lib]]
+name = "IdentitySolution"

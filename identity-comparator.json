@@ -1,0 +1,13 @@
+{
+  "challenge_module": "IdentityChallenge",
+  "solution_module": "IdentitySolution",
+  "theorem_names": [
+    "Erdos64.terminal_identity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
