@@ -107,6 +107,7 @@ import all Erdos64.ExteriorBarrier
 import all Erdos64.TurnFan
 import all Erdos64.JointExit
 import all Erdos64.DecagonSwitch
+import all Erdos64.FaceSelection
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -390,6 +391,10 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.decagon_four
 #check Erdos64.decagon_eight
 #print axioms Erdos64.decagon_eight
+#check Erdos64.face_selection
+#print axioms Erdos64.face_selection
+#check Erdos64.face_obstruction
+#print axioms Erdos64.face_obstruction
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -623,7 +628,8 @@ run_cmd do
     `Erdos64.ExteriorBarrier,
     `Erdos64.TurnFan,
     `Erdos64.JointExit,
-    `Erdos64.DecagonSwitch]
+    `Erdos64.DecagonSwitch,
+    `Erdos64.FaceSelection]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
