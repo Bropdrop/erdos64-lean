@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Binary labels at K=4 and reverse peeling histories at K up to four",
+  "source_sha256": {
+    "evidence/replay_boundary034.py": "bf71929b3cd4b5a5456a5f65da37ca665f133d29acb780b6e0c10dab33d1a34a",
+    "research/boundary034/parity/README.md": "b00ca85be7c9482ba7d7615caff593007b70df0236b1ed7835b86699836db456",
+    "research/boundary034/parity/check.cpp": "bca189b3f619e5815414c426659ebd84af939ec3cca7d41b79bc16c82888d428",
+    "research/boundary034/parity/peel.cpp": "c85daa688bc8bd60dae8fd2872f3cc80c9fe3a7634e3b0797728f0826ab1fe34",
+    "research/boundary034/parity/peel.md": "df2b2e323a8b79c629186f72f8bbe8a61f0166ed1cffc2f5645fb74e63ab62a2",
+    "research/boundary034/parity/unique.md": "a76f335fdb907b29af6f8375c72ae5b01eb19e5a63253a59a87c24af39ea142d"
+  },
+  "commands": [
+    {
+      "check": "parity/check.cpp",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "g++",
+            "-std=c++17",
+            "-O3",
+            "-Wall",
+            "-Wextra",
+            "-pedantic",
+            "research/boundary034/parity/check.cpp",
+            "-o",
+            "{tmp}/check"
+          ],
+          "exit_code": 0,
+          "log": ""
+        },
+        {
+          "argv": [
+            "{tmp}/check"
+          ],
+          "exit_code": 0,
+          "log": "d shapes eligible search_calls survivors\n3 816 297 84708 0\n4 3905 315 24244 0\n5 13798 254 67667 0\n6 42465 277 185605 0\n7 116892 336 393930 0\n8 295415 442 692545 0\n9 697044 570 1165744 0\n"
+        }
+      ]
+    },
+    {
+      "check": "parity/peel.cpp",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "g++",
+            "-std=c++17",
+            "-O3",
+            "-Wall",
+            "-Wextra",
+            "-pedantic",
+            "research/boundary034/parity/peel.cpp",
+            "-o",
+            "{tmp}/check"
+          ],
+          "exit_code": 0,
+          "log": ""
+        },
+        {
+          "argv": [
+            "{tmp}/check"
+          ],
+          "exit_code": 0,
+          "log": "columns visits at_most_one_high no_high all_rows_three\n0 1 1 1 1\n1 1 1 1 1\n2 2 2 2 1\n3 5 5 5 1\n4 24 24 24 0\n5 132 132 111 0\n6 486 486 195 0\n7 1737 1737 153 0\n8 3267 891 0 0\n9 6534 0 0 0\n10 0 0 0 0\n"
+        }
+      ]
+    }
+  ]
+}

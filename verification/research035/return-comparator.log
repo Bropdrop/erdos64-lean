@@ -1,0 +1,41 @@
+Resolving dependencies
+Building ReturnChallenge
+⚠ [1010/1011] Replayed ReturnChallenge
+warning: ReturnChallenge.lean:13:8: declaration uses `sorry`
+warning: ReturnChallenge.lean:31:8: declaration uses `sorry`
+Build completed successfully (1011 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.double_return, Erdos64.decagon_returns, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.mark_return] from ReturnChallenge
+Building ReturnSolution
+ℹ [1/116] Replayed Certificates
+info: Certificates.lean:209:0: 'Erdos64.Cert.base0_theta8' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:210:0: 'Erdos64.Cert.base1_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:211:0: 'Erdos64.Cert.base2_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:212:0: 'Erdos64.Cert.base3_k4_length4' depends on axioms: [propext, Quot.sound]
+info: Certificates.lean:213:0: 'Erdos64.Cert.four_simple_cubic_bases' depends on axioms: [propext, Quot.sound]
+ℹ [1002/1074] Replayed FiniteModel
+info: FiniteModel.lean:280:0: 'Erdos64.base0Theta8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteModel.lean:281:0: 'Erdos64.base1K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteModel.lean:282:0: 'Erdos64.base2K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteModel.lean:283:0: 'Erdos64.base3K4' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3178/3193] Replayed Rule30RelationalCore
+info: Rule30RelationalCore.lean:111:0: 'Rule30Submission.ClockMonoid.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30RelationalCore.lean:112:0: 'Rule30Submission.ClockMonoid.append' depends on axioms: [propext, Quot.sound]
+info: Rule30RelationalCore.lean:113:0: 'Rule30Submission.ClockMonoid.blocks' depends on axioms: [propext, Quot.sound]
+ℹ [3179/3193] Replayed Rule30Bridge
+info: Rule30Bridge.lean:131:0: 'Erdos64.PermutationCover.liftPath_relation_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:132:0: 'Erdos64.PermutationCover.concatenate_relation_certificates' depends on axioms: [propext, Quot.sound]
+info: Rule30Bridge.lean:133:0: 'Erdos64.PermutationCover.repeated_word_relation' depends on axioms: [propext, Quot.sound]
+info: Rule30Bridge.lean:134:0: 'Erdos64.base0_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:135:0: 'Erdos64.base1_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:136:0: 'Erdos64.base2_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rule30Bridge.lean:137:0: 'Erdos64.base3_rule30_path_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3193 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.double_return, Erdos64.decagon_returns, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.mark_return] from ReturnSolution
+Running con-ron kernel on solution
+con-ron: accepted 6365 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
