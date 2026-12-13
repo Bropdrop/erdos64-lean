@@ -6,6 +6,52 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the three-contact theorem
+
+The next proposition in the previous entry is settled.
+[Packet 027](../research/boundary027/README.md) allows all
+triangles and just three shared slots at each ten-cycle.
+A balanced triangle admits a 24-cycle using both arcs on
+every face. After the finite exclusions, every remaining
+square belongs to an isolated diamond. Any two exits of the
+deleted diamonds have ordinary endpoints at distance at least
+five. This spacing makes reselecting the last link of a blocked
+detour possible. It gives the simple cycle in the original graph.
+
+The [cubic application](../research/boundary027/rim/README.md)
+requires only a selection of ten-cycles covering every edge
+once or twice in girth ten. In a dyadic-free example, for
+**every** selection the uncovered count $U$ and excess
+$E=\sum_e\max(0,m_e-2)$ satisfy
+$n\le2516(U+9E)$, with $m_e$ the number of selected cycles
+on $e$. For a selection never repeating a turn the stronger
+bound is $n\le148U$. Here $U$ counts edges. Earlier turn
+counts in this record use a different convention.
+
+**Next proposition.** In a nonempty finite simple cubic graph
+of girth ten with every edge on a ten-cycle, prove that either
+a dyadic cycle exists or one can choose ten-cycles with
+$2516(U+9E)<n$. Equivalently for purposes of contradiction it
+would suffice to produce a selection without repeated turns
+missing fewer than $n/148$ edges. A first concrete case is
+maximum multiplicity three on the full set of ten-cycles.
+In an inclusion-minimal edge cover, each face has a private
+edge. Every turn repeated on two selected faces then has an
+incident edge of multiplicity at least three, since a face
+must cover the third edge at its center. Investigate exchanges
+along the resulting paths of repeated turns. The obstruction
+is global control of the edges uncovered elsewhere in the
+same exchange.
+
+Two shortcuts fail. [Odd rings](../research/boundary027/sharp.md)
+show that two shared slots per face alone cannot work. In
+girth nine, the rim check admits a local set of six placements
+meeting all requests, without proving these placements realizable.
+The weaker girth assumption needs additional constraints.
+Even the proposed cubic result would leave graphs with uncovered
+edges, other girths and vertices of higher degree. The general
+terminal or compatible-selection theorem is still needed.
+
 ## After the alternating ten-cycle theorem
 
 [Packet 026](../research/boundary026/README.md) rules out an

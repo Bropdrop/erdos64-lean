@@ -3,6 +3,13 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 027](boundary027/README.md) proves the alternating
+  ten-cycle result with three shared slots per face, including
+  triangle and diamond intersections. Its cubic application
+  needs just a selection covering every edge once or twice in
+  girth ten. Every turn-disjoint selection in a hypothetical
+  failure misses at least $n/148$ edges. The graph proof uses
+  external checks. Lean verifies the switching arithmetic.
 * [Packet 026](boundary026/README.md) obtains a simple dyadic
   cycle in any simple graph containing a finite nonempty family
   of ten-cycles meeting exactly along single edges, each sharing

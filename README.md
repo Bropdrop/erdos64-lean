@@ -9,6 +9,32 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Three shared edges per ten-cycle suffice
+
+[Packet 027](research/boundary027/README.md) removes the
+triangle-free restriction and allows two missing contacts per face.
+In any simple graph take a finite nonempty family of simple
+ten-cycles. Two intersecting members must meet in just one edge
+and its endpoints, and each shared edge must have exactly two
+members. **If each member shares at least three of five alternating
+edges, and no other edges, the union contains a simple cycle of
+power-of-two length.** Equivalently it suffices that a subfamily
+meets these conditions. [Odd rings](research/boundary027/sharp.md)
+show two shared edges can fail.
+
+In particular, **any nonempty finite simple cubic graph of girth
+ten admitting a selection of ten-cycles covering every edge once
+or twice has a dyadic cycle.** The [proof](research/boundary027/rim/README.md)
+derives the needed matching or forces a 16- or 32-cycle.
+In a hypothetical failure, [every selection without a repeated
+turn](research/boundary027/rim/count.md) leaves at least $n/148$
+edges uncovered. A turn is a pair of incident edges.
+
+The graph proof combines written arguments and exhaustive finite
+checks. The [Lean module](Erdos64/DecagonSwitch.lean) proves
+two arithmetic lemmas used in it. Minimum degree three in an
+arbitrary graph does not guarantee any ten-cycle.
+
 ## A power-of-two cycle from ten-cycles sharing alternate edges
 
 [Packet 026](research/boundary026/README.md) proves an unrestricted-order
@@ -226,10 +252,10 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [Lean verification record](verification/research025/README.md)
-covers 2,665 declarations in 106 proof modules and fifteen independent
-comparisons. [Packet 026 verification](verification/research026/README.md)
-connects these results to the current sources. The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
+The [current verification record](verification/research027/README.md)
+covers 2,680 declarations in 107 proof modules and sixteen independent
+comparisons. It also records the separate graph computations.
+The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
 when each minimum-odd-part cycle has vertices with other contacts.
 
@@ -547,6 +573,7 @@ python3 scripts/verify_comparator.py --target turn
 python3 scripts/verify_comparator.py --target barrier
 python3 scripts/verify_comparator.py --target fan
 python3 scripts/verify_comparator.py --target exit
+python3 scripts/verify_comparator.py --target switch
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -556,7 +583,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last fifteen commands run Lean's sandboxed comparator with the release's bundled
+The last sixteen commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -596,7 +623,9 @@ The fourteenth pair, `FanChallenge.lean` and `FanSolution.lean`,
 covers forced continuation on two overlapping shortest-cycle segments.
 The fifteenth pair, `ExitChallenge.lean` and `ExitSolution.lean`,
 covers joint endpoint choices in a one-deficit minimum.
-The proof audit excludes all fifteen independent challenges.
+The sixteenth pair, `SwitchChallenge.lean` and `SwitchSolution.lean`,
+covers the four- and eight-face arithmetic and the concrete arc definition.
+The proof audit excludes all sixteen independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -614,7 +643,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research026/check_records.py
+python3 verification/research027/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -624,6 +653,7 @@ python3 research/boundary023/five.py
 python3 evidence/replay_boundary024.py
 python3 evidence/replay_boundary025.py
 python3 evidence/replay_boundary026.py
+python3 evidence/replay_boundary027.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -649,6 +679,8 @@ verifies the improved weight bound and checks star repairs,
 the control family and paired returns.
 Packet 026 checks the length residues and the number of
 available detours in the alternating ten-cycle family.
+Packet 027 checks small circuits, diamond exits, attainable lengths,
+triple contacts and the selection count for girth ten.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance
