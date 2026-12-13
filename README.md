@@ -9,6 +9,42 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Long chains and rings
+
+[Packet 032](research/boundary032/README.md) investigates how
+isolated pairs can coexist with longer chains. In a finite simple
+cubic graph of girth ten, count all ten-cycles as faces. Assume
+each edge is on one to three faces and some turn at each vertex
+occurs on none. Join faces in $H$ if their intersection is exactly
+a three-edge path. Suppose there is no simple dyadic cycle.
+
+* On a chain of degree-two faces of $H$, the intervals spanned
+  by extra internal links are disjoint. Consecutive intervals
+  have at least five faces between them.
+* Every ring in $H$ has odd order at least seven and has no
+  other internal meetings. Each ring of order $m\ge87$ requires
+  [at least $12m^2+10m$ vertices](research/boundary032/packing.md)
+  simultaneously across all these rings.
+* [Every choice](research/boundary032/mixed/README.md) of one
+  representative per isolated pair avoiding balanced triangles
+  forces complete deletion under the stated contact rule, even
+  with all longer components initially retained.
+
+A [construction](research/boundary032/control/README.md) shows
+why the selection condition and any fixed cycle cutoff cannot
+settle the question. It permits arbitrarily long chains and
+an odd ring alongside isolated pairs. Every choice still leads
+to complete deletion. The graph has a longer simple dyadic cycle.
+
+For the general problem the [four-path identity](research/boundary032/terminal.md)
+gives four actual terminal lengths with signed sum two, including
+in the irregular branch. For the [remaining problem](docs/CONTINUATION.md#after-the-chain-and-ring-bounds)
+one still needs an individual length $2^k-2$.
+These structural results are written proofs with external checks.
+Separately [Lean](Erdos64/DoubleReturn.lean) verifies simultaneous
+replacement at two marks and the length-32 return criterion.
+See the [verification record](verification/research032/README.md).
+
 ## Three-face paths and the next forced contacts
 
 [Packet 031](research/boundary031/README.md) extends the matching
@@ -368,8 +404,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research031/README.md)
-covers 2,784 declarations in 111 proof modules and twenty independent
+The [current verification record](verification/research032/README.md)
+covers 2,795 declarations in 112 proof modules and twenty-one independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -694,6 +730,7 @@ python3 scripts/verify_comparator.py --target selection
 python3 scripts/verify_comparator.py --target joins
 python3 scripts/verify_comparator.py --target residues
 python3 scripts/verify_comparator.py --target marks
+python3 scripts/verify_comparator.py --target return
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -703,7 +740,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty commands run Lean's sandboxed comparator with the release's bundled
+The last twenty-one commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -755,7 +792,9 @@ covers residue growth modulo $2n$, the join and the total length.
 The twentieth pair, `MarksChallenge.lean` and `MarksSolution.lean`,
 covers independent triples and the simultaneous replacement of
 three edges of a simple cycle.
-The proof audit excludes all twenty independent challenges.
+The twenty-first pair, `ReturnChallenge.lean` and `ReturnSolution.lean`,
+covers two returns, the definition of a return and the 32-cycle criterion.
+The proof audit excludes all twenty-one independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -773,7 +812,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research031/check_records.py
+python3 verification/research032/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -788,6 +827,7 @@ python3 evidence/replay_boundary028.py
 python3 evidence/replay_boundary029.py
 python3 evidence/replay_boundary030.py
 python3 evidence/replay_boundary031.py
+python3 evidence/replay_boundary032.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -823,6 +863,8 @@ Packet 030 checks the grouped circuits, simultaneous detours,
 chain restrictions and selection arguments.
 Packet 031 checks three-face paths, the resulting groups and
 circuits, overlapping links and four-face paths with intersecting ends.
+Packet 032 checks chain separation, rings, parallel links, the
+extended deletion test and the fixed-cutoff construction.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

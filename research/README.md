@@ -3,6 +3,14 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 032](boundary032/README.md) proves disjointness and
+  separation of internal returns on arbitrarily long degree-two
+  intervals, and a quadratic packing bound for rings under the
+  contact assumptions below. The deletion theorem now retains
+  every longer component. A construction defeats all such tests
+  with any fixed cycle cutoff. A separate four-path identity
+  applies to the general terminal reduction. Lean checks two
+  simultaneous returns and their 32-cycle application.
 * [Packet 031](boundary031/README.md) extends the matching
   theorem below to all components of up to three faces.
   A failure needs an isolated pair and adjacent degree-two

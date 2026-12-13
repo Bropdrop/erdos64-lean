@@ -6,6 +6,53 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the chain and ring bounds
+
+[Packet 032](../research/boundary032/README.md) works under the
+same girth-ten contact hypotheses as packet 031. Suppose there
+is no dyadic cycle. An interval of degree-two faces has disjoint
+internal return intervals with gaps of at least five. Two clean
+paths without a wide partnership between them have at most two
+links. Rings have no internal links, are odd and consume
+quadratically many vertices. A ring of order $m\ge45$ requires
+at least $3m-86$ exterior faces on any exterior path joining
+distinct marks. The proof also controls parts attached at only
+one mark using terminal paths.
+
+**Current target.** Force a dyadic length for arbitrary paths
+and separated odd rings alongside the required isolated pairs.
+In particular, after grouping the short balanced configurations
+on isolated pairs, control the shortest circuit using several
+different long pieces. A path piece may have widely separated
+internal returns. A chord can interfere with one of the candidate
+arcs, and two possible links to the next path may have opposite
+signs. Prove compatibility on the actual circuit and enough range
+in the resulting integer lengths. The bound for rings permits
+arbitrarily large graphs and imposes no constraint on a graph
+with only path components of $H$.
+
+**Failed strategy.** Every triangle-avoiding choice retaining
+one owner per isolated pair and all longer chains must eventually
+delete all faces under the [one-edge contact rule](../research/boundary032/mixed/README.md).
+This is a necessary condition. Even arbitrary choices without
+triangle avoidance can all have that behavior in the
+[constructed examples](../research/boundary032/control/README.md).
+They realize the degree, contact and coexistence requirements,
+and can avoid dyadic lengths up to any fixed cutoff. They contain
+an explicit longer dyadic cycle. A proof by counting available
+contacts alone would have to distinguish these examples first.
+
+For the full conjecture, [the terminal identity](../research/boundary032/terminal.md)
+gives four simple terminal paths of signed total length two in
+both cases R and C of the [exact reduction](TERMINAL_SELECTION.md).
+In R the gcd of all length differences is one, with no maximum
+degree assumption. In C it is one unless the original cubic
+graph is bipartite, when it is two. One signed identity cannot
+force an individual length $2^k-2$. A possible next step is to
+extract many choices on disjoint parts of one terminal path and
+bound both the extreme lengths and the gaps. Neither reduction
+implies every minimum counterexample has the girth-ten covering.
+
 ## After three-face paths
 
 [Packet 031](../research/boundary031/README.md) settles the
@@ -18,7 +65,7 @@ of ten-cycles must contain an isolated edge and two adjacent
 degree-two vertices. Every selection must satisfy
 $n+80\le24(U+E)$ in the notation below.
 
-**Remaining proposition.** Rule out such a connected graph
+**Target at packet 031.** Rule out such a connected graph
 with an isolated pair alongside paths on at least four faces
 or rings of at least seven faces. The first target is to allow
 four-face paths in any mixture with shorter ones. Four consecutive
