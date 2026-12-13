@@ -69,6 +69,8 @@ jobs:
         run: python3 evidence/replay_boundary008.py --output verification/boundary008.json
       - name: Check packet 010 turn systems, switches and local paths
         run: python3 evidence/replay_boundary010.py --output verification/boundary010.json
+      - name: Check packet 011 choices, incidences and block turns
+        run: python3 evidence/replay_boundary011.py --output verification/boundary011.json
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -81,4 +83,5 @@ jobs:
             verification/boundary007.json
             verification/boundary008.json
             verification/boundary010.json
+            verification/boundary011.json
           if-no-files-found: error
