@@ -1,0 +1,19 @@
+Resolving dependencies
+Building SelectionChallenge
+⚠ [1007/1008] Replayed SelectionChallenge
+warning: SelectionChallenge.lean:23:8: declaration uses `sorry`
+warning: SelectionChallenge.lean:32:8: declaration uses `sorry`
+Build completed successfully (1008 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.face_selection, Erdos64.face_obstruction, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.faceGaps, Erdos64.faceExcess, Erdos64.uniqueTurns] from SelectionChallenge
+Building SelectionSolution
+Build completed successfully (1009 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.face_selection, Erdos64.face_obstruction, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.faceGaps, Erdos64.faceExcess, Erdos64.uniqueTurns] from SelectionSolution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 5485 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
