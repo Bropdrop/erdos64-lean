@@ -6,6 +6,58 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After grouping isolated pairs
+
+[Packet 030](../research/boundary030/README.md) closes the case
+where the three-edge intersection graph $H$ on all ten-cycles
+has maximum degree one. Keep the hypotheses of a finite simple
+cubic graph of girth ten, with every edge in one to three
+ten-cycles and a missing turn at each vertex. Assume no simple
+dyadic cycle. Each connected component must now have both a
+component of $H$ of order two and a face of degree two in $H$.
+The latter belongs to a path on at least three faces or a ring
+of length at least seven, never eight.
+
+**Next proposition.** Exclude such a connected graph when $H$
+has a degree-two vertex. The first mixed case is a single path
+on three faces together with isolated vertices and isolated pairs.
+The middle face has two disjoint wide runs and one singleton.
+The length-three runs leave gaps of lengths one and three.
+The two end faces each add a path of length seven.
+
+The end faces cannot meet again. They could share only a
+singleton edge, since they have no other wide run and the
+two runs on the middle face are disjoint. The two length-seven
+paths together with the two gaps of lengths one and three
+would then give a cyclically nonbacktracking walk of length
+18 with a repeated edge. At every join the incident edges are
+distinct by the exact intersections with the middle face.
+Splitting at a repeated vertex gives two positive closed walks
+without internal backtracking, each containing a simple cycle.
+This contradicts girth ten. Thus the whole path gives a
+22-vertex block with nine exterior marks, the two centers, six
+peripheral marks and the middle singleton. Test
+meetings with this block at **each** grouping stage. Controlling
+the links of a path of three does not cover arbitrary longer
+paths, internal links, or rings.
+
+The [selection inequality](../research/boundary030/selection/count.md)
+requires $n+70\le24(U(S)+E(S))$ for every selection, with explicit
+extra costs for longer paths and rings. The full selection
+minimizes this objective. The [all-pair examples](../research/boundary030/selection/control.md)
+also defeat every attempt to find a family independent in $H$
+with minimum intersection degree three, even allowing both slot
+parities. These examples have dyadic cycles, forced by using both
+faces of a pair. Work with actual paths through the groups.
+In particular, [the length theorem](../Erdos64/JoinResidues.lean)
+assumes independent binary choices. It supplies no disjointness,
+no bound on the first representative of a residue and no
+automatic transfer of simple cycles from a contracted graph.
+
+The conclusions still depend on degree, girth, coverage, cap
+and missing turns. There is no reduction here bringing every
+minimum counterexample to these hypotheses.
+
 ## After the isolated-pair theorem
 
 In cubic girth ten, count **all** simple ten-cycles as faces. Assume
@@ -18,7 +70,7 @@ must be at least ten such double edges per component. Moreover in
 the graph $H$ joining faces with exact three-edge intersection, each
 component of the original graph must contain an isolated pair.
 
-**Next proposition for the capped case.** Rule out finite closure
+**Target at packet 029.** Rule out finite closure
 of the following contact system in the absence of a dyadic cycle.
 The nonprivate edges form single double edges or paths with counts
 $2,3,2$. Every face of degree $i$ in $H$ has $5-i$ contacts.

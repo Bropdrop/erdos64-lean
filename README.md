@@ -9,6 +9,38 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## When three-edge intersections form a matching
+
+[Packet 030](research/boundary030/README.md) proves the following
+by a written argument with finite checks. Let $G$ be a nonempty
+finite simple cubic graph of girth ten. Count all ten-cycles.
+Suppose every edge is on one to three of them, and at each vertex
+some pair of incident edges occurs on none of them.
+
+**If each ten-cycle has at most one partner with which its
+intersection is exactly a three-edge path, then $G$ has a simple
+power-of-two cycle.** The graph of contacts may have parallel
+links. The proof groups paired faces, controls the short circuits
+created by grouping, then uses simultaneous detours to obtain a
+simple cycle in the original graph.
+
+Consequently any component avoiding dyadic cycles under the
+coverage and turn hypotheses needs **both** an isolated pair and
+a ten-cycle with two such partners. In that setting the
+[global selection inequality](research/boundary030/selection/count.md)
+gives $n+70\le24(U+E)$ for every selection of ten-cycles in a
+component on $n$ vertices. Here $U$ counts uncovered edges and
+$E$ sums multiplicity above two. [Examples](research/boundary030/selection/control.md)
+show why selecting at most one face per pair can fail to give
+minimum degree three on the selected faces.
+
+Separately, [Lean](Erdos64/JoinResidues.lean) proves that
+$n-1$ nonconsecutive internal joins of width coprime to $n$
+suffice to reach every residue of the forced parity modulo $2n$
+for freely switchable arcs with odd join widths. See the
+[verification record](verification/research030/README.md) and
+[remaining mixed case](docs/CONTINUATION.md#after-grouping-isolated-pairs).
+
 ## Isolated pairs and isolated double edges
 
 [Packet 029](research/boundary029/README.md) treats a nonempty
@@ -303,8 +335,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research029/README.md)
-covers 2,731 declarations in 109 proof modules and eighteen independent
+The [current verification record](verification/research030/README.md)
+covers 2,770 declarations in 110 proof modules and nineteen independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -627,6 +659,7 @@ python3 scripts/verify_comparator.py --target exit
 python3 scripts/verify_comparator.py --target switch
 python3 scripts/verify_comparator.py --target selection
 python3 scripts/verify_comparator.py --target joins
+python3 scripts/verify_comparator.py --target residues
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -636,7 +669,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last eighteen commands run Lean's sandboxed comparator with the release's bundled
+The last nineteen commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -683,7 +716,9 @@ covers simultaneous pruning, the conditional obstruction and the
 three definitions of gaps, excess and unique turns.
 The eighteenth pair, `JoinsChallenge.lean` and `JoinsSolution.lean`,
 covers six free arc choices and the definition of an odd-width join.
-The proof audit excludes all eighteen independent challenges.
+The nineteenth pair, `ResiduesChallenge.lean` and `ResiduesSolution.lean`,
+covers residue growth modulo $2n$, the join and the total length.
+The proof audit excludes all nineteen independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -701,7 +736,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research029/check_records.py
+python3 verification/research030/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py
@@ -714,6 +749,7 @@ python3 evidence/replay_boundary026.py
 python3 evidence/replay_boundary027.py
 python3 evidence/replay_boundary028.py
 python3 evidence/replay_boundary029.py
+python3 evidence/replay_boundary030.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -745,6 +781,8 @@ Packet 028 verifies the new weights and checks four-edge overlaps,
 rail thetas, short circuits, chain lengths and multiplicity controls.
 Packet 029 verifies the contact placements, exterior partners, length
 bounds, and the additional constraints on multiple intersections.
+Packet 030 checks the grouped circuits, simultaneous detours,
+chain restrictions and selection arguments.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

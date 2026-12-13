@@ -3,6 +3,14 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 030](boundary030/README.md) proves the dyadic conclusion
+  in cubic girth ten when all edges belong to one to three
+  ten-cycles, every vertex has a missing turn, and the graph
+  of exact three-edge intersections of ten-cycles has maximum
+  degree one. Dropping that last condition, a failure needs both
+  an isolated pair and a face of degree two in every component.
+  The graph proof uses finite checks. Lean verifies a separate
+  residue theorem for odd joins modulo $2n$.
 * [Packet 029](boundary029/README.md) proves that in cubic
   girth ten with all edges on ten-cycles and some missing turn
   at each vertex, a dyadic-free component needs an isolated
