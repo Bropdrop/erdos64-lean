@@ -19,15 +19,24 @@ requires at least 21 new neighbors when the control has minimum
 ambient degree three on its vertices. A general minimum need
 not contain that particular graph.
 
-**Next local proposition.** In the [ordinary pentagon system](../research/boundary019/plain/README.md),
-exclude simultaneous failure of all near-turn path closures even
-when the link graph has cycles of lengths $(4^a-1)/3$.
-Every maximal path following only near turns would force two
-returns whose comparison has that length and two consecutive
-far turns. At length five the attainable interval is exactly
-17 through 28. Merely rerunning the interval estimate cannot
-work. Compare different paths through the same two exits, with
-the shared contact positions fixed.
+**A simultaneous obstruction now closed.** In the
+[ordinary pentagon system](../research/boundary019/plain/README.md)
+with two-edge links, the exceptional orders $(4^a-1)/3$ from the
+first two returns are odd. By taking the other exit at the
+penultimate vertex, the [three-cycle argument](../research/boundary019/plain/TURNS.md)
+forces three comparisons of even total order. This settles that
+whole system with a simple link graph and the stated coverage.
+It gives no automatic partition of a minimum.
+
+**Next local proposition.** Allow parallel two-edge links between
+ordinary pentagons under the same position and interior restrictions.
+A parallel pair must use adjacent positions on both blocks, since a
+far turn would give an eight-cycle. Three parallel links are then
+impossible. A terminal exit can now go straight back to the
+predecessor along a second link. The three-cycle proof needs a
+third comparison whose projection does not revisit a block. A
+second direction is to vary the occupied positions when adjacent
+exits are missing.
 
 **Next global proposition.** In the one-deficit minimum force a
 ring of distinct pieces of the partition below, with simultaneously

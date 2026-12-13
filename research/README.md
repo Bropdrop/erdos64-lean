@@ -5,7 +5,7 @@ is simple and has length a power of two at least four.
 
 * [Packet 019](boundary019/README.md) formalizes four exterior
   path tests, including a degree exception. The written results
-  include a two-return theorem for ordinary pentagons, a polynomial
+  include a three-cycle theorem for ordinary pentagons, a polynomial
   boundary estimate for pentagons after triangle contraction and
   a projection for all larger scales with explicit contact windows.
   Finite checks bound extensions of the 59-vertex control.

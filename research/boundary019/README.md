@@ -64,9 +64,11 @@ These are written arguments, with finite checks where specified.
 
 * [Ordinary pentagons](plain/README.md) with disjoint two-edge
   links covering the positions except possibly on one block,
-  one link at most per pair, force a dyadic cycle if the graph
-  of links is bipartite. More generally the two returns force
-  a precise exceptional ring in any failure.
+  one link at most per pair, force a dyadic cycle. The
+  [three-cycle theorem](plain/TURNS.md) rules out simultaneous
+  failure of the three comparisons, including on graphs of links
+  with odd cycles. There is also a [permutation version](plain/PERMUTATIONS.md)
+  using a local coloring hypothesis.
 * [Pentagons of contracted triangles](many/README.md) are
   disjoint and their direct links form a forest. The
   [dual projection](many/CODES.md) allows two simultaneous

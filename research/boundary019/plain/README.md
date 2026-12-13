@@ -1,74 +1,75 @@
-# Ordinary pentagons with links of length two
+# Ordinary pentagons with two-edge links
 
 This result is about pentagons in the original graph. It assumes
-neither order minimality nor triangles. The proof adapts the
-[two returns method](../../boundary015/mixed/README.md) to a
-different link length.
+neither order minimality nor triangles. It continues the
+[two returns method](../../boundary015/mixed/README.md).
 
-Take disjoint pentagons in any finite simple graph. A link is a
-two-edge path joining different pentagons and missing all pentagons
-internally. Take a family of these links with disjoint interiors,
-at most one per unordered pair of pentagons. Use each pentagon
-position at most once. Let $J$ be the resulting simple graph on
-pentagons. In a turn, call consecutive contacts near and the other
-distinct contacts far.
+**Theorem.** Take disjoint pentagons in any finite simple graph.
+Join different pentagons by paths of length two with disjoint
+interiors outside all the pentagons. Use at most one link per
+unordered pair of pentagons and at most one per pentagon position.
+Suppose there is at least one link and every position has a link,
+except possibly on one pentagon. Then the original graph contains
+a simple cycle of length a power of two at least four.
 
-**Theorem.** Suppose $J$ has an edge and all positions have links,
-except possibly on one pentagon. Then the original graph has a
-simple dyadic cycle unless $J$ contains a cycle of length
-$$
-                       (4^a-1)/3,\qquad a\ge2,
-$$
-with exactly two far turns, at **consecutive** vertices. In
-particular a bipartite $J$ suffices, as does exclusion of the
-lengths $5,21,85,341,\ldots$ up to $|V(J)|$.
+Let $J$ be the simple graph on pentagons given by the links.
+No bipartiteness condition on $J$ is needed. In fact links of
+length **one or two** are allowed if every simple cycle in $J$
+contains a multiple of three links of length one.
 
-More locally, in a dyadic-free graph every terminal path as
-constructed below forces such a ring, with the two far turns
-joined by a specified closing link. In particular the two returns
-must land at positions of opposite parity on the path.
+## The turn rule
+
+Call two incident links compatible if their contacts are consecutive
+on the pentagon. Call this a near turn and the other turns far.
+Start at the exceptional pentagon if it has a link, otherwise
+at any nonisolated pentagon, ignoring isolated vertices. At
+each other pentagon both positions next to an arrival have
+links and they are far from each other. Apply the
+[three-cycle theorem](TURNS.md), labeling each two-edge link
+one and each direct link zero. It gives a simple ring with
+one far turn, or two far turns and an even number of two-edge
+links.
 
 ## Exact arithmetic on a ring
 
-In a ring of $m\ge3$ distinct pentagons a near turn contributes
-3 or 6 edges, including its outgoing link. A far turn contributes
-4 or 5. The choices are independent and give simple cycles by
-disjointness of the blocks and link interiors.
+Write $m\ge3$ for its number of pentagons and $b$ for its
+number of direct links. Initially count all links as length
+two, then subtract $b$. A near turn contributes 3 or 6 edges
+including its outgoing link. A far turn contributes 4 or 5.
+All choices give simple cycles. They use one arc on each of
+the distinct pentagons, and the linking paths have disjoint
+interiors off the pentagons.
 
-* No far turn means every sum is divisible by three.
-* One far turn realizes every integer not divisible by three
-  strictly between $3m$ and $6m$. This includes the least
-  power of two greater than $3m$, since $3m$ is not dyadic.
-* Two far turns realize the whole integer interval
-  $[3m+2,6m-2]$. The three choices for their sum bridge the
-  step of three from every near turn. The least power above
-  $3m$ is even and strictly below $6m$, so it misses the
-  interval only if it is $3m+1$. Such a power is $1$ modulo
-  three and therefore a power of four. Conversely when $3m+1$
-  is a power of four, this interval contains no power of two.
+For **one far turn**, every integer strictly between $3m-b$
+and $6m-b$ that is not divisible by three occurs, since
+$3\mid b$. The least power of two above $3m-b$ is strictly
+less than $2(3m-b)$ since $3m-b$ is a positive multiple of
+three. This power gives the desired cycle.
 
-## Forcing the two consecutive far turns
+For **two far turns**, every integer of
+$[3m+2-b,6m-2-b]$ occurs. The three successive sums for
+the two far turns bridge every step of three from the other
+turns. Let $L=3m-b$. Here $L$ is even because $m-b$ is
+even. The least power strictly above $L$ is at least $L+2$
+and at most $2L-2$ since it is even and $3\mid L$. This
+is inside the required interval. The lengths used are at
+least four in both cases.
 
-Assume there is no simple dyadic cycle. Start at the exceptional
-pentagon if there is one with a link, otherwise at any nonisolated
-pentagon. Follow a maximal simple path $v_0,\ldots,v_t$ of $J$
-using near turns at every internal vertex. It has at least one
-edge. The endpoint has both exits near its incoming contact.
-They lead to distinct vertices, neither the predecessor nor a
-new vertex. Write them $v_i,v_j$ with $i<j\le t-2$.
+## Why a third return mattered
 
-Closing separately at either target gives a ring with every
-turn near except possibly at that target. Each target must also
-turn near, since one far turn is impossible. Now close the path
-from $v_i$ to $v_j$ by $v_j,v_t,v_i$. Its turn at $v_i$ is
-unchanged. At $v_j$ the two contacts are distinct neighbors on
-the pentagon of the forward contact toward $v_{j+1}$, so they
-are far from each other. At $v_t$ the two exits are likewise
-far from each other. The ring has exactly the two claimed far
-turns. Hence $m=j-i+2$ is in the displayed list and is odd.
-This proves the theorem.
+With all links of length two and only near turns every attainable
+sum is divisible by three. For just two far turns the interval
+misses all powers of two exactly when $3m+1$ is a power of
+four. Indeed the first power above $3m$ is even and strictly
+below $6m$, so it can escape only at $3m+1$, which is one
+modulo three. A single comparison of two returns can therefore
+leave the orders $5,21,85,341,\ldots$. For example at five
+the interval is 17 through 28. The second exit at the
+**penultimate** vertex forces two more comparisons. The three
+orders cannot all be odd.
 
-The obstruction is real for the length calculation. A five-block
-ring with two far turns gives only lengths 17 through 28. It has
-unused positions. This example does not settle whether such rings
-can coexist with all the other required returns in a full system.
+Uniformly subdividing all edges in this theorem by the same
+power of two preserves the conclusion by expanding the actual
+simple cycle. The proof does not produce the required positions
+in an arbitrary minimum. Parallel links and a lack of occupied
+neighboring positions can prevent the two designated exits.

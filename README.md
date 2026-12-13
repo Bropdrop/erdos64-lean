@@ -20,8 +20,11 @@ and all three pairs with no ambient deficit. The powers may differ.
 
 [Packet 019](research/boundary019/README.md) also gives a written
 proof for [ordinary pentagons](research/boundary019/plain/README.md)
-linked by disjoint two-edge paths under the stated coverage and
-cycle restrictions. Separately, for pentagons **after triangle
+linked by two-edge paths with disjoint interiors off the pentagons.
+Use at most one link per pair and one per position, with at least
+one link and all positions covered except possibly on one block.
+[Three cycles](research/boundary019/plain/TURNS.md) make simultaneous
+failure impossible. Separately, for pentagons **after triangle
 contraction**, [three simultaneous selection bounds](research/boundary019/many/POLY.md)
 force a linear exterior even with unrestricted degrees.
 [The larger block argument](research/boundary019/many/SCALES.md)
@@ -462,7 +465,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research013/check_records.py
+python3 verification/research019/check_records.py
 python3 evidence/replay_boundary019.py
 ```
 
