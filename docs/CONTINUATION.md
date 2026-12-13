@@ -6,6 +6,67 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After forcing placement at large treewidth
+
+[Packet 040](../research/boundary040/README.md) starts at
+`e186a13dd93c72463a554f07465b3265c9566fe9`. Lean verifies
+[placement](../Erdos64/Placement.lean) assuming actual
+separated passage choices, a return, a subset sum gap test
+and sufficient total width. The [treewidth argument](../research/boundary040/expansion/WIDTH.md)
+is a separate written proof that constructs choices and
+selects contacts together.
+
+**What a failure would imply.** Keep the one-deficit
+minimum $B$, real subgraph $H$ and [selected graph $K$](../research/boundary039/pairs/REDUCTION.md)
+from packet 039. For $N=|K|$ sufficiently large put
+$D_N=\exp(10^{-6}\sqrt{\log N})$. The graph $K$ has treewidth
+at most $N/D_N^{1/20}$. In particular some set $X$ of at most
+$1+N/D_N^{1/20}$ vertices leaves all components of order at
+most $N/2$. No degree ceiling is assumed. This also holds
+at the scale of any sufficiently large induced subgraph
+with at most its order divided by its own $D^{9/10}$ outside
+neighbors. The last threshold is smaller than the upper
+bound on the separator, so one cannot simply iterate the
+theorem on each child.
+
+**Precise remaining proposition.** Rule out this $K$, or
+use its real exterior returns in $B$ to force a dyadic
+cycle. In the edge form this means hitting a power in
+$L+T$, in the three-port form in
+$\bigcup_{ij\in\{ab,aw,bw\}} (L_{ij}+T_{ij})$, unless a
+dyadic cycle already occurs internally. Each sum uses
+the same two ends for the internal path and the exterior
+return. This is still required when $K$ is small.
+No lower bound growing with $|B|$ is known for $|K|$.
+
+**Next separator test.** Use the [arbitrary-set extension](../research/boundary040/expansion/PENDANT.md)
+at $X$ together with the completion terminals. A component
+with a specified private position can supply a power-length
+path on the other positions. Paths of one common power
+with disjoint interiors form a simple 2-degenerate graph on
+the boundary. An argument across different components has to
+control the ends and powers simultaneously. Seek a cycle of
+these boundary pairs using each component at most once, with
+actual length equal to a power after the choices of paths.
+The [periodic construction](../research/boundary040/expansion/PERIOD.md)
+requires many accessible contacts with a common return tree.
+A small separator alone gives no such density. A single
+component may also account for many incidences. Paths in
+that component cannot be spent independently.
+
+**Limits of the reduction.** For the original $B$, large
+treewidth instead forces [many small regions](../research/boundary040/expansion/ALTERNATIVE.md)
+admitting a comparison of deficit exactly two, possibly
+with one added vertex. The one-deficit minimum does not
+exclude them. The corresponding [global two-deficit
+minimum](../research/boundary007/rooted/README.md) has a
+width bound of its own, but proving that it exists does not
+produce an ordinary counterexample. Also, the
+[charged doubling bound](../research/boundary040/minimum/SHORT.md)
+controls extreme lengths at a closest pair. It gives no
+coverage theorem between them, and the most favorable pair
+may not be the one used by a given exterior cycle.
+
 ## After choosing both contacts
 
 [Packet 039](../research/boundary039/README.md) starts at

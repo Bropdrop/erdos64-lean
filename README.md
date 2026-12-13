@@ -9,6 +9,37 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Placing a power and forcing small separators
+
+[Packet 040](research/boundary040/README.md) proves a
+[treewidth bound](research/boundary040/expansion/WIDTH.md)
+for sufficiently large dyadic-free graphs in several families.
+With $D_N=\exp(10^{-6}\sqrt{\log N})$, the bound on $N$
+vertices is
+$$
+                  \operatorname{tw}(G)\le N/D_N^{1/20}.
+$$
+This applies to the [selected region](research/boundary039/pairs/REDUCTION.md)
+of packet 039 with **arbitrary degrees**. It also applies
+directly to 2-connected graphs of minimum degree at least
+three with $\Delta\le D_N^{1/20}$. In particular every
+sufficiently large 2-connected bounded-degree graph of minimum
+degree at least three and linear treewidth has a dyadic cycle.
+
+[The construction](research/boundary040/expansion/UNBOUNDED.md)
+finds independent routes and [chooses the two return contacts](research/boundary040/expansion/PERIOD.md)
+so the intervening changes reach one power. With unrestricted
+degrees and no minimality, exceeding the width bound while
+avoiding all powers forces [many small comparisons](research/boundary040/expansion/ALTERNATIVE.md)
+of total degree shortfall at most two, assuming minimum degree
+three in the original graph.
+
+These are written proofs. [Lean checks a placement criterion](Erdos64/Placement.lean)
+for a specified series of simple path alternatives and an
+actual simple return, including the choice of exponent.
+See the [independent verification](verification/research040/README.md)
+and [remaining cases](docs/CONTINUATION.md#after-forcing-placement-at-large-treewidth).
+
 ## Choosing both contacts and changing many lengths at once
 
 [Packet 039](research/boundary039/README.md) advances the
@@ -637,8 +668,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research039/README.md)
-covers 3,047 declarations in 122 proof modules and twenty-nine independent
+The [current verification record](verification/research040/README.md)
+covers 3,061 declarations in 123 proof modules and thirty independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -972,6 +1003,7 @@ python3 scripts/verify_comparator.py --target chain
 python3 scripts/verify_comparator.py --target bridge
 python3 scripts/verify_comparator.py --target crossing
 python3 scripts/verify_comparator.py --target collapse
+python3 scripts/verify_comparator.py --target placement
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -981,7 +1013,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last twenty-nine commands run Lean's sandboxed comparator with the release's bundled
+The last thirty commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1052,7 +1084,10 @@ criterion and the mixed-interval bound.
 The twenty-ninth pair, `CollapseChallenge.lean` and `CollapseSolution.lean`,
 covers the power-length path between contacts, including the cycle
 predicate, deficit and smaller-order bound.
-The proof audit excludes all twenty-nine independent challenges.
+The thirtieth pair, `PlacementChallenge.lean` and `PlacementSolution.lean`,
+covers the subset sums, simple cycle from selected passages and
+automatic choice of a dyadic length.
+The proof audit excludes all thirty independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1070,7 +1105,7 @@ python3 evidence/replay_boundary008.py
 python3 evidence/replay_boundary010.py
 python3 evidence/replay_boundary011.py
 python3 evidence/replay_boundary012.py
-python3 verification/research039/check_records.py
+python3 verification/research040/check_records.py
 python3 evidence/replay_boundary017.py
 python3 evidence/replay_boundary019.py
 python3 evidence/replay_boundary020.py

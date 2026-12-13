@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 040](boundary040/README.md) constructs independent
+  changes and selects the return contacts to reach a power in
+  graphs with sufficient expansion or treewidth. It bounds
+  treewidth in the selected graph with no degree ceiling.
+  Lean checks a placement criterion for paths with an actual return.
 * [Packet 039](boundary039/README.md) selects a region with
   disjoint complete paths on distinct long bridges and combines
   independent route changes in a single cycle for three-edge
