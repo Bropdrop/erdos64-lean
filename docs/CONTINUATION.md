@@ -6,6 +6,49 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After simultaneous extension of four-miss faces
+
+[Packet 025](../research/boundary025/README.md) excludes a whole
+radius-two neighborhood of four-miss ten-cycles. The 214 cores
+reduce to 66 candidates by consistency on neighboring ten-cycles.
+In every one there is a vertex on a neighboring ten-cycle whose
+third edge can occur on no ten-cycle, contradicting the required
+four separate centers. Thus **a face with five or more misses
+is unavoidable** in each component of intersecting ten-cycles.
+The [new global bound](../research/boundary025/charge/README.md)
+is $46U\ge15n$ in any cubic graph of girth ten avoiding 16 and 32.
+
+**Precise remaining proposition in this branch.** Show that a
+finite simple cubic graph of girth ten with no dyadic cycle and
+`OneDeficitBound` at its order cannot have $46U\ge15n$. Equivalently
+for this purpose, it suffices to force **one** radius-two ball
+of faces with at most four misses per face in such a minimum.
+Either statement now contradicts an independently checked lower
+bound. Neither has been deduced from minimality.
+
+**Next use of the new obstruction.** Start at a face with at least
+five misses. Record all six-port [star alternatives](../research/boundary025/surgery/README.md)
+at its centers, with the *same* exterior ports when stars overlap.
+In the case of paired returns on common intervals closing to 17
+and 10 or 18, [the interval argument](../research/boundary025/overlap/PREFIX.md)
+forces a meeting across four distinct endpoints or a second
+meeting after divergence at a common endpoint. Cut at the first
+and last such meetings and test the two reroutings against the
+forbidden totals, checking simplicity. The other cases still
+include higher powers, different return intervals, and disjoint
+cycles satisfying the sums in the star alternative.
+
+The [control family](../research/boundary025/control/README.md)
+refutes an absolute power cutoff for all two-pair repairs under
+only local cubicity. Even simultaneous success of all 384 tests
+does not control the unused degrees. The [Lean endpoint theorem](../ExitChallenge.lean)
+imposes choices also at pairs far from the face. The
+[projection result](../research/boundary025/projection/README.md)
+can avoid one specified odd cycle in every projected interval.
+A useful stronger target is to exclude enough odd cycles at once
+to force a simple projection at **every** possible dyadic length.
+The irregular branch and other girths remain separate issues.
+
 ## After the ten-cycle census and joint path test
 
 [Packet 024](../research/boundary024/README.md) improves the previous

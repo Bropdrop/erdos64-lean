@@ -3,6 +3,14 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 025](boundary025/README.md) forces a ten-cycle with at
+  least five missing turns within two face intersections of every
+  ten-cycle and $46U\ge15n$ globally in cubic girth ten without
+  16- or 32-cycles. It also constrains repairs of a whole star,
+  proves a second meeting is necessary for certain paired paths
+  and lets the binary projection exclude any one prescribed odd
+  cycle. Lean checks two simultaneous endpoint choices without
+  a girth hypothesis under smaller-order minimality.
 * [Packet 024](boundary024/README.md) forces four missing turns
   per ten-cycle and $2861U\ge729n$ globally in a cubic graph of girth
   ten with neither a 16- nor a 32-cycle. Exterior paths force at
