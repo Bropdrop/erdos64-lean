@@ -47,6 +47,16 @@ $1+2+2+3$. See [the calculation](periodic/IRREGULAR.md) and
 
 ## When no partition is given
 
+**Forced decomposition.** [Cycles with attached trees](heptagon/ANCHORS.md)
+uses the extraction and chain bounds below. Every hypothetical failure
+of total degree deficit at most one has a spanning system of disjoint
+cycles with attached trees. The cycles have length $O((\log\log n)^2)$,
+and mean tree depth is $O(\log\log n)$. At maximum degree three
+there is a matching of short paths between a constant fraction of the
+corners for all sufficiently large orders. Its lengths are
+$O(\log\log\log n)$. The exact tree-distance formula gives a sufficient
+test for a simple dyadic lift. The necessary circuit is still missing.
+
 **General sufficient condition.** [Extraction](heptagon/EXTRACTION.md)
 forces long cycles and short connections from an upper bound on
 the number of edges of small induced subgraphs. It applies to graphs
