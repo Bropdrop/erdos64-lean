@@ -46,8 +46,7 @@ arises. The required upper bound remains open.
   There is no dyadic cycle and 34 vertices have degree two.
   [All-pairs minimality](exits/README.md) forces another choice
   of final edge for a specified pair. Any cubic extension of
-  girth ten avoiding 16, 32 and 64 has order at least 1,582
-  after rounding to even order. This bound is specific
+  girth ten avoiding 16, 32 and 64 has order at least 1,666. This bound is specific
   to that example.
 
 ## Other girths and formal scope

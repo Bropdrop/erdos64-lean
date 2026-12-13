@@ -8,12 +8,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "density"))
 from control import graph
 
 RADII = {
-    11: 7, 12: 6, 13: 6, 15: 7, 16: 6, 17: 7, 19: 7, 20: 6, 21: 7,
+    11: 7, 12: 6, 13: 7, 15: 7, 16: 6, 17: 7, 19: 7, 20: 6, 21: 7,
     22: 7, 23: 6, 24: 7, 27: 7, 28: 7, 29: 7, 30: 7, 31: 4, 32: 4,
-    35: 6, 36: 0, 37: 0, 38: 4, 39: 7, 40: 1, 42: 7, 43: 7, 44: 7,
-    45: 7, 46: 0, 47: 4, 48: 4, 49: 3, 50: 0, 51: 6,
+    35: 3, 36: 0, 37: 0, 38: 7, 39: 7, 40: 1, 42: 7, 43: 7, 44: 6,
+    45: 7, 46: 4, 47: 3, 48: 7, 49: 0, 50: 1, 51: 2,
 }
-MINIMUM = [0, 1, 3, 7, 15, 31, 58, 65]
+MINIMUM = [0, 1, 3, 7, 15, 31, 58, 70]
 
 
 def require(condition, subject):
@@ -61,8 +61,7 @@ def main():
             require(any(d+t in forbidden for t in lengths[p, q]), (p, q, d))
             bounds += 1
     size = len(g) + sum(MINIMUM[r] for r in RADII.values())
-    size += size % 2
-    require(size == 1582, size)
+    require(size == 1666, size)
     print("internal (length, last neighbor)", sorted(choices))
     print("pairs", pairs, "forbidden return lengths", bounds)
     print("radii", sorted(Counter(RADII.values()).items()), "minimum order", size)

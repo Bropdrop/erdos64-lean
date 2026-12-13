@@ -71,7 +71,7 @@ leave the example.
 
 **Theorem (computer-assisted).** Every finite simple cubic graph
 of girth ten containing the example and having no cycle of length
-16, 32 or 64 has at least **1,582 vertices**. No minimality is
+16, 32 or 64 has at least **1,666 vertices**. No minimality is
 assumed for this count.
 
 Write $B$ for the example. Its 34 vertices of degree two are
@@ -130,35 +130,47 @@ At most two occupied cells therefore give at most $2\cdot8=16$
 edges. With three occupied cells the bounds are $2,4,4$, and
 with four they are $2,2,2,2$. This proves the claim.
 
-In fact at least seven vertices are needed in level seven. With
-at most four coincidences, level six has at least 28 vertices,
-giving at least $3\cdot28-32-2\cdot16=20$ incidences forward.
-Otherwise there are five coincidences. View each as two leaf
-addresses joined at cost zero. These addresses are distinct on
-each side. A pair of coincidences gives a simple cycle of length
-$16-2(i+j)$ by the two tree paths. Their interiors are in
-layers one through five and the two common leaves are distinct.
-Thus $1\le i+j\le3$. The five first-bit cells counted with
-multiplicity must lie in one row or one column, since opposite
-cells violate the lower bound. No cell contains more than four
-as they must have different second-bit pairs. So two cells in
-that row or column occur.
+Write $m$ for the number of coincidences and $h$ for the number
+of horizontal edges. In fact $h\le16-m$. More than ten horizontal
+edges require exactly two opposite occupied first-bit cells,
+since two in one row or column allow at most eight. In this
+opposite case no horizontal edges share a leaf. A shared leaf
+would put both edges in the same cell with $i+j\ge4+1$.
+This proves the bound since only $16-m$ leaves are free on
+either side.
 
-More than fourteen horizontal edges would require exactly two
-opposite occupied first-bit cells, since two cells in the same
-row or column allow at most eight. At least one of the five
-coincidences lies in an occupied cell. A horizontal edge and a
-coincidence give a simple cycle of length $17-2(i+j)$ by the
-same tree paths. They cannot have the same first two bits on
-both sides, as this would make the length at most nine. Thus
-one smaller cell of capacity two is lost, leaving at most
-fourteen edges after all. This gives at least $49-28=21$
-forward incidences in the five-coincidence case.
+If $m=5$, we also have $h\le10$. View a coincidence as
+two leaf addresses joined at cost zero. A pair of coincidences
+gives a simple cycle of length $16-2(i+j)$ by the two tree paths,
+so $1\le i+j\le3$. Their five address pairs must lie in one row
+or one column of the first-bit table, since opposite cells
+violate the lower bound. No cell contains more than four, as they
+must have different second-bit pairs. Hence both cells in the row
+or column occur. In the opposite case for horizontal edges,
+one horizontal cell therefore has at most $8-5=3$ usable leaves
+on that side. The other has at most $8-1=7$ on the opposite side.
+This proves the claim.
+
+There are $3(32-m)-32-2h=64-3m-2h$ edges forward to level
+seven. Each coincidence has one such edge. Count paths from the
+two level-two roots to level seven, counting each of these $m$
+edges once from **each** branch. This gives $64-2m-2h$ paths.
+Within one branch two paths to the same destination must diverge
+immediately at its root by girth. There can be at most two, and
+each such duplicate gives a different ten-cycle through the two
+forward edges of the root. The five-face bound allows at most
+five duplicates in each branch. Since a level-seven vertex can
+occur in both branches, there are at least
+$$
+                (64-2m-2h-10)/2=27-m-h
+$$
+vertices at level seven. For $m\le4$ this is at least eleven,
+and level six has size at least 28. For $m=5$ it is at least
+twelve, and level six has size 27.
 
 Consequently the lower bounds for radii zero through seven are
-$0,1,3,7,15,31,58,65$. The assigned balls require at least
-1,529 vertices in addition to $B$. This gives 1,581 vertices
-before rounding up to even order by cubicity. This rules out small cubic
+$0,1,3,7,15,31,58,70$. The assigned balls require at least
+1,614 vertices in addition to $B$. This rules out small cubic
 extensions. It does not exclude extensions of arbitrary order.
 
 Run `python3 research/boundary024/exits/check.py` to check the
