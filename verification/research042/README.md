@@ -73,3 +73,23 @@ previously archived packet 024–034 results and hashes from
 [the prior archive](../research035/RECORD.json). For fresh
 runs use the commands in `RECORD.json`. Temporary paths and
 timings vary.
+
+## Written continuation
+
+[Packet 043](../../research/boundary043/README.md) at
+[`2aba0fa`](https://github.com/Bropdrop/erdos64-lean/commit/2aba0fae71cd9b4566693c753a1ec0c73e825eb9)
+adds the argument for independent increases of two on a single
+simple cycle and [all closing intervals](../../research/boundary043/CAPS.md).
+This is a written theorem. The comparison checks the Lean
+placement implication, with its cost bounds still explicit.
+The [small external check](piece043.log) covers only the
+fixed piece used in [two controls](../../research/boundary043/CONTROL.md).
+
+The [initial archive](https://github.com/Bropdrop/erdos64-lean/tree/0b5a44ba162089f3c683211669856fab18ad2d7d/verification/research042)
+preserves the original status texts and hashes. In the
+current record the three status texts and the new packet
+are hashed at the continuation revision. The original
+36 commands and their inputs are unchanged. The new
+entry in `continuation_commands` records the separate
+piece check. Run `python3 -I research/boundary043/check_piece.py`
+to reproduce its output.
