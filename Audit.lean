@@ -99,6 +99,9 @@ import all Erdos64.HalfResidue
 import all Erdos64.DetourRing
 import all Erdos64.OddDescent
 import all Erdos64.SignedDetours
+import all Erdos64.ContactStar
+import all Erdos64.ContactSplit
+import all Erdos64.ContactTriangle
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -370,6 +373,14 @@ is introduced by this audit or by the mathematical modules.
 
 #print Erdos64.DetourRing
 #print Erdos64.DetourRing.arc
+#check Erdos64.contact_star_path
+#print axioms Erdos64.contact_star_path
+#check Erdos64.contact_split_paths
+#print axioms Erdos64.contact_split_paths
+#check Erdos64.triangle_contact_pair
+#print axioms Erdos64.triangle_contact_pair
+#check Erdos64.triangle_contact_at
+#print axioms Erdos64.triangle_contact_at
 #check Erdos64.dyadic_subset
 #print axioms Erdos64.dyadic_subset
 #check Erdos64.full_residues
@@ -583,7 +594,10 @@ run_cmd do
     `Erdos64.HalfResidue,
     `Erdos64.DetourRing,
     `Erdos64.OddDescent,
-    `Erdos64.SignedDetours]
+    `Erdos64.SignedDetours,
+    `Erdos64.ContactStar,
+    `Erdos64.ContactSplit,
+    `Erdos64.ContactTriangle]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

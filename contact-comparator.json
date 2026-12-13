@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ContactChallenge",
+  "solution_module": "ContactSolution",
+  "theorem_names": [
+    "Erdos64.contact_star_path",
+    "Erdos64.contact_split_paths",
+    "Erdos64.triangle_contact_pair",
+    "Erdos64.triangle_contact_at"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

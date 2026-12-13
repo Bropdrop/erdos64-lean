@@ -85,3 +85,6 @@ public import Erdos64.HalfResidue
 public import Erdos64.DetourRing
 public import Erdos64.OddDescent
 public import Erdos64.SignedDetours
+public import Erdos64.ContactStar
+public import Erdos64.ContactSplit
+public import Erdos64.ContactTriangle
