@@ -13,7 +13,7 @@ CHECKS = [
     "segments/check.py", "squares/check.py", "medium/doubles.py",
     "medium/signatures.py", "chains/spans.py", "short/check.py",
     "flexible/check.py", "higher/check.py", "all_e/check.py",
-    "doubles/classify.py", "medium/profiles.py",
+    "doubles/classify.py", "medium/profiles.py", "chains/four.py",
 ]
 HELPERS = {"pieces.py", "all_e/test.cpp", "doubles/scan.cpp", "flexible/rows.py",
            "flexible/triangles.cpp", "higher/squares.cpp", "medium/segments.cpp",

@@ -212,9 +212,18 @@ links. On a ring the interval must omit at least two faces.
 This limits possible extra meetings. It does not exclude long
 paths or rings.
 
+For any four consecutive faces the first and last are disjoint
+unless they form the ends of a [four-face path component whose ends meet](chains/four.md).
+Write $C$ for the number of these components. Each of the $C$
+pieces forces six distinct neighbors among isolated faces and
+isolated pairs. No such neighbor is used by two pieces. Thus
+$F_0+T\ge6C$ and the total number of faces is at least $13C$.
+The proof uses actual disjoint returns summing to 24 on an
+exterior ten-cycle to prevent reuse.
+
 ## Verification
 
-Run `python3 evidence/replay_boundary031.py` for eleven external
+Run `python3 evidence/replay_boundary031.py` for twelve external
 checks, with a C++17 compiler supporting 128-bit unsigned
 integers. The linked proofs give their enumeration universes
 and reductions. The [record](../../verification/research031/README.md)
