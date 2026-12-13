@@ -23,7 +23,7 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "verification/boundary027.json")
     args = parser.parse_args()
     checks = ["projection/check.py", "pair/check.py", "clusters/check.py",
-              "ports/check.py", "isolated/check.py", "tail/check.py"]
+              "ports/check.py", "isolated/check.py", "tail/check.py", "rim/check.py"]
     if set(checks) != {str(p.relative_to(DIR)) for p in DIR.rglob("*.py")}:
         raise SystemExit("Unexpected packet 027 inventory")
     hashes = sources()
@@ -38,7 +38,7 @@ def main():
             print(result.stdout)
     passed = all(row["exit_code"] == 0 for row in rows) and hashes == sources()
     report = dict(passed=passed, lean_checked=False, graph_classification=False,
-                  scope="Alternating ten-cycles with at least three shared slots per face",
+                  scope="Three alternating shared slots per face and cubic ten-cycle edge covers",
                   source_sha256=hashes, commands=rows)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")

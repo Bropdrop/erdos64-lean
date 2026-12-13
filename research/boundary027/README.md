@@ -13,6 +13,11 @@ simple ten-cycles, called faces. Assume the following.
 Then the union of the faces contains a **simple cycle of length
 $2^k$ for some integer $k\ge2$**.
 
+**Cubic consequence.** A nonempty finite simple cubic graph of
+girth ten has a dyadic cycle whenever a selection of ten-cycles
+covers every edge once or twice. The [rim lemma](rim/README.md)
+removes the previous perfect-matching hypothesis.
+
 There is no restriction on triangles, girth, orientability, ambient
 degrees or order. The three neighbors are neighbors in the face
 intersection graph $H$. This degree hypothesis does not follow
