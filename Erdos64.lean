@@ -80,3 +80,8 @@ public import Erdos64.ParityTrim
 public import Erdos64.ParityDegree
 public import Erdos64.ParityLift
 public import Erdos64.ParityReduction
+public import Erdos64.DyadicSubset
+public import Erdos64.HalfResidue
+public import Erdos64.DetourRing
+public import Erdos64.OddDescent
+public import Erdos64.SignedDetours

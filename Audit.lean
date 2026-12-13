@@ -94,6 +94,11 @@ import all Erdos64.ParityTrim
 import all Erdos64.ParityDegree
 import all Erdos64.ParityLift
 import all Erdos64.ParityReduction
+import all Erdos64.DyadicSubset
+import all Erdos64.HalfResidue
+import all Erdos64.DetourRing
+import all Erdos64.OddDescent
+import all Erdos64.SignedDetours
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -363,6 +368,31 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.parity_terminal_path
 #print axioms Erdos64.parity_terminal_path
 
+#print Erdos64.DetourRing
+#print Erdos64.DetourRing.arc
+#check Erdos64.dyadic_subset
+#print axioms Erdos64.dyadic_subset
+#check Erdos64.full_residues
+#print axioms Erdos64.full_residues
+#check Erdos64.half_residue
+#print axioms Erdos64.half_residue
+#check Erdos64.DetourRing.realize
+#print axioms Erdos64.DetourRing.realize
+#check Erdos64.dyadic_of_small_factor
+#print axioms Erdos64.dyadic_of_small_factor
+#check Erdos64.DetourRing.choose_arcs
+#print axioms Erdos64.DetourRing.choose_arcs
+#check Erdos64.DetourRing.descend
+#print axioms Erdos64.DetourRing.descend
+#check Erdos64.DetourRing.three
+#print axioms Erdos64.DetourRing.three
+#check Erdos64.DetourRing.raise_power
+#print axioms Erdos64.DetourRing.raise_power
+#check Erdos64.DetourRing.three_or_double
+#print axioms Erdos64.DetourRing.three_or_double
+#check Erdos64.DetourRing.force
+#print axioms Erdos64.DetourRing.force
+
 #print Erdos64.TurnExpansion
 #print Erdos64.DetourExpansion
 #print Erdos64.TriangleFibers
@@ -548,7 +578,12 @@ run_cmd do
     `Erdos64.ParityTrim,
     `Erdos64.ParityDegree,
     `Erdos64.ParityLift,
-    `Erdos64.ParityReduction]
+    `Erdos64.ParityReduction,
+    `Erdos64.DyadicSubset,
+    `Erdos64.HalfResidue,
+    `Erdos64.DetourRing,
+    `Erdos64.OddDescent,
+    `Erdos64.SignedDetours]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

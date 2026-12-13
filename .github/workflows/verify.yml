@@ -42,6 +42,8 @@ jobs:
         run: python3 scripts/verify_comparator.py --target route
       - name: Compare the parity reduction and terminal path with both external kernels
         run: python3 scripts/verify_comparator.py --target parity
+      - name: Compare the weighted descent and signed detours with both external kernels
+        run: python3 scripts/verify_comparator.py --target descent
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
