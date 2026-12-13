@@ -9,6 +9,45 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Forcing cycles and terminal paths
+
+**Lean theorem.** Every finite nonempty simple graph with a partition
+into pentagons and total degree deficit $\sum_v (3-d(v))_+\le1$ contains
+a simple cycle of length $2^k$ for some $k\ge2$. Degrees are unbounded.
+If deleting $r$ leaves no such cycle, two distinct neighbors of $r$
+are joined in the deletion by a simple path of length $2^k-2$.
+[The proof](Erdos64/PentagonCover.lean) requires no smaller-order
+assumption. Even a [linked collection](research/boundary010/periodic/BUNDLES.md)
+of pentagons can suffice without covering the whole graph.
+
+**When no partition is given.** A [written decomposition theorem](research/boundary010/heptagon/ANCHORS.md)
+forces every hypothetical counterexample to have a spanning set of
+disjoint cycles with trees attached. The cycles have lengths
+$O((\log\log n)^2)$ and mean attachment depth is $O(\log\log n)$.
+At maximum degree three, for sufficiently large orders a constant
+fraction of the cycle vertices can be paired by disjoint paths of
+length $O(\log\log\log n)$. Forcing a dyadic sum of actual lengths
+remains open.
+
+The [written extraction theorem](research/boundary010/heptagon/EXTRACTION.md)
+builds the required cycles and links from an upper bound on the edges
+of small induced subgraphs. It allows sparse cuts, arbitrary degrees
+and no prescribed girth. In particular a sufficiently large
+counterexample in the cubic terminal case requires disjoint regions
+of polylogarithmic size with excess edges, covering
+$\Omega(n/\log\log n)$ vertices. Its numerical constants are large.
+
+[Packet 010](research/boundary010/README.md) also gives written proofs
+for cubic graphs with every vertex on a pentagon, and cubic graphs
+of girth at least six with every edge on a hexagon. The
+[matching argument](research/boundary010/patch/MATCHINGS.md) gives one
+choice against all single-path witnesses under a port-pair bound.
+Several disjoint paths can still witness the same repair.
+
+The [current verification record](verification/research011/README.md)
+covers 2,322 declarations in 86 proof modules and seven independent
+comparisons. See [the remaining obstruction](docs/CONTINUATION.md#continuation-after-the-pentagon-theorem).
+
 ## When minimality forces the missing terminal path
 
 Let $B$ have total degree deficit at most one, and suppose every
@@ -31,9 +70,7 @@ high vertices are at distance at least four. In the cubic case a
 requires at least seven vertices outside triangles.
 The triangle-free case remains open.
 
-The [current checks](verification/research010/README.md) cover 1,912
-declarations in 71 proof modules and six independent comparisons. See
-[the continuation record](docs/CONTINUATION.md#continuation-after-terminal-transfer).
+See the [earlier transfer checks](verification/research010/README.md).
 
 ## One selection against all witnesses
 
@@ -245,6 +282,7 @@ python3 scripts/verify_comparator.py --target contraction
 python3 scripts/verify_comparator.py --target paths
 python3 scripts/verify_comparator.py --target residual
 python3 scripts/verify_comparator.py --target transfer
+python3 scripts/verify_comparator.py --target pentagon
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -254,7 +292,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last six commands run Lean's sandboxed comparator with the release's bundled
+The last seven commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -276,7 +314,9 @@ both path invariants and terminal completion. The fifth pair is
 `ResidualChallenge.lean` and `ResidualSolution.lean`, covering five
 selection and deletion results. The sixth pair, `TransferChallenge.lean`
 and `TransferSolution.lean`, covers exact doubling, triangle reduction
-and terminal paths. The proof audit excludes all six independent challenges.
+and terminal paths. The seventh pair, `PentagonChallenge.lean` and
+`PentagonSolution.lean`, covers the linked collection, spanning partition
+and terminal path. The proof audit excludes all seven independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -291,7 +331,8 @@ python3 evidence/replay_boundary005.py --full
 python3 evidence/replay_boundary006.py --rebuild
 python3 evidence/replay_boundary007.py --full
 python3 evidence/replay_boundary008.py
-python3 verification/research010/check_records.py
+python3 evidence/replay_boundary010.py
+python3 verification/research011/check_records.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -303,6 +344,7 @@ for checkpoint options. Packet 006 regenerates the new matching and
 density certificates and checks their bytes. Packet 007 checks the
 path controls and generates and verifies both cap-44 proof streams.
 Packet 008 checks two specific graphs and 77,824 small systems of equations.
+Packet 010 reruns eight local and arithmetic checks for the written proofs.
 Python 3 and a C++17 compiler are required.
 
 ## Research and provenance

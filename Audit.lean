@@ -71,6 +71,21 @@ import all Erdos64.DetourExpansion
 import all Erdos64.TriangleDegree
 import all Erdos64.TerminalOpening
 import all Erdos64.TriangleReduction
+import all Erdos64.VariableRing
+import all Erdos64.PentagonArcs
+import all Erdos64.PentagonSum
+import all Erdos64.PentagonExpansion
+import all Erdos64.PentagonFactor
+import all Erdos64.PentagonTrace
+import all Erdos64.PeriodicCount
+import all Erdos64.PeriodicSum
+import all Erdos64.ThirdSum
+import all Erdos64.TraceSuffix
+import all Erdos64.BundleSquare
+import all Erdos64.NoTwo
+import all Erdos64.NearExit
+import all Erdos64.FarExit
+import all Erdos64.PentagonCover
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -289,6 +304,31 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.Separator.terminals_separated
 #print axioms Erdos64.Separator.complete_connected
 #check Erdos64.path_invariants
+#print Erdos64.pentagonNear
+#print Erdos64.PentagonSystem
+#print Erdos64.PentagonRun
+#print Erdos64.PentagonTrace
+#check Erdos64.VariableRing.exists_isCycle_of_sum
+#print axioms Erdos64.VariableRing.exists_isCycle_of_sum
+#check Erdos64.PentagonRun.scaled
+#print axioms Erdos64.PentagonRun.scaled
+#check Erdos64.third_weights
+#print axioms Erdos64.third_weights
+#check Erdos64.PentagonTrace.bad
+#print axioms Erdos64.PentagonTrace.bad
+#check Erdos64.PentagonTrace.no_two
+#print axioms Erdos64.PentagonTrace.no_two
+#check Erdos64.PentagonTrace.forced_far
+#print axioms Erdos64.PentagonTrace.forced_far
+#check Erdos64.PentagonTrace.far_exit
+#print axioms Erdos64.PentagonTrace.far_exit
+#check Erdos64.PentagonSystem.linked
+#print axioms Erdos64.PentagonSystem.linked
+#check Erdos64.pentagon_cover
+#print axioms Erdos64.pentagon_cover
+#check Erdos64.pentagon_terminal_path
+#print axioms Erdos64.pentagon_terminal_path
+
 #print Erdos64.TurnExpansion
 #print Erdos64.DetourExpansion
 #print Erdos64.TriangleFibers
@@ -451,7 +491,22 @@ run_cmd do
     `Erdos64.DetourExpansion,
     `Erdos64.TriangleDegree,
     `Erdos64.TerminalOpening,
-    `Erdos64.TriangleReduction]
+    `Erdos64.TriangleReduction,
+    `Erdos64.VariableRing,
+    `Erdos64.PentagonArcs,
+    `Erdos64.PentagonSum,
+    `Erdos64.PentagonExpansion,
+    `Erdos64.PentagonFactor,
+    `Erdos64.PentagonTrace,
+    `Erdos64.PeriodicCount,
+    `Erdos64.PeriodicSum,
+    `Erdos64.ThirdSum,
+    `Erdos64.TraceSuffix,
+    `Erdos64.BundleSquare,
+    `Erdos64.NoTwo,
+    `Erdos64.NearExit,
+    `Erdos64.FarExit,
+    `Erdos64.PentagonCover]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
