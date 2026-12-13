@@ -4,7 +4,7 @@
 [537b60e](https://github.com/Bropdrop/erdos64-lean/commit/537b60eee1d4c09b3af030b81ee5104fbb321193).
 The [proof commit](https://github.com/Bropdrop/erdos64-lean/commit/7b439ac3a38d423e36c858a1c6abb3012a378a7b)
 contains the exact 113 inputs shared by the local Lean run and all seven
-comparisons. The [packet commit](https://github.com/Bropdrop/erdos64-lean/commit/2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce)
+comparisons. The [packet commit](https://github.com/Bropdrop/erdos64-lean/commit/bf68fdeb8178e8989a89d59d4fdbd17afc1b0160)
 also includes the written results. The receipts and status files were
 added afterward. Run `python3 verification/research011/check_records.py`
 to compare the active files against these receipts and rerun the
@@ -61,8 +61,9 @@ default kernel, NanoDa and con-ron accepted each solution.
 [007](boundary007.json), [008](boundary008.json), the
 [quotient enumeration](quotients.log) and [010](boundary010.json)
 passed. The latest packet checks eight finite steps in written proofs.
-The [extraction theorem](../../research/boundary010/heptagon/EXTRACTION.md)
-and [forced subdivisions](../../research/boundary010/heptagon/CORES.md)
+The [extraction theorem](../../research/boundary010/heptagon/EXTRACTION.md),
+[forced subdivisions](../../research/boundary010/heptagon/CORES.md)
+and [spanning decomposition](../../research/boundary010/heptagon/ANCHORS.md)
 are mathematical arguments outside the Lean audit. They rely on the
 length and parity proof for many linked cycles. The replay pins the
 texts and reruns the scripts. It does not certify the written

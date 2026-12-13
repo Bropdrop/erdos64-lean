@@ -20,7 +20,16 @@ are joined in the deletion by a simple path of length $2^k-2$.
 assumption. Even a [linked collection](research/boundary010/periodic/BUNDLES.md)
 of pentagons can suffice without covering the whole graph.
 
-**When no partition is given.** The [written extraction theorem](research/boundary010/heptagon/EXTRACTION.md)
+**When no partition is given.** A [written decomposition theorem](research/boundary010/heptagon/ANCHORS.md)
+forces every hypothetical counterexample to have a spanning set of
+disjoint cycles with trees attached. The cycles have lengths
+$O((\log\log n)^2)$ and mean attachment depth is $O(\log\log n)$.
+At maximum degree three, for sufficiently large orders a constant
+fraction of the cycle vertices can be paired by disjoint paths of
+length $O(\log\log\log n)$. Forcing a dyadic sum of actual lengths
+remains open.
+
+The [written extraction theorem](research/boundary010/heptagon/EXTRACTION.md)
 builds the required cycles and links from an upper bound on the edges
 of small induced subgraphs. It allows sparse cuts, arbitrary degrees
 and no prescribed girth. In particular a sufficiently large

@@ -3,7 +3,7 @@
   "branch": "research/triangle-free",
   "baseline": "537b60eee1d4c09b3af030b81ee5104fbb321193",
   "proof_sources": "7b439ac3a38d423e36c858a1c6abb3012a378a7b",
-  "packet_sources": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce",
+  "packet_sources": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160",
   "full_erdos64_solution": false,
   "commands": [
     {
@@ -49,47 +49,47 @@
     {
       "command": "python3 evidence/verify_preservation.py",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     },
     {
       "command": "python3 evidence/replay_boundary004.py --output /tmp/b10-check/replay004.json",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     },
     {
       "command": "python3 evidence/replay_boundary005.py --full --k4-cache /tmp/thirteen-certs --bipartite-checkpoint /tmp/erdos-packing --output /tmp/b10-check/boundary005.json",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     },
     {
       "command": "python3 evidence/replay_boundary006.py --rebuild --output /tmp/b10-check/boundary006.json",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     },
     {
       "command": "python3 evidence/replay_boundary007.py --full --checkpoint /tmp/termpack --output /tmp/b10-check/boundary007.json",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     },
     {
       "command": "python3 evidence/replay_boundary008.py --output /tmp/b10-check/boundary008.json",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     },
     {
       "command": "python3 verification/research009/check_quotients.py",
       "exit_code": 0,
-      "input_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce",
+      "input_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160",
       "checker_sha256": "f661984096414ef145f452e32d3f348f571b66d76616f1bd7035eb959bed7ab2"
     },
     {
       "command": "python3 evidence/replay_boundary010.py --output /tmp/b10-check/boundary010.json",
       "exit_code": 0,
-      "source_commit": "2478b7a8eec4046d9d3ac69d02ca382d02e4f3ce"
+      "source_commit": "bf68fdeb8178e8989a89d59d4fdbd17afc1b0160"
     }
   ],
   "log_and_report_sha256": {
-    "README.md": "745bd9190f4cccf1238d718cb771d9b1c4ef98b993d867e4f8c6d308ce9ef908",
+    "README.md": "e9c54a5894cd1e5eee6338c2b827bc6c945291c40678acc1c3673dda8a14334d",
     "affine-comparator-result.json": "f1a8ce46a9bdcf5b96baac076e6e6fc70f429ee32c88e5b76760261fe966e6e6",
     "affine-comparator.log": "340f7921ce6391c48fc2290bf17611bd6cb4808ec5440a4b1373f7f5a4fc589f",
     "axiom-audit.log": "d83da401ede4d72f804f79d30de4882b8a728ebb928256855770a7e58a2e8bc0",
@@ -97,7 +97,7 @@
     "boundary006.json": "fbf9a0dd40098006cc85870d09cfe1aae101efed3a532b87ba76475ae5eb25c0",
     "boundary007.json": "c4aa6b64c71a5ad57281dba04a1e77bea5ea50b8bf38efc7efcd9391de6ea7ff",
     "boundary008.json": "383ec474eeee5b4a4deec7cdcfa8eaa1f52a2cf061ae3ffbb5f37e77223f272a",
-    "boundary010.json": "5a8032bac0d694386faea49b77e0dce556898e6086a22810464e3fbfd8e5e9df",
+    "boundary010.json": "6c65cace9bfbd89a50e49430036f2ed0726a6ac1eae18e5359654737f82a26ec",
     "check_records.py": "0cb40ad08ca4cbf540a2043bd236f124428bb1d05796619691c806bdfa8961eb",
     "comparator-result.json": "f1926ab92b182e60e4aebe1a95a56b0c6404fa55185bcca26638551c729aa6bd",
     "comparator.log": "7d32263e7c06ec6473cd85841beae23c125ae259e59e56cf6b8fb861e0f53526",
@@ -138,8 +138,8 @@
     "research/boundary009/blocks/README.md": "5cacace0e0fc05fac00335497a86c7b241092c178f32ad89176bf3efaaa57159",
     "research/boundary009/global/README.md": "caae0b6c57a780ff4eac9cad47e721fa3201301522c998a09528d25f76165e58",
     "research/boundary009/hexagon/README.md": "f4b443823be7fe10c1778a7c2939e41447a89497cbf98fffb8b510d01fc546a4",
-    "README.md": "c2cb6995bdedf60ba2c7b541361a09e92940638fec4d93e3b39c7d74857e5315",
-    "RESULTS.json": "bd60f1bdb1b017f904e82dc9d8610eb2bbd9386dd2ffcf31fea810a16b8ad0a3",
-    "docs/CONTINUATION.md": "d712c5f5993243c2ef2300c792f4bb6f6000401ca1f838a72ccc8d50ea245dca"
+    "README.md": "d6f8435f17bde81328b5719ee1069f0bc29c52b808645686ef38095b09f813a6",
+    "RESULTS.json": "41f46337d277971e744c12f10abd762b601790274dd9d1acaff3236a8634701e",
+    "docs/CONTINUATION.md": "ce8aca2af84d344a11600cdbd7a0242da413730b3ad32b4d4e6bb511983228af"
   }
 }

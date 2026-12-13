@@ -5,7 +5,8 @@
   "scope": "Local path extensions, cycle switches, routes, and arithmetic only",
   "source_sha256": {
     "evidence/replay_boundary010.py": "e4240761b4eac343c0054fcd9baa26b4767d5424db9b4e8456073b5b887a555c",
-    "research/boundary010/README.md": "1d7134d2fd160ae1ef08f2f1efe3eae4d2305a00c969a7b930dc463add54219e",
+    "research/boundary010/README.md": "7372ed1cd925302d8752f961a82695797fa23cecf80debce3c4b30f3bbd59ac7",
+    "research/boundary010/heptagon/ANCHORS.md": "a2cdd7259b3da11e63c684ad3c858353b2340b9bfb7b4cab468988fe7d34dab5",
     "research/boundary010/heptagon/CORES.md": "c43ea1f8418b22616d6db62e90d70729938fc87cdbe813580a7ff7c52ae5269b",
     "research/boundary010/heptagon/EXPANSION.md": "7d93fe26bc5e053e25dff86ea4609c5125cf3f3c95ed49c3940025c803fb6c1e",
     "research/boundary010/heptagon/EXTRACTION.md": "b22b2ae4d609e0f39ee1758b3ba4fff6488c542341a7734e84f24fdfc7b5770e",

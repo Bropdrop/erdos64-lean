@@ -38,7 +38,31 @@ show that version was vacuous. The revised linear allowance is
 [attained by typical cubic graphs](../research/boundary010/heptagon/NONVACUOUS.md).
 The constants do not settle all orders below that asymptotic regime.
 
-**Next structural step.** [Minimal violations](../research/boundary010/heptagon/CORES.md)
+**Forced spanning decomposition.** [Cycles with attached trees](../research/boundary010/heptagon/ANCHORS.md)
+now constructs a spanning subgraph in every hypothetical failure,
+including irregular R. With $n$ vertices, each cycle has length
+$O((\log\log n)^2)$ and the mean attachment depth is $O(\log\log n)$.
+For sufficiently large subcubic failures a constant fraction of the
+corners admit pairwise disjoint links of length $O(\log\log\log n)$.
+Use the matching or the simultaneous bounded-indegree choice in that
+proof. The matching is among roots of trees. Its role differs from
+the simultaneous contraction test on edges of the terminal graph.
+
+**Next sufficient step.** Record all edges between distinct trees.
+Find a circuit on $m$ distinct roots (two parallel edges are allowed)
+such that $m+\sum_i d_{T_i}(x_i,y_i)=2^k$, $k\ge2$, using the
+actual entry and exit vertices in each tree. This gives a simple
+cycle in the original graph, hence the required terminal path if the
+root deletion is dyadic-free. The sum of the two depths overcounts
+when their paths to the root overlap. A shortest-first packing limits
+links within a cycle and between comparable cycles. The existing
+selection does not ensure enough different destinations on a common
+length scale. A useful next test is to account for links between
+different scales using the spacing inequality in the decomposition
+proof. The irregular case still requires control of links at roots
+with several children.
+
+**Small dense regions.** [Minimal violations](../research/boundary010/heptagon/CORES.md)
 already give connected induced subdivisions with chain lengths
 $O(\log\log n)$ in every sufficiently large failure. Each component
 in the terminal graph has at least two degree-two vertices. In the

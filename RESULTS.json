@@ -24,7 +24,8 @@
     "Marking at hexagons, block shortening, residual row and matching identities",
     "Applications to overlapping triangles, cubic uncovered vertices and further terminal and hexagon restrictions",
     "Overlapping pentagons, hexagon and heptagon results, ball repairs and cut obstructions in packet 010",
-    "Extraction and packing from local edge counts without supplied blocks"
+    "Extraction and packing from local edge counts without supplied blocks",
+    "Forced short cycles with attached trees, exact weighted lifting and the matching of short links"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -368,5 +369,6 @@
   "residual_baseline": "1a73b028732da0409b1cf7c3541fbcebd7db024a",
   "transfer_baseline": "3bb8f9ca73dd979917e512544d21da951228d294",
   "pentagon_baseline": "537b60eee1d4c09b3af030b81ee5104fbb321193",
-  "written_extraction": "research/boundary010/heptagon/EXTRACTION.md"
+  "written_extraction": "research/boundary010/heptagon/EXTRACTION.md",
+  "written_decomposition": "research/boundary010/heptagon/ANCHORS.md"
 }
