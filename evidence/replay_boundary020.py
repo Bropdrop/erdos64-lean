@@ -8,7 +8,8 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "research" / "boundary020"
-CHECKS = ("control/check.py", "four/check.py", "four/small.py")
+CHECKS = ("control/check.py", "four/check.py", "four/small.py",
+          "four/words.py", "four/seventeen.py")
 
 
 def digest(path):
@@ -44,7 +45,7 @@ def main():
             print(result.stdout)
     passed = all(row["exit_code"] == 0 for row in rows) and hashes == sources()
     report = dict(passed=passed, lean_checked=False, graph_classification=False,
-                  scope="Paired pentagon controls and finite degree cases for four assigned positions",
+                  scope="Pentagon controls, degree cases and individual straight circuits through 16 links",
                   source_sha256=hashes, commands=rows)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")

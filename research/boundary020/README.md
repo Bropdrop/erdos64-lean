@@ -53,7 +53,17 @@ Different circuits may share arbitrarily many blocks. In a failure,
 or two far turns. Two meetings force even circuit lengths with sum
 10 modulo 16.
 
-The key is an actual lift even through a pentagon visited twice.
+[One self-repeating circuit of at most 16 links](four/WORDS.md)
+also suffices. The finite check treats the alternating visits.
+[Nonalternating visits](four/PENDANT.md) admit a direct proof
+by rejoining disjoint sets of leaves. The threshold is sharp if
+one only uses the links of the single circuit. The 17-link
+example has degree-two vertices and does not fill four positions
+everywhere. At any length, a [simple near path](four/PATH.md)
+edge-disjoint from a simple near ring meets it at most twice.
+
+The key to the switching proof is an actual lift even through
+a pentagon visited twice.
 Select a connected set of $r$ circuits of total length $N$ in links,
 touching $e$ pentagons twice. Switch the pairs on a spanning tree.
 This gives simple cycles of all lengths

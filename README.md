@@ -26,6 +26,8 @@ under explicit spacing or girth conditions. A separate
 allows one missing position on **every** pentagon for a simple
 graph of two-edge links with disjoint interiors when each prescribed
 circuit visits distinct pentagons. Different circuits may meet repeatedly.
+[The conclusion also holds](research/boundary020/four/WORDS.md)
+with self-repetitions if every circuit has at most 16 links.
 [Two Lean theorems](TurnChallenge.lean) verify the exact arithmetic
 and simple-cycle lift for a given ring. The arguments producing the
 rings are written proofs, with finite checks for the switching theorem.

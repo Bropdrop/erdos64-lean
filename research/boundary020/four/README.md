@@ -36,9 +36,15 @@ itself is simple.
    uses the short-ring and star calculations below and the
    [double-pair check](small.py).
 
-The [local result](REPEATS.md) also covers some circuits visiting
-both pairs at a single pentagon. Removing the restriction on such
-visits in general remains open here.
+**Extension to repeated visits.** A [short repeated circuit](WORDS.md)
+of at most 16 links forces a dyadic cycle by itself. Thus the
+conclusion also holds if all circuits have length at most 16,
+allowing arbitrary repetitions. A 17-link control shows the limit
+of using a single circuit in isolation. The [contact bound](PATH.md)
+rules out three crossings of a near ring by an edge-disjoint
+simple near path. The [local result](REPEATS.md) covers further
+cases with arbitrarily long circuits. The full problem with
+self-repetitions remains open here.
 
 ## Proof for simple intersection graphs
 

@@ -28,7 +28,13 @@ $3N+r-1+3k$ for $0\le k\le N-2e$. The [switching theorem](../research/boundary02
 settles every case where each circuit visits distinct pentagons,
 including repeated meetings between different circuits. Even in
 the remaining graphs, two individually simple circuits can meet
-at most twice in a failure. A center meeting five
+at most twice in a failure. A [simple near path](../research/boundary020/four/PATH.md)
+edge-disjoint from a near ring also meets it at most twice.
+[Every repeated circuit](../research/boundary020/four/WORDS.md) in
+a failure needs at least 17 links. At equality the nonalternating
+case forces a central five-ring with two six-ring leaves. Their
+isolated union fails, so use the other straight pairs at the 13
+singly visited blocks to force a joint witness. A center meeting five
 other circuits with lengths and multiplicities in the stated
 range is already excluded. When $N=2e$ the progression is a
 singleton. Look for a partial traversal of a repeated circuit
