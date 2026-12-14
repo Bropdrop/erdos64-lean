@@ -9,6 +9,35 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## When disjoint paths force a power
+
+[Packet 044](research/boundary044/README.md) proves a new
+restricted result on paper. Fix $\epsilon>0$ and a maximum
+degree bound. In any sufficiently large **3-connected** graph,
+vertex-disjoint simple paths of sufficiently large minimum
+length covering at least $\epsilon n$ vertices force a simple
+power-of-two cycle. A spanning path suffices.
+
+For **planar** 3-connected graphs the degree bound drops out.
+Under the path hypothesis there are [linearly many edge-disjoint
+dyadic cycles of bounded length](research/boundary044/planar/SHORT.md).
+This also holds for each fixed $s\ge2$ without the path
+hypothesis if every three-vertex cut leaves a component of
+order below $s$. The bounds are non-effective.
+
+The proof [forces cheap travel and bounded closing paths](research/boundary044/speed/PAIR.md)
+for repeated contacts with a second path. When contacts spread
+out, it [lifts a cycle through disjoint adjustable paths](research/boundary044/speed/BLOCKS.md).
+[Lean](Erdos64/BlockCosts.lean) checks the exact length selection
+and the consequence given simple-cycle realization. The structural
+argument is written mathematics. See the [verification record](verification/research044/README.md).
+
+The [selected graphs from the general reduction](research/boundary044/speed/HUBS.md)
+satisfy the path obstruction even with unbounded degrees. If
+their orders grow, every sublinear number of disjoint paths
+covers a vanishing fraction of vertices. This leaves the
+[case of sparse path packings and the finite-order gap](docs/CONTINUATION.md#after-the-path-packing-theorem).
+
 ## Independent increases of two on actual cycles
 
 [Packet 043](research/boundary043/README.md) resolves the
@@ -763,8 +792,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research042/README.md)
-covers 3,109 declarations in 125 proof modules and 32 independent
+The [current verification record](verification/research044/README.md)
+covers 3,122 declarations in 126 proof modules and 33 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1101,6 +1130,7 @@ python3 scripts/verify_comparator.py --target collapse
 python3 scripts/verify_comparator.py --target placement
 python3 scripts/verify_comparator.py --target boundary
 python3 scripts/verify_comparator.py --target cap
+python3 scripts/verify_comparator.py --target block
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1110,7 +1140,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 32 commands run Lean's sandboxed comparator with the release's bundled
+The last 33 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1190,7 +1220,10 @@ the cycle predicate, deficit and smaller-order assumption.
 The thirty-second pair, `CapChallenge.lean` and `CapSolution.lean`,
 covers the two possible powers for the closing positions and
 the graph application under the specified cycle hypotheses.
-The proof audit excludes all 32 independent challenges.
+The thirty-third pair, `BlockChallenge.lean` and `BlockSolution.lean`,
+covers exact connector sums and their graph application under
+simple-cycle realization, including two parallel connectors.
+The proof audit excludes all 33 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.

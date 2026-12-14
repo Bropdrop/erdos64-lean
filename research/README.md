@@ -3,6 +3,13 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 044](boundary044/README.md) forces a dyadic cycle from
+  a positive fraction of vertices covered by long disjoint
+  paths in the large 3-connected bounded-degree setting.
+  It handles planar graphs and the selected graphs of the
+  general reduction with unrestricted degrees. Repeated
+  contacts force short closing paths at bounded mean travel.
+  Dispersed contacts give a separate lifting argument.
 * [Packet 043](boundary043/README.md) forces any fixed
   number of independent two-edge increases on simple
   cycles, through almost every prescribed edge or turn

@@ -1,10 +1,72 @@
-# Continuation record, 13 December 2026
+# Continuation record, 14 December 2026
 
 **Open here.** For every nonempty finite simple graph $G$ of minimum
 degree at least three, does some vertex $v$ have a Mathlib walk from $v$
 to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
+
+## After the path-packing theorem
+
+[Packet 044](../research/boundary044/README.md) starts at
+`a6af468e6940e836d37dfe930c01beba4fceb681`. The cost problem
+from packet 043 is now resolved on a stationary path with
+positive-frequency contacts to a fixed second path. The
+[ordered construction](../research/boundary044/speed/PAIR.md)
+has bounded mean travel and **all** its closing costs bounded.
+If contacts are spread across many paths, a [second
+construction](../research/boundary044/speed/BLOCKS.md)
+lifts a cycle of $h$ connectors to an actual simple cycle
+of length $hP$ at a common power $P$. The [Lean target](../BlockChallenge.lean)
+formalizes the arithmetic and conditional graph consequence.
+See [exact scope and checks](../verification/research044/README.md).
+
+**What this rules out.** In growing dyadic-free sequences in
+the [selected class](../research/boundary044/speed/HUBS.md)
+of packets 039 and 041, every $o(n)$ vertex-disjoint paths
+cover $o(n)$ vertices. This conclusion handles unbounded
+degrees. After deleting the high-degree vertices the
+[stationary mark lemma](../research/boundary044/speed/MARKS.md)
+excludes an entire component containing both a typical path
+and any former neighbor of the deleted vertices.
+
+**What fails.** [Cubic 3-connected examples](../research/boundary044/tests/README.md)
+admit arbitrarily many ordered sections but force quadratic
+total travel on every long run. [Others](../research/boundary044/tests/SPARSE.md)
+exclude all positive-density packings by long paths, even
+when any fixed initial list of powers has been excluded by
+girth. Both constructions contain dyadic cycles. The argument
+must use more than minimum degree, connectivity and avoidance
+of a fixed initial list in pursuing a packing.
+
+**Next proposition.** In the selected $K=J-e$, prove either a
+dyadic cycle or the existence of absolute $\epsilon>0$ and
+a function $p(n)=o(n)$ allowing at most $p(n)$ disjoint paths
+to cover $\epsilon n$ vertices for all sufficiently large
+orders. Alternatively derive a dyadic cycle directly in the
+remaining sparse case. The first proposition would bound
+the possible orders by the new theorem. It would still need
+an effective cutoff and a treatment of smaller orders, or
+a separate argument valid at every order. A single minimum
+counterexample is finite.
+
+**A concrete place to start.** At a three-edge cut record,
+for each pair of terminals separately, all simple passage
+lengths on each side. Any two corresponding passages plus
+the two crossing edges give a simple cycle. In nested regions
+one must preserve the chosen pair at every substitution.
+Try to show that repeated failure to traverse a positive
+fraction of the children forces many short returns or
+[nearly doubled closing ranges](../research/boundary044/lengths/README.md)
+for compatible pairs. The loss of one out of nine children
+in the Petersen construction is a test case. General
+three-vertex separators need their own disjointness check,
+and a decomposition by three-edge cuts has not been forced
+in the unrestricted class. In the planar case
+[the cuts](../research/boundary044/planar/CLASSES.md)
+are forced at every fixed scale, and the [minimal region](../research/boundary044/planar/CORE.md)
+has bounded order. No explicit bound or contradiction from
+its possible exterior returns has yet been established.
 
 ## After forcing all intervals
 
