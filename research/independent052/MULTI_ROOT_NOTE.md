@@ -166,3 +166,99 @@ python3 multi_root_lemma.py
   rooted routing theorem.
 - Keep exact path lengths and the distinction between a quotient closed
   trail and a simple lifted cycle explicit at every stage.
+
+## Extension — several two-tree core islands
+
+The complement of the junction set need not be connected. Suppose
+`H-R` has components `K_1,...,K_s`, each of which has two
+edge-disjoint spanning trees (interpreting a singleton as having two
+empty trees). Choose edges `F` from the junction set to those cores,
+with no chosen edge between junctions. Pair all selected incidences at
+junctions, requiring at least one pair per junction, and assume
+**each core `K_i` receives an even number of chosen edges**. Split
+all junctions according to their prescribed pairings. Contract each
+`K_i` to one vertex, keeping the selected root-pair copies as
+separate degree-two vertices; call this incidence multigraph `B`.
+
+**Theorem.** There is an even edge selection of `H` respecting every
+prescribed junction turn and having at most `c(B)` connected active
+components, plus the trivial singletons of components `K_i` with no
+selected edges. Any nontrivial component of the selection is connected
+and admits an Euler circuit. Its total edge count is at most
+`2 sum_i (|K_i|-1)+|F|`. If `B` is connected and every core
+component contains an edge or receives a chosen attachment, the
+selection is one spanning connected Eulerian subgraph.
+
+**Proof.** In each `K_i`, start with its first spanning tree plus
+its chosen incident junction edges. Since the number of these
+attachments is even, its odd-degree set has even cardinality.
+Correct those parities by the unique join in the second spanning
+tree of that component. The root-pair copies have degree two and
+need no correction. Each core component is internally connected;
+contracting each to a point gives exactly the connectedness
+pattern `B`, so the number of Eulerian components is governed by
+`c(B)`. The edge count is immediate. QED.
+
+**Relevance:** This is an exact parity-and-connectivity criterion
+for *several* high-exit junctions between disconnected low-degree
+cores. It does not assert that an arbitrary sparse quotient has a
+suitable interface selection `F`, or that every selected Euler
+component can be turned into a dyadic cycle.
+
+### Second explicit 96-vertex primitive test
+
+Take **two disjoint copies** of `C_8(1,2)` as the core. Connect
+hub `A` to four sites of each copy and `B` to the other four
+sites of each copy. Every core vertex has quotient degree five
+and both hubs have degree eight. Choose links from `A` to one
+site in each core copy and similarly two from `B`; each core
+gets two chosen attachments. The incidence network is a
+four-cycle through the two cores and hubs. Using two spanning
+trees in each copy and independent parity corrections produces
+one Eulerian quotient selection. In the cycle-inflated 96-vertex
+simple cubic graph, `multi_root_two_core.py` checked node
+connectivity three and found **96 trivial three-edge cuts and no
+nontrivial ones**. The lifted simple cycles include a 64-cycle.
+The test records its inputs and attained length range in
+`multi_root_two_core_result.json`.
+
+### Quantitative cycle-cover corollary (restricted to two exits per hub)
+
+In the preceding extension, take `H` to be the quotient of a
+spanning 2-factor of a **cubic graph**, require all vertices of
+`H-R` to have total quotient degree at most five, and choose
+**exactly two** links from every junction `r in R` to the cores.
+Suppose every core component receives an even number of those
+links. Let `c` be the number of connected components of the
+interface multigraph `B` (counting isolated core vertices).
+Then the original cubic graph contains **at most `c` pairwise
+vertex-disjoint simple cycles, collectively meeting every
+factor cycle**.
+
+Indeed every active component of the corrected quotient is
+connected and even. Its root degrees are two and all its
+other positive degrees are two or four. The cyclic matching
+argument in the single-core corollary lifts that one connected
+component to one simple cycle; distinct quotient components
+use disjoint factor cycles. Any isolated one-site component
+is represented by its original factor ring. The cycles thus
+meet every factor cycle and have at most `c` components.
+
+Consequently, subject to packet 048's independently written
+uniform path-coverage theorem, a sequence of **dyadic-free
+primitive cubic graphs with negligible boundary and large order**
+cannot admit such decompositions with `c=o(m)`: open one edge
+of each resulting simple cycle. The resulting `o(m)` disjoint
+paths visit at least one vertex in every factor cycle. A
+spanning factor with `o(m)` cycles itself gives the same
+contradiction by opening its cycles, so a survivor has
+linearly many factor cycles. This contradicts the earlier
+path-coverage bound.
+
+This is **not** a universal solution. We have not established
+that every primitive quotient admits the requisite root set,
+two-tree components and even interface selection. If multiple
+paired turns are prescribed at one root rather than exactly
+two exits, a quotient Euler circuit need not lift to a single
+simple cycle in the factor ring; local cyclic compatibility
+must then be supplied separately.
