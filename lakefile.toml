@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution", "CrossingChallenge", "CrossingSolution", "CollapseChallenge", "CollapseSolution", "PlacementChallenge", "PlacementSolution", "BoundaryChallenge", "BoundarySolution", "CapChallenge", "CapSolution", "BlockChallenge", "BlockSolution", "PassageScaleChallenge", "PassageScaleSolution", "CircuitCostsChallenge", "CircuitCostsSolution", "ExteriorTestChallenge", "ExteriorTestSolution", "ShiftedCyclesChallenge", "ShiftedCyclesSolution", "MinorLengthsChallenge", "MinorLengthsSolution", "TerminalPackingChallenge", "TerminalPackingSolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution", "CrossingChallenge", "CrossingSolution", "CollapseChallenge", "CollapseSolution", "PlacementChallenge", "PlacementSolution", "BoundaryChallenge", "BoundarySolution", "CapChallenge", "CapSolution", "BlockChallenge", "BlockSolution", "PassageScaleChallenge", "PassageScaleSolution", "CircuitCostsChallenge", "CircuitCostsSolution", "ExteriorTestChallenge", "ExteriorTestSolution", "ShiftedCyclesChallenge", "ShiftedCyclesSolution", "MinorLengthsChallenge", "MinorLengthsSolution", "TerminalPackingChallenge", "TerminalPackingSolution", "LinkPackingChallenge", "LinkPackingSolution"]
 
 [[require]]
 name = "mathlib"
@@ -288,3 +288,9 @@ name = "TerminalPackingChallenge"
 
 [[lean_lib]]
 name = "TerminalPackingSolution"
+
+[[lean_lib]]
+name = "LinkPackingChallenge"
+
+[[lean_lib]]
+name = "LinkPackingSolution"
