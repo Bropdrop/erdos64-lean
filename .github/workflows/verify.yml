@@ -137,6 +137,8 @@ jobs:
         run: python3 evidence/replay_boundary046.py --output verification/boundary046.json
       - name: Check the bounded-width inductions, surface charges and marked faces
         run: python3 evidence/replay_boundary047.py --output verification/boundary047.json
+      - name: Check all 40 trails for the rooted four-mark routing theorem
+        run: python3 -I research/boundary049/ports/verify_four.py >verification/four049.log
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -154,4 +156,5 @@ jobs:
             verification/boundary045.json
             verification/boundary046.json
             verification/boundary047.json
+            verification/four049.log
           if-no-files-found: error
