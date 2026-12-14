@@ -1,0 +1,21 @@
+Resolving dependencies
+Building CircuitCostsChallenge
+⚠ [1010/1011] Replayed CircuitCostsChallenge
+warning: CircuitCostsChallenge.lean:27:8: declaration uses `sorry`
+warning: CircuitCostsChallenge.lean:33:8: declaration uses `sorry`
+warning: CircuitCostsChallenge.lean:38:8: declaration uses `sorry`
+warning: CircuitCostsChallenge.lean:44:8: declaration uses `sorry`
+warning: CircuitCostsChallenge.lean:50:8: declaration uses `sorry`
+Build completed successfully (1011 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.circuit_reaches, Erdos64.circuit_costs, Erdos64.circuit_dyadic, Erdos64.circuit_cost_ge_three, Erdos64.circuit_joins, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.HasDyadicCycle, Erdos64.circuitLower, Erdos64.circuitUpper, Erdos64.circuitCharge] from CircuitCostsChallenge
+Building CircuitCostsSolution
+Build completed successfully (3173 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.circuit_reaches, Erdos64.circuit_costs, Erdos64.circuit_dyadic, Erdos64.circuit_cost_ge_three, Erdos64.circuit_joins, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.HasDyadicCycle, Erdos64.circuitLower, Erdos64.circuitUpper, Erdos64.circuitCharge] from CircuitCostsSolution
+Running con-ron kernel on solution
+con-ron: accepted 2836 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
