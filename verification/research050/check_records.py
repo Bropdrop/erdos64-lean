@@ -207,21 +207,29 @@ def main():
     for name in read("switch-comparator-result.json")["theorem_names"]:
         expect(f"'{name}' depends on axioms: [propext, Quot.sound]" in audit_log, name)
     expect(read("replay004.json")["passed"] and read("preservation.log")["passed"], "packet 004")
-    expect(len(record["commands"]) == 49, "command count")
+    expect(len(record["commands"]) == 50, "command count")
     expect((HERE / "four049.log").read_text().strip() ==
            "FOUR.md verified 40 trails across five rooted cases", "four-mark trail table")
-    expect(record["commands"][-2]["command"] ==
+    expect(record["commands"][-3]["command"] ==
            "python3 -I research/boundary049/ports/verify_four.py", "four-mark check")
-    expect(record["commands"][-2]["input_revision"] == record["baseline"],
+    expect(record["commands"][-3]["input_revision"] == record["baseline"],
            "four-mark source")
     expect((HERE / "six050.log").read_text().splitlines() == [
         "5 marks: 1196 labeled hypergraphs, 22 representatives, 990 masks checked",
         "6 marks: 151660 labeled hypergraphs, 289 representatives, 15606 masks checked"
     ], "six-mark coverage and trails")
-    expect(record["commands"][-1]["command"] ==
+    expect(record["commands"][-2]["command"] ==
            "python3 -I research/boundary050/ports/verify.py", "six-mark check")
-    expect(record["commands"][-1]["input_revision"] == record["research_revision"],
+    expect(record["commands"][-2]["input_revision"] == record["research_revision"],
            "six-mark source")
+    expect((HERE / "rings050.log").read_text().splitlines() == [
+        "40 vertices, 60 edges, six rings", "simple cycles 24473",
+        "counts meeting 1 through 6 rings 6 131 1014 5746 17576 0", "squares 16"
+    ], "four-link control")
+    expect(record["commands"][-1]["command"] ==
+           "python3 -I research/boundary050/joins/check_four.py", "four-link command")
+    expect(record["commands"][-1]["input_revision"] == record["research_revision"],
+           "four-link source")
     replay = read("boundary042.json")
     hashes(ROOT, replay["source_sha256"])
     expect(replay["passed"] and len(replay["commands"]) == 8, "fresh packet 042")

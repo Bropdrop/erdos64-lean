@@ -3,11 +3,11 @@
 Work on `research/odd-descent` resumed at
 [fec217f](https://github.com/Bropdrop/erdos64-lean/commit/fec217f1fdba6d698dd9ed4b5d6b8a44862b2717).
 The [formal revision](https://github.com/Bropdrop/erdos64-lean/commit/a6ba4fa97b56a8518f0d2063ebc1910f866747db),
-[written proofs and checker](https://github.com/Bropdrop/erdos64-lean/commit/11c07ba4fcc5feb9c315d5bd18eaa102a7b2e0fd)
-and [status revision](https://github.com/Bropdrop/erdos64-lean/commit/a4e8661d727721e20a4c5c6ea07760e7a4a426d2)
+[written proofs and checker](https://github.com/Bropdrop/erdos64-lean/commit/9574b71cb124d9a90acff85906d281062858e326)
+and [status revision](https://github.com/Bropdrop/erdos64-lean/commit/dea2d9a487f409dd8eb4d0fa2258efb7c24988dd)
 share the same 255 formal inputs. This archive changes none.
-[RECORD.json](RECORD.json) gives 49 successful commands with input
-commits and exit codes, plus SHA-256 digests of the other 221 sources
+[RECORD.json](RECORD.json) gives 50 successful commands with input
+commits and exit codes, plus SHA-256 digests of the other 227 sources
 and of the archived reports. [result.json](result.json) and each
 comparison record the formal input digests.
 
@@ -68,8 +68,16 @@ these theorems. The comparison checks the three definitions
   [Coverage](../../research/boundary050/ports/FINITE.md) uses a
   written reduction plus exhaustive generation with symmetry
   transport. These tests concern rooted trails.
+* The later [tree extension](../../research/boundary050/joins/BUNDLES.md)
+  retains the exact same Lean inputs and six-mark certificates
+  as [the earlier archive](https://github.com/Bropdrop/erdos64-lean/tree/2e83a616c35b7e75649646503fc5e65468e5bbd6/verification/research050).
+  In addition the [four-link control](../../research/boundary050/joins/FOUR.md)
+  passed an [independent check](rings050.log) of every simple
+  cycle of its explicit 40-site graph, including cycles with
+  unrestricted visits.
 
-The [seven-link bound](../../research/boundary050/joins/SEVEN.md),
+The [tree theorem with chords](../../research/boundary050/joins/CHORDS.md),
+the [seven-link bound](../../research/boundary050/joins/SEVEN.md),
 [simultaneous routing](../../research/boundary050/joins/TURNS.md)
 and other structural results in [050](../../research/boundary050/README.md)
 are written proofs using the references there. The existence
