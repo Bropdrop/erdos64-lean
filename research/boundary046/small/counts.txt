@@ -1,0 +1,7 @@
+6 generated 1 canonical 1 assignments 13 six-rejections 0 surviving graphs 1
+8 generated 2 canonical 2 assignments 844 six-rejections 0 surviving graphs 0
+10 generated 12 canonical 11 assignments 5098 six-rejections 0 surviving graphs 0
+12 generated 97 canonical 80 assignments 53625 six-rejections 0 surviving graphs 0
+14 generated 1603 canonical 766 assignments 755592 six-rejections 18 surviving graphs 0
+16 generated 37228 canonical 8906 assignments 8923552 six-rejections 298 surviving graphs 0
+18 generated 1122145 canonical 120320 assignments 132562703 six-rejections 47586 surviving graphs 0

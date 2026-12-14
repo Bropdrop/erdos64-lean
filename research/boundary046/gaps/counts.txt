@@ -1,0 +1,20 @@
+opposite labels 55
+side labels 13
+0 masks 6 prefixes 23234 funded 21739
+1 masks 5 prefixes 876118 funded 833636
+2 masks 1 prefixes 1 funded 1
+3 masks 1 prefixes 121 funded 103
+4 masks 2 prefixes 2 funded 2
+5 masks 2 prefixes 453 funded 404
+6 masks 21 prefixes 4392 funded 4067
+7 masks 22 prefixes 16564 funded 15298
+8 masks 8 prefixes 538865 funded 488523
+9 masks 11 prefixes 781874 funded 712182
+10 masks 4 prefixes 4 funded 4
+11 masks 20 prefixes 189 funded 182
+12 masks 11 prefixes 11 funded 11
+13 masks 11 prefixes 11 funded 11
+14 masks 25 prefixes 7927 funded 7100
+15 masks 45 prefixes 45 funded 45
+16 masks 13 prefixes 13 funded 13
+17 masks 18 prefixes 3808491 funded 3424666

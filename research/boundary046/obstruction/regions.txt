@@ -1,0 +1,5 @@
+K order 7 cycles [3, 5, 6] path intervals [(3, 7), (3, 7), (3, 7)]
+A order 8 cycles [3, 5, 6, 7] path intervals [(3, 8), (3, 8), (3, 8)]
+B order 8 cycles [3, 5, 6, 7] path intervals [(4, 8), (4, 8), (3, 8)]
+surviving multisets of size 3 ['111', '133', '177']
+surviving multisets of size 4 ['1113', '1337']
