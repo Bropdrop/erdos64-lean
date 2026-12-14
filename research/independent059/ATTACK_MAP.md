@@ -82,6 +82,14 @@ If at least `D-1` of the increments equal 1, where `D=max_i w_i`, then **every i
 
 **Modular obstruction.** Do not generalize packet 058 to all 7-cycles. A 7-cycle with selected contact distance two has arc choices of lengths **2 and 5**; both contribute `0 mod 3` after including the corresponding quotient link. If every ring of a quotient cycle has this contact separation, *every direct lift* has length divisible by 3. For a quotient 4-cycle the possible lengths are `{12,15,18,21,24}`, so none is dyadic. Again this is a subcubic partial network, not a cubic counterexample.
 
+## Theorem D — antipodal contacts cannot all be avoided locally
+
+On a ring of odd length `L=2m+1`, define the **unit-switch graph** on its sites by joining a pair when its shorter ring arc has length `m`. This graph is itself a single cycle `C_L`, since repeatedly adding `m` modulo `2m+1` visits all residues (`gcd(m,2m+1)=1`). Its independence number is `m`.
+
+**Consequently, every collection of at least `m+1` distinct candidate contact sites includes a pair whose two arcs have lengths `m` and `m+1`**, giving a one-edge difference. For pentagons three candidate contacts suffice; for heptagons four suffice; for triangles two suffice. This is independent of the cyclic order of those candidate contacts.
+
+**Scope:** The pair is *available as a contact pair*. The lemma does **not** prove that the two corresponding external routes can be chosen simultaneously as vertex-disjoint paths. A global attack must join this independent-set fact with a rooted linkage theorem, possibly through packet 051's corrected junction conditions. It directly addresses the seven-ring modular trap above: the trap survives only when routing forces particular bad pairs despite the availability of alternative unit-switch pairs.
+
 ## Fifteen parallel proof and falsification lanes
 
 Priority is based on possible leverage, independence from unreviewed global lemmas, and a concrete falsifier.
@@ -112,6 +120,7 @@ Run:
 python3 verify_mixed_factors.py
 python3 verify_four_port_gadget.py
 python3 verify_odd_factor_interval.py
+python3 verify_antipodal_contacts.py
 ```
 
 The tests record:
@@ -121,6 +130,7 @@ The tests record:
 - the 16-vertex triangle/pentagon alternating quotient-4 fragment has a no-dyadic direct spectrum `{10,...,14}`; its entire simple-cycle spectrum was independently enumerated as `{3,5,10,11,12,13,14}`;
 - all **three** four-port pairings of the eight-vertex C3/C5 gadget have two vertex-disjoint path solutions whose total lengths differ by one;
 - **2,372** odd-increment lists satisfying the sufficient unit-count condition have fully contiguous subset-sum spectra;
+- all subsets of size `m+1` on odd rings `C_(2m+1)` for `m=1,...,7` contain a unit-switch pair (8,787 independent subsets checked);
 - the four-ring C7 distance-two construction has direct lengths `{12,15,18,21,24}`, all multiples of three.
 
 No finite experiment proves the unrestricted problem. The general statements in Theorems A–C have independent written proofs above.
