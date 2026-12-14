@@ -50,3 +50,23 @@ The construction uses Python's standard library and NetworkX 3.6.1, with seed `1
 The line-graph/claw-free condition is **not** guaranteed for a general 4-edge-connected factor quotient. A quotient can be triangle-free with many high-degree junctions or have a large induced claw. The natural target is to find, for some spanning factor quotient in every large primitive dyadic-free carrier, a connected spanning even selection with sublinear component cost, or to show that repeated failures of the clique-cycle construction force smaller permissible reductions. Do not assume a minor preserves actual cycle lengths.
 
 A local computational sanity check also found assignments of cyclic contact orders on a single `K_4` or `K_5` star-clique that avoid every 8-cycle arising **solely** from its triangles. Thus the ring-spanning theorem is not a disguised proof that an 8-cycle is forced by one clique. No claim about other 8-cycle configurations is made.
+## Further independent construction tests
+
+The standalone `verify140_pure.py` includes the full 70-link list,
+ordered 128-cycle, exhaustive checks of all 9,870 vertex deletions of
+sizes one or two, and all 140 three-edge cuts, using only Python's
+standard library. It also checks that the simple quotient is **exactly**
+`L(K_{4,5})` with one link per quotient adjacency.
+
+The independent `verify_general_linegraph.py` tested 320 randomly
+seeded connected regular base graphs (orders 8, 10, 12, 14 and
+admissible degrees at least three), each with random cyclic link orders.
+All 320 constructions gave one simple ring-spanning cycle after
+at most five local switches. The tests reached quotient degree **24**,
+**91** quotient vertices and **2,184** sites in the cubic expansion.
+This supports the construction but does not replace its proof.
+
+The certificate is a controlled **positive witness**, not a general
+search result for dyadic-free graphs. Its existence does not settle
+whether a primitive cubic graph *without* a line-graph or claw-free
+quotient can avoid all powers of two.
