@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "full_conjecture": false,
+  "scope": "Two width closures, strict charges, marked wheels, pentagons and local checks",
+  "cwd": "research/boundary047",
+  "source_sha256": {
+    "evidence/replay_boundary047.py": "c1757df9139f14089c45acdb7f3d9538369cb24e70c2dfcb8459c1b2a42b0d35",
+    "research/boundary047/tree/check.cpp": "f72eb5a7c95c02f12637f57c8d65ad961226a68f38d0b49a4febbcf75b42df73",
+    "research/boundary047/surface/check.cpp": "110f39cd52097720bfa2361c6fd2ebc40e51caf131ab1225e515eff7df6dd5ae",
+    "research/boundary047/angles/small.cpp": "ea2a78f1b6eb91b817bf3e189861b2a4dd18e90c326d8d4f881fce3311c2eac5",
+    "research/boundary047/tree/counts.txt": "7675557a26e24f76d03f6afec90dc11c4c5320017daadeba900514a789a4d8af",
+    "research/boundary047/surface/counts.txt": "2907a35d2cdb547ce714b0fc366df059dff194302beb59e54a6225b3ec8b61a9",
+    "research/boundary047/angles/counts.txt": "38e16f891e92b365539bf7981072b02171613f0a26a7ed1e1aff57e53ab0c7db",
+    "research/boundary047/shore/check.py": "feff0dba106dcef073f31ed7fdb577c3526c082ba63970d19f6eb89a7b78301a",
+    "research/boundary047/shore/counts.txt": "5618bf782bc3c85702658363f76b297ac6478c3e05943300d566303a0b49cb33",
+    "research/boundary047/plane/README.md": "30040805dea5fb9de77608eefa23bd612aa42f3159a2944992d00af80d911ead",
+    "research/boundary047/plane/ADJACENT.md": "b00310a0146df7109cc3766511112f8cd7c871902e641a4f94c8799d96ad6f78",
+    "research/boundary047/surface/SEVEN.md": "dda7a440bd11e79673c4a5ad48666ad0730f2c5038275e0d911174b548bbd704",
+    "research/boundary047/surface/rules.h": "cf3e1e65d93229af87bff91a2eb5cbe0e0f493cc6acae77262da42801d66bf31",
+    "research/boundary047/plane/pentagon.py": "40a39e59099643c3d1fdaa3a37f49aa4f1d4433b17967396d35a83b97b8c963d",
+    "research/boundary047/plane/PENTAGON.md": "5574a196c1737b3203d286d134c71837aa74ab4399272b2c3460aafd88d6ae6f"
+  },
+  "commands": [
+    {
+      "argv": [
+        "g++",
+        "-std=c++20",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "tree/check.cpp",
+        "-o",
+        "{tmp}/tree"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/tree"
+      ],
+      "exit_code": 0,
+      "log": "width 4 forbidden 4 8 16 32 forms 110 persistent 27\nround 1 input 0 placements 0 max_children 0 outputs 2 retained 2\nround 2 input 2 placements 10 max_children 2 outputs 7 retained 7\nround 3 input 7 placements 184 max_children 3 outputs 62 retained 59\nround 4 input 59 placements 3862 max_children 4 outputs 358 retained 327\nround 5 input 327 placements 22262 max_children 4 outputs 1022 retained 879\nround 6 input 879 placements 63756 max_children 4 outputs 1682 retained 1459\nround 7 input 1459 placements 107418 max_children 4 outputs 1901 retained 1625\nround 8 input 1625 placements 119430 max_children 4 outputs 1938 retained 1642\nround 9 input 1642 placements 120246 max_children 4 outputs 1938 retained 1642\ncontacts 0111 order_at_most 15\ncontacts 0112 order_at_most 14\ncontacts 0122 order_at_most 13\ncontacts 0222 order_at_most 12\ncontacts 1111 order_at_most 30\ncontacts 1112 order_at_most 29\ncontacts 1113 order_at_most 14\ncontacts 1122 order_at_most 28\ncontacts 1123 order_at_most 13\ncontacts 1222 order_at_most 27\ncontacts 1223 order_at_most 12\ncontacts 2222 order_at_most 26\nwidth 5 forbidden 3 4 8 16 forms 435 persistent 110\nround 1 input 0 placements 0 max_children 0 outputs 3 retained 3\nround 2 input 3 placements 25 max_children 2 outputs 6 retained 6\nround 3 input 6 placements 180 max_children 3 outputs 14 retained 14\nround 4 input 14 placements 3780 max_children 3 outputs 22 retained 22\nround 5 input 22 placements 7290 max_children 3 outputs 26 retained 26\nround 6 input 26 placements 8940 max_children 3 outputs 27 retained 27\nround 7 input 27 placements 9240 max_children 3 outputs 27 retained 27\ncontacts 00111 order_at_most 1\ncontacts 01111 order_at_most 2\ncontacts 11111 order_at_most 9\ncontacts 11112 order_at_most 8\ncontacts 11122 order_at_most 7\ncontacts 11222 order_at_most 6\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "surface/check.cpp",
+        "-o",
+        "{tmp}/surface"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/surface"
+      ],
+      "exit_code": 0,
+      "log": "0 masks 3 prefixes 363800 funded 357207\n1 masks 1 prefixes 3174157 funded 3108865\n2 masks 1 prefixes 1 funded 1\n3 masks 1 prefixes 337 funded 320\n4 masks 1 prefixes 1 funded 1\n5 masks 1 prefixes 1843 funded 1782\n6 masks 6 prefixes 38561 funded 37898\n7 masks 4 prefixes 114182 funded 110844\n8 masks 1 prefixes 1988376 funded 1928727\n9 masks 1 prefixes 2770539 funded 2694266\n10 masks 4 prefixes 4 funded 4\n11 masks 10 prefixes 1647 funded 1628\n12 masks 3 prefixes 3 funded 3\n13 masks 3 prefixes 3 funded 3\n14 masks 4 prefixes 17422 funded 16750\n15 masks 5 prefixes 5 funded 5\n16 masks 1 prefixes 1 funded 1\n17 masks 1 prefixes 5719161 funded 5485376\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "angles/small.cpp",
+        "-o",
+        "{tmp}/angles"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/angles"
+      ],
+      "exit_code": 0,
+      "log": "1112:1 3\n0112:0 3\n0022:1 2\n0011:1 1\n0001:0 1\n12222:0 5\n12222:1 3\n11111:0 5\n11111:1 1\n02222:0 3\n01112:2 3\n01111:0 0\n00112:0 2\n00112:1 3\n00022:2 2\n00012:0 2\n00011:2 0\n00001:0 0\n00001:1 0\n00000:0 0\n112222:3 6\n111222:0 3\n111222:1 3\n111111:3 3\n012222:1 5\n012222:2 3\n011222:0 2\n011111:1 3\n011111:2 2\n002222:0 3\n002222:1 3\n001112:3 3\n001111:0 2\n001111:1 1\n000112:1 1\n000112:2 2\n000111:0 0\n000022:3 2\n000012:0 2\n000012:1 2\n000002:0 2\n000001:1 1\n000000:0 1\nchecked 43 labels, 606846 nodes\nexcluded 00001:1 against 6 labels, 122 nodes\nexcluded 01111:0 against 5 labels, 2 nodes\nexcluded 00011:2 against 4 labels, 91 nodes\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "plane/pentagon.py"
+      ],
+      "exit_code": 0,
+      "log": "0 outside 54\n0 suppressed 54\n0 visited 216\n1 outside 108\n1 suppressed 108\n1 visited 864\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "shore/check.py"
+      ],
+      "exit_code": 0,
+      "log": "bA 4 5 6\nbD 4 5 6\nAD 5 6\nsimple cycle lengths 3 5 6 7 9 10 11 12 13 14 15\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-c",
+        "from itertools import combinations_with_replacement\nlow = {1: 1, 3: 2, 7: 4, 15: 6}\nfor x, y, z in combinations_with_replacement(low, 3):\n    for k, possible in enumerate((y >= 3, x >= 3 and z >= 7, x >= 7), 1):\n        if possible:\n            assert any(low[x]+low[y]+low[z]-k <= p <= x+y+z-k\n                       for p in (4, 8, 16, 32, 64))\n"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-c",
+        "ell = {1:1, 3:2, 7:4, 15:6}\nfor p in [3,7,15]:\n    for q in [3,7,15]:\n        for x in ell:\n            for j in range(1+(p>3)+(q>3)):\n                assert any(ell[p]+ell[q]+ell[x]-1-j <= k <= p+q+x-1-j\n                           for k in [4,8,16,32,64])\n"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "-c",
+        "from itertools import combinations\nfor edges in (\"14 15 24 25 34 36 46 56\",\n              \"14 15 26 27 36 38 45 47 48 56 78\"):\n    E = [tuple(e) for e in (\"01 02 03 \" + edges).split()]\n    V = set(sum(E, ()))\n    for pair in combinations(V, 2):\n        U = V - set(pair)\n        R = {min(U)}\n        for _ in V:\n            R |= {a for a,b in E if b in R and a in U} | {b for a,b in E if a in R and b in U}\n        assert R == U\n"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    }
+  ]
+}
