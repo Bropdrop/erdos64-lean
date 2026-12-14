@@ -126,6 +126,7 @@ import all Erdos64.Placement
 import all Erdos64.BoundaryLift
 import all Erdos64.CapPlacement
 import all Erdos64.BlockCosts
+import all Erdos64.PassageScale
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -486,6 +487,10 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.block_costs
 #check Erdos64.block_dyadic
 #print axioms Erdos64.block_dyadic
+#check Erdos64.passage_scale
+#print axioms Erdos64.passage_scale
+#check Erdos64.passage_scale_dyadic
+#print axioms Erdos64.passage_scale_dyadic
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -733,7 +738,8 @@ run_cmd do
     `Erdos64.BridgeReturns,
     `Erdos64.TwoBridges, `Erdos64.ContactTree, `Erdos64.MixedIntervals, `Erdos64.CollapseContacts, `Erdos64.Placement, `Erdos64.BoundaryLift,
     `Erdos64.CapPlacement,
-    `Erdos64.BlockCosts]
+    `Erdos64.BlockCosts,
+    `Erdos64.PassageScale]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
