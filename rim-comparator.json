@@ -1,0 +1,21 @@
+{
+  "challenge_module": "RimPackingChallenge",
+  "solution_module": "RimPackingSolution",
+  "theorem_names": [
+    "Erdos64.rim_component_union",
+    "Erdos64.rim_component_double",
+    "Erdos64.rim_component_sum",
+    "Erdos64.rim_component_choice",
+    "Erdos64.rim_small_connected",
+    "Erdos64.rim_adaptive_penalty",
+    "Erdos64.rim_sum_sharp"
+  ],
+  "definition_names": [
+    "Erdos64.rimGraph"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

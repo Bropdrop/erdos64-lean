@@ -133,6 +133,7 @@ import all Erdos64.ShiftedCycles
 import all Erdos64.MinorLengths
 import all Erdos64.TerminalPacking
 import all Erdos64.LinkPacking
+import all Erdos64.RimPacking
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -525,6 +526,21 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.terminal_path_packing
 #check Erdos64.terminal_many_components
 #print axioms Erdos64.terminal_many_components
+#check Erdos64.rimGraph
+#check Erdos64.rim_component_union
+#print axioms Erdos64.rim_component_union
+#check Erdos64.rim_component_double
+#print axioms Erdos64.rim_component_double
+#check Erdos64.rim_component_sum
+#print axioms Erdos64.rim_component_sum
+#check Erdos64.rim_component_choice
+#print axioms Erdos64.rim_component_choice
+#check Erdos64.rim_small_connected
+#print axioms Erdos64.rim_small_connected
+#check Erdos64.rim_adaptive_penalty
+#print axioms Erdos64.rim_adaptive_penalty
+#check Erdos64.rim_sum_sharp
+#print axioms Erdos64.rim_sum_sharp
 #check Erdos64.link_chain_dist
 #print axioms Erdos64.link_chain_dist
 #check Erdos64.link_chain_path
@@ -818,7 +834,8 @@ run_cmd do
     `Erdos64.ShiftedCycles,
     `Erdos64.MinorLengths,
     `Erdos64.TerminalPacking,
-    `Erdos64.LinkPacking]
+    `Erdos64.LinkPacking,
+    `Erdos64.RimPacking]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
