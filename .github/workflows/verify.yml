@@ -159,6 +159,12 @@ jobs:
         run: python3 -I research/independent060/verify_heptagon_bundles.py >verification/heptagon060.log
       - name: Check all mixed triple-link heptagon stars
         run: python3 -I research/independent060/verify_mixed_star.py >verification/mixedstar060.log
+      - name: Verify packet 061 three-ring star and triangle classification
+        run: python3 -I research/independent061/verify_stars.py >verification/star061.log
+      - name: Verify four-link C5-C7 obstruction and chorded-heptagon cases
+        run: python3 -I research/independent061/verify_chords.py >verification/chords061.log
+      - name: Recheck all C16 orbit witnesses and double-link symmetry
+        run: python3 -I research/independent061/verify_16_orbits.py >verification/orbits061.log
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -184,4 +190,7 @@ jobs:
             verification/lifting060.log
             verification/heptagon060.log
             verification/mixedstar060.log
+            verification/star061.log
+            verification/chords061.log
+            verification/orbits061.log
           if-no-files-found: error
