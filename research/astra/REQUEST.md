@@ -1,4 +1,4 @@
-# Astra research request 001 — 2026-12-14
+# Astra research request 002 — 2026-12-14
 
 Use the strongest mathematical reasoning available on Erdős–Gyárfás (Erdős #64).
 The goal is a complete independently checkable proof of the unrestricted theorem,
@@ -25,3 +25,7 @@ an experimental result.
 Return a self-contained research packet, including exact source references,
 the central result, full proof or explicit falsifying instance, negative
 controls, executable verifier source if useful, and precise next blocker.
+
+## Authorized launch
+
+The repository owner has authorized API credit use without an additional dollar cap before the December 19 grant expiry. This marker requests one independent MAX-effort generation for each configured track, without Codex or automatic merges. Include packet 067: investigate unequal dyadic arms, exact short-scale lifting, and how required extra links in cubic graphs can rule out degree-two negative controls. Prioritize the unrestricted theorem over additional narrowly restricted results, and state explicitly if it remains unresolved.
