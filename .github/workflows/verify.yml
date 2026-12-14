@@ -123,6 +123,8 @@ jobs:
         run: python3 evidence/replay_boundary011.py --output verification/boundary011.json
       - name: Regenerate short-chord certificates and test linked twelve-cycles and projections
         run: python3 evidence/replay_boundary012.py --output verification/boundary012.json
+      - name: Replay port distances and both planar wheel checks
+        run: python3 evidence/replay_boundary045.py --output verification/boundary045.json
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -137,4 +139,5 @@ jobs:
             verification/boundary010.json
             verification/boundary011.json
             verification/boundary012.json
+            verification/boundary045.json
           if-no-files-found: error
