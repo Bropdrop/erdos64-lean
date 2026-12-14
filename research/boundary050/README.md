@@ -79,6 +79,7 @@ disconnected. The bipartite leaf obstruction admits a one-site repair.
   in addition to its exterior mark. The independent checker covers
   16,596 prescriptions in the new five- and six-mark cases.
 * [Allowing the root to have degree five](ports/REDUCTION.md)
+  with the [corrected root cut condition](../boundary051/sparse/ROOT.md)
   raises the cut bound for a minimal failure of that enlarged
   assertion to six on nonsingleton bipartitions. The unrestricted
   degree-six root version is false.

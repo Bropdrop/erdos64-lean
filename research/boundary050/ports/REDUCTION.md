@@ -1,11 +1,20 @@
 # A second permissible root degree and the six-edge barrier
 
+**Correction in [packet 051](../../boundary051/sparse/ROOT.md).**
+For this enlargement require every cut with the root as the only
+mark on its side to cost at least the root degree. At degree five
+the earlier formulation fails on four parallel edges between two
+marks and one pendant edge at the root. Include the split on
+a tight root cut of size five before deleting unmarked edges,
+as detailed in the correction. The degree-four input is unchanged.
+
 Consider the following enlargement of the
 [four-edge assertion](../../boundary049/packing/FAILURE.md#a-smaller-purely-combinatorial-target).
 In a finite loopless multigraph there are at least two marks.
 All unmarked vertices have degree at most three. All cuts
 separating marks cost at least four. A distinguished root $t$
 has degree **four or five**. Every other mark has degree four.
+Impose the root cut condition above.
 Choose any two or four incidences at $t$ and a matching on
 them. We seek a single closed trail through all marks using
 precisely those incidences at $t$ and the prescribed turns

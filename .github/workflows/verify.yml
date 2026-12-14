@@ -147,6 +147,10 @@ jobs:
         run: python3 -I research/boundary050/ports/verify.py >verification/six050.log
       - name: Check every simple cycle in the four-link control
         run: python3 -I research/boundary050/joins/check_four.py >verification/rings050.log
+      - name: Check the cyclic orders at three children and a parent
+        run: python3 -I research/boundary051/tree/check_orders.py >verification/orders051.log
+      - name: Verify all reduced rooted instances through eight marks
+        run: python3 -I research/boundary051/cert/verify.py >verification/rooted051.log
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -167,4 +171,6 @@ jobs:
             verification/four049.log
             verification/six050.log
             verification/rings050.log
+            verification/orders051.log
+            verification/rooted051.log
           if-no-files-found: error
