@@ -9,6 +9,34 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Triangle-free planar graphs and the remaining cubic cores
+
+**Every nonempty finite simple triangle-free planar graph of
+minimum degree at least three has a simple cycle of length
+4, 8 or 16.** The [written proof](research/boundary045/planar/TRIANGLE_FREE.md)
+has no order or maximum degree restriction. It also permits
+total degree deficit at most three at cofacial vertices
+when the graph has at least two vertices.
+
+For cubic graphs, [a reduction at every order](research/boundary045/branching/FOUR.md)
+shows that a counterexample would contain a 3-connected cubic
+core with only trivial three-edge cuts, with one vertex removed
+and the others replaced by pieces of orders **1, 3, 7 or 15**.
+A signed cost must total at least three on each surviving core
+cycle. In the planar case the [triangle expansion certificate](research/boundary045/inflate/README.md)
+forces a specified seven-vertex subgraph even to avoid
+just 4, 8, 16 and 32.
+
+[Packet 045](research/boundary045/README.md) also deals with
+uneven branching and proves a [weighted cycle theorem](research/boundary045/average/WEIGHTED.md)
+under a global mean condition. [Lean](Erdos64/PassageScale.lean)
+checks the passage-length calculation and its consequence
+when the lengths are realized by simple cycles. The planar
+and structural results are separate written proofs. See
+[prior work](research/boundary045/README.md#prior-work),
+[verification](verification/research045/README.md) and
+[what remains](docs/CONTINUATION.md#after-the-planar-and-branching-results).
+
 ## When disjoint paths force a power
 
 [Packet 044](research/boundary044/README.md) proves a new
@@ -792,8 +820,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research044/README.md)
-covers 3,122 declarations in 126 proof modules and 33 independent
+The [current verification record](verification/research045/README.md)
+covers 3,135 declarations in 127 proof modules and 34 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1131,6 +1159,7 @@ python3 scripts/verify_comparator.py --target placement
 python3 scripts/verify_comparator.py --target boundary
 python3 scripts/verify_comparator.py --target cap
 python3 scripts/verify_comparator.py --target block
+python3 scripts/verify_comparator.py --target passage
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1140,7 +1169,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 33 commands run Lean's sandboxed comparator with the release's bundled
+The last 34 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1223,7 +1252,10 @@ the graph application under the specified cycle hypotheses.
 The thirty-third pair, `BlockChallenge.lean` and `BlockSolution.lean`,
 covers exact connector sums and their graph application under
 simple-cycle realization, including two parallel connectors.
-The proof audit excludes all 33 independent challenges.
+The thirty-fourth pair, `PassageScaleChallenge.lean` and
+`PassageScaleSolution.lean`, covers the exact passage selection
+and its simple-cycle application for bounded gaps.
+The proof audit excludes all 34 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1260,6 +1292,7 @@ python3 evidence/replay_boundary032.py
 python3 evidence/replay_boundary033.py
 python3 evidence/replay_boundary034.py
 python3 evidence/replay_boundary042.py
+python3 evidence/replay_boundary045.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the

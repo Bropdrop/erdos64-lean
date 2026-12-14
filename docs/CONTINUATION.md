@@ -6,6 +6,58 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the planar and branching results
+
+[Packet 045](../research/boundary045/README.md) starts at
+`59ad39a35bb0e034067f3e18e6d897a4c0f4eb0a`. The
+[triangle-free planar case](../research/boundary045/planar/TRIANGLE_FREE.md)
+now has a proof with lengths 4, 8 and 16 at every order.
+The new [Lean comparison](../verification/research045/README.md)
+covers the numerical condition for reaching a power and
+a graph consequence conditional on simple-cycle realization.
+
+**A concrete cubic target.** Take any finite simple 3-connected
+cubic graph $Q\ne K_4$ with only trivial three-edge cuts.
+Delete a vertex $v$ and mark each remaining site by one of
+the [four pieces](../research/boundary045/branching/FOUR.md),
+with arbitrary incidence assignments. Prove some cycle of
+$Q-v$ has summed passage interval containing a power of
+two. The lower and upper endpoints in vertex counts are
+$1,1$ at a singleton, $2,3$ at a triangle, $3$ or $4$ through
+$7$ at a seven-vertex piece, and $4$ or $6$ through $15$ at
+a fifteen-vertex piece. The smaller starting value in the
+last two cases applies to a turn using the singleton port.
+The reduction proves sufficiency for **all cubic graphs**.
+If this stronger rooted statement fails, test whether
+the obstruction survives closing the three available ports
+in an actual graph of minimum degree three.
+
+**First attack.** Use the [signed costs](../research/boundary045/branching/FOUR.md#a-necessary-inequality-on-every-bridgeless-subgraph)
+on the surviving edges. The negative edges form a forest.
+Every alternative path internally disjoint from a forest
+path of cost $-d$ must have length at least $d+3$. Combine
+this with the interval locations. In planar cores extend
+the [marked wheel check](../research/boundary045/inflate/README.md)
+to the two larger pieces with their actual incidence labels.
+The current check handles only singleton and triangle sites.
+A trial lowering its bound to 16 failed to find local
+payments. That failure does not disprove a 16 bound.
+
+**Limits of the approach.** Even the all-singleton case
+with unrestricted nonplanar cores remains. There is no
+proved reduction of arbitrary minimum-degree-three graphs
+to cubic graphs. For irregular graphs keep the actual
+return in the [selected graph](../research/boundary044/speed/HUBS.md).
+The [weighted theorem](../research/boundary045/average/WEIGHTED.md)
+can tolerate arbitrarily bad local choices and a small set
+meeting all short quotient cycles. It requires positive
+degree-weighted mean and suitable passage spectra. Neither
+is automatic. The [uneven branching argument](../research/boundary045/branching/UNEVEN.md)
+gives long even intervals at linear cost for the bounded
+cores there. An interval $[a,a+2k]$ with $a=O(k)$ can
+still fit strictly between consecutive powers. The required
+global contradiction remains open.
+
 ## After the path-packing theorem
 
 [Packet 044](../research/boundary044/README.md) starts at

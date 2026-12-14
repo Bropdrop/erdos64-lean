@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 045](boundary045/README.md) proves 4, 8 or 16
+  for triangle-free planar graphs of minimum degree three
+  or more. It reduces the cubic case to four explicit pieces
+  on a core with one vertex removed. It also treats uneven
+  branching and positive mean passage length surplus.
+  Lean checks the numerical selection and conditional lift.
 * [Packet 044](boundary044/README.md) forces a dyadic cycle from
   a positive fraction of vertices covered by long disjoint
   paths in the large 3-connected bounded-degree setting.
