@@ -46,6 +46,26 @@ If a minimum-order counterexample to the Erdős–Gyárfás conjecture exists, i
 
 **Scope warning:** This does **not** prove every cubic graph with a pentagon factor has a dyadic cycle. The argument uses global minimum order among *all* minimum-degree-three counterexamples. In fact it proves the useful contrapositive that a dyadic-free cubic pentagon truncation would yield a **smaller dyadic-free 5-regular graph**, not that such a graph is known to be impossible.
 
+## Corollary 3A: Every minimal cubic counterexample has a sparse pentagon quotient
+
+A stronger consequence does not require **every** factor component to be a pentagon. Suppose `G` is a globally minimum-order dyadic-free simple graph with minimum degree at least three, and suppose further that `G` is cubic. Take **any** spanning 2-factor `F`. Let `P` denote its `p` pentagonal components, and let `H_P` be the (ordinary) graph whose vertices are these components and whose edges are the links between different pentagonal components. Lemma 1 makes `H_P` simple.
+
+**Claim.** `H_P` is **2-degenerate**: every nonempty induced subgraph contains a vertex of degree at most two. In particular, for `p>=2`,
+
+    e(H_P) <= 2p-3.
+
+**Proof.** If some induced subgraph `H_P[S]` had minimum degree at least three, it would be a simple graph of strictly fewer vertices than `G` (there are at most `|V(G)|/5` pentagons). By global minimality, `H_P[S]` contains a simple dyadic cycle. Its vertices are pentagonal factor components with distinct inter-ring links, so Lemma 2 lifts that cycle to a dyadic cycle of `G`. Contradiction. The standard deletion induction on a vertex of degree at most two gives the edge bound `2p-3`. QED.
+
+Each pentagon has five off-factor edges, with no internal chord. Since at most `2e(H_P)` of these end at another pentagon, at least
+
+    5p - 2e(H_P) >= p+6
+
+links go to **nonpentagonal** factor components, for `p>=2`. Each such link uses a different exterior vertex by cubicity. Consequently the number of vertices **outside the pentagons** is at least `p+6`, giving
+
+    |V(G)| >= 6p+6    (p>=2).
+
+Thus an arbitrary 2-factor of a cubic global minimum counterexample cannot have an overwhelmingly dense cluster of pentagons: even its induced quotient on the pentagons must remain 2-degenerate. This is a necessary structural restriction, **not** an elimination of all possible 2-factors or all minimal counterexamples.
+
 ## Theorem 4: Complete classification for pentagonal truncations of K6
 
 Take the six vertices `0,...,5` of `K6`. Replace vertex `i` by a 5-cycle with one site `(i,j)` for each `j != i`. Link `(i,j)` to `(j,i)` for each unordered pair `{i,j}`. The five sites around each ring may occur in **any cyclic order**.
