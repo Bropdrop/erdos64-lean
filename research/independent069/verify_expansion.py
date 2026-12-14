@@ -170,5 +170,5 @@ if __name__ == '__main__':
     ports_certificate()
     local_ball_certificate()
     assert 46+14*13+6*11+3*8 == 318
-    assert 46+14*14+2*35+3*10 == 342
-    print('triangle-free cubic bound 318; primitive cubic bound 342')
+    assert 46+14*16+2*35+3*12 == 376
+    print('triangle-free cubic bound 318; primitive cubic bound 376')
