@@ -9,6 +9,39 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Large minors in primitive cubic cores
+
+Let $Q$ be a 3-connected cubic graph whose only three-edge cuts
+isolate a vertex. Choose $m$ sites with $b$ outgoing edges.
+For each fixed $t$, if the induced graph excludes $K_{3,t}$
+as a minor and $m>C_t(1+b)$, it [contains a bounded-length
+dyadic cycle](research/boundary048/topology/README.md).
+The same result holds for the actual expansion under all
+[seven substitutions](research/boundary046/obstruction/README.md#seven-exact-regions).
+In particular any growing sequence of surviving whole cores
+must contain arbitrarily large $K_{3,t}$ minors.
+
+Even in classes allowing all those bipartite minors, excluding
+a fixed clique minor forces [at most logarithmic treewidth](research/boundary048/topology/WALLS.md)
+in a surviving whole core. A [local genus theorem](research/boundary048/parallel/RIM.md)
+forces linearly many disjoint bounded witnesses when boundary
+plus Euler genus is sufficiently small relative to order.
+
+Without any minor restriction, [path coverage](research/boundary048/local/CORES.md)
+limits how many of the forced subregions any one cycle can
+visit. A [routing theorem](research/boundary048/four/NESTED.md)
+rules out sufficiently large shores with a positive density
+of nested binary four-edge cuts. At the global two-deficit
+minimum, [even shifted cycles](research/boundary048/shift/EDGES.md)
+cover at least $(6n+2)/5$ edges without a degree ceiling.
+
+[Packet 048](research/boundary048/README.md) distinguishes these
+written proofs from the new [Lean theorems](Erdos64/ShiftedCycles.lean)
+about combining two cycles into a simple cycle of the required
+length. See [verification](verification/research048/README.md)
+and [the remaining problem](docs/CONTINUATION.md#after-local-splitting).
+
+
 ## Primitive cubic graphs and two treewidth bounds
 
 Let $Q$ be 3-connected and cubic, with only trivial three-edge
@@ -884,8 +917,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research047/README.md)
-covers 3,225 declarations in 129 proof modules and 36 independent
+The [current verification record](verification/research048/README.md)
+covers 3,242 declarations in 130 proof modules and 37 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1226,6 +1259,7 @@ python3 scripts/verify_comparator.py --target block
 python3 scripts/verify_comparator.py --target passage
 python3 scripts/verify_comparator.py --target circuit
 python3 scripts/verify_comparator.py --target exterior
+python3 scripts/verify_comparator.py --target shifted
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1235,7 +1269,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 36 commands run Lean's sandboxed comparator with the release's bundled
+The last 37 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1329,7 +1363,12 @@ The thirty-sixth pair, `ExteriorTestChallenge.lean` and
 `ExteriorTestSolution.lean`, covers simultaneous exterior tests,
 crossing simple cycles given a passage spectrum and the concrete
 eight-vertex region, including six definitions.
-The proof audit excludes all 36 independent challenges.
+The thirty-seventh pair, `ShiftedCyclesChallenge.lean` and
+`ShiftedCyclesSolution.lean`, checks the recombination of two
+simple cycles, the forced intersection, the balanced-length
+conclusion and the common-path cases, including the definition
+of a dyadic cycle.
+The proof audit excludes all 37 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.

@@ -6,6 +6,63 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After local splitting
+
+[Packet 048](../research/boundary048/README.md) starts at
+`25dc6f436edc86315c73566aa027532c3e7dff81`. See the
+[formal and external checks](../verification/research048/README.md).
+The whole conjecture and the two-deficit strengthening remain open.
+
+**Next local proposition.** In every finite simple 3-connected
+cubic graph $Q$ with only trivial three-edge cuts, show that if the
+expansion on $U$ is dyadic-free then $|U|\le C(1+b(U))$ with an
+absolute $C$. Here $b(U)$ counts edges leaving $U$ in $Q$. Start
+with all singletons and allow the [seven assignments](../research/boundary046/obstruction/README.md#seven-exact-regions)
+for the full local version. Even the singleton case bounds the
+order of surviving $Q-v$. It still leaves the orders below the
+threshold and the other branches of the general problem.
+
+**The two ways this can still fail.** Any violating sequence has
+arbitrarily large [complete bipartite minors](../research/boundary048/topology/README.md),
+linear Euler genus and [nested subregions](../research/boundary048/local/CORES.md)
+that cannot be substantially covered by a small number of paths.
+After a subsequence either the carriers have clique minors of
+unbounded order or they exclude a fixed $K_t$. In the latter
+case [the wall bound](../research/boundary048/topology/WALLS.md)
+gives logarithmic treewidth when $b$ is bounded. More generally
+[at scale $s$](../research/boundary048/topology/SCALES.md) one
+gets many connected regions with only $O_t(\log^2 s)$ exits.
+The [binary routing theorem](../research/boundary048/four/NESTED.md)
+treats two children and four exits. The next routing question
+is whether many branches or more exits force substantial path
+coverage or independent variable passages around a single cycle.
+In the unbounded-minor case the [recurring connections](../research/boundary048/topology/RAYS.md#a-version-without-excluding-any-minor)
+must contain triangles. Exploit those three actual routes while
+tracking their lengths. A minor model alone can stretch every edge.
+
+**Failed shortcuts.** A deep planar disk can grow rapidly toward
+its boundary. The wall proof uses the resulting exponential cost
+and retains a logarithm. Distinct paths may land on one subdivided
+grid edge. [Pair them before contraction](../research/boundary048/topology/CHAIN.md).
+For two cycles, [Lean proves](../ShiftedCyclesChallenge.lean) the
+precise shift balance and the extra-intersection alternative.
+An additional meeting away from the removed arcs invalidates the
+simple concatenation. The [simultaneous selection bounds](../research/boundary048/shift/SCALES.md)
+do not prohibit all such meetings.
+
+**Arbitrary degrees.** The [bounded reduction](../research/boundary048/local/REDUCTION.md)
+uses global minimality over total deficit at most two. In this
+minimum each edge is missed at an endpoint by a cycle of length
+$P+2r$, $1\le r\le4$, and $r\le2$ for primitive completion.
+A proper region of deficit $d\ge3$ and order above $4d-9$
+has [a cycle with $1\le r\le2(d-2)$](../research/boundary048/shift/FOLD.md).
+These powers $P$ need not agree. Without the stronger minimality
+there remain [repeated pairs at high-degree vertices](../research/boundary048/parallel/README.md#what-survives-if-there-is-no-small-counterexample).
+Joining two copies of a deficit-two obstruction twice introduces
+new cycles. No transfer to all graphs of minimum degree three
+has been proved.
+
+
 ## After the width-four result
 
 [Packet 047](../research/boundary047/README.md) continues from

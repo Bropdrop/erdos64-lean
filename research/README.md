@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 048](boundary048/README.md) forces arbitrarily large
+  complete bipartite minors in surviving primitive cubic cores
+  and bounds treewidth logarithmically under a fixed excluded
+  clique minor. It proves local splitting, four-edge routing and
+  simultaneous even shifts. Lean checks exact cycle recombination.
 * [Packet 047](boundary047/README.md) proves a local bound in
   primitive cubic graphs, forcing nested nonplanar subgraphs
   of treewidth at least six in any large all-singleton survivor.
