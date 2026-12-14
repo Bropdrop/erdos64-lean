@@ -66,6 +66,16 @@ Thus the next power of two lies in this interval precisely when `s >= 2^{ceil(lo
 
 **Research use.** The four-port signature should preserve **simultaneous two-path states**, not just marginal terminal-to-terminal distances. Find many nonadjacent C3/C5 two-link shore gadgets, route through a positive fraction of them in one simple cycle, then show the baseline cycle falls close enough to a dyadic target or that intervals from varying routes overlap.
 
+## A precise bridge between Theorems A and B: the length deficit
+
+In the bad mixed-factor case `b>0` and `t>a`, the *longest* direct lift on a quotient cycle of length `r=2^k` is exactly
+
+\[
+L_{\max}=4r-(t-a).
+\]
+
+Thus `t-a` is the **exact shortfall** below the next candidate dyadic length `4r`. If a compatible global routing can produce this longest lift and, *without altering that baseline*, supply `s` independent one-edge switches elsewhere on the same simple cycle, then the switches attain `4r` whenever `s>=t-a`. This is a valid **conditional debt-payment principle**: the proof is the interval of available lengths `L_max,...,L_max+s`. It does **not** assert that such disjoint switches exist or that the quotient lift can be combined with them. A natural hard target is a linkage/packing inequality supplying one switch for each unit of `t-a`, or else a smaller reduction.
+
 ## Theorem C — exact additive-combinatorial interval criterion for arbitrary odd rings
 
 Let a simple quotient cycle traverse vertex-disjoint rings of **odd** lengths `ell_i=2h_i+1`. For the chosen two contacts in ring `i`, put `d_i` equal to their shorter arc length (`1<=d_i<=h_i`) and `w_i=ell_i-2d_i` (a positive odd integer). Each direct lift has length
