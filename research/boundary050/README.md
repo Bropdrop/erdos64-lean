@@ -9,6 +9,35 @@ the [seven assignments](../boundary046/obstruction/README.md#seven-exact-regions
 including the original graph. Dyadic means a simple cycle of length
 $2^k$ with $k\ge2$.
 
+## Compatible exits on trees of cycles
+
+For a tree $T$ of disjoint cycles with links forming a matching
+in the original graph, set $a_v=\max(1,d_T(v)-1)$. Suppose each
+tree edge $uv$ has at least $a_u a_v+1$ parallel links. Then
+[one simple cycle meets all the cycles](joins/BUNDLES.md) and
+uses exactly two links per edge of $T$. The cyclic orders can
+be arbitrary. For trees of maximum degree three the uniform
+bound of five links is [sharp](joins/FOUR.md), even allowing
+extra visits. The [independent 40-site check](joins/check_four.py)
+counts all 24,473 simple cycles in the example. None meets all
+six rings. The example has squares and two-edge cuts.
+
+In primitive cubic $Q$, if contracting a spanning 2-factor and
+dropping loops and parallel copies gives a tree of maximum degree
+three, [one cycle still meets every factor cycle](joins/CHORDS.md).
+The proof allows four-link bundles and arbitrary chords inside
+the cycles. Consequently dyadic exclusion in this family forces
+$m\le C(1+b)$. The [general tree theorem](joins/BUNDLES.md#local-bound-on-primitive-cores)
+also gives $m\le C(1+b+f)$ with $f$ spanning forest components
+satisfying its multiplicity test. These constants are non-effective.
+
+The [two numerical tests can fail together](joins/CONTROL.md)
+by a linear amount for one factor of a primitive graph with a
+Hamiltonian cycle. Therefore those inequalities alone at a
+single factor cannot force a contradiction. The tree arguments
+use additional information from the cyclic orders and the cuts.
+
+
 ## A new sufficient condition on whole families
 
 Fix a spanning 2-factor meeting every four-edge cut of $Q$.
