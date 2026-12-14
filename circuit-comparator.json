@@ -1,0 +1,22 @@
+{
+  "challenge_module": "CircuitCostsChallenge",
+  "solution_module": "CircuitCostsSolution",
+  "theorem_names": [
+    "Erdos64.circuit_reaches",
+    "Erdos64.circuit_costs",
+    "Erdos64.circuit_dyadic",
+    "Erdos64.circuit_cost_ge_three",
+    "Erdos64.circuit_joins"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle",
+    "Erdos64.circuitLower",
+    "Erdos64.circuitUpper",
+    "Erdos64.circuitCharge"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
