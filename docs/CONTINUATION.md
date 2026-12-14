@@ -6,6 +6,63 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After sparse block routing
+
+See [packet 051](../research/boundary051/README.md) and its
+[verification](../verification/research051/README.md). Older
+entries below record the situation at their own revisions.
+
+**Local target.** For every finite simple 3-connected cubic $Q$
+whose three-edge cuts all isolate a vertex, every set of $m$
+sites with $b$ edges leaving and every assignment of the seven
+regions, show that dyadic exclusion implies $m\le C(1+b)$ for
+an absolute $C$. The all-singleton assignment remains open.
+Even a proof of this asymptotic bound would still leave small
+orders and the reduction from arbitrary minimum degree three.
+
+[The oriented block calculation](../research/boundary051/sparse/LOCAL.md)
+implies the following obstruction. Along any surviving sequence
+with $m\to\infty$ and $b=o(m)$, the minimum $P_U$ over **all**
+2-factors is $\Omega(m)$. Prove that some factor has $P_U=o(m)$
+along a subsequence, or make the actual simultaneous turn cost
+sublinear even when the rank deficits are large. A contraction
+only transfers a path bound. All cycle lengths need their
+actual internal passages.
+
+**Concrete next test.** Every [repeated failing shore](../research/boundary049/packing/FAILURE.md)
+now needs at least eight children beside its exterior. A minimum
+failure of the enlarged rooted assertion has a selected forest
+and unused direct outlets. [Every two-link connection](../research/boundary051/trail/TWO.md)
+from the forest to an unused endpoint forces a leaf and three
+tight six-cuts. Try decomposing along those cuts while passing
+only the attainable boundary prescriptions. For longer direct
+paths the same forced-path operation can lose more crossings
+than the six-cut slack. It also leaves the case with no such path.
+A degree-six root with arbitrary prescriptions already fails.
+The former degree-five assertion missed the pendant-edge
+example and now requires [root protection](../research/boundary051/sparse/ROOT.md).
+
+**Another approach.** For cut-hitting factors a 4-connected
+quotient suffices. A 3-connected quotient requires
+[linearly many ordered separations](../research/boundary051/length/MIXED.md)
+in a surviving sequence. One can prescribe all exits at many
+shores for a factor hitting a laminar hierarchy. Prove a version
+still hitting every crossing cut, or exploit the forced ordering
+of the two remaining links after removing a split cycle.
+Uniform edge probabilities on all crossing cuts are impossible
+even on the pentagonal prism.
+
+**General degrees.** In the [two-vertex formulation](../research/boundary051/general/README.md)
+bound $d(z)$ for a 3-connected simple graph $J$ with nonadjacent
+$z,t$ of disjoint neighborhoods, $d(t)=3$ or $4$, all other
+vertices cubic and $J-\{z,t\}$ 2-connected. Here $J-t$ is
+dyadic-free and every nonempty subgraph of it has total positive
+degree deficit at least three. This would control the contacts
+of a sparse high-degree set when the smaller deficit-two
+reductions are ruled out. Dense high-degree sets and the
+gap between deficit two and minimum degree three still require
+arguments of their own.
+
 ## After simultaneous choices on a tree
 
 The [new routing theorem](../research/boundary050/joins/BUNDLES.md)

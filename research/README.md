@@ -3,6 +3,13 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 051](boundary051/README.md) routes single links in a
+  tree of blocks, handles four-way branching for induced rings
+  and gives a regional inequality with arbitrary link counts.
+  It corrects the degree-five enlargement and checks rooted
+  trails through eight marks. Lean verifies lifting exact paths
+  and disjoint packings. The general reduction isolates pieces
+  with many contacts and just three or four further exits.
 * [Packet 050](boundary050/README.md) chooses simultaneous turns
   in trees of cycles even with arbitrary cyclic orders. It proves a local bound
   with seven links per cycle under a sparsity condition and

@@ -9,6 +9,32 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Sparse connections and higher branching
+
+In a finite simple 3-connected cubic graph with only trivial
+three-edge cuts, take a spanning 2-factor and contract its cycles.
+Keep parallel links and discard loops. **Single links suffice**
+in the [block theorem](research/boundary051/sparse/BLOCKS.md).
+Each cut vertex may have up to five links per block and up to
+eight incident blocks, or more under a local cut test. The other
+vertices may have six links. One simple cycle then meets every
+factor cycle. Consequently every region with $m>C(1+b)$ sites
+and $b$ outgoing edges contains a simple dyadic cycle under any
+of the seven assignments, for a non-effective absolute $C$.
+
+[The regional inequality](research/boundary051/sparse/LOCAL.md)
+allows arbitrary link counts with an explicit additive term.
+[Four-way trees](research/boundary051/tree/README.md) work with
+the forced multiplicities for induced factor cycles.
+[Packet 051](research/boundary051/README.md) also
+[corrects a degree-five root hypothesis](research/boundary051/sparse/ROOT.md)
+and certifies prescribed trails through eight marks.
+[Lean verifies the path lifting results](verification/research051/README.md).
+The structural arguments and finite certificates are separate.
+[The open steps](docs/CONTINUATION.md#after-sparse-block-routing)
+include unrestricted branching and vertices of higher degree
+in the original graph.
+
 ## Simultaneous exits on a tree of cycles
 
 For disjoint simple cycles indexed by a tree $T$, put
@@ -24,9 +50,8 @@ degree three, [four links also work](research/boundary050/joins/CHORDS.md),
 even with arbitrary chords. Every region of $m$ sites with $b$
 outgoing edges and $m>C(1+b)$ then has a simple dyadic cycle under
 any of the seven assignments. The absolute constant is non-effective.
-[What remains](docs/CONTINUATION.md#after-simultaneous-choices-on-a-tree)
-includes many separate single links and larger branching with
-few links per neighbor.
+The [next tree case](research/boundary051/tree/README.md)
+still has restrictions on chords at multiple four-way branches.
 
 ## Routing through the cycles of one spanning factor
 
@@ -72,7 +97,7 @@ $m\to\infty$ and $b=o(m)$ must have disjoint four-edge shores
 of bounded order covering arbitrarily close to all sites.
 Moreover [a bounded shore failing a prescribed routing test](research/boundary049/packing/FAILURE.md)
 must occur in linearly many disjoint copies. Each failure needs
-at least [**six children**](research/boundary050/ports/FINITE.md). The [five-edge routing theorem](research/boundary049/hyper/FIVE.md)
+at least [**eight children**](research/boundary051/cert/README.md). The [five-edge routing theorem](research/boundary049/hyper/FIVE.md)
 works with any number of terminals and arbitrary intermediate
 vertices of degree at most three.
 
@@ -998,8 +1023,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research050/README.md)
-covers 3,279 declarations in 132 proof modules and 39 independent
+The [current verification record](verification/research051/README.md)
+covers 3,295 declarations in 133 proof modules and 40 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1343,6 +1368,7 @@ python3 scripts/verify_comparator.py --target exterior
 python3 scripts/verify_comparator.py --target shifted
 python3 scripts/verify_comparator.py --target minor
 python3 scripts/verify_comparator.py --target terminal
+python3 scripts/verify_comparator.py --target links
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1352,7 +1378,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 39 commands run Lean's sandboxed comparator with the release's bundled
+The last 40 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1459,7 +1485,11 @@ The thirty-ninth pair, `TerminalPackingChallenge.lean` and
 `TerminalPackingSolution.lean`, checks the exact simple cycles,
 disjoint path packing and component bound for even subcubic
 selections, including three definitions.
-The proof audit excludes all 39 independent challenges.
+The fortieth pair, `LinkPackingChallenge.lean` and
+`LinkPackingSolution.lean`, checks seven theorems on exact path
+lengths, simultaneous path lifts and the transfer of path
+capacity to minors, including the definition of `pathCapacity`.
+The proof audit excludes all 40 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1470,6 +1500,9 @@ no definition holes.
 python3 evidence/verify_preservation.py
 python3 -I research/boundary049/ports/verify_four.py
 python3 -I research/boundary050/ports/verify.py
+python3 -I research/boundary050/joins/check_four.py
+python3 -I research/boundary051/tree/check_orders.py
+python3 -I research/boundary051/cert/verify.py
 python3 evidence/replay_boundary004.py
 python3 evidence/replay_boundary005.py
 python3 evidence/replay_boundary005.py --full
