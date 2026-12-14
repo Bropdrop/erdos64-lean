@@ -44,7 +44,7 @@ def main():
                 "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution",
                 "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution",
                 "CrossingChallenge", "CrossingSolution", "CollapseChallenge", "CollapseSolution", "PlacementChallenge", "PlacementSolution", "BoundaryChallenge", "BoundarySolution",
-                "CapChallenge", "CapSolution", "BlockChallenge", "BlockSolution", "PassageScaleChallenge", "PassageScaleSolution", "CircuitCostsChallenge", "CircuitCostsSolution", "ExteriorTestChallenge", "ExteriorTestSolution"}
+                "CapChallenge", "CapSolution", "BlockChallenge", "BlockSolution", "PassageScaleChallenge", "PassageScaleSolution", "CircuitCostsChallenge", "CircuitCostsSolution", "ExteriorTestChallenge", "ExteriorTestSolution", "ShiftedCyclesChallenge", "ShiftedCyclesSolution"}
     audit_text = (ROOT / "Audit.lean").read_text()
     owned = set(re.findall(r"`([A-Za-z0-9_.]+)", audit_text.split("let owned :")[1].split("let allowed")[0]))
     imports_all = set(re.findall(r"(?m)^import all ([A-Za-z0-9_.]+)$", audit_text))
@@ -86,6 +86,7 @@ def main():
                                              ROOT / "passage-comparator.json",
                                              ROOT / "circuit-comparator.json",
                                              ROOT / "exterior-comparator.json",
+                                             ROOT / "shifted-comparator.json",
                                              ROOT / "formalization.yaml"]}
     commands = []
 
