@@ -6,6 +6,63 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the seven-region reduction
+
+[Packet 046](../research/boundary046/README.md) continues from
+`41ef97bbb250963634bb4ab488ac259ee45c5d30`. The [cubic
+planar case](../research/boundary046/wheel/README.md) now has
+a computer-assisted proof through 64 without a connectivity
+assumption. The [irregular plane case](../research/boundary046/gaps/README.md)
+still allows two exceptional triangle configurations to occur
+in a hypothetical counterexample. The [formal record](../verification/research046/README.md)
+covers the four-piece interval calculation and its conditional
+graph consequences.
+
+**Retire the universal rooted claim below.** With the root
+deleted from $K_{3,3}$, expanding just one degree-three pole
+to a triangle leaves cycles only of lengths 3, 5 and 6.
+The [repaired reduction](../research/boundary046/obstruction/README.md)
+adds this region and two eight-vertex ones. In the resulting
+primitive graph $Q$ the cubic case starts at 20 vertices and
+is nonplanar if 64 is excluded. The irregular case starts
+at 15. These are necessary conditions on a selected core.
+
+**Precise sufficient target.** Work at total deficit at most
+two, minimizing order globally among nonempty simple finite
+graphs with no dyadic cycle, then edges, then maximizing the
+number of triangles. Ruling out this stronger minimum suffices.
+For its two terminals $x,y$ complete $J=H+xy$. Consider the
+[smallest nonlisted shore](../research/boundary046/obstruction/EXTERIOR.md#a-choice-with-genuine-cuts-at-every-substituted-site)
+away from $x$, allowing $H-x$. Prove that its expansion forces
+a simple cycle whose full interval meets a power, or exhibit
+a smaller nonempty simple graph of deficit at most two for
+which every dyadic cycle would yield a dyadic cycle in $H$.
+A substitution must handle **all** simple exterior returns
+using one assignment. The [exact seven tests](../research/boundary046/obstruction/EXTERIOR.md#when-a-smaller-substitute-works)
+do this for a single nontrivial cut and the listed substitutes.
+
+**Next test.** For each surviving whole shore $B$ of order
+eight the two mandatory paths outside it are simultaneously
+present. They admit no shortening by one through five and
+use shortest available turns at other disjoint shores they
+traverse. Compare their common segments and their first
+divergences, keeping the two link edges fixed. Test whether
+this forces a bypass saving at most five, or a short cycle,
+even with repeated visits to high-degree sites across paths.
+Individual path lengths need not use the same power.
+
+**Independent obstacle.** If $J$ is already primitive, there
+can be no nontrivial shore to replace. Even the case where
+all sites are singletons is unresolved. A new proof must
+control that case directly or allow a different reduction.
+The [exact signed costs](../research/boundary046/core/SEVEN.md)
+give a global inequality and a matching algorithm for all
+seven types, but large positive cost allows intervals strictly
+between powers. A subdivision alone does not preserve the
+desired length. The two choices of minimal region in packet
+046 give different extra conditions and cannot silently be
+combined.
+
 ## After the planar and branching results
 
 [Packet 045](../research/boundary045/README.md) starts at

@@ -9,6 +9,36 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Cubic planar graphs and the surviving cores
+
+**Every nonempty finite simple cubic planar graph has a simple
+cycle of length 4, 8, 16, 32 or 64.** The [computer-assisted
+proof](research/boundary046/wheel/README.md) requires no connectivity
+assumption. The [extension to higher degrees](research/boundary046/gaps/README.md)
+allows all planar graphs of minimum degree at least three
+excluding two specified triangle configurations. For example,
+it suffices that no vertex of degree at least four lies on a
+triangle or a 5-cycle.
+
+The [unrestricted reduction](research/boundary046/obstruction/README.md)
+shows that avoiding 4, 8, 16 and 32 at minimum degree three
+requires a subdivision of a 3-connected graph with only trivial
+three-edge cuts. Its order is at least **20 if cubic** and
+**15 otherwise**. A separate description gives the actual
+passage lengths on the core with one vertex deleted. The
+seven regions absorb a [counterexample to the earlier rooted test](research/boundary046/obstruction/README.md#what-failed).
+A [replacement criterion](research/boundary046/obstruction/EXTERIOR.md)
+accounts for all simple exterior paths at one cut simultaneously.
+
+[Packet 046](research/boundary046/README.md) includes the
+[parity and signed cost argument](research/boundary046/core/README.md),
+the source comparisons and the finite checks. The [new Lean
+proofs](Erdos64/CircuitCosts.lean) cover integer intervals,
+charges, conditional graph implications and the three-piece
+classification. The structural theorems are written proofs.
+See [verification](verification/research046/README.md) and
+[what remains](docs/CONTINUATION.md#after-the-seven-region-reduction).
+
 ## Triangle-free planar graphs and the remaining cubic cores
 
 **Every nonempty finite simple triangle-free planar graph of
@@ -820,8 +850,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research045/README.md)
-covers 3,135 declarations in 127 proof modules and 34 independent
+The [current verification record](verification/research046/README.md)
+covers 3,163 declarations in 128 proof modules and 35 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1160,6 +1190,7 @@ python3 scripts/verify_comparator.py --target boundary
 python3 scripts/verify_comparator.py --target cap
 python3 scripts/verify_comparator.py --target block
 python3 scripts/verify_comparator.py --target passage
+python3 scripts/verify_comparator.py --target circuit
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1169,7 +1200,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 34 commands run Lean's sandboxed comparator with the release's bundled
+The last 35 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1255,7 +1286,11 @@ simple-cycle realization, including two parallel connectors.
 The thirty-fourth pair, `PassageScaleChallenge.lean` and
 `PassageScaleSolution.lean`, covers the exact passage selection
 and its simple-cycle application for bounded gaps.
-The proof audit excludes all 34 independent challenges.
+The thirty-fifth pair, `CircuitCostsChallenge.lean` and
+`CircuitCostsSolution.lean`, covers four-piece interval attainment,
+signed charge, conditional cycle implications and the classification
+of triples, including the definitions of the intervals and charge.
+The proof audit excludes all 35 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1293,6 +1328,7 @@ python3 evidence/replay_boundary033.py
 python3 evidence/replay_boundary034.py
 python3 evidence/replay_boundary042.py
 python3 evidence/replay_boundary045.py
+python3 evidence/replay_boundary046.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -1333,7 +1369,10 @@ extended deletion test and the fixed-cutoff construction.
 Packet 033 checks local exits, circuit lengths, triangles, squares,
 ring cuts and interactions between doubled links.
 Packet 034 checks binary incidence labels and reverse peeling histories.
-Python 3 and a C++17 compiler are required.
+Packet 045 checks the short arm and marked planar cases. Packet 046
+checks both plane transfer tables, the rooted graph enumerations
+and the exceptional terminal paths. For the latter use Python 3.10
+or later and a C++17 compiler.
 
 ## Research and provenance
 

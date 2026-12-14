@@ -3,6 +3,14 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 046](boundary046/README.md) proves 4, 8, 16,
+  32 or 64 for all cubic planar graphs and for planar
+  graphs of minimum degree three or more excluding two
+  triangle configurations. A seven-region reduction and
+  an exact exterior test address unrestricted graphs.
+  Lean checks interval attainment, charge and the triple
+  classification. The structural arguments use written
+  proofs and finite certificates.
 * [Packet 045](boundary045/README.md) proves 4, 8 or 16
   for triangle-free planar graphs of minimum degree three
   or more. It reduces the cubic case to four explicit pieces
