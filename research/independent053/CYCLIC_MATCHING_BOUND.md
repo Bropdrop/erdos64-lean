@@ -142,3 +142,59 @@ is sublinear. Alternately classify a minimal structure forcing
 Keep the counterexamples to unconstrained prescribed routing
 and the discrepancy between quotient circuits and actual
 simple cycles explicit.
+
+
+## 6. Quantitative multi-junction extension (two-tree core)
+
+Combine this theorem with the separate two-spanning-tree routing lemma
+recorded in \`research/independent052/MULTI_ROOT_NOTE.md\`. Suppose the
+factor quotient \`H\` has junction set \`R\` and \`H-R\` admits two
+edge-disjoint spanning trees. Select exactly two edges from each
+junction to the remaining core, with distinct link endpoints.
+The first tree and the unique parity join in the second yield
+a connected spanning even subgraph \`J\`, using degree two at
+each junction. Thus the alternating-rim theorem gives at most
+
+    1 + sum_{w in H-R} max(0, floor((d_H(w)-2)/4))
+
+vertex-disjoint simple cycles meeting every ring. (All core
+degrees are at least two because the two trees span them;
+the exceptional one-vertex core case uses the nonnegative
+part.) The older corollary requiring core degree at most
+five is recovered when the sum vanishes.
+
+This allows an *arbitrary number of high-degree junctions* and
+some high-degree core vertices, but charges their actual
+surplus rather than assuming it is zero. No general bound on
+the minimum penalty over the choice of \`R\` is proved.
+
+## 7. A cut-based necessary condition for two-tree failure
+
+For a loopless **globally 4-edge-connected** multigraph \`H\`,
+delete a vertex \`r\` of degree \`d\` and put \`K=H-r\`.
+For a partition of \`V(K)\` into \`s\` parts, summing their
+cut sizes in the original graph gives
+
+    4s <= 2 e_K(partition) + d.
+
+Hence \`e_K(partition) >= 2s-floor(d/2)\`, and the
+Nash-Williams/Tutte two-tree partition deficiency is bounded by
+
+    max(0, floor(d/2)-2).
+
+In particular, for \`d<=5\` every partition of \`K\`
+has at least \`2(s-1)\` crossing edges, and \`K\` admits
+two edge-disjoint spanning trees, with the singleton case
+interpreted as two empty trees. For degrees six or seven,
+the deficiency is at most one.
+
+The global 4-edge-connectivity hypothesis is crucial; it
+cannot be replaced by cut conditions that only separate
+marked vertices while leaving degree-three unmarked
+pieces free. In primitive cubic factor quotients it holds
+because each quotient cut separates complete factor rings.
+
+This partition inequality is an exact potential input for
+a future *near-two-tree* routing lemma. It does not by itself
+turn a tree-packing deficit into a bounded number of
+simple cycles.
