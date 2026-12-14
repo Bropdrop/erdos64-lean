@@ -70,3 +70,5 @@ The certificate is a controlled **positive witness**, not a general
 search result for dyadic-free graphs. Its existence does not settle
 whether a primitive cubic graph *without* a line-graph or claw-free
 quotient can avoid all powers of two.
+
+The constructive theorem does **not** require any edge-connectivity assumption on the quotient: it remains valid even when the base graph has a bridge (so the line graph has a cut vertex). Fifty additional random cyclic-order tests on two copies of `K_4` joined by one bridge all passed. This is different from the attributed 4-edge-connected claw-free theorem: the new argument is elementary and uses the line-graph star-clique structure directly.
