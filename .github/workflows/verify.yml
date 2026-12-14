@@ -141,6 +141,8 @@ jobs:
         run: python3 evidence/replay_boundary047.py --output verification/boundary047.json
       - name: Check all 40 trails for the rooted four-mark routing theorem
         run: python3 -I research/boundary049/ports/verify_four.py >verification/four049.log
+      - name: Verify coverage and rooted trails through six marks
+        run: python3 -I research/boundary050/ports/verify.py >verification/six050.log
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -159,4 +161,5 @@ jobs:
             verification/boundary046.json
             verification/boundary047.json
             verification/four049.log
+            verification/six050.log
           if-no-files-found: error
