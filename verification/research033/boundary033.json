@@ -1,0 +1,272 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Exit counts, length sets, short eligible circuits and interactions of doubled links",
+  "source_sha256": {
+    "evidence/replay_boundary033.py": "ea30125eaecc1b33e3e86fe4fadd59a902fcfa4513a410ff9f204bc960f0f7b5",
+    "Erdos64/TerminalIdentity.lean": "06d538872c84e02f22f551e1c2aa189014a3fc1d8b8c9c8972bfe4fc4cbb7779",
+    "research/boundary033/doubles/check.py": "aecb8371d80645bd0c96f49a658bab6ec451bd72384e46a98367278c20fd915e",
+    "research/boundary033/doubles/overlap.cpp": "58d98cca33f14c01b9571c9231c7830d7c8dfe65705a4231507ef74b0a387258",
+    "research/boundary033/exits/check.py": "b80549536c5c2810135034d61b3fbd63486d8a11e539d5ce5523d2e08797b05d",
+    "research/boundary033/lengths/check.py": "79248e9c0a964b54f2cc6b8b4aff247afbef023078969e742bb014f0cd54c322",
+    "research/boundary033/lengths/eight.py": "2758340a75a10e41658709ce42c4d0cb7052817a1864ce93c00ca15098d39862",
+    "research/boundary033/lengths/medium.py": "039640522842bb31bf8e72a112a7203067f34d38d8d410333942e6b4c34466ac",
+    "research/boundary033/lengths/seven.py": "e8d5d0b4e1485ca486ee3a01aa57e87f38a782dc1af8c8a42d0f8c01932ec11f",
+    "research/boundary033/short/diagonal.cpp": "e2565b6f5a2c7176e54c5d9d3b8685f468bad5a5b0cce06cb51dfa912a965bf4",
+    "research/boundary033/short/extend.cpp": "593f8533a77e92f938a2dec1ca6724f4d5396b4b267ad55c8c599bbdd7287c22",
+    "research/boundary033/short/ring.cpp": "5f7af832565e0d02395826a4790636a3968fc259afd8d10f7b8e6a82348ca0f6",
+    "research/boundary033/short/ring.py": "0033210261fb08ca43909352cb4ff3aef404b34382bce9c64d798ebfc99cad20",
+    "research/boundary033/short/verify.py": "cde6420d2e04e1a76c02f6e54ff736a132fc7075d365bcad048e1ca27d307134",
+    "research/boundary033/square/verify.py": "333f02e83142fecc3107b642deace9adec4b10c06c2e118e69a6b3b7a124d36b",
+    "research/boundary032/control/check.py": "c520e62a348e8a671c32dcb987207c04492cec0d451db8d9caaaddce822e66da",
+    "research/boundary032/mixed/more.inc": "e6fc1d4a649789aa3721856301fa4759046186c14c4f9add24571ea9c6e48cb6",
+    "research/boundary032/mixed/verify.py": "01f1feea01447981fdd90042cd329b93183196b3ed264c75d27fe5dfc765208a",
+    "research/boundary032/parallel/check.py": "ecfea60d6218b10133416a4906148f4721afbf6e44683cba98a908408992f462",
+    "research/boundary032/returns/check.py": "1d1d2895c29a4f6fd501271a504b9c55708d4812961920998be8732bb0eff955",
+    "research/boundary032/rings/check.py": "cc8172e246b577776c00ba438145dab8981534888815fe0d98f95201558f63af",
+    "research/boundary032/spans/check.py": "11b4d743715b4a2e5296c309b0ce6334a74ece967f96793ea584a86df48220d0",
+    "research/boundary031/all_e/check.py": "9378997d3be601a63aca670cb681fc84c00e032311caae7a9a031816eace989a",
+    "research/boundary031/all_e/test.cpp": "fe9d4c27e0b1714a208934341f0f6323c4e872d416ee6f7fa9ddae0c2fea2681",
+    "research/boundary031/chains/four.py": "9bc14093403454afe0379ceacb719a5cda2c3c7d6404ceaa36774060c522acd5",
+    "research/boundary031/chains/spans.py": "08cba786ef9a651ccb7b004f9db1fccd174b440e03bf5ecdfb8a81a460d46a3f",
+    "research/boundary031/doubles/cases.txt": "df99c32c9695703ff0049326ca4cf1873916c3d5e8b62d84fd9fa666dc4cf60b",
+    "research/boundary031/doubles/classify.py": "743ea53dda037647719d77024cd5601650a4c15de2ef14fdf13c8b2f4dadc216",
+    "research/boundary031/doubles/scan.cpp": "e29551eddfd384ce698a88c8101304da3ee06a99d223683c502552c259436efe",
+    "research/boundary031/flexible/check.py": "dd845bd453918046e7942d1272422d43706bdc006504142475fb0820f34ff5c4",
+    "research/boundary031/flexible/rows.py": "b7b01d60fead4c3c138cd5aff5fd325e66b5100953aa9b62a89e377dbd751919",
+    "research/boundary031/flexible/triangles.cpp": "12b7b4b15b2419d7e7d513a419f6e58f42988648bcf45d1fe56a5f630994e8a3",
+    "research/boundary031/higher/check.py": "45077643ccfe4cd9b72b0a866be81be17d9d4e8026d5202c918306a866c63965",
+    "research/boundary031/higher/squares.cpp": "4c6eb92050b5a1f542580e76732b8da53bb52ec09443b295d98f2a9b54b7777f",
+    "research/boundary031/medium/doubles.py": "21fcb644e2775808d132bde5df2ade19e34b74b8de7c52f8c1e47a0c5c3af7e6",
+    "research/boundary031/medium/profiles.py": "906b8decab7c52b02f7df30c83d1251b144c066af01337eeee8ee5890bad877c",
+    "research/boundary031/medium/segments.cpp": "1e4441952cf23f556a026c2ccfdf85fe5503b3052348789b763ee5baa77ed4d3",
+    "research/boundary031/medium/signatures.cpp": "7d39d09e48cbe07360579b803bf778df940b53d87a992e8dae5b6ff387680e20",
+    "research/boundary031/medium/signatures.py": "ac6ca082db0c969b4edbcf1259ac21d4761cf4ad627cd82202ad94c417a23a6b",
+    "research/boundary031/pieces.py": "d3eec81eab560a5250543b19b4200c38f31808798eb74ed950ffa55747cf9b71",
+    "research/boundary031/segments/check.cpp": "1b159f1d47904d8e470ea4ded155187bd690312b3ece2af67e40d9e382f50342",
+    "research/boundary031/segments/check.py": "b704ea7741bf36899628f0ea67b9e6eb7857b5891fc470060faf381018d34d12",
+    "research/boundary031/short/check.py": "cd7385a5f19d0afe9495b7920261a0a67baaa36e03279735acd2e73a355d74db",
+    "research/boundary031/short/circuits.cpp": "4cc080468cac2325f00e5882bd03ecbba47f515448889dac74c75dee66b2f8c6",
+    "research/boundary031/short/core.cpp": "93503609bbdbfa52f1022199ec7d7586b4d754af17d71e504d5a92d9e0675033",
+    "research/boundary031/short/profiles.py": "a35a4523395a4ebbf61de6774d5ab873c4b4182c958a2760880e6571b4aeed84",
+    "research/boundary031/squares/check.py": "f805dce4b7959a64309b9696448a407c2bc419ae502b00ed76d58e29dd554626",
+    "research/boundary031/squares/test.cpp": "f1fa06c15338d3263735ee475acd850cd31d4fc83d10f047179365052e973eda",
+    "research/boundary030/chains/check.py": "f6a3513d76adcd2e72f23282ad7e389d0146c5e390395d5cf7e111f28f93e27d",
+    "research/boundary030/doubles/check.py": "e3a3c05debcf1be83db20e621b032c012ef550a5271edf139099e0cea6234f11",
+    "research/boundary030/doubles/chords.cpp": "0fdb7cfb30a7bf627e104499077dc893d56e0fcc293920c0e11ac37e63363ebd",
+    "research/boundary030/doubles/rings.py": "d7c422f6048a3fe2bba089918854fa9d36d8aa8f0e27bc569c5d39d0eb5fbd9d",
+    "research/boundary030/higher/blocksD.py": "dad04227a8aac95a5b814854e65caf81694b300e155614d1d893a61ebaf4969c",
+    "research/boundary030/higher/check.py": "483f66a3bf0eb9f2e4172a445e05307daa63926660893abd7ed14e478e80ca1b",
+    "research/boundary030/higher/remaining.txt": "906f4e0ffd4bb94b253c9fb7d5c46695858714e38e1b0393526a1b4dd5c1f70c",
+    "research/boundary030/lengths/check.cpp": "a523d7a3044bc31a879199c353e2dda9666c30046283a3d5292a1afb5de1fee0",
+    "research/boundary030/lengths/seven.py": "83e0b6ec03ac23337bbabe60dc8e0b6163dd762a3fb839da76afba8b1bc08c08",
+    "research/boundary030/long/check.py": "01a225ccf4810d7d2a98207c3d3ec5f1794c3d246bb25a4d52514b35608b0ef1",
+    "research/boundary030/medium/check.py": "c8f52f54e8b242e435fe19b4ef060cccf050cf2f5ff92c1c92998cec7f23c10c",
+    "research/boundary030/merged/blocks.py": "80009500470d6e1659e548ba4a6a2aaaa05539481c4522dcd176ed4f182a1ab2",
+    "research/boundary030/merged/cases.txt": "d2427da0203cab4bc4fb1190f9e44b433459d25da422b48d4221214f6cc1cda3",
+    "research/boundary030/merged/links.cpp": "f551f079fd7c94ae6eb6a2130728d1159df739e51dae2ac9b1126b56b66709c6",
+    "research/boundary030/regroup/check.py": "795607d3d5a37ca1ce8ede3c6ddf1d703f1d1243dd971f7cff7286129a6824d2",
+    "research/boundary030/regroup/products.cpp": "546b7fd97dc44c0d085025d298bf3c99d340e0f1bb2f717ecedd74e80f9fd8ba",
+    "research/boundary030/segments/check.cpp": "d601fa49c5cdf4ab16b84e33262eef6f7bdae58af9525cc61be7d54297deb22a",
+    "research/boundary030/segments/check.py": "d7cf650defd50eb2b64d044fec98385558c83d8a2a6f99e1caa2bc48faa37768",
+    "research/boundary030/selection/check.cpp": "5ff39d0106089c1a3499bd5c1054649f4be89e40d4f380965b122aca515aeb6c",
+    "research/boundary030/selection/control.py": "357f3a21691d899433e1dcf5c42d9ae73f98c29f51ba6e6f5da93b912aa6fc1b",
+    "research/boundary030/short/check.cpp": "b77fdfa6fafb9a699b3f3bbde20ed4b0dc1e50685903f1e37c734d797ef8a983",
+    "research/boundary030/short/cross.cpp": "1efe85350923ce3182a2e73c032b000a8248add54783fb7218587c85a8bc7080",
+    "research/boundary030/short/iso.py": "df8348c3fe4e6a80e52363124aee96baf0a9314e8b4195b94c5e6abd9ae7ab21",
+    "research/boundary030/ultimate/check.cpp": "af262d69a17fa47b71cf621f0c3aeffc1c0142d8e985d631be068017101ccc0c",
+    "research/boundary030/ultimate/check.py": "7d4a9ee1b4fdfc097e91c144b90ba372642f3bd1539cfac321afd07a96b5b16d",
+    "research/boundary029/arithmetic/check.py": "314666009cfbd0c10bdfbcc57f2171f539072e1eca1879d811e517a7674d67ee",
+    "research/boundary029/exits/centers.py": "a20ed0c712060235e17f4dae37ea0d2a224a5a44b376d0080179b62ac893986d",
+    "research/boundary029/exits/check.py": "0470b6d0089a7d6a9974d6b43d39c52f80454613c876c3fa7a894d61e47b46f7",
+    "research/boundary029/exits/cover.cpp": "16829fe182df75624c326533c85ee001d32ae3650a0181a47d0d778d049cb63b",
+    "research/boundary029/exits/extensions.py": "4d73453188c2f20762008adb93961c03f41925e0f2c5533148ed22c7bfb3130d",
+    "research/boundary029/five/check.py": "ace4d68fb401cd64d9efcfd4b403a3ce39b6e387e56c4b131261bd22e70316b9",
+    "research/boundary029/hubs/check.py": "ad35edc077b535cac917c1f9a32aee9033be491746ed5aef805b9a67598f2be8",
+    "research/boundary029/lifts/check.cpp": "f4fb886771963014f30c0b82f6a4dd969e58b654d5b68d84bcf1d040d0896ab2",
+    "research/boundary029/lifts/counts.txt": "256b8d609e2e57d25f1017196ebf2dbabb0f8677d4c74bb2f6afaf141ba93b7c",
+    "research/boundary029/mixed/check.cpp": "61ed2869d4e80aacd8f175ff5514f6d89dbe192190cda0598fd0ca3161ecb734",
+    "research/boundary029/pieces/pairs.py": "03b868a40ff464028206c75319852d7611db5810cff3b0f3c17e8de1479a4ba1",
+    "research/boundary029/short/control.py": "6bf1335c0abbb8302d97c694ea53fe22794c6963d7576979b80027b3fa4b177b",
+    "research/boundary029/six/check.py": "42b33a4bcda8292b73687c4b777009e07d9197df70717b29926f9eacfd9257c5",
+    "research/boundary029/small/check.py": "beda0552940098a4e6f254027a1a88788f09f6a6d8e457e27494e502fd1f90ee",
+    "research/boundary029/small/control.py": "dc3ec3df04c9630801116e7ceb1d9123daab7a7d164a9a0fe5ba4ddd7dcb277d",
+    "research/boundary029/small/square.py": "f1b9fa12d2022cc9683078094befe6a3bf908f4317e0229079fe07b9f4b73f1f",
+    "research/boundary029/small/triangle.py": "7715fd24866a589f7a25c559b1ed3e6da3673c5183afcb0f1d34f94ba1b48a07",
+    "research/boundary028/diamond/check.py": "4e5ecd33d4bd732c8b28eded2974426c57c240defbf093e2102f96c800bb0722",
+    "research/boundary028/four/check.py": "62fc2ccd55a898e0c60aa0f5cabe8770544e1bb1940e284bdb85a505b22a6859",
+    "research/boundary028/incidence/check.py": "aac3834d901704924035482f96bc6f5e9157ea55174e582de0cfceced88c169f",
+    "research/boundary028/incidence/segments.py": "ba8cb27e24cca5d6faa959296b35a13c3562934ebd5c214d7403747868e59f1e",
+    "research/boundary028/lifts/check.py": "832832d5d6aba9966acc75039264a35da2c8f17853afb97cf66557d0568fabb7",
+    "research/boundary028/multi/check.py": "eca8dbab9f1867dabb4e734e788f0f67d9a0b4d8072f513c603c486f1760aaf9",
+    "research/boundary028/multi/cores.txt": "c8891a12a92bcd4a12592cd3517fbe0c8e421d902a089d53f6eba6c75ce80758",
+    "research/boundary028/theta/check.py": "d794a5d2ab54cc9c443ab445d2b79e0c41f8c46b0a50fa9e05a6022079a918e8",
+    "research/boundary028/triple/check.py": "33202fd4eb0d1fd974f436663e358228fa8f5576762168cd9ef48a9cad73bf56",
+    "research/boundary028/weights/check.py": "23c816d9b8a45076acc20421a26cf57e7e51b95fb26d5a1f02b9c01988988a29"
+  },
+  "commands": [
+    {
+      "check": "exits/check.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/exits/check.py"
+          ],
+          "exit_code": 0,
+          "log": "two singleton links to consecutive interior faces rejected 64\nfar center and first interior singleton rejected 32\nprotected lengths 16 to 29, one or two thin joins, two or three protections\n"
+        }
+      ]
+    },
+    {
+      "check": "lengths/check.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/lengths/check.py"
+          ],
+          "exit_code": 0,
+          "log": "maximum segment length 40 closed masks 10248\nfixed 2 extra 0 ratio 2 finite pairs 134 translations 303162\nfixed 2 extra 8 ratio 3/2 finite pairs 91 translations 423074\nfixed 3 extra 0 ratio 3/2 finite pairs 105 translations 577590\n"
+        }
+      ]
+    },
+    {
+      "check": "lengths/eight.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/lengths/eight.py"
+          ],
+          "exit_code": 0,
+          "log": "unit joins 8 ordinary misses at orders [8, 9, 10, 11, 12, 13, 24, 25, 26]\nunit joins 9 ordinary misses at orders [9, 10, 11, 12, 13, 23, 24, 25, 26]\nunit joins 10 ordinary misses at orders [10, 11, 12, 13, 22, 23, 24, 25, 26]\nunit joins 11 ordinary misses at orders [11, 12, 13, 21, 22, 23, 24, 25, 26]\nunit joins 12 ordinary misses at orders [12, 13, 20, 21, 22, 23, 24, 25, 26]\norder-eight translations 212349 109475\n"
+        }
+      ]
+    },
+    {
+      "check": "lengths/seven.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/lengths/seven.py"
+          ],
+          "exit_code": 0,
+          "log": "seven unit joins 588245 first misses 37 second tests 236\nunit joins 7 ordinary misses at orders [8, 9, 10, 11, 12, 13, 25, 26]\nunit joins 8 ordinary misses at orders [8, 9, 10, 11, 12, 13, 24, 25, 26]\nunit joins 9 ordinary misses at orders [9, 10, 11, 12, 13, 23, 24, 25, 26]\nunit joins 10 ordinary misses at orders [10, 11, 12, 13, 22, 23, 24, 25, 26]\norder-seven translations 252710 115799\n"
+        }
+      ]
+    },
+    {
+      "check": "lengths/medium.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/lengths/medium.py"
+          ],
+          "exit_code": 0,
+          "log": "unit joins 5 first misses []\nunit joins 6 first misses [26]\nunit joins 7 first misses [25, 26]\ntwo detours 155617\nunit joins 8 first misses [24, 25, 26]\nunit joins 9 first misses [23, 24, 25, 26]\none detour 25761\n"
+        }
+      ]
+    },
+    {
+      "check": "short/verify.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/short/verify.py"
+          ],
+          "exit_code": 0,
+          "log": "word 11141 arms 3 tilings 112 extension tests 128\nword 11311 arms 4 tilings 4 extension tests 2\nword 13441 arms 4 tilings 16 extension tests 52\nword 14341 arms 4 tilings 20 extension tests 68\nword 111441 arms 4 tilings 252 extension tests 360\nword 141141 arms 4 tilings 48 extension tests 192\nextensions 802 recursive calls 38530 survivors 0\norder 9 initial misses 0 positions 0 glued 0 exterior 0 survivors 0\norder 10 initial misses 0 positions 0 glued 0 exterior 0 survivors 0\norder 11 initial misses 32 positions 0 glued 0 exterior 0 survivors 0\norder 12 initial misses 647475 positions 7433 glued 23886 exterior 224 survivors 0\norder 13 initial misses 810676 positions 12 glued 120 exterior 0 survivors 0\nthree arms 9 7 163658\nthree arms 10 8 283002\nthree arms 11 10 459616\nthree arms 12 12 735114\nthree arms 13 14 1044138\nprotected four-arm lengths 14 through 59 passed\n"
+        }
+      ]
+    },
+    {
+      "check": "short/ring.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/short/ring.py"
+          ],
+          "exit_code": 0,
+          "log": "units 3 order 9 rows 1 states 1874\nunits 3 order 10 rows 3 states 9482\nunits 3 order 11 rows 6 states 24952\nunits 3 order 12 rows 10 states 51925\nunits 3 order 13 rows 15 states 91899\nunits 4 order 10 rows 1 states 4769\nunits 4 order 11 rows 4 states 27572\nunits 4 order 12 rows 10 states 84370\nring order 13 initial misses 1444 glued 2888 exterior 275 survivors 0\nprotected three-arm lengths 14 through 59 passed\n"
+        }
+      ]
+    },
+    {
+      "check": "square/verify.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/square/verify.py"
+          ],
+          "exit_code": 0,
+          "log": "strip 16 states 2772 interval 36 79\nstrip 17 states 3344 interval 39 84\ntriangle matrices 1160\nO O products 6002 minimal 514\nO T products 6468 minimal 292\nT O products 9862 minimal 464\nT T products 9712 minimal 144\nthree blocks 796 oriented 1292\norder 1 protected 0 rows 7 eligible 4522\norder 2 protected 0 rows 25 eligible 16150\norder 3 protected 0 rows 50 eligible 32300\norder 4 protected 0 rows 100 eligible 64600\norder 5 protected 0 rows 200 eligible 129200\norder 6 protected 0 rows 400 eligible 258400\norder 7 protected 0 rows 718 eligible 463828\norder 7 protected 1 rows 50 eligible 32300\norder 8 protected 0 rows 1200 eligible 775200\norder 8 protected 1 rows 44 eligible 28424\norder 9 protected 0 rows 968 eligible 625328\norder 9 protected 1 rows 47 eligible 30362\norder 10 protected 0 rows 1336 eligible 863056\norder 10 protected 1 rows 49 eligible 31654\norder 11 protected 0 rows 1328 eligible 857888\norder 11 protected 1 rows 40 eligible 25840\n"
+        }
+      ]
+    },
+    {
+      "check": "doubles/check.py",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "python3",
+            "-B",
+            "research/boundary033/doubles/check.py"
+          ],
+          "exit_code": 0,
+          "log": "base 18 families 6\nbase 19 families 7\nbridge 0 possible totals [6, 7, 8, 9, 13]\nbridge 1 possible totals [6, 7, 8, 9, 10, 11, 12, 13]\nbridge 2 possible totals [6, 7, 8, 9, 10, 11, 12]\nbridge 3 possible totals [6, 7, 8, 9, 10, 11, 23, 24]\nbridge 4 possible totals [6, 7, 8, 9, 10, 21, 22, 23]\nfour units, protected short arc, orders 14 through 43 passed\nomitted path increments passed\n"
+        }
+      ]
+    },
+    {
+      "check": "doubles/overlap.cpp",
+      "exit_code": 0,
+      "runs": [
+        {
+          "argv": [
+            "g++",
+            "-std=c++17",
+            "-O3",
+            "-Wall",
+            "-Wextra",
+            "research/boundary033/doubles/overlap.cpp",
+            "-o",
+            "{tmp}/check"
+          ],
+          "exit_code": 0,
+          "log": ""
+        },
+        {
+          "argv": [
+            "{tmp}/check"
+          ],
+          "exit_code": 0,
+          "log": "clean order 7 initial misses 794 glued 0 exterior 0 survivors 0\nclean order 8 initial misses 62 glued 0 exterior 0 survivors 0\nclean order 9 initial misses 0 glued 0 exterior 0 survivors 0\nclean order 10 initial misses 0 glued 0 exterior 0 survivors 0\nclean order 11 initial misses 0 glued 0 exterior 0 survivors 0\nclean order 12 initial misses 133934 glued 0 exterior 0 survivors 0\nclean order 13 initial misses 45648 glued 0 exterior 0 survivors 0\nwide order 7 initial misses 932 glued 3844 exterior 1 survivors 0\nwide order 8 initial misses 62 glued 40 exterior 0 survivors 0\nwide order 9 initial misses 0 glued 0 exterior 0 survivors 0\nwide order 10 initial misses 0 glued 0 exterior 0 survivors 0\nwide order 11 initial misses 0 glued 0 exterior 0 survivors 0\nwide order 12 initial misses 8 glued 16 exterior 0 survivors 0\nwide order 13 initial misses 22822 glued 89688 exterior 2377 survivors 0\n"
+        }
+      ]
+    }
+  ]
+}

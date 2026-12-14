@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "full_conjecture": false,
+  "scope": "Two plane wheel payments, cubic and irregular cores, exceptional regions",
+  "cwd": "research/boundary046",
+  "source_sha256": {
+    "evidence/replay_boundary046.py": "8eb3792148c16119b88edce35a352cac4ddc982aa43de68adb42c51667e7adba",
+    "research/boundary046/wheel/check.cpp": "c51072a6641344a30d89da9a935aad49f497fea0a5a4aeecb24260583667cc3b",
+    "research/boundary046/gaps/check.cpp": "22e0a48efcc250c6393f8d88695a7ce4ec201b385f6275fd5cd1636be51f42f8",
+    "research/boundary046/small/check.cpp": "00ab4e3c34c7b9e7483819d152085ba8bdb7e35485065293726d122503d75e6c",
+    "research/boundary046/obstruction/check.cpp": "a9d36f02a6f3f5e4678ae3c621bab80f121ee63d8662755c8a66518e4eb20a0a",
+    "research/boundary046/wheel/rules.h": "07c3c15afadbdc6aecd22765958f3ab1fedbbe1d0a4906a198934ff4a368aadb",
+    "research/boundary046/gaps/rules.h": "f1caf37657c13ae8ae841ef31428e0f8dab20b83267fd504541bf204856453ef",
+    "research/boundary046/wheel/README.md": "1d3fa9167f28ce9e9d38f162e32683aa69cb19f55fc0c48bb1c7bf1ea4a2da54",
+    "research/boundary046/obstruction/regions.py": "4c24bd24e135cf8861ab285f0cd0b208d021227a4b0e82611cc20c6e8c4ac555",
+    "research/boundary046/obstruction/regions.txt": "3fcbf933388f6770caf207631f0dd21047aeb9fa2292bc484c5376190efd2902",
+    "research/boundary046/gaps/counts.txt": "78e780d81464035499e0f262408b20dabadeab869552a23b3a5d595a07d46b94",
+    "research/boundary046/small/counts.txt": "77edd49188adcc415c874b46bc2861051700f807e4535c399c185c0388a9280a",
+    "research/boundary046/obstruction/counts.txt": "a07325d7b487ddc9d002701fc534ef73298e10622894c1ba8e9cef20509393f2"
+  },
+  "commands": [
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "wheel/check.cpp",
+        "-o",
+        "{tmp}/wheel"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/wheel"
+      ],
+      "exit_code": 0,
+      "log": "0 masks 3 prefixes 21298 funded 19894\n1 masks 1 prefixes 448809 funded 430111\n2 masks 1 prefixes 1 funded 1\n3 masks 1 prefixes 92 funded 81\n4 masks 1 prefixes 1 funded 1\n5 masks 1 prefixes 306 funded 266\n6 masks 6 prefixes 4368 funded 4046\n7 masks 4 prefixes 8328 funded 7583\n8 masks 1 prefixes 202494 funded 183524\n9 masks 1 prefixes 326793 funded 300484\n10 masks 4 prefixes 4 funded 4\n11 masks 10 prefixes 179 funded 172\n12 masks 3 prefixes 3 funded 3\n13 masks 3 prefixes 3 funded 3\n14 masks 4 prefixes 3389 funded 2965\n15 masks 5 prefixes 5 funded 5\n16 masks 1 prefixes 1 funded 1\n17 masks 1 prefixes 735972 funded 655392\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "gaps/check.cpp",
+        "-o",
+        "{tmp}/gaps"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/gaps"
+      ],
+      "exit_code": 0,
+      "log": "opposite labels 55\nside labels 13\n0 masks 6 prefixes 23234 funded 21739\n1 masks 5 prefixes 876118 funded 833636\n2 masks 1 prefixes 1 funded 1\n3 masks 1 prefixes 121 funded 103\n4 masks 2 prefixes 2 funded 2\n5 masks 2 prefixes 453 funded 404\n6 masks 21 prefixes 4392 funded 4067\n7 masks 22 prefixes 16564 funded 15298\n8 masks 8 prefixes 538865 funded 488523\n9 masks 11 prefixes 781874 funded 712182\n10 masks 4 prefixes 4 funded 4\n11 masks 20 prefixes 189 funded 182\n12 masks 11 prefixes 11 funded 11\n13 masks 11 prefixes 11 funded 11\n14 masks 25 prefixes 7927 funded 7100\n15 masks 45 prefixes 45 funded 45\n16 masks 13 prefixes 13 funded 13\n17 masks 18 prefixes 3808491 funded 3424666\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "small/check.cpp",
+        "-o",
+        "{tmp}/small"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/small"
+      ],
+      "exit_code": 0,
+      "log": "6 generated 1 canonical 1 assignments 13 six-rejections 0 surviving graphs 1\n8 generated 2 canonical 2 assignments 844 six-rejections 0 surviving graphs 0\n10 generated 12 canonical 11 assignments 5098 six-rejections 0 surviving graphs 0\n12 generated 97 canonical 80 assignments 53625 six-rejections 0 surviving graphs 0\n14 generated 1603 canonical 766 assignments 755592 six-rejections 18 surviving graphs 0\n16 generated 37228 canonical 8906 assignments 8923552 six-rejections 298 surviving graphs 0\n18 generated 1122145 canonical 120320 assignments 132562703 six-rejections 47586 surviving graphs 0\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "obstruction/check.cpp",
+        "-o",
+        "{tmp}/obstruction"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/obstruction"
+      ],
+      "exit_code": 0,
+      "log": "5 prefixes 1 graphs 0 survivors 0\n6 prefixes 5 graphs 0 survivors 0\nsurvivor 7 high 1 types 000100 rows 81 81 97 38 88 46\nsurvivor 7 high 1 types 000010 rows 81 97 97 98 28 30\n7 prefixes 34 graphs 3 survivors 2\n8 prefixes 150 graphs 10 survivors 0\nsurvivor 9 high 1 types 00000000 rows 49 81 385 134 322 292 280 232\n9 prefixes 653 graphs 70 survivors 1\n10 prefixes 3970 graphs 518 survivors 0\n11 prefixes 26999 graphs 4750 survivors 0\n12 prefixes 211915 graphs 46703 survivors 0\n13 prefixes 2033185 graphs 551068 survivors 0\n14 prefixes 24026082 graphs 7659337 survivors 0\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "obstruction/regions.py"
+      ],
+      "exit_code": 0,
+      "log": "K order 7 cycles [3, 5, 6] path intervals [(3, 7), (3, 7), (3, 7)]\nA order 8 cycles [3, 5, 6, 7] path intervals [(3, 8), (3, 8), (3, 8)]\nB order 8 cycles [3, 5, 6, 7] path intervals [(4, 8), (4, 8), (3, 8)]\nsurviving multisets of size 3 ['111', '133', '177']\nsurviving multisets of size 4 ['1113', '1337']\n",
+      "passed": true
+    }
+  ]
+}

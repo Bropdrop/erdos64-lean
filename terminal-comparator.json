@@ -1,0 +1,20 @@
+{
+  "challenge_module": "TerminalPackingChallenge",
+  "solution_module": "TerminalPackingSolution",
+  "theorem_names": [
+    "Erdos64.terminal_component_cycle",
+    "Erdos64.terminal_component_dyadic",
+    "Erdos64.terminal_path_packing",
+    "Erdos64.terminal_many_components"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle",
+    "Erdos64.activeComponents",
+    "Erdos64.pathCapacity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

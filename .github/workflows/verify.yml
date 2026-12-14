@@ -42,6 +42,70 @@ jobs:
         run: python3 scripts/verify_comparator.py --target route
       - name: Compare the parity reduction and terminal path with both external kernels
         run: python3 scripts/verify_comparator.py --target parity
+      - name: Compare the weighted descent and signed detours with both external kernels
+        run: python3 scripts/verify_comparator.py --target descent
+      - name: Compare one and two replacement vertices and the triangle contact test
+        run: python3 scripts/verify_comparator.py --target contact
+      - name: Compare turn arithmetic and the simple pentagon ring lift
+        run: python3 scripts/verify_comparator.py --target turn
+      - name: Compare the exterior walk barrier and path packing theorem
+        run: python3 scripts/verify_comparator.py --target barrier
+      - name: Compare forced overlap on shortest cycles
+        run: python3 scripts/verify_comparator.py --target fan
+      - name: Compare two endpoint choices for each vertex pair
+        run: python3 scripts/verify_comparator.py --target exit
+      - name: Compare the four and eight face switch theorems
+        run: python3 scripts/verify_comparator.py --target switch
+      - name: Compare simultaneous pruning and the conditional selection bound
+        run: python3 scripts/verify_comparator.py --target selection
+      - name: Compare the six-position residue theorem for arbitrary odd widths
+        run: python3 scripts/verify_comparator.py --target joins
+      - name: Compare the general join residue theorem
+        run: python3 scripts/verify_comparator.py --target residues
+      - name: Compare the independent triple and three simultaneous detours
+        run: python3 scripts/verify_comparator.py --target marks
+      - name: Compare two simultaneous returns and the 32-cycle theorem
+        run: python3 scripts/verify_comparator.py --target return
+      - name: Compare the weighted identity for four simple terminal paths
+        run: python3 scripts/verify_comparator.py --target identity
+      - name: Compare series of terminal path spectra and simple-cycle closure
+        run: python3 scripts/verify_comparator.py --target series
+      - name: Compare Fibonacci spacing and cycle interval theorem
+        run: python3 scripts/verify_comparator.py --target spacing
+      - name: Compare bounded sumsets and intervals of simple cycles
+        run: python3 scripts/verify_comparator.py --target sumset
+      - name: Compare chains of simple even cycle lengths
+        run: python3 scripts/verify_comparator.py --target chain
+      - name: Compare bridge returns and simple cycle lengths
+        run: python3 scripts/verify_comparator.py --target bridge
+      - name: Compare the two bridge switches and the mixed interval bound
+        run: python3 scripts/verify_comparator.py --target crossing
+      - name: Compare the path forced by collapsing contacts
+        run: python3 scripts/verify_comparator.py --target collapse
+      - name: Compare placement and realization of power-length cycles
+        run: python3 scripts/verify_comparator.py --target placement
+      - name: Compare the boundary lift and sparsity bounds
+        run: python3 scripts/verify_comparator.py --target boundary
+      - name: Compare the closing positions and dyadic cycle result
+        run: python3 scripts/verify_comparator.py --target cap
+      - name: Compare the connector costs and lifted dyadic cycle
+        run: python3 scripts/verify_comparator.py --target block
+      - name: Compare passage gaps and the dyadic cycle conclusion
+        run: python3 scripts/verify_comparator.py --target passage
+      - name: Compare circuit intervals, signed costs and tetrahedral joins
+        run: python3 scripts/verify_comparator.py --target circuit
+      - name: Compare simultaneous exterior tests and the exceptional region
+        run: python3 scripts/verify_comparator.py --target exterior
+      - name: Compare simple cycles obtained by recombining shifted witnesses
+        run: python3 scripts/verify_comparator.py --target shifted
+      - name: Compare simple cycles and exact lengths on bipartite minor routes
+        run: python3 scripts/verify_comparator.py --target minor
+      - name: Compare exact cycle components and path packing for even subgraphs
+        run: python3 scripts/verify_comparator.py --target terminal
+      - name: Compare simple paths and path packings lifted from branch sets
+        run: python3 scripts/verify_comparator.py --target links
+      - name: Compare the component bound for cyclic pairings
+        run: python3 scripts/verify_comparator.py --target rim
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -71,6 +135,24 @@ jobs:
         run: python3 evidence/replay_boundary010.py --output verification/boundary010.json
       - name: Check packet 011 choices, incidences and block turns
         run: python3 evidence/replay_boundary011.py --output verification/boundary011.json
+      - name: Regenerate short-chord certificates and test linked twelve-cycles and projections
+        run: python3 evidence/replay_boundary012.py --output verification/boundary012.json
+      - name: Replay port distances and both planar wheel checks
+        run: python3 evidence/replay_boundary045.py --output verification/boundary045.json
+      - name: Replay planar transfers, rooted cores and terminal paths
+        run: python3 evidence/replay_boundary046.py --output verification/boundary046.json
+      - name: Check the bounded-width inductions, surface charges and marked faces
+        run: python3 evidence/replay_boundary047.py --output verification/boundary047.json
+      - name: Check all 40 trails for the rooted four-mark routing theorem
+        run: python3 -I research/boundary049/ports/verify_four.py >verification/four049.log
+      - name: Verify coverage and rooted trails through six marks
+        run: python3 -I research/boundary050/ports/verify.py >verification/six050.log
+      - name: Check every simple cycle in the four-link control
+        run: python3 -I research/boundary050/joins/check_four.py >verification/rings050.log
+      - name: Check the cyclic orders at three children and a parent
+        run: python3 -I research/boundary051/tree/check_orders.py >verification/orders051.log
+      - name: Verify all reduced rooted instances through eight marks
+        run: python3 -I research/boundary051/cert/verify.py >verification/rooted051.log
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -84,4 +166,13 @@ jobs:
             verification/boundary008.json
             verification/boundary010.json
             verification/boundary011.json
+            verification/boundary012.json
+            verification/boundary045.json
+            verification/boundary046.json
+            verification/boundary047.json
+            verification/four049.log
+            verification/six050.log
+            verification/rings050.log
+            verification/orders051.log
+            verification/rooted051.log
           if-no-files-found: error

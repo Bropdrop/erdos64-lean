@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "17-link words, split trees, return costs and two 92-vertex extension tests",
+  "source_sha256": {
+    "evidence/replay_boundary021.py": "e9069b62e1fcfd18af8b2407fff68357ebfb4c4dde7ca8e8019ac4f0feacdbe4",
+    "BarrierChallenge.lean": "3fb4592fd2117b87c657b87b7dc83167a4bfb481353367d663d29cbf85b79186",
+    "Erdos64/ExteriorBarrier.lean": "ea4d3d63a3d2b22065b904767d46f1b5938070e55188f9843d3fc3e233be4179",
+    "research/boundary017/cuts/README.md": "b88b9cbe1cee06d5bdd65c9cf58f200dcdb751f4a9229bbf9555ef0bd2555947",
+    "research/boundary020/four/words.py": "1675b13f8ff972a6d8c91ac68aab99a0f65fa34f4b227df2fc5663c6d185c69e",
+    "research/boundary020/four/seventeen.py": "22de90223638ef356e9e6dee49501c23c0d6f8e435e7d7fa1f74611e2602762d",
+    "research/boundary021/exterior/check.py": "24f4831375a46d3e0dab32bb440d80a94397c1dd25c0b608a2404866bc78bbdb",
+    "research/boundary021/reduce/adjacent.py": "7127be10eb87fabeec1722aa7402344995dd9f9e1f240bd0f7c5457860d29083",
+    "research/boundary021/reduce/adjacent.txt.gz": "a856359f2453b7d9931c555dc34b39b7ca1d8d768c5c62084921b31eee57786a",
+    "research/boundary021/reduce/check.py": "686c3dcebcbebbae480b6c14d57f38956ee5c37e77e2176a576c2379da53264e",
+    "research/boundary021/reduce/generate.cpp": "734e05d8fde38639d63818d76ba68f77b6f6c2ab4a3ce196c45e3cfdc2079ff9",
+    "research/boundary021/reduce/paths.txt.gz": "845641e081d74a716534cbea18f651c7d91720f8088928c48b452a8c67111b9a",
+    "research/boundary021/returns/check.py": "cfbb0dcf644d6e6d6f076b4c1d3eda553969db6f6c82c21a7e4324cdf51f2f52",
+    "research/boundary021/surround/tree.py": "69659a503cc17ff699b71703aad813bd075e1c801772a054ba9a13ccf203ea97",
+    "research/boundary021/words/check.py": "2a95fb65e74fd434400052b37b27364f3cea302ae447c92940eebbd45cd0113e"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary021/words/check.py"
+      ],
+      "exit_code": 0,
+      "log": "length 17 gap 3 words 989837 alternating 989097\nlength 17 gap 4 words 341420 alternating 341276\nlength 17 gap 5 words 94946 alternating 94909\nlength 17 gap 6 words 18525 alternating 18515\nlength 17 gap 7 words 1621 alternating 1618\nlength 17 gap 8 words 129 alternating 128\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary021/returns/check.py"
+      ],
+      "exit_code": 0,
+      "log": "attachment 2 pairs 728 possible single far [(38, 63)]\nrepeat max at least 23 cheaper sets 19 sum at least 94\nlink max at least 244 cheaper sets 19 sum at least 805\ncheaper by either test 19 no disjoint cover leaving at most one block\nattachment 1 pairs 728 possible single far []\nrepeat max at least 30 cheaper sets 24 sum at least 147\nlink max at least 278 cheaper sets 29 sum at least 1311\ncheaper by either test 29 no disjoint cover leaving at most one block\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary021/surround/tree.py"
+      ],
+      "exit_code": 0,
+      "log": "After the large-child inequality: [(3, 3), (5, 4), (5, 5), (6, 5), (6, 6), (11, 10), (11, 11), (12, 10), (12, 11), (12, 12)]\nAfter selecting two-far children: [(5, 5, 0, 1), (5, 5, 1, 0), (6, 5, 0, 1), (6, 5, 1, 0)]\nRemaining cases have at least two near children of order >= 4.\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary021/exterior/check.py"
+      ],
+      "exit_code": 0,
+      "log": "internal edges touching ports 88 admissible hub pairs 99\nport pairs by route length [(2, 37), (3, 37), (4, 36)]\npaired hubs with possible third port at length three [(18, 78, 22), (23, 78, 19)]\nitems [('A', 37), ('B', 118), ('E', 112), ('P', 37), ('S', 36)]\ncompatible pairs 21981\ngeneral stage 0 bound 7 nodes 23\ngeneral stage 1 bound 8 nodes 31\ngeneral stage 2 bound 37 nodes 5626\nports leaving 51 neighbors 50 order 229\ncubic stage 0 bound 6 nodes 4\ncubic stage 1 bound 7 nodes 8\ncubic stage 2 bound 32 nodes 64\nports leaving 52 neighbors 51 order 234\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary021/reduce/check.py",
+        "--regenerate"
+      ],
+      "exit_code": 0,
+      "log": "single and pair witnesses 10932 4942\nremaining routes and compatible pairs 111 528\ngeneral choices by size [(0, 1), (1, 111), (2, 528), (3, 576), (4, 211), (5, 4)] additional vertices 126\ncubic on the control choices by size [(0, 1), (1, 50), (2, 28)] additional vertices 154\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary021/reduce/adjacent.py",
+        "--regenerate"
+      ],
+      "exit_code": 0,
+      "log": "single and pair witnesses 10935 4689\nremaining routes and compatible pairs 108 488\ngeneral choices by size [(0, 1), (1, 108), (2, 488), (3, 576), (4, 211), (5, 4)] additional vertices 126\ncubic on the control choices by size [(0, 1), (1, 46), (2, 28)] additional vertices 154\ninternal edges touching ports 88 admissible hub pairs 98\nport pairs by route length [(2, 36), (3, 45), (4, 33)]\npaired hubs with possible third port at length three [(13, 77, 17), (18, 77, 14), (18, 78, 22), (23, 78, 19)]\nitems [('A', 45), ('B', 112), ('E', 112), ('P', 36), ('S', 33)]\ncompatible pairs 21479\ngeneral stage 0 bound 6 nodes 28\ngeneral stage 1 bound 7 nodes 31\ngeneral stage 2 bound 37 nodes 5023\nports leaving 52 neighbors 51 order 229\ncubic stage 0 bound 4 nodes 3\ncubic stage 1 bound 5 nodes 12\ncubic stage 2 bound 28 nodes 70\nports leaving 54 neighbors 53 order 238\n"
+    }
+  ]
+}

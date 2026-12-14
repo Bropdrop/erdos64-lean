@@ -1,0 +1,19 @@
+Resolving dependencies
+Building PlacementChallenge
+⚠ [1010/1011] Replayed PlacementChallenge
+warning: PlacementChallenge.lean:12:8: declaration uses `sorry`
+warning: PlacementChallenge.lean:18:8: declaration uses `sorry`
+warning: PlacementChallenge.lean:33:8: declaration uses `sorry`
+Build completed successfully (1011 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.placement_sums, Erdos64.placement_subset, Erdos64.placement, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PlacementChallenge
+Building PlacementSolution
+Build completed successfully (1014 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.placement_sums, Erdos64.placement_subset, Erdos64.placement, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PlacementSolution
+Running con-ron kernel on solution
+con-ron: accepted 5493 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

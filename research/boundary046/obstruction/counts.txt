@@ -1,0 +1,13 @@
+5 prefixes 1 graphs 0 survivors 0
+6 prefixes 5 graphs 0 survivors 0
+survivor 7 high 1 types 000100 rows 81 81 97 38 88 46
+survivor 7 high 1 types 000010 rows 81 97 97 98 28 30
+7 prefixes 34 graphs 3 survivors 2
+8 prefixes 150 graphs 10 survivors 0
+survivor 9 high 1 types 00000000 rows 49 81 385 134 322 292 280 232
+9 prefixes 653 graphs 70 survivors 1
+10 prefixes 3970 graphs 518 survivors 0
+11 prefixes 26999 graphs 4750 survivors 0
+12 prefixes 211915 graphs 46703 survivors 0
+13 prefixes 2033185 graphs 551068 survivors 0
+14 prefixes 24026082 graphs 7659337 survivors 0

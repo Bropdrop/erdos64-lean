@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Ten-cycle contacts, missing-turn weights and 52-vertex extension test",
+  "source_sha256": {
+    "evidence/replay_boundary024.py": "b4758efd4fe75989e200b743f676928d7b1a8e3df863faa952e2efdeadb9d387",
+    "FanChallenge.lean": "22a5b175500be217d63946c6585f2706ba2323d5d9a025c08ad5624e781caffd",
+    "Erdos64/TurnFan.lean": "f7eb843e61d6cb5beafd8642ca693e8d8b8bf5d56777db509a97837c9174f8e0",
+    "research/boundary023/README.md": "d20bf92a0e70f648e66e09e0acbe5e052a06255dab651f3dfda892f042b87360",
+    "research/boundary022/general/README.md": "114f81e8efcf795bccde260904d38ab43292061a991aa76fcd8d660bd89a96ae",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary024/README.md": "b10c8d33cb7fa0e1b01083b8e812bf33ce633f4e0fb1ad07e9617e7a12fd5646",
+    "research/boundary024/charge/README.md": "f1644c13888e3f8b47c3e05ad37f6c4d90224ea74fd3b540561a491153462398",
+    "research/boundary024/charge/check.py": "788aa82b7c3cace75a7eaec4f4f2db342cfac89bd996098be3ee13a99f5c0b28",
+    "research/boundary024/charge/weights.txt": "0b95a4fcce753560fdd9aeebfd3bed0b306828ae248f23d569aaa59498cae970",
+    "research/boundary024/density/README.md": "e3b2ea412c8239debb430318c85596771a1db67e7d2aabf8f5ef9ff4abf507c0",
+    "research/boundary024/density/check.cpp": "6413861c92db0b4f5e249ffba08567acf4a3abc27ae10fc4eade6d6d595a1819",
+    "research/boundary024/density/check.py": "b5e8b677dc960161177c85047a7ac0b3a4b83c3b985a53359feb528d4d55d494",
+    "research/boundary024/density/control.py": "72680ce1c194382c109e8960836587501c9dc64525510c56a2d274d7b5211d2e",
+    "research/boundary024/density/control.txt": "61261ae260a84dd59c19141bb514bc58163a088386229239eb8103caf3dad1e4",
+    "research/boundary024/density/counts.txt": "b8b1a36b17f93777ead7165468b05c7c35c2b98a2b2536f0f37c72d33243b154",
+    "research/boundary024/exits/README.md": "5ec7e4b9a3f64cd79e1b96e7affae3c51530581d64f929b3c5aa5c79c2a04225",
+    "research/boundary024/exits/check.py": "b41747ce3f2246a509a2613f98dba91d89cefa05a52ad1df3a4eee56f620f95d",
+    "research/boundary024/minima/README.md": "df956d463efc1e419f871f171c3ad1ed2fb1ff1fc1d3d971870a0d10bfc5628c",
+    "research/boundary024/overlap/README.md": "e9781b6c94773998f396142d7f1f0eafdd0548236aa329822319148195af593a",
+    "research/boundary024/surgery/README.md": "fa4d2cf7c100f70009d808d02379718f0c1371b8ff8edc9c7532fd1a13cff785"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary024/density/check.py"
+      ],
+      "exit_code": 0,
+      "log": "edges 0 costs 1 0 0 0\nedges 1 costs 7 0 0 0\nedges 2 costs 25 0 0 0\nedges 3 costs 96 0 0 0\nedges 4 costs 185 120 75 0\nedges 5 costs 42 381 322 193\nedges 6 costs 5 125 398 1267\nedges 7 costs 0 1 161 788\nedges 8 costs 0 0 48 277\nedges 9 costs 0 0 1 111\nedges 10 costs 0 0 0 0\nturns with both witnesses 88 missing with 33 and 34 11\ndegrees [(2, 34), (3, 18)]\ncycles [(10, 10), (11, 2), (12, 3), (13, 3), (14, 4), (15, 3), (17, 4), (18, 23), (19, 8), (20, 18), (21, 25), (22, 13), (23, 12), (24, 4), (25, 20), (26, 42), (27, 41), (28, 22), (29, 50), (30, 14), (31, 27), (33, 32), (34, 34), (35, 37), (36, 23), (37, 23), (38, 12), (39, 11), (41, 8), (42, 12), (43, 4), (44, 8), (45, 1), (46, 1), (47, 1), (50, 2)]\nmissing exterior turns at (position, direction) [(4, -1), (5, 1), (8, -1), (9, 1)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary024/charge/check.py"
+      ],
+      "exit_code": 0,
+      "log": "states 396 transitions 8295\nfeasible starts 65 minimum score 0\nverified 2861 U >= 729 n\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary024/exits/check.py"
+      ],
+      "exit_code": 0,
+      "log": "internal (length, last neighbor) [(8, 39), (16, 39), (32, 39)]\npairs 561 forbidden return lengths 5854\nradii [(0, 3), (1, 2), (2, 1), (3, 2), (4, 3), (6, 5), (7, 18)] minimum order 1666\n"
+    }
+  ]
+}

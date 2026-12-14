@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "full_conjecture": false,
+  "scope": "Width-three states and control, series-parallel profiles and decagon schedules",
+  "cwd": "research/boundary042",
+  "source_sha256": {
+    "evidence/replay_boundary042.py": "abd28738573b97458bf4f880ef31a31476c015157dd2b5c193632afcc722c67a",
+    "research/boundary042/tree/states.txt": "347c0f7c8c2769214985fa787a73968225151d9fb35e6b380395c51cf7bc60bd",
+    "research/boundary042/tree/exceptional.txt": "72e3940dd6c493a634fecd6502cc3857059fbc88fd7a62e387250471dc3de51f",
+    "research/boundary042/tree/control.txt": "c88d24318ee4ddc7985201c38e13461fe0009839e74805fdcfb3794c05f3b206",
+    "research/boundary042/tree/check.cpp": "515c2d7151692c76124035453dbfe9808a167c762c2a8a23d619853abab07fab",
+    "research/boundary042/tree/control.py": "32a1e39379c48512aa0202b2fe1494aae6d91bbfa623d08765b647045a94300d",
+    "research/boundary042/packing/check.py": "09f7680d6dfad9429e81bf312d9fad29e37a266cd59f4ab8bd08df9f9549a7c1",
+    "research/boundary042/factor/check.py": "ac22ecfffa516a5a58b738441b99b4665d6252e46c51c231ca3c90c9688b124a",
+    "research/boundary042/pivot/check.cpp": "b3750d6c6a85597b72a8a17696c9a8e7eea8deb5762b90758d22ac0d19f84682",
+    "research/boundary042/pivot/finish.py": "676cc4810134da991c68359e2acaaab4f50b8aa07f6b6cdf5b4f4d15ceb9ecae"
+  },
+  "commands": [
+    {
+      "argv": [
+        "g++",
+        "-std=c++20",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "tree/check.cpp",
+        "-o",
+        "{tmp}/width"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/width"
+      ],
+      "stdin_files": [
+        "tree/states.txt",
+        "tree/exceptional.txt"
+      ],
+      "exit_code": 0,
+      "log": "ordinary\nstates 60\njoins 2/3600\nforget 142/1815848\nclosures 63/480\nminimum root deficit 3\none interior exception\nstates 2155\njoins 92/129300\nforget 11044/194265968\nclosures 2524/17240\nminimum root deficit 2\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "tree/control.py"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "degrees [(2, 2), (3, 104)]\nno 4, 8 or 16\n32-cycle 0 97 94 95 92 96 93 3 72 74 65 69 70 66 67 68 2 7 10 6 9 8 11 5 16 17 1 100 102 101 105 99\ncompletion cubic, 3-connected, no 4, 8 or 16\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "packing/check.py"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "clean profiles by pole types: [1, 1, 1, 1, 1, 3, 1, 3, 55]\nmaximum clean interior order: 9\nstrip profiles after 22 joins: 0\nrooted leaf expressions checked explicitly: 100\nchain profile counts: [7, 12, 9, 6, 5, 4, 2, 0]\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "factor/check.py"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "Short cases 48 survivors 0\nSingle cases 5934 exceptions [(5, 3, 0, 1), (5, 3, 1, 5), (5, 3, 2, 1)]\nLong gap cases 123354 survivors 0\nTarget words 12 search nodes 1466 survivors 0\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "pivot/check.cpp",
+        "-o",
+        "{tmp}/pivot"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/pivot"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "64 words, 3030104 nodes, 883840 concrete tests, 64 classified survivors\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "pivot/finish.py"
+      ],
+      "stdin_files": [],
+      "exit_code": 0,
+      "log": "Single tests 7420 surviving (h,n) [(0, 3), (1, 3), (1, 5)]\nComparison tests 142720 surviving gaps {(0, 2, 2): [0, 2, 3, 4], (0, 2, 4): [0, 2, 4], (0, 4, 2): [0, 2, 4], (0, 4, 4): [0, 2, 4], (1, 2, 2): [1, 2], (1, 2, 4): [1], (1, 4, 2): [1], (1, 4, 4): [1]}\nNear checks 30 survivors 0\n",
+      "passed": true
+    }
+  ]
+}

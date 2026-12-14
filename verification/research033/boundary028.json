@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Selection inequality and necessity of an exact three-edge intersection",
+  "source_sha256": {
+    "evidence/replay_boundary028.py": "6e90520a6c5049741bda350557c01738afa14f9d6c7bc6e7b87874c873f904fe",
+    "Erdos64/FaceSelection.lean": "8491ab15860a6d2276f1ebe6ff690adebb4ba58d42121d7e48ee741d26ca5964",
+    "research/boundary028/README.md": "74c38cd4241a6cd3c3182e83b0f79db3f8c886bbd39cc978e7bd18f533edb6c8",
+    "research/boundary028/diamond/README.md": "93b872dcce49a7727ba374233e06375e77ec28cc0268fd919ac47989dcf7c400",
+    "research/boundary028/diamond/check.py": "4e5ecd33d4bd732c8b28eded2974426c57c240defbf093e2102f96c800bb0722",
+    "research/boundary028/four/README.md": "aba8c5283ee6dfe58a1e71dd44529412e6658a4b7397144c3763fcd7bcf2699b",
+    "research/boundary028/four/arms.md": "b4855f1805e01af834fdab5e3f5826518cf95c74c2217d2e5c53e0fdb62c0b4d",
+    "research/boundary028/four/check.py": "62fc2ccd55a898e0c60aa0f5cabe8770544e1bb1940e284bdb85a505b22a6859",
+    "research/boundary028/four/five.md": "21f5da5ce14563e0623184097fe4062a959fc6b180cd8f3b61c3436c9f078b9e",
+    "research/boundary028/four/greedy.md": "027dc64499b9f6c1464178ef6fb38939cf3f5d6c71e268514f5a1c01bf72ced6",
+    "research/boundary028/four/short.md": "5e95130c375d82eea8a9f074bf2d986a22981629efec5fc46ef1edf2e8ee12b0",
+    "research/boundary028/incidence/README.md": "3e9febdd41d68a534e20774ddfbd1a2ea31c203a4ab98a2c6c58a87847d86cb0",
+    "research/boundary028/incidence/chain.md": "a9319a912a8abd73e0757634d37f4076655fb653c81cb3d5978c834831da3856",
+    "research/boundary028/incidence/check.py": "aac3834d901704924035482f96bc6f5e9157ea55174e582de0cfceced88c169f",
+    "research/boundary028/incidence/control.md": "0a7c3bdd1e8199651494fdd9522bef00ccd850708da5d0e8b0a83d2fb8332409",
+    "research/boundary028/incidence/segments.py": "ba8cb27e24cca5d6faa959296b35a13c3562934ebd5c214d7403747868e59f1e",
+    "research/boundary028/interlock/README.md": "8bc8a42cf03d4ddda1370b4e174a1439dc2f6eebfc7820b3ce41a1911eeb7bd4",
+    "research/boundary028/interlock/modules.md": "49bf2d4f536beaa169aa9691be80a67182474e1540e41d1eca9daeb701851f56",
+    "research/boundary028/lifts/README.md": "fdc47bd69937794e1a558e40ca4826c0bffe555d0b9377abe0fa6061fee46e2e",
+    "research/boundary028/lifts/check.py": "832832d5d6aba9966acc75039264a35da2c8f17853afb97cf66557d0568fabb7",
+    "research/boundary028/multi/README.md": "a8fd6e753efd605dc6b056ddd8931fe6a48db7bba2918e1bfb8271e7c2fcc4b9",
+    "research/boundary028/multi/check.py": "eca8dbab9f1867dabb4e734e788f0f67d9a0b4d8072f513c603c486f1760aaf9",
+    "research/boundary028/multi/controls.md": "708a88957ec0855259776ccb08fa057a0d8e999e3d53f1224d68d5f746bc8cc2",
+    "research/boundary028/multi/cores.txt": "c8891a12a92bcd4a12592cd3517fbe0c8e421d902a089d53f6eba6c75ce80758",
+    "research/boundary028/private/README.md": "906bb62e5350549a823ff4a74daff1aaf427ac5e6fff074f22edb473457a3739",
+    "research/boundary028/private/forced.md": "015995e15a7544757465eefafe57ed7c8b6e0ba34bd5019b8431a627dd647ca0",
+    "research/boundary028/pruning.md": "4b8fe5ec89aa03e64ae542d9e5b75ffa0efd70f29f9f29cffcb950bef30f60de",
+    "research/boundary028/rails/README.md": "d0706a1240ad7a7e735e4911e0bcffa4be47adb097e33425c8e6d4dfcfd943e9",
+    "research/boundary028/theta/README.md": "980db421a625c2125f4b63bb2f47b965b4013a70505a50abc90663114414d643",
+    "research/boundary028/theta/check.py": "d794a5d2ab54cc9c443ab445d2b79e0c41f8c46b0a50fa9e05a6022079a918e8",
+    "research/boundary028/triple/README.md": "920e1f5e1b3159a85e63f8967a080617910e49c1b415259bd62f412b56978c97",
+    "research/boundary028/triple/check.py": "33202fd4eb0d1fd974f436663e358228fa8f5576762168cd9ef48a9cad73bf56",
+    "research/boundary028/weights/README.md": "d0548152c52ab26bf866b7d75f5a2ac897fa2afdff59acb931b56bf9e8498c5a",
+    "research/boundary028/weights/check.py": "23c816d9b8a45076acc20421a26cf57e7e51b95fb26d5a1f02b9c01988988a29",
+    "research/boundary027/README.md": "c9040b3b7676299c95d70e5b6f3e141006e98abdf33c402f3468bb5f8e3cb79a",
+    "research/boundary027/clusters/README.md": "a4a3117ad01de9ecebf4fc5c39e8a3149ce25b2ce058a26160dc28cbf7a0e54d",
+    "research/boundary027/clusters/SMALL.md": "f7226708975429a862cde0d46efc3fc9da954dd5eaf56ee7b08cd7c069d4821e",
+    "research/boundary027/clusters/check.py": "8b38a2f94abbd46190556b0bfb911582ce208d6dde0e8bbe95b9b67d4544d900",
+    "research/boundary027/isolated/README.md": "2c6ade72dfd8fab414b21c8ac09fdb7d234a3dfdcdd5af0889981f43c67e1e9f",
+    "research/boundary027/isolated/check.py": "7cd7bad69bd1174a7065c91d14db1fa8c305a830c1b2ee4e928328a28b334465",
+    "research/boundary027/pair/README.md": "d27621490819175ed61ad188b8d13f35a379d29fd870b6195742c23dd2742809",
+    "research/boundary027/pair/check.py": "0f92841f9775084f1d9ad8cdea88d67b553c11af69e36c666a82a74771f905d8",
+    "research/boundary027/ports/README.md": "31d2745636c8ccd8c929563424c9f22579e1d6c3304aad9ec7f4cc02c4195f2d",
+    "research/boundary027/ports/check.py": "ea2d13c01db8b39c433c93acb05eea5d26940bbe9052f922e0b322c145efcd15",
+    "research/boundary027/projection/README.md": "b53bc7c57b24450afa832452010405e18ffa6b151cddba1059bb67db90f0e8d6",
+    "research/boundary027/projection/check.py": "82a4bbb2d0c9141a0587257acab931a0eb4639fb0a7ec100b93b6eb6e9ca4c61",
+    "research/boundary027/rim/README.md": "10a3e14306731451866b80e89ac5a33464d055cd3a96be3d4ec78fddb1155f4a",
+    "research/boundary027/rim/check.py": "326c654027b418a33bc912fbe7733efe816238a4e20ee9188d6ef7c4c417fb77",
+    "research/boundary027/rim/count.md": "acd227a008b643efd54d8244ac3c4d1c2af6b0eba66a05d0e1c99668c9b3a161",
+    "research/boundary027/sharp.md": "63742516982d170529adbfb61237faa7db859bcde5294b2f27947a6db0e71a6b",
+    "research/boundary027/tail/README.md": "c2a01fc7ab01e4267281c1a28f1944e7533b22fd261ad552e9baa6b5bc532e93",
+    "research/boundary027/tail/check.py": "36fae503303258111f9f332a4dbeb655c1c5340733405ec3095dd815cdce54f1",
+    "research/boundary023/README.md": "d20bf92a0e70f648e66e09e0acbe5e052a06255dab651f3dfda892f042b87360",
+    "research/boundary023/five.py": "564375ee7b4a635fa2105fb173e74f6f334c21943604e4a7f76f07e8f4f4edfe",
+    "research/boundary022/general/CONTACTS.md": "d5e3e4352d143485bb7d0c9f18a39e913cde0cf4a8900fff962ed9ebda7ef151",
+    "research/boundary022/general/FACES.md": "8a0bec9835074515a6bc8306f5fc3086f53241c4d491a76ed3873515f30651eb",
+    "research/boundary022/general/FIVE.md": "76b7a5dc0344310af6cc5bc2985d0aa9f881489b2115a1d75a06b86d9b384ab9",
+    "research/boundary022/general/README.md": "114f81e8efcf795bccde260904d38ab43292061a991aa76fcd8d660bd89a96ae",
+    "research/boundary022/general/five.py": "8003b4e45d8d89249dc29f7b21355d1e0b3af14e4464a23e8632c0378ce5d981"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/weights/check.py"
+      ],
+      "exit_code": 0,
+      "log": "nonalternating words 646 rooted words 54\nrim masks 24468 rooted triples 1851\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/four/check.py"
+      ],
+      "exit_code": 0,
+      "log": "first [6, 7, 30, 19, 18, 31, 32, 24, 25, 33]\nfirst [6, 7, 30, 31, 20, 19, 32, 25, 26, 33]\nsimultaneous completions 0\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/theta/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Detours by length [(5, 6), (6, 12), (7, 3), (9, 9)]\nPairwise compatible covers by single-edge count [(0, 2), (2, 18), (3, 21), (4, 99), (5, 141), (6, 65)]\nBoth no-singleton cases excluded. Minimum forced count of edges\non at least four ten-cycles, by single-edge count [(2, 5), (3, 3), (4, 2), (5, 1), (6, 0)]\nPlacements of six paired detours by intersecting pairs [(0, 1), (1, 78)]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/diamond/check.py"
+      ],
+      "exit_code": 0,
+      "log": "triangle placements [(0, 32), (1, 96), (2, 96), (3, 32)] survivors [(0, 1)]\nsquare placements [(0, 128), (1, 768), (2, 1728), (3, 1728), (4, 648)] survivors []\ndiamond_O placements [(0, 4608), (1, 9216), (2, 4608)] survivors []\ndiamond_T placements [(2, 2048), (3, 4096), (4, 2048)] survivors []\ncomplete_T placements [(4, 16384)] survivors []\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/incidence/check.py"
+      ],
+      "exit_code": 0,
+      "log": "1 positions 17 states, minimum residues 1\n2 positions 108 states, minimum residues 2\n3 positions 308 states, minimum residues 2\n4 positions 298 states, minimum residues 3\n5 positions 150 states, minimum residues 3\n6 positions 54 states, minimum residues 4\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/lifts/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order 5 patterns 2176 extra tests 381\norder 6 patterns 13760 extra tests 219\norder 7 patterns 83200 extra tests 0\norder 8 patterns 567680 extra tests 192\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/triple/check.py"
+      ],
+      "exit_code": 0,
+      "log": "12 222222 1 1 1 1 1 0 0\n14 222222 1 1 1 0 0 0 0\n18 222222 1 14 22 22 22 2 0\n18 222223 1 4 12 14 13 8 0\n18 222231 1 1 3 3 3 0 0\n18 222312 1 1 3 5 6 11 0\n18 222313 1 1 4 3 3 3 0\n18 223122 1 1 10 16 16 18 0\n18 223123 1 1 1 7 8 8 0\n18 223131 1 1 1 3 3 0 0\n18 231222 1 1 9 9 9 11 0\n18 231223 1 1 1 9 9 9 0\n18 231231 1 1 1 3 3 0 0\n18 231312 1 1 1 3 4 10 0\n18 231313 1 1 1 1 2 3 0\n18 312222 1 4 7 7 7 0 0\n18 312223 1 4 1 1 1 0 0\n18 312231 1 4 1 1 1 3 0\n18 312312 1 4 1 2 2 15 0\n18 312313 1 4 1 1 1 8 0\n18 313122 1 4 4 4 3 22 0\n18 313123 1 4 4 1 1 13 0\n18 313131 1 4 4 1 7 1 0\ntotal 23 63 94 117 125 145 0\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/incidence/segments.py"
+      ],
+      "exit_code": 0,
+      "log": "order 9 closed sets for 7 positions 41\neight-position residue bounds 39 and 22 verified\norder 10 closed sets for 8 positions 37\norder 11 closed sets for 9 positions 32\norder 12 closed sets for 10 positions 35\norder 13 closed sets for 11 positions 32\norder 14 closed sets for 12 positions 35\norder 15 closed sets for 13 positions 32\norder 16 closed sets for 14 positions 35\norder 17 closed sets for 15 positions 32\norder 18 closed sets for 16 positions 35\norder 19 closed sets for 17 positions 32\norder 20 closed sets for 18 positions 35\norder 21 closed sets for 19 positions 32\norder 22 closed sets for 20 positions 35\norder 23 closed sets for 21 positions 32\norder 24 closed sets for 22 positions 35\norder 25 closed sets for 23 positions 32\norder 26 closed sets for 24 positions 35\norder 27 closed sets for 25 positions 32\norder 28 closed sets for 26 positions 35\norder 29 closed sets for 27 positions 32\norder 30 closed sets for 28 positions 35\norder 31 closed sets for 29 positions 32\norder 32 closed sets for 30 positions 35\norder 33 closed sets for 31 positions 32\norder 34 closed sets for 32 positions 35\norder 35 closed sets for 33 positions 32\norder 15 with six and seven free positions, ten exception counts passed\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary028/multi/check.py"
+      ],
+      "exit_code": 0,
+      "log": "size candidates valid full no-exchange\n1 1 1 0 0\n2 8 8 1 1\n3 21 17 8 8\n4 87 39 27 26\n5 116 32 30 28\n6 126 39 39 34\n7 110 28 28 20\n8 101 22 22 13\n9 57 5 5 0\n10 19 1 1 0\n11 2 0 0 0\npossible opposite turns 3\n00 14 42 88 aa cc\n00 14 42 88 ac c9\n00 22 44 88 aa cc\ncontrol 8 vertices 46 cycles [(10, 8), (12, 8), (14, 4), (18, 16), (20, 10), (28, 32), (38, 16)]\ncontrol 10 vertices 50 cycles [(10, 16), (12, 8), (14, 6), (18, 41), (20, 10), (26, 62), (28, 30), (34, 46), (36, 36), (38, 9), (42, 12), (44, 6), (50, 1)]\n"
+    }
+  ]
+}

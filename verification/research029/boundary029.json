@@ -1,0 +1,255 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Isolated pairs of ten-cycles under full coverage and missing turns",
+  "source_sha256": {
+    "evidence/replay_boundary029.py": "9f455da207e0459c575cbc7f066a05dc9c8eebbef8d37e1e7d470c9ac3a04710",
+    "Erdos64/OddJoins.lean": "c3bcce6fa26390d01221a312f370c8e4d7f7272a7190fa88a80172152d75d7c3",
+    "research/boundary029/README.md": "4473b421529851ab488a0f3a8d8eced00e53f3e16b1bfd26517f0efd609b0fa8",
+    "research/boundary029/arithmetic/README.md": "e33a2842323d8f308c4d55f39aee93903141729907bb6393ba458980fb60025b",
+    "research/boundary029/arithmetic/check.py": "314666009cfbd0c10bdfbcc57f2171f539072e1eca1879d811e517a7674d67ee",
+    "research/boundary029/exits/EXTENSIONS.md": "769bc9b6e8c2ff31a6b9768e3efdb0223407b8298a6dbb9f7015c521723ada3d",
+    "research/boundary029/exits/README.md": "eb68cf34b200a2c3c006023441217bd688c1ab87dd6af7d19bedd4e09eb07802",
+    "research/boundary029/exits/centers.py": "a20ed0c712060235e17f4dae37ea0d2a224a5a44b376d0080179b62ac893986d",
+    "research/boundary029/exits/check.py": "0470b6d0089a7d6a9974d6b43d39c52f80454613c876c3fa7a894d61e47b46f7",
+    "research/boundary029/exits/count.md": "6cf88fcb4baa7f7c49781032cc254802ba7e6107c5a103a0fc7145e917b923d0",
+    "research/boundary029/exits/cover.cpp": "16829fe182df75624c326533c85ee001d32ae3650a0181a47d0d778d049cb63b",
+    "research/boundary029/exits/extensions.py": "4d73453188c2f20762008adb93961c03f41925e0f2c5533148ed22c7bfb3130d",
+    "research/boundary029/exits/higher.md": "c1438906e10de1e69fba76f9adadff15accc603a3e8b93f109017a0ec8b9dc72",
+    "research/boundary029/five/README.md": "72d0a5e78ead27a0df609271260f982caa709ec61f8cb5fca793993da2ce02ee",
+    "research/boundary029/five/check.py": "ace4d68fb401cd64d9efcfd4b403a3ce39b6e387e56c4b131261bd22e70316b9",
+    "research/boundary029/hubs/README.md": "cc1bbecf420931f0e266ab3dec848795c10499f7c14890f94f94055eee84968f",
+    "research/boundary029/hubs/check.py": "ad35edc077b535cac917c1f9a32aee9033be491746ed5aef805b9a67598f2be8",
+    "research/boundary029/lifts/README.md": "3a0800ba05daf2b1212439d95f891bb75a5119477b104c159ab44040d3285063",
+    "research/boundary029/lifts/check.cpp": "f4fb886771963014f30c0b82f6a4dd969e58b654d5b68d84bcf1d040d0896ab2",
+    "research/boundary029/lifts/counts.txt": "256b8d609e2e57d25f1017196ebf2dbabb0f8677d4c74bb2f6afaf141ba93b7c",
+    "research/boundary029/long/README.md": "58767243643d29dde3880100a51f04935fa06c578b562388081bed8a62119093",
+    "research/boundary029/mixed/README.md": "ac2bf25f4baf341a99312ab14f40b3c805c478963a0a59ca579760ab0a64f4ff",
+    "research/boundary029/mixed/check.cpp": "61ed2869d4e80aacd8f175ff5514f6d89dbe192190cda0598fd0ca3161ecb734",
+    "research/boundary029/pieces/README.md": "c9896817cad8546c170594e8414524f66c8c5cf243d89466861f8497b321e426",
+    "research/boundary029/pieces/pairs.py": "03b868a40ff464028206c75319852d7611db5810cff3b0f3c17e8de1479a4ba1",
+    "research/boundary029/short/README.md": "3734eb73f0469634015872e96f7a159fd58dae932dbed5308b6b06359cb4ae8a",
+    "research/boundary029/short/control.py": "6bf1335c0abbb8302d97c694ea53fe22794c6963d7576979b80027b3fa4b177b",
+    "research/boundary029/six/README.md": "2161d54829b556e55a80399544055734fe2c63c59bd1619994e7f90f331a0839",
+    "research/boundary029/six/check.py": "42b33a4bcda8292b73687c4b777009e07d9197df70717b29926f9eacfd9257c5",
+    "research/boundary029/small/README.md": "7797fc4df77170f90d7865517f75f98283a409c21e0034f0119d6203a280c2a5",
+    "research/boundary029/small/check.py": "beda0552940098a4e6f254027a1a88788f09f6a6d8e457e27494e502fd1f90ee",
+    "research/boundary029/small/control.py": "dc3ec3df04c9630801116e7ceb1d9123daab7a7d164a9a0fe5ba4ddd7dcb277d",
+    "research/boundary029/small/square.py": "f1b9fa12d2022cc9683078094befe6a3bf908f4317e0229079fe07b9f4b73f1f",
+    "research/boundary029/small/triangle.py": "7715fd24866a589f7a25c559b1ed3e6da3673c5183afcb0f1d34f94ba1b48a07",
+    "research/boundary028/README.md": "74c38cd4241a6cd3c3182e83b0f79db3f8c886bbd39cc978e7bd18f533edb6c8",
+    "research/boundary028/diamond/README.md": "93b872dcce49a7727ba374233e06375e77ec28cc0268fd919ac47989dcf7c400",
+    "research/boundary028/diamond/check.py": "4e5ecd33d4bd732c8b28eded2974426c57c240defbf093e2102f96c800bb0722",
+    "research/boundary028/four/README.md": "aba8c5283ee6dfe58a1e71dd44529412e6658a4b7397144c3763fcd7bcf2699b",
+    "research/boundary028/four/arms.md": "b4855f1805e01af834fdab5e3f5826518cf95c74c2217d2e5c53e0fdb62c0b4d",
+    "research/boundary028/four/check.py": "62fc2ccd55a898e0c60aa0f5cabe8770544e1bb1940e284bdb85a505b22a6859",
+    "research/boundary028/four/five.md": "21f5da5ce14563e0623184097fe4062a959fc6b180cd8f3b61c3436c9f078b9e",
+    "research/boundary028/four/greedy.md": "027dc64499b9f6c1464178ef6fb38939cf3f5d6c71e268514f5a1c01bf72ced6",
+    "research/boundary028/four/short.md": "5e95130c375d82eea8a9f074bf2d986a22981629efec5fc46ef1edf2e8ee12b0",
+    "research/boundary028/incidence/README.md": "3e9febdd41d68a534e20774ddfbd1a2ea31c203a4ab98a2c6c58a87847d86cb0",
+    "research/boundary028/incidence/chain.md": "a9319a912a8abd73e0757634d37f4076655fb653c81cb3d5978c834831da3856",
+    "research/boundary028/incidence/check.py": "aac3834d901704924035482f96bc6f5e9157ea55174e582de0cfceced88c169f",
+    "research/boundary028/incidence/control.md": "0a7c3bdd1e8199651494fdd9522bef00ccd850708da5d0e8b0a83d2fb8332409",
+    "research/boundary028/incidence/segments.py": "ba8cb27e24cca5d6faa959296b35a13c3562934ebd5c214d7403747868e59f1e",
+    "research/boundary028/interlock/README.md": "8bc8a42cf03d4ddda1370b4e174a1439dc2f6eebfc7820b3ce41a1911eeb7bd4",
+    "research/boundary028/interlock/modules.md": "49bf2d4f536beaa169aa9691be80a67182474e1540e41d1eca9daeb701851f56",
+    "research/boundary028/lifts/README.md": "fdc47bd69937794e1a558e40ca4826c0bffe555d0b9377abe0fa6061fee46e2e",
+    "research/boundary028/lifts/check.py": "832832d5d6aba9966acc75039264a35da2c8f17853afb97cf66557d0568fabb7",
+    "research/boundary028/multi/README.md": "a8fd6e753efd605dc6b056ddd8931fe6a48db7bba2918e1bfb8271e7c2fcc4b9",
+    "research/boundary028/multi/check.py": "eca8dbab9f1867dabb4e734e788f0f67d9a0b4d8072f513c603c486f1760aaf9",
+    "research/boundary028/multi/controls.md": "708a88957ec0855259776ccb08fa057a0d8e999e3d53f1224d68d5f746bc8cc2",
+    "research/boundary028/multi/cores.txt": "c8891a12a92bcd4a12592cd3517fbe0c8e421d902a089d53f6eba6c75ce80758",
+    "research/boundary028/private/README.md": "906bb62e5350549a823ff4a74daff1aaf427ac5e6fff074f22edb473457a3739",
+    "research/boundary028/private/forced.md": "015995e15a7544757465eefafe57ed7c8b6e0ba34bd5019b8431a627dd647ca0",
+    "research/boundary028/pruning.md": "4b8fe5ec89aa03e64ae542d9e5b75ffa0efd70f29f9f29cffcb950bef30f60de",
+    "research/boundary028/rails/README.md": "d0706a1240ad7a7e735e4911e0bcffa4be47adb097e33425c8e6d4dfcfd943e9",
+    "research/boundary028/theta/README.md": "980db421a625c2125f4b63bb2f47b965b4013a70505a50abc90663114414d643",
+    "research/boundary028/theta/check.py": "d794a5d2ab54cc9c443ab445d2b79e0c41f8c46b0a50fa9e05a6022079a918e8",
+    "research/boundary028/triple/README.md": "920e1f5e1b3159a85e63f8967a080617910e49c1b415259bd62f412b56978c97",
+    "research/boundary028/triple/check.py": "33202fd4eb0d1fd974f436663e358228fa8f5576762168cd9ef48a9cad73bf56",
+    "research/boundary028/weights/README.md": "d0548152c52ab26bf866b7d75f5a2ac897fa2afdff59acb931b56bf9e8498c5a",
+    "research/boundary028/weights/check.py": "23c816d9b8a45076acc20421a26cf57e7e51b95fb26d5a1f02b9c01988988a29"
+  },
+  "lifts_match": true,
+  "commands": [
+    {
+      "check": "lifts/check.cpp",
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "research/boundary029/lifts/check.cpp",
+        "-o",
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": ""
+    },
+    {
+      "check": "lifts/check.cpp",
+      "argv": [
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": "order 5 words 1008 patterns 16128 without direct hit 832 flag assignments 24574 placements before deduplication 158763 cores 1445 surviving cores 18\ntilings 11141 18 3 0 15 1 2\ntilings 11141 18 3 0 31 1 2\ntilings 11141 18 6 0 14 1 2\ntilings 11141 18 6 0 15 1 2\ntilings 11141 18 6 0 30 1 2\ntilings 11141 18 6 0 31 1 2\ntilings 11141 18 10 0 14 1 2\ntilings 11141 18 10 0 15 1 2\ntilings 11141 18 10 0 30 1 2\ntilings 11141 18 10 0 31 1 2\ntilings 11141 18 15 0 15 1 2\ntilings 11141 18 15 0 31 1 2\ntilings 11141 18 17 0 27 1 2\ntilings 11141 18 17 0 31 1 2\ntilings 11141 18 20 0 25 1 2\ntilings 11141 18 20 0 27 1 2\ntilings 11141 18 20 0 29 1 2\ntilings 11141 18 20 0 31 1 2\ntilings 11141 18 24 0 25 1 2\ntilings 11141 18 24 0 27 1 2\ntilings 11141 18 24 0 29 1 2\ntilings 11141 18 24 0 31 1 2\ntilings 11141 18 29 0 27 1 2\ntilings 11141 18 29 0 31 1 2\ntilings 11311 16 22 2 17 1 2\ntilings 13441 16 19 0 29 1 2\ntilings 13441 16 21 0 29 1 2\ntilings 13441 16 25 0 29 1 2\ntilings 13441 16 31 0 29 1 2\ntilings 14341 16 21 0 27 1 1\ntilings 14341 16 22 0 27 1 1\ntilings 14341 16 25 0 27 1 1\ntilings 14341 16 26 0 27 1 1\norder 6 words 4889 patterns 156448 without direct hit 3940 flag assignments 185266 placements before deduplication 2042491 cores 46730 surviving cores 24\ntilings 111441 34 0 0 63 1 3\ntilings 111441 34 12 0 63 1 3\ntilings 111441 34 20 0 63 1 3\ntilings 111441 34 24 0 63 1 3\ntilings 111441 34 34 0 60 0 1\ntilings 111441 34 34 0 61 1 2\ntilings 111441 34 34 0 62 1 2\ntilings 111441 34 34 0 63 1 3\ntilings 111441 34 39 0 27 0 1\ntilings 111441 34 39 0 31 1 2\ntilings 111441 34 39 0 59 1 2\ntilings 111441 34 39 0 63 1 3\ntilings 111441 34 43 0 27 0 1\ntilings 111441 34 43 0 31 1 2\ntilings 111441 34 43 0 59 1 2\ntilings 111441 34 43 0 63 1 3\ntilings 111441 34 46 0 60 0 1\ntilings 111441 34 46 0 61 1 2\ntilings 111441 34 46 0 62 1 2\ntilings 111441 34 46 0 63 1 3\ntilings 111441 34 51 0 27 0 1\ntilings 111441 34 51 0 31 1 2\ntilings 111441 34 51 0 59 1 2\ntilings 111441 34 51 0 63 1 3\ntilings 111441 34 54 0 60 0 1\ntilings 111441 34 54 0 61 1 2\ntilings 111441 34 54 0 62 1 2\ntilings 111441 34 54 0 63 1 3\ntilings 111441 34 58 0 60 0 1\ntilings 111441 34 58 0 61 1 2\ntilings 111441 34 58 0 62 1 2\ntilings 111441 34 58 0 63 1 3\ntilings 111441 34 63 0 27 0 1\ntilings 111441 34 63 0 31 1 2\ntilings 111441 34 63 0 59 1 2\ntilings 111441 34 63 0 63 1 3\ntilings 141141 36 9 0 63 1 4\ntilings 141141 36 10 0 63 1 4\ntilings 141141 36 17 0 63 1 4\ntilings 141141 36 18 0 63 1 4\ntilings 141141 36 36 0 63 1 4\ntilings 141141 36 39 0 63 1 4\ntilings 141141 36 45 0 63 1 4\ntilings 141141 36 46 0 63 1 4\ntilings 141141 36 53 0 63 1 4\ntilings 141141 36 54 0 63 1 4\ntilings 141141 36 60 0 63 1 4\ntilings 141141 36 63 0 63 1 4\norder 7 words 24826 patterns 1588864 without direct hit 40 flag assignments 20534 placements before deduplication 60141 cores 176 surviving cores 0\norder 8 words 131899 patterns 16883072 without direct hit 176 flag assignments 705381 placements before deduplication 11554 cores 88 surviving cores 0\n"
+    },
+    {
+      "check": "arithmetic/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/arithmetic/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order 15 free arc at least six or internal width three verified\norder 16 free arc at least six or internal width three verified\norder 16 adjacent long choices verified for 42 placements\norder 9 occupied 3 spacings 4 second-choice tests 29926\norder 9 occupied 2 spacings 4 second-choice tests 0\norder 10 occupied 3 spacings 4 second-choice tests 0\neight-position residue bounds verified\norder 10 occupied 2 spacings 5 second-choice tests 0\norder 11 occupied 3 spacings 5 second-choice tests 0\norder 11 occupied 2 spacings 5 second-choice tests 0\norder 12 occupied 3 spacings 5 second-choice tests 0\norder 12 occupied 2 spacings 6 second-choice tests 0\norder 13 occupied 3 spacings 6 second-choice tests 0\norder 13 occupied 2 spacings 6 second-choice tests 0\norder 14 occupied 3 spacings 6 second-choice tests 0\norder 14 occupied 2 spacings 7 second-choice tests 0\norder 15 occupied 3 spacings 7 second-choice tests 0\norder 15 occupied 2 spacings 7 second-choice tests 0\norder 16 occupied 3 spacings 7 second-choice tests 283\norder 16 occupied 2 spacings 8 second-choice tests 0\norder 17 occupied 3 spacings 8 second-choice tests 0\norder 17 occupied 2 spacings 8 second-choice tests 0\norder 18 occupied 3 spacings 8 second-choice tests 0\norder 18 occupied 2 spacings 9 second-choice tests 0\norder 19 occupied 3 spacings 9 second-choice tests 0\norder 19 occupied 2 spacings 9 second-choice tests 0\norder 20 occupied 3 spacings 9 second-choice tests 0\norder 20 occupied 2 spacings 10 second-choice tests 0\norder 21 occupied 3 spacings 10 second-choice tests 0\norder 21 occupied 2 spacings 10 second-choice tests 0\norder 22 occupied 3 spacings 10 second-choice tests 0\norder 22 occupied 2 spacings 11 second-choice tests 0\norder 23 occupied 3 spacings 11 second-choice tests 0\norder 23 occupied 2 spacings 11 second-choice tests 0\norder 24 occupied 3 spacings 11 second-choice tests 0\norder 24 occupied 2 spacings 12 second-choice tests 0\norder 25 occupied 3 spacings 12 second-choice tests 0\norder 25 occupied 2 spacings 12 second-choice tests 0\norder 26 occupied 3 spacings 12 second-choice tests 0\norder 26 occupied 2 spacings 13 second-choice tests 0\norder 27 occupied 3 spacings 13 second-choice tests 0\norder 27 occupied 2 spacings 13 second-choice tests 0\norder 28 occupied 3 spacings 13 second-choice tests 0\norder 28 occupied 2 spacings 14 second-choice tests 0\norder 29 occupied 3 spacings 14 second-choice tests 0\norder 29 occupied 2 spacings 14 second-choice tests 0\norder 30 occupied 3 spacings 14 second-choice tests 0\norder 30 occupied 2 spacings 15 second-choice tests 0\norder 31 occupied 3 spacings 15 second-choice tests 0\norder 31 occupied 2 spacings 15 second-choice tests 0\norder 32 occupied 3 spacings 15 second-choice tests 0\norder 32 occupied 2 spacings 16 second-choice tests 0\norder 33 occupied 3 spacings 16 second-choice tests 0\norder 33 occupied 2 spacings 16 second-choice tests 0\norder 34 occupied 3 spacings 16 second-choice tests 0\norder 34 occupied 2 spacings 17 second-choice tests 0\n"
+    },
+    {
+      "check": "small/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/small/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order 3 diagonals 0 counts (1372, 12, 28, 8, 8)\norder 4 diagonals 0 counts (19208, 62, 288, 130, 2)\norder 4 diagonals 1 counts (74512, 0, 0, 0, 0)\norder 4 diagonals 2 counts (537312, 0, 0, 0, 0)\n"
+    },
+    {
+      "check": "small/triangle.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/small/triangle.py"
+      ],
+      "exit_code": 0,
+      "log": "third faces joined False wide run starts at 1 extensions 0\nthird faces joined False wide run starts at 3 extensions 0\nthird faces joined True wide run starts at 1 extensions 0\nthird faces joined True wide run starts at 3 extensions 0\n"
+    },
+    {
+      "check": "small/square.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/small/square.py"
+      ],
+      "exit_code": 0,
+      "log": "possible overlaps before the wide partner test 8 after 0\ndisjoint third faces, wide run starts at 1 extensions 0\ndisjoint third faces, wide run starts at 3 extensions 0\ndisjoint third faces, wide run starts at 5 extensions 0\n"
+    },
+    {
+      "check": "small/control.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/small/control.py"
+      ],
+      "exit_code": 0,
+      "log": "3 faces on circuit, 42 vertices, 15 frontier pairs, lengths [10, 12, 14, 18, 20, 22, 26, 28, 30, 34, 36]\n4 faces on circuit, 44 vertices, 16 frontier pairs, lengths [10, 12, 14, 18, 20, 22, 26, 28, 30, 34, 36, 44]\n"
+    },
+    {
+      "check": "five/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/five/check.py"
+      ],
+      "exit_code": 0,
+      "log": "core masks [3, 6, 10, 15, 17, 20, 24, 29]\nindividual tests [('narrow', 92), ('possible F2', 36), ('wide requests', 52)]\nwide partners at untouched runs 0\n"
+    },
+    {
+      "check": "pieces/pairs.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/pieces/pairs.py"
+      ],
+      "exit_code": 0,
+      "log": "OT 2 720 0 0 []\nTT 2 90 7 2 [((0, 2, -1), (2, 5, -1)), ((1, 1, -1), (6, 6, -1))]\nTT 3 507 0 0 []\nTT 4 717 0 0 []\n"
+    },
+    {
+      "check": "short/control.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/short/control.py"
+      ],
+      "exit_code": 0,
+      "log": "vertices 56 cycles 247\nlengths [10, 11, 13, 14, 15, 17, 18, 19, 21, 22, 23, 25, 26, 27, 29, 30, 31, 33, 34, 35, 37, 38, 39, 41, 42, 43, 45, 47, 49, 51, 53]\nten-cycles 8\n"
+    },
+    {
+      "check": "six/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/six/check.py"
+      ],
+      "exit_code": 0,
+      "log": "individually possible pairs [(34, 16, 20), (39, 40, 24), (43, 40, 24), (46, 16, 20), (51, 40, 24), (54, 16, 20), (58, 16, 20), (63, 40, 24)]\nsimultaneous placements rejected 24\nsecond pattern, all extra wide runs excluded [9, 10, 17, 18, 36, 39, 45, 46, 53, 54, 60, 63]\n"
+    },
+    {
+      "check": "exits/centers.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/exits/centers.py"
+      ],
+      "exit_code": 0,
+      "log": "00 08 14 88 five-edge intersection\n00 08 24 89 five-edge intersection\n00 08 81 a9 five-edge intersection\n00 14 28 89 five-edge intersection\n00 14 28 8a five-edge intersection\n00 18 22 83 five-edge intersection\n00 18 22 8a five-edge intersection\n00 18 24 8a single common edge of two three-edge intersections\n00 18 82 aa single common edge of two three-edge intersections\n00 28 82 aa single common edge of two three-edge intersections\nsize four 39 excluded switches 7 3\n"
+    },
+    {
+      "check": "exits/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/exits/check.py"
+      ],
+      "exit_code": 0,
+      "log": "central (1,) coverage [1, 3, 3]\ncentral (4,) coverage [1, 3, 4]\ncentral 5 direct survivors [(1,), (4,)]\nsame3 () coverage [1, 3, 2, 1]\nsame3 79 direct survivors [()]\nsame4 57 direct survivors []\nother3 79 direct survivors [()]\nother4 () coverage [1, 1]\nother4 57 direct survivors [()]\nfive (1, 3, 1, -1) coverage [1]\nfive (1, 4, 1, 1) coverage [1]\nfive (1, 5, 1, -1) coverage [1]\nfive (2, 3, 1, 1) coverage [1]\nfive (2, 4, 1, -1) coverage [1]\nfive (2, 5, 1, 1) coverage [1]\nfive (3, 4, 1, 1) coverage [1]\nfive (3, 5, 1, -1) coverage [1]\nfive {'tested': 79, 'direct': 8}\n"
+    },
+    {
+      "check": "exits/extensions.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/exits/extensions.py"
+      ],
+      "exit_code": 0,
+      "log": "three LC [(1,), (3,), (4,)]\nthree LL [(4,)]\ncontrol same [10, 12, 14, 18, 22, 26] [2, 2, 5, 5, 6]\nthree same [()]\ncontrol different [10, 12, 14, 18, 20, 22] [2, 2, 3, 3, 5, 5]\nthree different [()]\ncontrol both33 [10, 12, 14, 18, 20, 22, 26] [2, 2, 2, 2, 2, 2, 2, 6]\ncontrol all4 [10, 12, 14, 18, 20, 22, 26] [2, 2, 2, 2, 2, 2, 2, 4, 4]\ncontrol prefix3 [10, 12, 14, 18, 20, 22] [2, 2, 2, 3, 5, 6]\ncontrol prefix4 [10, 12, 14, 18, 20, 22, 26] [2, 2, 3, 4, 5, 6]\ncontrol two [10, 12, 14, 18, 20, 22, 26, 28, 30] [2, 2, 2, 3, 4, 5, 6]\nfour 4LC3 [(1,), (4,)]\nfour 4LC5 [(3,)]\nfour 4same33 [()]\nfour 4different33 [(), (4, 4, 1, -1)]\nfour 4same35 [(1,)]\noverlap 4different35 ()\nfour 4different35 []\nfour 4different55 []\nwhole-stem extensions 62 10 0\ncontrol five [10, 12, 14, 18, 20, 22, 26, 28, 30] [2, 2, 2, 3, 4, 4, 4, 5]\n3LC1 1 2 6 2 2\n3LL4 1 1\n4LC3_1 1 5 5 3 2\nno5_4LC34 1 3 7 2\n4LC5_1 1 2 4 2\n4same33_1 1 2 2\n4different33_1 1 2 4\n4different33_2 1 2\n"
+    },
+    {
+      "check": "mixed/check.cpp",
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "research/boundary029/mixed/check.cpp",
+        "-o",
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": ""
+    },
+    {
+      "check": "mixed/check.cpp",
+      "argv": [
+        "{tmp}/check"
+      ],
+      "exit_code": 0,
+      "log": "4 3 1 | 1 4 14 10 9 9 3 0\n4 3 4 | 1 4 13 6 3 3 2 1 1 0\n3 3 1 | 1 3 8 10 4 3 0\n3 3 4 | 1 3 5 2 5 2 1 1 1 1 1 1 1 1 1 0\n3 4 1 | 1 6 17 10 8 8 8 0\n4 0 1 | 1 6 7 0\n5 0 1 | 1 3 5 0\nC 1 1 1 | 1 10 57 108 18 2 0\n"
+    },
+    {
+      "check": "hubs/check.py",
+      "argv": [
+        "python3",
+        "-B",
+        "research/boundary029/hubs/check.py"
+      ],
+      "exit_code": 0,
+      "log": "228 tested, survivors 1313 1331 1341 1414 1441 1434 1444 3434\n"
+    }
+  ]
+}

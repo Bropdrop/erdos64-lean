@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ExitChallenge",
+  "solution_module": "ExitSolution",
+  "theorem_names": [
+    "Erdos64.joint_exit"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

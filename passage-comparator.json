@@ -1,0 +1,16 @@
+{
+  "challenge_module": "PassageScaleChallenge",
+  "solution_module": "PassageScaleSolution",
+  "theorem_names": [
+    "Erdos64.passage_scale",
+    "Erdos64.passage_scale_dyadic"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

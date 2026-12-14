@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PlacementChallenge",
+  "solution_module": "PlacementSolution",
+  "theorem_names": [
+    "Erdos64.placement_sums",
+    "Erdos64.placement_subset",
+    "Erdos64.placement"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "CapChallenge",
+  "solution_module": "CapSolution",
+  "theorem_names": [
+    "Erdos64.cap_placement",
+    "Erdos64.cap_dyadic"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

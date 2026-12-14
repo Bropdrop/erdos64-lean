@@ -1,0 +1,18 @@
+Resolving dependencies
+Building SpacingChallenge
+⚠ [1058/1059] Replayed SpacingChallenge
+warning: SpacingChallenge.lean:11:8: declaration uses `sorry`
+warning: SpacingChallenge.lean:20:8: declaration uses `sorry`
+Build completed successfully (1059 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.dyadic_spacing, Erdos64.dyadic_spacing_cycle, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from SpacingChallenge
+Building SpacingSolution
+Build completed successfully (1060 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.dyadic_spacing, Erdos64.dyadic_spacing_cycle, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from SpacingSolution
+Running con-ron kernel on solution
+con-ron: accepted 1807 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

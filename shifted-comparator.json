@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ShiftedCyclesChallenge",
+  "solution_module": "ShiftedCyclesSolution",
+  "theorem_names": [
+    "Erdos64.shifted_recombine",
+    "Erdos64.shifted_conflict",
+    "Erdos64.shifted_dyadic",
+    "Erdos64.shifted_cycles"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

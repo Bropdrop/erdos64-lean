@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Deficit two through order 24, forest and stationary states, clusters and mixed blocks",
+  "source_sha256": {
+    "evidence/replay_boundary017.py": "0bc2ce8a1d1c0abecab5591f3787b628b80763b8f2cf223935e3be9d55e4d2e8",
+    "research/boundary014/forest/check.py": "cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0",
+    "research/boundary014/forest/README.md": "1ebe7056cbabf6fdafc6a6c1cacdedf6f41051b0250b2119c056d5a76ed21cc1",
+    "research/boundary014/orders/README.md": "efb856c4d3d0086c4e74a4d360b7d385745b59b3d2c4961986a77fece750af86",
+    "research/boundary014/orders/check.py": "96d465f2e65fbc7990e47ca6c028b39579d88cc5298bbcac88cf50b26d985d92",
+    "research/boundary013/README.md": "9cd7e2f41cbbe969afcece753a49d3f86c0ab0748503964d479f12c711bb2fc3",
+    "research/boundary015/LOCAL.md": "9dd99f0210ad3943ddec6ec0a3d55ffe0effaec9852e71a316769b7fd803d1ca",
+    "research/boundary015/DENSITY.md": "cea4b66a82e4df340ab8bad79073d89d2ea34ddd724308b06ec298e28b73c0ac",
+    "research/boundary015/RETURNS.md": "cb4edcf8435c3c60a8ef29fdaab35586177cfe52861ace39da70c67604655e80",
+    "research/boundary015/forest/README.md": "792a74376444339128a5b0e240057d0541e64b928524f4369646f23ebabcd8bc",
+    "research/boundary015/forest/check.py": "3a222df52d511fc226648ca0c8395018bcdda70fc7708003d09227ecfc0a115e",
+    "research/boundary016/stationary/README.md": "5c505590457c80bd7f4d42a959d18beed3438701997317b7d0ae5a8e169e7921",
+    "research/boundary016/stationary/check.py": "ea4228590a4403ab411ca935e499fc88f9398c1fefce4bcac499b393f687d3d4",
+    "research/boundary016/finite/README.md": "cfafb01e0269c195479ceddeb19fac3af378f27a82375f986ed3e4f106115dd6",
+    "research/boundary016/finite/check.py": "784835f7066edf5743ced901311c7cf43c123ed6f393b57fc5036e7e1d17d379",
+    "research/boundary016/finite/search.cpp": "558fccc4dfe375dd2013f7718fb6fc0d6b1ab5ac2f524d0dc93cf3cf03d55e05",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary017/EXCHANGES.md": "ef7022ec261d9b5bb4b4ab9b198cf13826e08e05a16ea65f9e3efd96d73bdf16",
+    "research/boundary017/FINITE_LINKS.md": "3b0a368b5f37c3ccb2ec38888b46eb977c806e58d2dbeb2accfe49923672e6a2",
+    "research/boundary017/README.md": "9b1c6c33aff06d02c2e3d4a8a2e0d8c8fb20fe7d2fa02a9e483334c2c5227ff4",
+    "research/boundary017/RETURNS.md": "d796da81cc50a1aef5b9cbb0af9265216fa899d7327be43f5c3ff7329171e332",
+    "research/boundary017/cores/README.md": "1c0c809c2f777960065b0c7f1dbf187451fb464fcbacaf3a5900ad5dc7d27dd0",
+    "research/boundary017/cores/check.py": "373a0de969fa9cffccdc4330f8914874bd9607a406a6c82d243946344f56adcc",
+    "research/boundary017/cuts/README.md": "b88b9cbe1cee06d5bdd65c9cf58f200dcdb751f4a9229bbf9555ef0bd2555947",
+    "research/boundary017/cuts/check.py": "07061f0fa1e81027274de2c67d205c196b60668760c2b11857ffde72811d3364",
+    "research/boundary017/cuts/frontier24.txt": "d66ccb281548703aaa4031f46a6026d0d5a9bb8bb02ed2f06ae02fb16d25402b",
+    "research/boundary017/size/README.md": "4a4ba3b42d29d2b748349334f8e8702a858c87db9a923ed37a95ecce61e6c47c",
+    "research/boundary017/window/README.md": "54472c2fdf6d9cfeb81956f636869232d9eeb6791dbbaa9b5e208f42fa219d2d",
+    "research/boundary017/window/check.py": "292e06e972d5d3ebf7f8eed22006a92cf75ea7c983c16ccc9de3e314a10f9a7f"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary014/forest/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Fringe shapes, masks and maximum size 25 21 12\nClosed shapes rooted opposite one leaf [2, 10, 10]\nEight-step lower masks [(25, 102), (51, 76), (76, 51), (102, 25)]\nTwo-sided possibilities 4\nSurviving ordered lists, 0 through 5 [1, 11, 29, 16, 6, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary014/orders/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Survivors at eight [(0, 3, 6, 1, 4, 7, 2, 5), (0, 5, 2, 7, 4, 1, 6, 3)]\nSurvivor counts from one through nine [1, 1, 2, 6, 24, 90, 116, 2, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary015/forest/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Source SHA-256 for boundary014/forest/check.py cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0\nClosed shapes rooted opposite one leaf [2, 10, 10]\nChain length, masks, size, unused M 1 43 13 3\nChain length, masks, size, unused M 2 73 22 4\nChain length, masks, size, unused M 3 77 19 5\nChain length, masks, size, unused M 4 48 14 6\nChain length, masks, size, unused M 5 33 16 6\nChain length, masks, size, unused M 6 17 18 6\nChain length, masks, size, unused M 7 6 13 6\nChain length, masks, size, unused M 8 4 8 4\nSurviving ordered lists, 0 through 5 [1, 117, 1848, 3118, 6, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary016/stationary/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Source SHA-256 for boundary014/forest/check.py cf7095989593539ce9ad95c41ff0525b6100eefb539698b14bcfe9a4a52b4dc0\nHanging trees, those without an odd-depth mark 25 1\nChain length and exact masks 1 43\nChain length and exact masks 2 73\nChain length and exact masks 3 77\nIncompatible unordered triples 79079\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary017/cores/check.py"
+      ],
+      "exit_code": 0,
+      "log": "E 0 [2, 3] ['E']\nE 1 [2, 3] ['E']\nP 1 [3, 4] ['P']\nP 2 [3, 4] ['P']\nT 2 [3, 4, 5, 6] ['P']\nT 3 [2, 5, 6, 7] ['T']\nT 5 [2, 3, 6, 7] ['E']\nT 6 [3, 4, 5, 6] ['P']\nT 7 [2, 5, 6, 7] ['T']\nT 9 [2, 3, 6, 7] ['E']\nwords 0 ['']\nwords 1 ['D', 'E', 'P', 'T']\nwords 2 ['DD', 'DP', 'EE', 'PD', 'PT', 'TP']\nwords 3 ['DDP', 'PDD']\nwords 4 ['PDDP']\nwords 5 []\ntriple [1, 14, 10, 0]\ntwo doubles [1, 14, 10, 14, 0]\ndouble on triangle [1, 14, 10, 14, 0]\nK4 [1, 14, 51, 22, 43, 4, 0]\nfan [1, 14, 51, 22, 43, 4, 6, 0]\nK2,4 [1, 14, 51, 143, 72, 108, 30, 30, 0]\nK3,3-e [1, 14, 51, 143, 72, 108, 30, 32, 0]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary017/window/check.py"
+      ],
+      "exit_code": 0,
+      "log": "cap 1 orders 45113 max group 89 min margin 71\ncap 2 orders 37374 max group 103 min margin 20\ncap 8 orders 141000 max group 117 min margin 162809\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary017/cuts/check.py"
+      ],
+      "exit_code": 0,
+      "log": "cap 24 prefix depth 6 jobs 852 reported nodes 80004653 reported leaves 39255223\nfrontier sha256 d66ccb281548703aaa4031f46a6026d0d5a9bb8bb02ed2f06ae02fb16d25402b\n"
+    }
+  ]
+}

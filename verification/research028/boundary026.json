@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Route lengths and detour supply for triangle-free ten-cycle intersections",
+  "source_sha256": {
+    "evidence/replay_boundary026.py": "8b134e00a91d9ccf371246ecd068d7df34c5fe01539bdcc21423066aab53d269",
+    "research/boundary010/shell/STRICT.md": "ef4cfc68474ba77499707c75a696b446f05ed2eda4da52490336b6a683fe7cb8",
+    "research/boundary024/density/README.md": "e3b2ea412c8239debb430318c85596771a1db67e7d2aabf8f5ef9ff4abf507c0",
+    "research/boundary026/README.md": "6e0c782b91fb59b5a7f759e1da9d6c8571c86d3752f2089390efb3f6b5766536",
+    "research/boundary026/check.py": "79110f7bfc37ac512eaf84006bc3144db253c04ccbec1130a29f65dbbfc7bca3",
+    "research/boundary026/long/README.md": "1c19ab9585f86a2506cf73fe77e229239c37e2f691107faa73c80ffab08f5288",
+    "research/boundary026/long/check.py": "be942d9ebd752f6ad22fc23e5a2395fa8dfcaf947c679ec4d042c3b34f6ce4a9",
+    "research/boundary026/squares/README.md": "1015a4b7dc8729b6efa4b1a8ebbf6f3df9828253e3bb8f5a1e3f5f260c2e8319",
+    "research/boundary026/squares/check.py": "bb12c16afa6f57d5c1632da56fcbe39335093da2e9eee603e21776361dea0b70"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary026/check.py"
+      ],
+      "exit_code": 0,
+      "log": "four-switch boundary patterns 512 by minimum choices per residue [(1, 192), (2, 64), (3, 256)]\ndetour inequalities checked for all multiples of eight at orders 5 to 18\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary026/squares/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order 4 even patterns 128 requiring detour 8\norder 5 even patterns 512 requiring detour 16\norder 6 even patterns 2048 requiring detour 1\norder 7 even patterns 8192 requiring detour 0\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary026/long/check.py"
+      ],
+      "exit_code": 0,
+      "log": "order eight with no chord, even patterns 32768\nfixed order 8 states 7496 residual length sets 10\nfixed order 9 states 9748 residual length sets 36\nfixed order 10 states 12032 residual length sets 60\nfixed order 11 states 14352 residual length sets 41\nfixed order 12 states 16704 residual length sets 20\nfixed order 13 states 19272 residual length sets 2\nfixed order 14 states 21928 residual length sets 0\nfixed order 15 states 24792 residual length sets 0\neight free switches 131072 by minimum supply [(12, 2), (13, 84), (14, 1148), (15, 6704), (16, 20880), (17, 37559), (18, 38974), (19, 21401), (20, 4320)]\n"
+    }
+  ]
+}

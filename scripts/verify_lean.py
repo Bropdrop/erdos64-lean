@@ -36,7 +36,15 @@ def main():
                 "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution",
                 "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution",
                 "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution",
-                "ParityChallenge", "ParitySolution"}
+                "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution",
+                "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution",
+                "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution",
+                "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution",
+                "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution",
+                "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution",
+                "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution",
+                "CrossingChallenge", "CrossingSolution", "CollapseChallenge", "CollapseSolution", "PlacementChallenge", "PlacementSolution", "BoundaryChallenge", "BoundarySolution",
+                "CapChallenge", "CapSolution", "BlockChallenge", "BlockSolution", "PassageScaleChallenge", "PassageScaleSolution", "CircuitCostsChallenge", "CircuitCostsSolution", "ExteriorTestChallenge", "ExteriorTestSolution", "ShiftedCyclesChallenge", "ShiftedCyclesSolution", "MinorLengthsChallenge", "MinorLengthsSolution", "TerminalPackingChallenge", "TerminalPackingSolution", "LinkPackingChallenge", "LinkPackingSolution", "RimPackingChallenge", "RimPackingSolution"}
     audit_text = (ROOT / "Audit.lean").read_text()
     owned = set(re.findall(r"`([A-Za-z0-9_.]+)", audit_text.split("let owned :")[1].split("let allowed")[0]))
     imports_all = set(re.findall(r"(?m)^import all ([A-Za-z0-9_.]+)$", audit_text))
@@ -57,6 +65,32 @@ def main():
                                              ROOT / "paths-comparator.json", ROOT / "residual-comparator.json",
                                              ROOT / "transfer-comparator.json", ROOT / "pentagon-comparator.json",
                                              ROOT / "route-comparator.json", ROOT / "parity-comparator.json",
+                                             ROOT / "descent-comparator.json", ROOT / "contact-comparator.json",
+                                             ROOT / "turn-comparator.json", ROOT / "barrier-comparator.json",
+                                             ROOT / "fan-comparator.json",
+                                             ROOT / "exit-comparator.json", ROOT / "switch-comparator.json",
+                                             ROOT / "selection-comparator.json",
+                                             ROOT / "joins-comparator.json",
+                                             ROOT / "residues-comparator.json", ROOT / "marks-comparator.json",
+                                             ROOT / "return-comparator.json", ROOT / "identity-comparator.json",
+                                             ROOT / "series-comparator.json",
+                                             ROOT / "spacing-comparator.json",
+                                             ROOT / "sumset-comparator.json",
+                                             ROOT / "chain-comparator.json",
+                                             ROOT / "bridge-comparator.json",
+                                             ROOT / "crossing-comparator.json",
+                                             ROOT / "collapse-comparator.json",
+                                             ROOT / "placement-comparator.json",
+                                             ROOT / "boundary-comparator.json", ROOT / "cap-comparator.json",
+                                             ROOT / "block-comparator.json",
+                                             ROOT / "passage-comparator.json",
+                                             ROOT / "circuit-comparator.json",
+                                             ROOT / "exterior-comparator.json",
+                                             ROOT / "shifted-comparator.json",
+                                             ROOT / "minor-comparator.json",
+                                             ROOT / "terminal-comparator.json",
+                                             ROOT / "links-comparator.json",
+                                             ROOT / "rim-comparator.json",
                                              ROOT / "formalization.yaml"]}
     commands = []
 

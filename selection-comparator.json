@@ -1,0 +1,18 @@
+{
+  "challenge_module": "SelectionChallenge",
+  "solution_module": "SelectionSolution",
+  "theorem_names": [
+    "Erdos64.face_selection",
+    "Erdos64.face_obstruction"
+  ],
+  "definition_names": [
+    "Erdos64.faceGaps",
+    "Erdos64.faceExcess",
+    "Erdos64.uniqueTurns"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

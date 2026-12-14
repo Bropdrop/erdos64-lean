@@ -1,0 +1,21 @@
+{
+  "challenge_module": "DescentChallenge",
+  "solution_module": "DescentSolution",
+  "theorem_names": [
+    "Erdos64.dyadic_subset",
+    "Erdos64.full_residues",
+    "Erdos64.half_residue",
+    "Erdos64.DetourRing.choose_arcs",
+    "Erdos64.DetourRing.descend",
+    "Erdos64.DetourRing.three",
+    "Erdos64.DetourRing.raise_power",
+    "Erdos64.DetourRing.three_or_double",
+    "Erdos64.DetourRing.force"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

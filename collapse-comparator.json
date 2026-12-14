@@ -1,0 +1,17 @@
+{
+  "challenge_module": "CollapseChallenge",
+  "solution_module": "CollapseSolution",
+  "theorem_names": [
+    "Erdos64.collapse_contacts"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle",
+    "Erdos64.degreeDeficit",
+    "Erdos64.OneDeficitBound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

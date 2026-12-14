@@ -1,0 +1,15 @@
+{
+  "challenge_module": "JoinsChallenge",
+  "solution_module": "JoinsSolution",
+  "theorem_names": [
+    "Erdos64.odd_joins_six"
+  ],
+  "definition_names": [
+    "Erdos64.odd_join"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

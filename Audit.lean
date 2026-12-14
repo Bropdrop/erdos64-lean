@@ -94,6 +94,46 @@ import all Erdos64.ParityTrim
 import all Erdos64.ParityDegree
 import all Erdos64.ParityLift
 import all Erdos64.ParityReduction
+import all Erdos64.DyadicSubset
+import all Erdos64.HalfResidue
+import all Erdos64.DetourRing
+import all Erdos64.OddDescent
+import all Erdos64.SignedDetours
+import all Erdos64.ContactStar
+import all Erdos64.ContactSplit
+import all Erdos64.ContactTriangle
+import all Erdos64.TurnSums
+import all Erdos64.ExteriorBarrier
+import all Erdos64.TurnFan
+import all Erdos64.JointExit
+import all Erdos64.DecagonSwitch
+import all Erdos64.FaceSelection
+import all Erdos64.OddJoins
+import all Erdos64.JoinResidues
+import all Erdos64.MarkSelection
+import all Erdos64.DoubleReturn
+import all Erdos64.TerminalIdentity
+import all Erdos64.TerminalSeries
+import all Erdos64.DyadicSpacing
+import all Erdos64.TerminalSumset
+import all Erdos64.IntervalChain
+import all Erdos64.BridgeReturns
+import all Erdos64.TwoBridges
+import all Erdos64.ContactTree
+import all Erdos64.MixedIntervals
+import all Erdos64.CollapseContacts
+import all Erdos64.Placement
+import all Erdos64.BoundaryLift
+import all Erdos64.CapPlacement
+import all Erdos64.BlockCosts
+import all Erdos64.PassageScale
+import all Erdos64.CircuitCosts
+import all Erdos64.ExteriorTest
+import all Erdos64.ShiftedCycles
+import all Erdos64.MinorLengths
+import all Erdos64.TerminalPacking
+import all Erdos64.LinkPacking
+import all Erdos64.RimPacking
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -363,6 +403,218 @@ is introduced by this audit or by the mathematical modules.
 #check Erdos64.parity_terminal_path
 #print axioms Erdos64.parity_terminal_path
 
+#print Erdos64.DetourRing
+#print Erdos64.DetourRing.arc
+#check Erdos64.pentagon_turn_counts
+#print axioms Erdos64.pentagon_turn_counts
+#check Erdos64.pentagon_turn_cycle
+#print axioms Erdos64.pentagon_turn_cycle
+#check Erdos64.forced_overlap
+#print axioms Erdos64.forced_overlap
+#check Erdos64.joint_exit
+#print axioms Erdos64.joint_exit
+#check Erdos64.decagon_four
+#print axioms Erdos64.decagon_four
+#check Erdos64.decagon_eight
+#print axioms Erdos64.decagon_eight
+#check Erdos64.face_selection
+#print axioms Erdos64.face_selection
+#check Erdos64.face_obstruction
+#print axioms Erdos64.face_obstruction
+#check Erdos64.odd_joins_six
+#print axioms Erdos64.odd_joins_six
+#check Erdos64.odd_joins_residues
+#print axioms Erdos64.odd_joins_residues
+#check Erdos64.independent_marks
+#print axioms Erdos64.independent_marks
+#check Erdos64.three_mark_detours
+#print axioms Erdos64.three_mark_detours
+#check Erdos64.mark_return
+#check Erdos64.double_return
+#print axioms Erdos64.double_return
+#check Erdos64.decagon_returns
+#print axioms Erdos64.decagon_returns
+#check Erdos64.terminal_identity
+#print axioms Erdos64.terminal_identity
+#check Erdos64.terminal_series
+#print axioms Erdos64.terminal_series
+#check Erdos64.terminal_series_cycle
+#print axioms Erdos64.terminal_series_cycle
+#check Erdos64.dyadic_spacing
+#print axioms Erdos64.dyadic_spacing
+#check Erdos64.dyadic_spacing_cycle
+#print axioms Erdos64.dyadic_spacing_cycle
+#check Erdos64.terminal_sumset_seed
+#print axioms Erdos64.terminal_sumset_seed
+#check Erdos64.terminal_sumset
+#print axioms Erdos64.terminal_sumset
+#check Erdos64.terminal_sumset_cycles
+#print axioms Erdos64.terminal_sumset_cycles
+#check Erdos64.interval_chain_cycle
+#print axioms Erdos64.interval_chain_cycle
+#check Erdos64.interval_chain_dyadic
+#print axioms Erdos64.interval_chain_dyadic
+#check Erdos64.interval_chain_gaps
+#print axioms Erdos64.interval_chain_gaps
+#check Erdos64.bridge_returns
+#print axioms Erdos64.bridge_returns
+#check Erdos64.bridge_cycles
+#print axioms Erdos64.bridge_cycles
+#check Erdos64.bridge_cycle_identity
+#print axioms Erdos64.bridge_cycle_identity
+#check Erdos64.two_bridges
+#print axioms Erdos64.two_bridges
+#check Erdos64.two_bridges_complement
+#print axioms Erdos64.two_bridges_complement
+#check Erdos64.contact_tree
+#print axioms Erdos64.contact_tree
+#check Erdos64.crossing_eight
+#print axioms Erdos64.crossing_eight
+#check Erdos64.mixed_interval_bound
+#print axioms Erdos64.mixed_interval_bound
+#check Erdos64.collapse_contacts
+#print axioms Erdos64.collapse_contacts
+#check Erdos64.placement_sums
+#print axioms Erdos64.placement_sums
+#check Erdos64.placement_subset
+#print axioms Erdos64.placement_subset
+#check Erdos64.placement
+#print axioms Erdos64.placement
+#check Erdos64.boundary_lift
+#print axioms Erdos64.boundary_lift
+#check Erdos64.boundary_deficit
+#print axioms Erdos64.boundary_deficit
+#check Erdos64.boundary_edges
+#print axioms Erdos64.boundary_edges
+#check Erdos64.cap_placement
+#print axioms Erdos64.cap_placement
+#check Erdos64.cap_dyadic
+#print axioms Erdos64.cap_dyadic
+#check Erdos64.block_costs
+#print axioms Erdos64.block_costs
+#check Erdos64.block_dyadic
+#print axioms Erdos64.block_dyadic
+#check Erdos64.passage_scale
+#print axioms Erdos64.passage_scale
+#check Erdos64.passage_scale_dyadic
+#print axioms Erdos64.passage_scale_dyadic
+#check Erdos64.circuit_reaches
+#print axioms Erdos64.circuit_reaches
+#check Erdos64.circuit_costs
+#print axioms Erdos64.circuit_costs
+#check Erdos64.circuit_dyadic
+#print axioms Erdos64.circuit_dyadic
+#check Erdos64.circuit_cost_ge_three
+#print axioms Erdos64.circuit_cost_ge_three
+#check Erdos64.circuit_joins
+#print axioms Erdos64.circuit_joins
+#check Erdos64.shifted_recombine
+#print axioms Erdos64.shifted_recombine
+#check Erdos64.shifted_conflict
+#print axioms Erdos64.shifted_conflict
+#check Erdos64.shifted_dyadic
+#print axioms Erdos64.shifted_dyadic
+#check Erdos64.shifted_cycles
+#print axioms Erdos64.shifted_cycles
+#check Erdos64.activeComponents
+#check Erdos64.pathCapacity
+#check Erdos64.terminal_component_cycle
+#print axioms Erdos64.terminal_component_cycle
+#check Erdos64.terminal_component_dyadic
+#print axioms Erdos64.terminal_component_dyadic
+#check Erdos64.terminal_path_packing
+#print axioms Erdos64.terminal_path_packing
+#check Erdos64.terminal_many_components
+#print axioms Erdos64.terminal_many_components
+#check Erdos64.rimGraph
+#check Erdos64.rim_component_union
+#print axioms Erdos64.rim_component_union
+#check Erdos64.rim_component_double
+#print axioms Erdos64.rim_component_double
+#check Erdos64.rim_component_sum
+#print axioms Erdos64.rim_component_sum
+#check Erdos64.rim_component_choice
+#print axioms Erdos64.rim_component_choice
+#check Erdos64.rim_small_connected
+#print axioms Erdos64.rim_small_connected
+#check Erdos64.rim_adaptive_penalty
+#print axioms Erdos64.rim_adaptive_penalty
+#check Erdos64.rim_sum_sharp
+#print axioms Erdos64.rim_sum_sharp
+#check Erdos64.link_chain_dist
+#print axioms Erdos64.link_chain_dist
+#check Erdos64.link_chain_path
+#print axioms Erdos64.link_chain_path
+#check Erdos64.link_chain_packing
+#print axioms Erdos64.link_chain_packing
+#check Erdos64.link_chain_capacity
+#print axioms Erdos64.link_chain_capacity
+#check Erdos64.link_minor_path
+#print axioms Erdos64.link_minor_path
+#check Erdos64.link_minor_packing
+#print axioms Erdos64.link_minor_packing
+#check Erdos64.link_minor_capacity
+#print axioms Erdos64.link_minor_capacity
+#check Erdos64.minorRoutes
+#check Erdos64.minor_two
+#print axioms Erdos64.minor_two
+#check Erdos64.minor_three
+#print axioms Erdos64.minor_three
+#check Erdos64.minor_two_dyadic
+#print axioms Erdos64.minor_two_dyadic
+#check Erdos64.minor_three_dyadic
+#print axioms Erdos64.minor_three_dyadic
+#check Erdos64.minor_routes
+#print axioms Erdos64.minor_routes
+#check Erdos64.exterior_test
+#print axioms Erdos64.exterior_test
+#check Erdos64.exterior_crossing
+#print axioms Erdos64.exterior_crossing
+#check Erdos64.exterior_domination
+#print axioms Erdos64.exterior_domination
+#check Erdos64.exterior_single_pair
+#print axioms Erdos64.exterior_single_pair
+#check Erdos64.exterior_B
+#print axioms Erdos64.exterior_B
+#check Erdos64.exterior_B_spectrum
+#print axioms Erdos64.exterior_B_spectrum
+#check Erdos64.exterior_B_safe
+#print axioms Erdos64.exterior_B_safe
+#check Erdos64.exterior_barrier
+#print axioms Erdos64.exterior_barrier
+#check Erdos64.exterior_packing
+#print axioms Erdos64.exterior_packing
+#check Erdos64.contact_star_path
+#print axioms Erdos64.contact_star_path
+#check Erdos64.contact_split_paths
+#print axioms Erdos64.contact_split_paths
+#check Erdos64.triangle_contact_pair
+#print axioms Erdos64.triangle_contact_pair
+#check Erdos64.triangle_contact_at
+#print axioms Erdos64.triangle_contact_at
+#check Erdos64.dyadic_subset
+#print axioms Erdos64.dyadic_subset
+#check Erdos64.full_residues
+#print axioms Erdos64.full_residues
+#check Erdos64.half_residue
+#print axioms Erdos64.half_residue
+#check Erdos64.DetourRing.realize
+#print axioms Erdos64.DetourRing.realize
+#check Erdos64.dyadic_of_small_factor
+#print axioms Erdos64.dyadic_of_small_factor
+#check Erdos64.DetourRing.choose_arcs
+#print axioms Erdos64.DetourRing.choose_arcs
+#check Erdos64.DetourRing.descend
+#print axioms Erdos64.DetourRing.descend
+#check Erdos64.DetourRing.three
+#print axioms Erdos64.DetourRing.three
+#check Erdos64.DetourRing.raise_power
+#print axioms Erdos64.DetourRing.raise_power
+#check Erdos64.DetourRing.three_or_double
+#print axioms Erdos64.DetourRing.three_or_double
+#check Erdos64.DetourRing.force
+#print axioms Erdos64.DetourRing.force
+
 #print Erdos64.TurnExpansion
 #print Erdos64.DetourExpansion
 #print Erdos64.TriangleFibers
@@ -548,7 +800,42 @@ run_cmd do
     `Erdos64.ParityTrim,
     `Erdos64.ParityDegree,
     `Erdos64.ParityLift,
-    `Erdos64.ParityReduction]
+    `Erdos64.ParityReduction,
+    `Erdos64.DyadicSubset,
+    `Erdos64.HalfResidue,
+    `Erdos64.DetourRing,
+    `Erdos64.OddDescent,
+    `Erdos64.SignedDetours,
+    `Erdos64.ContactStar,
+    `Erdos64.ContactSplit,
+    `Erdos64.ContactTriangle,
+    `Erdos64.TurnSums,
+    `Erdos64.ExteriorBarrier,
+    `Erdos64.TurnFan,
+    `Erdos64.JointExit,
+    `Erdos64.DecagonSwitch,
+    `Erdos64.FaceSelection,
+    `Erdos64.OddJoins,
+    `Erdos64.JoinResidues,
+    `Erdos64.MarkSelection,
+    `Erdos64.DoubleReturn,
+    `Erdos64.TerminalIdentity,
+    `Erdos64.TerminalSeries,
+    `Erdos64.DyadicSpacing,
+    `Erdos64.TerminalSumset,
+    `Erdos64.IntervalChain,
+    `Erdos64.BridgeReturns,
+    `Erdos64.TwoBridges, `Erdos64.ContactTree, `Erdos64.MixedIntervals, `Erdos64.CollapseContacts, `Erdos64.Placement, `Erdos64.BoundaryLift,
+    `Erdos64.CapPlacement,
+    `Erdos64.BlockCosts,
+    `Erdos64.PassageScale,
+    `Erdos64.CircuitCosts,
+    `Erdos64.ExteriorTest,
+    `Erdos64.ShiftedCycles,
+    `Erdos64.MinorLengths,
+    `Erdos64.TerminalPacking,
+    `Erdos64.LinkPacking,
+    `Erdos64.RimPacking]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do

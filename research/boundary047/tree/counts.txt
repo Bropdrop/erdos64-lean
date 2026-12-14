@@ -1,0 +1,36 @@
+width 4 forbidden 4 8 16 32 forms 110 persistent 27
+round 1 input 0 placements 0 max_children 0 outputs 2 retained 2
+round 2 input 2 placements 10 max_children 2 outputs 7 retained 7
+round 3 input 7 placements 184 max_children 3 outputs 62 retained 59
+round 4 input 59 placements 3862 max_children 4 outputs 358 retained 327
+round 5 input 327 placements 22262 max_children 4 outputs 1022 retained 879
+round 6 input 879 placements 63756 max_children 4 outputs 1682 retained 1459
+round 7 input 1459 placements 107418 max_children 4 outputs 1901 retained 1625
+round 8 input 1625 placements 119430 max_children 4 outputs 1938 retained 1642
+round 9 input 1642 placements 120246 max_children 4 outputs 1938 retained 1642
+contacts 0111 order_at_most 15
+contacts 0112 order_at_most 14
+contacts 0122 order_at_most 13
+contacts 0222 order_at_most 12
+contacts 1111 order_at_most 30
+contacts 1112 order_at_most 29
+contacts 1113 order_at_most 14
+contacts 1122 order_at_most 28
+contacts 1123 order_at_most 13
+contacts 1222 order_at_most 27
+contacts 1223 order_at_most 12
+contacts 2222 order_at_most 26
+width 5 forbidden 3 4 8 16 forms 435 persistent 110
+round 1 input 0 placements 0 max_children 0 outputs 3 retained 3
+round 2 input 3 placements 25 max_children 2 outputs 6 retained 6
+round 3 input 6 placements 180 max_children 3 outputs 14 retained 14
+round 4 input 14 placements 3780 max_children 3 outputs 22 retained 22
+round 5 input 22 placements 7290 max_children 3 outputs 26 retained 26
+round 6 input 26 placements 8940 max_children 3 outputs 27 retained 27
+round 7 input 27 placements 9240 max_children 3 outputs 27 retained 27
+contacts 00111 order_at_most 1
+contacts 01111 order_at_most 2
+contacts 11111 order_at_most 9
+contacts 11112 order_at_most 8
+contacts 11122 order_at_most 7
+contacts 11222 order_at_most 6

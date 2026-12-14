@@ -1,0 +1,20 @@
+{
+  "branch": "research/odd-descent",
+  "baseline": "cde263b645639b4cb23057b6a0eaa099b899d669",
+  "research_revision": "179cc3ce7dabf2f1e181923b6ffa7b8e3ada8166",
+  "status_revision": "df55d3445ba62789576930b204f962722aeb2811",
+  "full_conjecture": false,
+  "lean_checked": false,
+  "command": "python3 evidence/replay_boundary026.py --output /tmp/check026/boundary026.json",
+  "exit_code": 0,
+  "sha256": {
+    "README.md": "e431f3f1267701291bbdf2efa3aa8529697cfcf1ede0fdd2103cfc9d6c63b00f",
+    "research/README.md": "f624101f5702cde2cab7d4f6e07224d9f04e619cbf4c8edc791ee441842b98c8",
+    "docs/CONTINUATION.md": "8c98e888c71cd6314d83dcf7a8b2a59f7b58b05cabe6caef2f554b8693a0f222",
+    ".github/workflows/ordered.yml": "7a56e0df5e9908f6d4671bfac779a704cf2e07115f82527084b6fbb227592e39",
+    "verification/research025/RECORD.json": "b225cd965ae5569fe899971fa99a346c1ed65b1bedd4da43ba9e08860405b640",
+    "verification/research026/README.md": "995469cfd3436110119f0d975266e15a8d0aaff1589d0ec8bd7ec4455079eeac",
+    "verification/research026/boundary026.json": "1ca22f8f1cefea2a744a4de6a80c30e857edafd513586f9edff5e6442c060dd3",
+    "verification/research026/check_records.py": "181bd2dfeccc127a92543dda7be8a35c365408cbf2fe5f745a844a3ce6d2983e"
+  }
+}

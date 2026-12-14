@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ChainChallenge",
+  "solution_module": "ChainSolution",
+  "theorem_names": [
+    "Erdos64.interval_chain_cycle",
+    "Erdos64.interval_chain_dyadic",
+    "Erdos64.interval_chain_gaps"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

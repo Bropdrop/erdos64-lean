@@ -1,0 +1,170 @@
+name: Verify cyclic order and marked forests
+
+on:
+  push:
+    paths:
+      - 'research/boundary014/**'
+      - 'research/boundary015/**'
+      - 'research/boundary016/**'
+      - 'research/boundary017/**'
+      - 'research/boundary018/**'
+      - 'research/boundary019/**'
+      - 'research/boundary020/**'
+      - 'research/boundary021/**'
+      - 'research/boundary022/**'
+      - 'research/boundary023/**'
+      - 'research/boundary028/**'
+      - 'evidence/replay_boundary028.py'
+      - 'research/boundary029/**'
+      - 'evidence/replay_boundary029.py'
+      - 'research/boundary030/**'
+      - 'evidence/replay_boundary030.py'
+      - 'research/boundary034/**'
+      - 'evidence/replay_boundary034.py'
+      - 'research/boundary042/**'
+      - 'evidence/replay_boundary042.py'
+      - 'research/boundary033/**'
+      - 'evidence/replay_boundary033.py'
+      - 'research/boundary032/**'
+      - 'evidence/replay_boundary032.py'
+      - 'research/boundary031/**'
+      - 'evidence/replay_boundary031.py'
+      - 'research/boundary027/**'
+      - 'evidence/replay_boundary027.py'
+      - 'research/boundary026/**'
+      - 'evidence/replay_boundary026.py'
+      - 'research/boundary025/**'
+      - 'evidence/replay_boundary025.py'
+      - 'research/boundary024/**'
+      - 'evidence/replay_boundary024.py'
+      - 'evidence/replay_boundary021.py'
+      - 'evidence/replay_boundary020.py'
+      - 'evidence/replay_boundary019.py'
+      - 'evidence/replay_boundary017.py'
+      - 'evidence/replay_boundary016.py'
+      - 'evidence/replay_boundary015.py'
+      - 'evidence/replay_boundary014.py'
+      - '.github/workflows/ordered.yml'
+  pull_request:
+    paths:
+      - 'research/boundary014/**'
+      - 'research/boundary015/**'
+      - 'research/boundary016/**'
+      - 'research/boundary017/**'
+      - 'research/boundary018/**'
+      - 'research/boundary019/**'
+      - 'research/boundary020/**'
+      - 'research/boundary021/**'
+      - 'research/boundary022/**'
+      - 'research/boundary023/**'
+      - 'research/boundary028/**'
+      - 'evidence/replay_boundary028.py'
+      - 'research/boundary029/**'
+      - 'evidence/replay_boundary029.py'
+      - 'research/boundary030/**'
+      - 'evidence/replay_boundary030.py'
+      - 'research/boundary034/**'
+      - 'evidence/replay_boundary034.py'
+      - 'research/boundary042/**'
+      - 'evidence/replay_boundary042.py'
+      - 'research/boundary033/**'
+      - 'evidence/replay_boundary033.py'
+      - 'research/boundary032/**'
+      - 'evidence/replay_boundary032.py'
+      - 'research/boundary031/**'
+      - 'evidence/replay_boundary031.py'
+      - 'research/boundary027/**'
+      - 'evidence/replay_boundary027.py'
+      - 'research/boundary026/**'
+      - 'evidence/replay_boundary026.py'
+      - 'research/boundary025/**'
+      - 'evidence/replay_boundary025.py'
+      - 'research/boundary024/**'
+      - 'evidence/replay_boundary024.py'
+      - 'evidence/replay_boundary021.py'
+      - 'evidence/replay_boundary020.py'
+      - 'evidence/replay_boundary019.py'
+      - 'evidence/replay_boundary017.py'
+      - 'evidence/replay_boundary016.py'
+      - 'evidence/replay_boundary015.py'
+      - 'evidence/replay_boundary014.py'
+      - '.github/workflows/ordered.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ordered:
+    name: Rebuild certificates and exhaust finite states
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out the exact source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Regenerate and verify packet 014
+        run: python3 evidence/replay_boundary014.py --output verification/current/boundary014.json
+      - name: Verify packet 015 forest and short-block cases
+        run: python3 evidence/replay_boundary015.py --output verification/current/boundary015.json
+      - name: Rebuild the order-23 frontier and verify packet 016
+        run: python3 evidence/replay_boundary016.py --output verification/current/boundary016.json
+      - name: Rebuild the order-24 frontier and check cluster expansions
+        run: python3 evidence/replay_boundary017.py --output verification/current/boundary017.json
+      - name: Traverse the triangle controls
+        run: python3 research/boundary018/control.py
+      - name: Check the contact extensions and block sums
+        run: python3 evidence/replay_boundary019.py --output verification/current/boundary019.json
+      - name: Verify the four-position cases and paired pentagon controls
+        run: python3 evidence/replay_boundary020.py --output verification/current/boundary020.json
+      - name: Verify 17-link extensions, exterior balls and simultaneous returns
+        run: python3 evidence/replay_boundary021.py --output verification/current/boundary021.json
+      - name: Verify the weighted shortest-cycle witnesses
+        run: python3 research/boundary022/general/five.py
+      - name: Check the five-face control at girth ten
+        run: python3 research/boundary023/five.py
+      - name: Verify ten-cycle contacts, missing turns and exterior growth
+        run: python3 evidence/replay_boundary024.py --output verification/current/boundary024.json
+      - name: Check simultaneous repairs and exterior path choices
+        run: python3 evidence/replay_boundary025.py --output verification/current/boundary025.json
+      - name: Verify the triangle-free ten-cycle intersection theorem
+        run: python3 evidence/replay_boundary026.py --output verification/current/boundary026.json
+      - name: Check three shared slots on every ten-cycle
+        run: python3 evidence/replay_boundary027.py --output verification/current/boundary027.json
+      - name: Check global selection weights and ten-cycle intersections
+        run: python3 evidence/replay_boundary028.py --output verification/current/boundary028.json
+      - name: Verify balanced circuits and isolated pairs of ten-cycles
+        run: python3 evidence/replay_boundary029.py --output verification/current/boundary029.json
+      - name: Verify the grouped circuit proof and global selection constraints
+        run: python3 evidence/replay_boundary030.py --output verification/current/boundary030.json
+      - name: Check the three-face path case and chain restrictions
+        run: python3 evidence/replay_boundary031.py --output verification/current/boundary031.json
+      - name: Check arbitrary wide chains, rings and global selection
+        run: python3 evidence/replay_boundary032.py --output verification/current/boundary032.json
+      - name: Verify paths, groups, detour lengths and short circuits
+        run: python3 evidence/replay_boundary033.py --output verification/current/boundary033.json
+      - name: Rebuild the binary incidence and reverse peeling checks
+        run: python3 evidence/replay_boundary034.py --output verification/current/boundary034.json
+      - name: Verify treewidth, subdivision and decagon certificates
+        run: python3 evidence/replay_boundary042.py --output verification/current/boundary042.json
+      - name: Preserve outputs and input digests
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ordered-evidence-${{ github.sha }}
+          path: |
+            verification/current/boundary01[45679].json
+            verification/current/boundary020.json
+            verification/current/boundary021.json
+            verification/current/boundary024.json
+            verification/current/boundary025.json
+            verification/current/boundary026.json
+            verification/current/boundary027.json
+            verification/current/boundary028.json
+            verification/current/boundary029.json
+            verification/current/boundary030.json
+            verification/current/boundary031.json
+            verification/current/boundary032.json
+            verification/current/boundary033.json
+            verification/current/boundary034.json
+            verification/current/boundary042.json
+          if-no-files-found: error

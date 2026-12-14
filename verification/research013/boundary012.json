@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Short-chord certificates, linked twelve-cycle turns and binary line projections",
+  "source_sha256": {
+    "evidence/replay_boundary012.py": "e56fb3720fee58cde90d5f5ad399aced95c66b82eb62e02cba11ab498feac78e",
+    "research/boundary012/ARITHMETIC.md": "6d47d3824935a741ca1a86116db2d206bf608e68110c7fcc2323fd447191dcd9",
+    "research/boundary012/COVERAGE.md": "e15a0def4074d9bcfdbe8068d30dc093159bd1cc5964ac03b541b1b3facf622b",
+    "research/boundary012/CROSSING.md": "e63b1874ce32980900c9b8e443ca0145ff24da9b791ba112185d40e7bc68d533",
+    "research/boundary012/CROSSING_LOG.md": "8c3d5b52da2dcef119a05ac5e18cdc13a7115033bbc2b87ab5b678c40477a9bc",
+    "research/boundary012/FORCING.md": "bdda921a86278d33cc640bbbcaa1ef25afa335653f4ea939e19be4c6f931de16",
+    "research/boundary012/README.md": "3348acb94c6b89d2f8bf2ad14b4ddca12006ccc7d7769f87e3a34c3ad16a9686",
+    "research/boundary012/block/README.md": "43e9900e88ecd957d8f5867b79639d22204323cd230339d47600dc9d42af857b",
+    "research/boundary012/block/check.py": "441af289eb22ebdea81b5f4d1d04186fde10c30b8f39beb70ac7befab6c9abf7",
+    "research/boundary012/block/cluster.cpp": "b6fa1881e47381aa90c90e3d99459778d7942a8ec2a57bab799488e32bb3bcb2",
+    "research/boundary012/bridges/README.md": "cdb02b5f49cab0b8e8fd172709e94f01d4402e1f89cd0f240893e54a66e79e2a",
+    "research/boundary012/bridges/lines.py": "1330b1eb9c96fe65e178b5254c3c8b23909c9c709eceeb4ee7887ca23209bb4f",
+    "research/boundary012/contacts/README.md": "ad60708fb86ace2b6f3dc9c7ea59760c683a299fb40ad9d9a0c2eacf8ae7bd01",
+    "research/boundary012/contacts/check.py": "34cae07c5088a0e086b58b104901996fae929897cd9e1194ca9f7feae52dceda",
+    "research/boundary012/contacts/generate.cpp": "557e3934a351e864d3678a68b57afcde6995b15a674fb8a3a48f57fc485bbde9",
+    "research/boundary012/parity/MINIMUM.md": "a3312b1fb40e4753193b56810b0dde9f0a5dd26c5396e230ff0804ddcd16ce23",
+    "research/boundary012/parity/PACKING.md": "e3da9a878e9e5b83ea996925feb27b46c1d063849260f69c06d49bd4b1402155",
+    "research/boundary012/parity/RANDOM.md": "1175ffaaaaa0b14a575a2891423fc79870e35985882687d65082c333916e9850",
+    "research/boundary012/parity/TWO_DEFICITS.md": "e26e127d9743d56ee0282295df5688535bb60f994e0eb677447a39bcecb6413e"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary012/contacts/check.py"
+      ],
+      "exit_code": 0,
+      "log": "cycle 8 3 1 0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d\ncycle 8 5 1 0 e3bd7a0afd2247f5a06b6b15f50053e9412016eeb0b99acb10934bff6566dca2\ncycle 8 6 3 0 71ac723ec3e36f2484b8616df8eaf515338b5590e191f7310105539f5f646c47\ncycle 8 7 4 0 125bedc7b5176b73cd51143fb25590573d415d179e39a10f7c3e4e5dc58b6632\ncycle 8 9 4 0 30218e5eede2cbf1614584ec0fdd57ac2d24ad30848f6a781bab61e96bd8cb66\ncycle 8 10 21 0 2799d5da8c43e09be68dc0845d279011b78616aef481037000a644c427a0eb35\ncycle 8 11 21 0 e608be538a3437d539a4a6f1d784fcb0fbc2e4520ff6c80d91fc358d918885f3\ncycle 8 12 19 0 8b033c7bd5a7049cdde6b2de084a437e123c4048d76b9ac85e45d2f56993469e\ncycle 8 13 82 0 ec243c98c8ec45b1336ca2177b1f55cf3e8035befefbce68c22a10b3252452e8\ncycle 8 14 264 0 18a1931dddea83b6ef9336b3d4fb743f00ad2d993164f6922bc651ca5aa81e5b\ncycle 8 15 431 0 dca02212ba514c684827b9ff91781a0dae10b4195d3542882c115758a633ebb5\ncycle 8 17 403 0 571b86332a1af40223dcbe31702058f4317937f86ce43a7010058a95b99515da\ncycle 8 18 526 0 a252bf09c7d6e0f5bfab01b7e6ce1068e4dffc6322a8e84861e1fbad575d834c\ncycle 8 19 315 0 e40d508a1c2f59a4a71988d3d9e05309f6250c563cae58a4dcb887f85f1646d0\ncycle 8 20 235 0 904d9fc25895e91cc11bc22e1fe0961dba20ea06b34ef4c20ddd1c4b3b2a3bcf\ncycle 8 21 368 0 88ad63d206e0297b40f805de0a5a44c2892ed25e9ec80776b7b74261fb2e6a57\ncycle 8 22 659 0 fe781f962896af8b153dfe480e71807b2405cb01ad060128e2677abaa0d2acea\ncycle 8 23 433 0 c66467a46d63314a998686d6104aca8c78a11c412ed084cf25a273d80fef36cb\ncycle 8 24 977 0 c1fe21880ace7adc6b2d13ff1e3960cfab0551ef73faf8be2e82887fdb409c8e\ncycle 8 25 2159 0 208130ba1a04f2b784c79262f7bc81e8a3eacc648de2864b387a58cf7fce693a\ncycle 8 26 3384 0 c38e1e62c62d6af40613a14b555d3ca6eb1ef3616122cef2303d34a0f5e0e5d4\ncycle 8 27 4967 0 f3c937c46569d5786e6b2937145c7cabd651bac535f6be3ccf799e6d7ef6d890\ncycle 8 28 7283 0 edfab9174c8621d9cc2cecc4a58d261038fc17d40afaac24bc74404d3b9f4864\ncycle 8 29 10872 0 5ed1de0f555057c750fd1ffbf0e49869b90c9b755a7b7191b22e5c94ea55cb02\ncycle 8 30 13528 0 9f250a3991ad11c961bdb94e5a2004920053f7dd845b51dc06448048d68be9ac\ncycle 8 31 17008 0 29c8ba72a1cf9f03ffc964f658e9f6956373350eaec45187d97e55a8e0dd049c\ncycle 8 33 22870 0 6911a54f2d1b7399d224b79df5edb349aca169763a422b357f637c7ca74e18d0\ncycle 8 34 24886 0 28e874750bb69d3cb264ab4dd4826f3710244dabc37037a916a80758daa54927\ncycle 8 35 26127 0 b1167a5c17c2dc3fe99b0aced9f69927f9d9b35238cc2c7dbe97237a6258e077\npath 8 36 27252 0 d07504e667d0169575145522e65ee483794a88b1a237082b5ff060c2f6d11738\ncycle 9 3 1 0 6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d\ncycle 9 6 3 0 71ac723ec3e36f2484b8616df8eaf515338b5590e191f7310105539f5f646c47\ncycle 9 12 19 0 8b033c7bd5a7049cdde6b2de084a437e123c4048d76b9ac85e45d2f56993469e\ncycle 9 24 977 0 1172ca4a25b1bbc858842379f8e0a9a2cea7388403ae996ff2bd25fb6e1868c5\npath 9 39 514259 370 4995070b94e76b5d052065a7c89b4c42ea0b5c9cd23e18cff6f0c363439f796d\nTotals (0 pivots, 4/8/16 closures, 255 flexible leaves) {0: 680362, 4: 2525809, 8: 5874039, 16: 1472372, 255: 370}\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary012/block/check.py"
+      ],
+      "exit_code": 0,
+      "log": "Prescribed multisets checked 969507 exceptional pairs [(23, 105), (23, 106)]\ncluster.cpp SHA-256 b6fa1881e47381aa90c90e3d99459778d7942a8ec2a57bab799488e32bb3bcb2\nOdd turn 1 words, extreme pairs, search nodes 62513 14102 203989\nOdd turn 3 words, extreme pairs, search nodes 62513 18307 810466\nTurn 1 direct layouts with verified 32-cycle 30\nTurn 1 even weights [(0, 1), (1, 10), (2, 50), (3, 118), (4, 143), (5, 120), (6, 61), (7, 16)] odd weights >= 12 [(12, 86), (13, 4)]\nTurn 3 direct layouts with verified 32-cycle 0\nTurn 3 even weights [(0, 1), (1, 10), (2, 49), (3, 138), (4, 193), (5, 176), (6, 94), (7, 20), (8, 4)] odd weights >= 12 [(12, 87)]\nNo complementary masks\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary012/bridges/lines.py"
+      ],
+      "exit_code": 0,
+      "log": "6 lines, counts by singleton points [(3, 96), (4, 320)]\n7 lines, counts by singleton points [(4, 104)]\n8 lines, counts by singleton points []\n9 lines, counts by singleton points []\n10 lines, counts by singleton points []\n11 lines, counts by singleton points []\n"
+    }
+  ]
+}

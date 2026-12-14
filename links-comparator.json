@@ -1,0 +1,21 @@
+{
+  "challenge_module": "LinkPackingChallenge",
+  "solution_module": "LinkPackingSolution",
+  "theorem_names": [
+    "Erdos64.link_chain_dist",
+    "Erdos64.link_chain_path",
+    "Erdos64.link_chain_packing",
+    "Erdos64.link_chain_capacity",
+    "Erdos64.link_minor_path",
+    "Erdos64.link_minor_packing",
+    "Erdos64.link_minor_capacity"
+  ],
+  "definition_names": [
+    "Erdos64.pathCapacity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

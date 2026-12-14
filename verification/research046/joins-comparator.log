@@ -1,0 +1,18 @@
+Resolving dependencies
+Building JoinsChallenge
+⚠ [159/160] Replayed JoinsChallenge
+warning: JoinsChallenge.lean:17:8: declaration uses `sorry`
+Build completed successfully (160 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.odd_joins_six, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.odd_join] from JoinsChallenge
+Building JoinsSolution
+Build completed successfully (161 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos64.odd_joins_six, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Erdos64.odd_join] from JoinsSolution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 1475 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

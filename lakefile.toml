@@ -1,6 +1,6 @@
 name = "erdos64lean"
 version = "0.2.0"
-defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution"]
+defaultTargets = ["Main", "Erdos64", "Audit", "Challenge", "Solution", "AffineChallenge", "AffineSolution", "ContractionChallenge", "ContractionSolution", "PathChallenge", "PathSolution", "ResidualChallenge", "ResidualSolution", "TransferChallenge", "TransferSolution", "PentagonChallenge", "PentagonSolution", "RouteChallenge", "RouteSolution", "ParityChallenge", "ParitySolution", "DescentChallenge", "DescentSolution", "ContactChallenge", "ContactSolution", "TurnChallenge", "TurnSolution", "BarrierChallenge", "BarrierSolution", "FanChallenge", "FanSolution", "ExitChallenge", "ExitSolution", "SwitchChallenge", "SwitchSolution", "SelectionChallenge", "SelectionSolution", "JoinsChallenge", "JoinsSolution", "ResiduesChallenge", "ResiduesSolution", "MarksChallenge", "MarksSolution", "ReturnChallenge", "ReturnSolution", "IdentityChallenge", "IdentitySolution", "SeriesChallenge", "SeriesSolution", "SpacingChallenge", "SpacingSolution", "SumsetChallenge", "SumsetSolution", "ChainChallenge", "ChainSolution", "BridgeChallenge", "BridgeSolution", "CrossingChallenge", "CrossingSolution", "CollapseChallenge", "CollapseSolution", "PlacementChallenge", "PlacementSolution", "BoundaryChallenge", "BoundarySolution", "CapChallenge", "CapSolution", "BlockChallenge", "BlockSolution", "PassageScaleChallenge", "PassageScaleSolution", "CircuitCostsChallenge", "CircuitCostsSolution", "ExteriorTestChallenge", "ExteriorTestSolution", "ShiftedCyclesChallenge", "ShiftedCyclesSolution", "MinorLengthsChallenge", "MinorLengthsSolution", "TerminalPackingChallenge", "TerminalPackingSolution", "LinkPackingChallenge", "LinkPackingSolution", "RimPackingChallenge", "RimPackingSolution"]
 
 [[require]]
 name = "mathlib"
@@ -108,3 +108,195 @@ name = "ParityChallenge"
 
 [[lean_lib]]
 name = "ParitySolution"
+
+[[lean_lib]]
+name = "DescentChallenge"
+
+[[lean_lib]]
+name = "DescentSolution"
+
+[[lean_lib]]
+name = "ContactChallenge"
+
+[[lean_lib]]
+name = "ContactSolution"
+
+[[lean_lib]]
+name = "TurnChallenge"
+
+[[lean_lib]]
+name = "TurnSolution"
+
+[[lean_lib]]
+name = "BarrierChallenge"
+
+[[lean_lib]]
+name = "BarrierSolution"
+
+[[lean_lib]]
+name = "FanChallenge"
+
+[[lean_lib]]
+name = "FanSolution"
+
+[[lean_lib]]
+name = "ExitChallenge"
+
+[[lean_lib]]
+name = "ExitSolution"
+
+[[lean_lib]]
+name = "SwitchChallenge"
+
+[[lean_lib]]
+name = "SwitchSolution"
+
+[[lean_lib]]
+name = "SelectionChallenge"
+
+[[lean_lib]]
+name = "SelectionSolution"
+
+[[lean_lib]]
+name = "JoinsChallenge"
+
+[[lean_lib]]
+name = "JoinsSolution"
+
+[[lean_lib]]
+name = "ResiduesChallenge"
+
+[[lean_lib]]
+name = "ResiduesSolution"
+
+[[lean_lib]]
+name = "MarksChallenge"
+
+[[lean_lib]]
+name = "MarksSolution"
+
+[[lean_lib]]
+name = "ReturnChallenge"
+
+[[lean_lib]]
+name = "ReturnSolution"
+
+[[lean_lib]]
+name = "IdentityChallenge"
+
+[[lean_lib]]
+name = "IdentitySolution"
+
+[[lean_lib]]
+name = "SeriesChallenge"
+
+[[lean_lib]]
+name = "SeriesSolution"
+
+[[lean_lib]]
+name = "SpacingChallenge"
+
+[[lean_lib]]
+name = "SpacingSolution"
+
+[[lean_lib]]
+name = "SumsetChallenge"
+
+[[lean_lib]]
+name = "SumsetSolution"
+
+[[lean_lib]]
+name = "ChainChallenge"
+
+[[lean_lib]]
+name = "ChainSolution"
+
+[[lean_lib]]
+name = "BridgeChallenge"
+
+[[lean_lib]]
+name = "BridgeSolution"
+
+[[lean_lib]]
+name = "CrossingChallenge"
+
+[[lean_lib]]
+name = "CrossingSolution"
+
+[[lean_lib]]
+name = "CollapseChallenge"
+
+[[lean_lib]]
+name = "CollapseSolution"
+
+[[lean_lib]]
+name = "PlacementChallenge"
+
+[[lean_lib]]
+name = "PlacementSolution"
+
+[[lean_lib]]
+name = "BoundaryChallenge"
+
+[[lean_lib]]
+name = "BoundarySolution"
+
+[[lean_lib]]
+name = "CapChallenge"
+
+[[lean_lib]]
+name = "CapSolution"
+
+[[lean_lib]]
+name = "BlockChallenge"
+
+[[lean_lib]]
+name = "BlockSolution"
+
+[[lean_lib]]
+name = "PassageScaleChallenge"
+
+[[lean_lib]]
+name = "PassageScaleSolution"
+
+[[lean_lib]]
+name = "CircuitCostsChallenge"
+
+[[lean_lib]]
+name = "CircuitCostsSolution"
+
+[[lean_lib]]
+name = "ExteriorTestChallenge"
+
+[[lean_lib]]
+name = "ExteriorTestSolution"
+
+[[lean_lib]]
+name = "ShiftedCyclesChallenge"
+
+[[lean_lib]]
+name = "ShiftedCyclesSolution"
+
+[[lean_lib]]
+name = "MinorLengthsChallenge"
+
+[[lean_lib]]
+name = "MinorLengthsSolution"
+
+[[lean_lib]]
+name = "TerminalPackingChallenge"
+
+[[lean_lib]]
+name = "TerminalPackingSolution"
+
+[[lean_lib]]
+name = "LinkPackingChallenge"
+
+[[lean_lib]]
+name = "LinkPackingSolution"
+
+[[lean_lib]]
+name = "RimPackingChallenge"
+
+[[lean_lib]]
+name = "RimPackingSolution"

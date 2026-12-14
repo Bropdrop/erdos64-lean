@@ -1,0 +1,15 @@
+{
+  "challenge_module": "BridgeChallenge",
+  "solution_module": "BridgeSolution",
+  "theorem_names": [
+    "Erdos64.bridge_returns",
+    "Erdos64.bridge_cycles",
+    "Erdos64.bridge_cycle_identity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

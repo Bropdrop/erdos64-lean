@@ -1,0 +1,11 @@
+edges 0 costs 1 0 0 0
+edges 1 costs 7 0 0 0
+edges 2 costs 25 0 0 0
+edges 3 costs 96 0 0 0
+edges 4 costs 185 120 75 0
+edges 5 costs 42 381 322 193
+edges 6 costs 5 125 398 1267
+edges 7 costs 0 1 161 788
+edges 8 costs 0 0 48 277
+edges 9 costs 0 0 1 111
+edges 10 costs 0 0 0 0

@@ -40,7 +40,7 @@ def mountpoint_fixture():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--target", choices=("abelian", "affine", "contraction", "paths", "residual", "transfer", "pentagon", "route", "parity"), default="abelian",
+    parser.add_argument("--target", choices=("abelian", "affine", "contraction", "paths", "residual", "transfer", "pentagon", "route", "parity", "descent", "contact", "turn", "barrier", "fan", "exit", "switch", "selection", "joins", "residues", "marks", "return", "identity", "series", "spacing", "sumset", "chain", "bridge", "crossing", "collapse", "placement", "boundary", "cap", "block", "passage", "circuit", "exterior", "shifted", "minor", "terminal", "links", "rim"), default="abelian",
                         help="independent statement and solution to compare (default: abelian)")
     parser.add_argument("--output", type=Path, default=ROOT / "verification/current")
     args = parser.parse_args()
@@ -63,8 +63,13 @@ def main():
     source_files += [ROOT / name for name in
                      ["comparator.json", "affine-comparator.json", "contraction-comparator.json", "paths-comparator.json",
                       "residual-comparator.json", "transfer-comparator.json", "pentagon-comparator.json",
-                      "route-comparator.json", "parity-comparator.json", "formalization.yaml", "lean-toolchain",
-                      "lakefile.toml", "lake-manifest.json"]]
+                      "route-comparator.json", "parity-comparator.json", "descent-comparator.json",
+                      "contact-comparator.json", "turn-comparator.json", "barrier-comparator.json", "fan-comparator.json",
+                      "exit-comparator.json", "switch-comparator.json", "selection-comparator.json", "joins-comparator.json",
+                      "residues-comparator.json", "marks-comparator.json", "return-comparator.json", "identity-comparator.json",
+                      "series-comparator.json", "spacing-comparator.json", "sumset-comparator.json", "chain-comparator.json", "bridge-comparator.json",
+                      "crossing-comparator.json", "collapse-comparator.json", "placement-comparator.json", "boundary-comparator.json", "cap-comparator.json", "block-comparator.json", "passage-comparator.json", "circuit-comparator.json", "exterior-comparator.json", "shifted-comparator.json", "minor-comparator.json", "terminal-comparator.json", "links-comparator.json", "rim-comparator.json",
+                      "formalization.yaml", "lean-toolchain", "lakefile.toml", "lake-manifest.json"]]
     source_hashes = {str(p.relative_to(ROOT)): digest(p) for p in source_files}
     config["external_kernels"] = {name: [str(path)] for name, path in kernels.items()}
     started = time.monotonic()

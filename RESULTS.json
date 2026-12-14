@@ -28,7 +28,10 @@
     "Forced short cycles with attached trees, exact weighted lifting and the matching of short links",
     "Joint parent compatibility, density, transport, two-distance estimates and asymptotic odd-part bound",
     "Signed detours, hexagon factors at girth six and longer linked blocks of odd part three",
-    "Polynomial incidence selection for arbitrary columns, color pairs and restrictions on bipartization"
+    "Polynomial incidence selection for arbitrary columns, color pairs and restrictions on bipartization",
+    "Sharp coverage of arcs, forced cycles from span restrictions, and bounds on exceptional contacts",
+    "Linked twelve-cycles with parallel links and arbitrary triangles among blocks",
+    "Two-deficit incidence and packing tests, rotations and the probabilistic obstruction to local descent"
   ],
   "palomar_registration": "not_submitted",
   "formal_conjectures_submission": "not_submitted",
@@ -257,14 +260,47 @@
       "external_mathematical_hypotheses": [
         "OneDeficitBound at the order of the host graph"
       ]
+    },
+    {
+      "declarations": [
+        "Erdos64.dyadic_subset",
+        "Erdos64.full_residues",
+        "Erdos64.half_residue"
+      ],
+      "scope": "Finite weighted subset sums. Nonempty zero sum at total weight at least the modulus, full residues at exact total one below the modulus, and half-residue selection with bounded weight. Moduli and weights are powers of two. The last two results require exact valuations.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declarations": [
+        "Erdos64.DetourRing.choose_arcs",
+        "Erdos64.DetourRing.descend",
+        "Erdos64.DetourRing.three"
+      ],
+      "scope": "Tagged compatible simple paths of positive length with sum of minima at least three. Exact cycle realization and descent from mM to qM, 0 < q < m, when the shortening weights total at least the power of two M. Dyadic conclusion for m = 3.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declarations": [
+        "Erdos64.DetourRing.raise_power",
+        "Erdos64.DetourRing.three_or_double"
+      ],
+      "scope": "Same path conditions. At odd m, signed changes of exact dyadic weights at most M totaling at least 2M-1 give divisibility by 2M. At m = 3 and increases at most three times their weights, a dyadic cycle or a simple 6M-cycle.",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declarations": [
+        "Erdos64.DetourRing.force"
+      ],
+      "scope": "Same path conditions. Exact dyadic weights on a subset total M-1 and the sum of the greater path lengths is less than 3M. Simple dyadic cycle.",
+      "external_mathematical_hypotheses": []
     }
   ],
   "combined_audit": {
     "passed": true,
-    "audited_declarations": 2398,
-    "mathematical_proof_modules": 94,
-    "report": "verification/research012/result.json",
-    "private_declarations": 1123
+    "audited_declarations": 2476,
+    "mathematical_proof_modules": 99,
+    "report": "verification/research013/result.json",
+    "private_declarations": 1172
   },
   "independent_comparisons": [
     {
@@ -275,7 +311,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/comparator-result.json"
+      "report": "verification/research013/comparator-result.json"
     },
     {
       "target": "affine",
@@ -285,7 +321,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/affine-comparator-result.json"
+      "report": "verification/research013/affine-comparator-result.json"
     },
     {
       "target": "contraction",
@@ -295,7 +331,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/contraction-comparator-result.json"
+      "report": "verification/research013/contraction-comparator-result.json"
     },
     {
       "target": "paths",
@@ -305,7 +341,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/paths-comparator-result.json"
+      "report": "verification/research013/paths-comparator-result.json"
     },
     {
       "target": "residual",
@@ -315,7 +351,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/residual-comparator-result.json"
+      "report": "verification/research013/residual-comparator-result.json"
     },
     {
       "target": "transfer",
@@ -325,7 +361,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/transfer-comparator-result.json"
+      "report": "verification/research013/transfer-comparator-result.json"
     },
     {
       "target": "pentagon",
@@ -335,7 +371,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/pentagon-comparator-result.json"
+      "report": "verification/research013/pentagon-comparator-result.json"
     },
     {
       "target": "route",
@@ -345,7 +381,7 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/route-comparator-result.json"
+      "report": "verification/research013/route-comparator-result.json"
     },
     {
       "target": "parity",
@@ -355,12 +391,22 @@
         "NanoDa",
         "con-ron"
       ],
-      "report": "verification/research012/parity-comparator-result.json"
+      "report": "verification/research013/parity-comparator-result.json"
+    },
+    {
+      "target": "descent",
+      "passed": true,
+      "kernels": [
+        "Lean default",
+        "NanoDa",
+        "con-ron"
+      ],
+      "report": "verification/research013/descent-comparator-result.json"
     }
   ],
   "computer_assisted": {
     "lean_checked": false,
-    "report": "verification/research012/boundary005.json",
+    "report": "verification/research013/boundary005.json",
     "k4_covers_by_sheet_count": {
       "1-16": [
         4,
@@ -380,7 +426,7 @@
       16
     ],
     "layout": "For a lex-minimal counterexample with h high vertices, n-3h >= 10 if h >= 11. The published general through-40 result extends the inequality to all h.",
-    "matching_and_density": "verification/research012/boundary006.json",
+    "matching_and_density": "verification/research013/boundary006.json",
     "subcubic_bipartite_deficit_at_most_three": {
       "order": [
         2,
@@ -393,10 +439,10 @@
       ],
       "cap44_states": 6110318,
       "paths_checked": 231149764,
-      "report": "verification/research012/boundary007.json"
+      "report": "verification/research013/boundary007.json"
     },
     "residual_controls": {
-      "report": "verification/research012/boundary008.json",
+      "report": "verification/research013/boundary008.json",
       "graphs": [
         15,
         53
@@ -405,14 +451,23 @@
       "graph_classification": false
     },
     "local_turn_checks": {
-      "report": "verification/research012/boundary010.json",
+      "report": "verification/research013/boundary010.json",
       "checkers": 8,
       "graph_classification": false,
       "lean_checked": false
     },
     "joint_and_local_checks": {
-      "report": "verification/research012/boundary011.json",
+      "report": "verification/research013/boundary011.json",
       "checkers": 7,
+      "graph_classification": false,
+      "lean_checked": false
+    },
+    "chords_blocks_lines": {
+      "report": "verification/research013/boundary012.json",
+      "checkers": 3,
+      "span_certificates": 35,
+      "flexible_leaves": 370,
+      "pivots": 680362,
       "graph_classification": false,
       "lean_checked": false
     }
@@ -427,5 +482,8 @@
   "written_decomposition": "research/boundary010/heptagon/ANCHORS.md",
   "anchor_choices_baseline": "b6a28e5b66a6fdcaaeb2aa209b6714f720369575",
   "written_incidence": "research/boundary011/POLYNOMIAL.md",
-  "written_odd_part": "research/boundary011/ODD_PART.md"
+  "written_odd_part": "research/boundary011/ODD_PART.md",
+  "descent_baseline": "2c3c4d2521461087fef6efc1c902861df33a84b1",
+  "written_contacts": "research/boundary012/FORCING.md",
+  "written_two_deficits": "research/boundary012/parity/MINIMUM.md"
 }

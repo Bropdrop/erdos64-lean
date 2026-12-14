@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Pentagon controls, degree cases and individual straight circuits through 16 links",
+  "source_sha256": {
+    "evidence/replay_boundary020.py": "c6ada54f6fbecc95b265156ce6761c625d2696acf40ca351aad301ada6096ea9",
+    "TurnChallenge.lean": "30f98414785840ec591f615a0d1d6fd5f979b13a0aa7ae27204c72f38f69899f",
+    "Erdos64/TurnSums.lean": "2df7ecb08872ec7ea255aa141fb444aa123c38213e7230810aa1779f4e60ff87",
+    "research/boundary019/plain/README.md": "49aaa097e598e712c31c919d0fbebbaa7c3276a977e04f8b381b035cd3baf1a6",
+    "research/boundary019/plain/TURNS.md": "b53d9cf1c7abc6b3d0a6cccf965774024fbcb95c75e5b006308e854a7c80bdd2",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary020/BOUNDARY.md": "f71286cd4e81ec6ced503fbbb0b3f46b3443fe86c292b3194fbcfe78c07553f0",
+    "research/boundary020/HUBS.md": "37b6e99e45287bc3fa513dd035b718aef85e970c11a460698416755d37bcbfc7",
+    "research/boundary020/README.md": "2456c1ef3ec363f00040ee143b557fd695898e813bd6651c76705f72330e13ac",
+    "research/boundary020/abstract/DISCOUNTS.md": "eeaf0b9e4e804109a4ec6d733190f774709ea453c51eb83bbc234e2f59a58c99",
+    "research/boundary020/abstract/README.md": "3ba304940e3ffbafc2ec1e7b38aa110a0662682037b3b01dc4401be14d8ba27b",
+    "research/boundary020/chains/README.md": "571c902157240489ed9eee4c778bfbca67d516bd9cbcd36f4f5c7ccdba1b67a0",
+    "research/boundary020/control/README.md": "6efe3daba6a2b98bf375d9be286fe235a1e538997765e3343f3cfce8e0d44b5c",
+    "research/boundary020/control/check.py": "338012ab42c4674e03c826bc5fc6f08e1b2f94cae0683bc4d7d970e58b6028c0",
+    "research/boundary020/four/DOUBLE.md": "f9648f181caa831e29a16ec713def69478db735f0f1b9a4a9e065b136bbcdac7",
+    "research/boundary020/four/LARGE.md": "f1db20ee5f30a9530a3cfc7d00f973f722228e21099409c39689adae32a4d5d4",
+    "research/boundary020/four/PATH.md": "1fbb90ab0884bf292705ce053aebd988666accef8fc95fe2706ed172b2696339",
+    "research/boundary020/four/PENDANT.md": "50a7fbcd470154950ac95c6f751749be99e2901298e8949d9479c453d013e99b",
+    "research/boundary020/four/README.md": "7fd881da5a904d5eb604218a349d81829bf097e126865693e047cc53a5c50dfc",
+    "research/boundary020/four/REPEATS.md": "3d5cbad39e5a808a442f5e485e460dd2487739f8fb7ede472f992735553f768d",
+    "research/boundary020/four/SMALL.md": "ded804690d435738ddbfb51b5fd3f8d64260a655de4070c241d8c12c78994103",
+    "research/boundary020/four/WORDS.md": "6cd6e071c2b8ac24bfbba032badf756486f6ff73bb2604c12857bacb3357cf57",
+    "research/boundary020/four/check.py": "aa0400d195523d1d4651dfde30563c4c7d2f96d0a8a6337de9f543f6e7c6f1ca",
+    "research/boundary020/four/seventeen.py": "22de90223638ef356e9e6dee49501c23c0d6f8e435e7d7fa1f74611e2602762d",
+    "research/boundary020/four/small.py": "ec15a50f5a9b2ef99762f1aa8e99fa219681db649dfb20c078a0c43fe22b99e9",
+    "research/boundary020/four/words.py": "1675b13f8ff972a6d8c91ac68aab99a0f65fa34f4b227df2fc5663c6d185c69e",
+    "research/boundary020/missing/README.md": "2f0353f0d52eb34b967beb444a5e1e923011af83e99074a7b12c3158b5324675",
+    "research/boundary020/missing/TRIANGLES.md": "f14e7f6934c2b8847239daef7509d2dbf2384591e53e02aa3b7270d5b7c808e3"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary020/control/check.py"
+      ],
+      "exit_code": 0,
+      "log": "private True pairs 19 vertices 285 degree counts [(2, 95), (3, 190)]\nlocal cycles [3, 5, 6, 9, 10, 12, 13, 14] pair costs [7, 8, 9, 10, 11, 12, 13] crossing min/max 133 247\nprivate False pairs 5 vertices 65 degree counts [(2, 35), (3, 30)]\nlocal cycles [5, 6, 9, 12] pair costs [7, 8, 10, 11] crossing min/max 35 55\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary020/four/check.py"
+      ],
+      "exit_code": 0,
+      "log": "cycle length 3 maximum degree 8 ordered cases 157464\ncycle length 4 maximum degree 5 ordered cases 104976\nstar multisets 1728 remaining cases [(5, (4, 4, 4, 4, 4))]\nsix-circuit lower bounds rounded down [85, 86, 87, 87, 87, 87, 88, 85, 88, 86, 89, 87, 89, 87, 89]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary020/four/small.py"
+      ],
+      "exit_code": 0,
+      "log": "Triangles with a doubled pair, ordered cases 3456\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary020/four/words.py"
+      ],
+      "exit_code": 0,
+      "log": "length 6 gap 3 words 1 alternating 0\nlength 7 gap 3 words 3 alternating 2\nlength 8 gap 3 words 5 alternating 4\nlength 8 gap 4 words 2 alternating 1\nlength 9 gap 3 words 19 alternating 16\nlength 9 gap 4 words 6 alternating 5\nlength 10 gap 3 words 81 alternating 75\nlength 10 gap 4 words 13 alternating 12\nlength 10 gap 5 words 3 alternating 2\nlength 11 gap 3 words 273 alternating 263\nlength 11 gap 4 words 60 alternating 57\nlength 11 gap 5 words 13 alternating 12\nlength 12 gap 3 words 971 alternating 951\nlength 12 gap 4 words 278 alternating 272\nlength 12 gap 5 words 32 alternating 31\nlength 12 gap 6 words 5 alternating 4\nlength 13 gap 3 words 3617 alternating 3575\nlength 13 gap 4 words 1108 alternating 1098\nlength 13 gap 5 words 179 alternating 176\nlength 13 gap 6 words 28 alternating 27\nlength 14 gap 3 words 13973 alternating 13889\nlength 14 gap 4 words 4462 alternating 4443\nlength 14 gap 5 words 1010 alternating 1004\nlength 14 gap 6 words 81 alternating 80\nlength 14 gap 7 words 8 alternating 7\nlength 15 gap 3 words 55899 alternating 55729\nlength 15 gap 4 words 18467 alternating 18429\nlength 15 gap 5 words 4455 alternating 4445\nlength 15 gap 6 words 538 alternating 535\nlength 15 gap 7 words 60 alternating 59\nlength 16 gap 3 words 231459 alternating 231105\nlength 16 gap 4 words 78416 alternating 78342\nlength 16 gap 5 words 20549 alternating 20530\nlength 16 gap 6 words 3610 alternating 3604\nlength 16 gap 7 words 203 alternating 202\nlength 16 gap 8 words 13 alternating 12\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary020/four/seventeen.py"
+      ],
+      "exit_code": 0,
+      "log": "control vertices 92 degrees [(2, 58), (3, 34)]\nsimple cycle counts by length [(5, 15), (17, 1), (18, 4), (19, 1), (20, 3), (21, 18), (22, 3), (23, 3), (24, 36), (25, 3), (26, 1), (27, 42), (28, 1), (30, 30), (33, 12), (34, 2), (35, 2), (36, 2), (37, 16), (38, 16), (40, 56), (41, 56), (43, 112), (44, 112), (46, 140), (47, 140), (49, 112), (50, 112), (51, 1), (52, 56), (53, 56), (54, 13), (55, 16), (56, 16), (57, 78), (58, 2), (59, 2), (60, 286), (63, 715), (66, 1287), (69, 1716), (72, 1716), (75, 1287), (78, 715), (81, 286), (84, 78), (87, 13), (90, 1)]\n"
+    }
+  ]
+}

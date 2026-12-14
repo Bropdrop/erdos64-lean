@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "graph_classification": false,
+  "scope": "Four-miss cores, neighboring faces, 46 U >= 15 n, star repairs and paired returns",
+  "source_sha256": {
+    "evidence/replay_boundary025.py": "688ba292ed3e1a2a56beb017e6392ae061fb82a08dce1af83774c4de66a3f02a",
+    "ExitChallenge.lean": "e4c13c0be7f1dbb7a4d347c35ea7ebd59bf26bdea2272458e1dc8eec1787cae9",
+    "Erdos64/JointExit.lean": "275f0e3547ec07c92f10a19234b82700e7986db365881cfdd0a9e51a63beca2f",
+    "research/boundary023/README.md": "d20bf92a0e70f648e66e09e0acbe5e052a06255dab651f3dfda892f042b87360",
+    "research/boundary022/general/README.md": "114f81e8efcf795bccde260904d38ab43292061a991aa76fcd8d660bd89a96ae",
+    "docs/TERMINAL_SELECTION.md": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+    "research/boundary024/README.md": "b10c8d33cb7fa0e1b01083b8e812bf33ce633f4e0fb1ad07e9617e7a12fd5646",
+    "research/boundary024/charge/README.md": "f1644c13888e3f8b47c3e05ad37f6c4d90224ea74fd3b540561a491153462398",
+    "research/boundary024/density/README.md": "e3b2ea412c8239debb430318c85596771a1db67e7d2aabf8f5ef9ff4abf507c0",
+    "research/boundary024/exits/README.md": "5ec7e4b9a3f64cd79e1b96e7affae3c51530581d64f929b3c5aa5c79c2a04225",
+    "research/boundary024/minima/README.md": "df956d463efc1e419f871f171c3ad1ed2fb1ff1fc1d3d971870a0d10bfc5628c",
+    "research/boundary024/overlap/README.md": "e9781b6c94773998f396142d7f1f0eafdd0548236aa329822319148195af593a",
+    "research/boundary024/surgery/README.md": "fa4d2cf7c100f70009d808d02379718f0c1371b8ff8edc9c7532fd1a13cff785",
+    "research/boundary024/density/control.txt": "61261ae260a84dd59c19141bb514bc58163a088386229239eb8103caf3dad1e4",
+    "evidence/replay_boundary024.py": "b4758efd4fe75989e200b743f676928d7b1a8e3df863faa952e2efdeadb9d387",
+    "research/boundary025/README.md": "f03c41d4ad6e6f0ca89b375b9ea2f2ae3e1f7d1e6f886b6ac8b4e9b6ea1e9720",
+    "research/boundary025/adjacent/README.md": "9d57d7d91c74f9a3bd9ae410e34d3f22cc9df0a185c1bbdadf8dc035ac2966f3",
+    "research/boundary025/adjacent/check.py": "5fbcc054aa0916d826d0854790539ccdc571994647d3d3ac5e91e2b6946d4158",
+    "research/boundary025/census/README.md": "64d59299e49d17952d4cf7ede215d11d6fd913fcdc0d245771c66acc081218cb",
+    "research/boundary025/census/check.cpp": "459361724cc93a6ab6159fa31f68b36b10524a67380a6462480a0e42db92c78a",
+    "research/boundary025/census/cores.txt": "fb234fbdc7f172b6bdc131324a37975c55f75829a0169b9b983675483ec2927c",
+    "research/boundary025/census/extensions.txt": "f12939d96f0cb21c9400e132c37461fd22597fe99f35a83041d71ef4bd3d30f1",
+    "research/boundary025/census/run.py": "f9b2e86aac0d646907f7e6ac54b56197a4c37fba120952d6840841081fa23b5c",
+    "research/boundary025/charge/README.md": "fec57af98fa8de24af978b28b10c8e8a23b491002a393ad3bc58f1c42a71e2b0",
+    "research/boundary025/charge/verify.py": "764364e09e03fb50e3167eebc09d71527cb58b9052f11ff24e942c279d1108a6",
+    "research/boundary025/charge/weights.txt": "bf38877e8914dc18c4ae80eeb98355fc9a7787541add9bac9a66c1c5bea46594",
+    "research/boundary025/control/README.md": "b1663c7577dadb6475f6a6739349e811deb229ab8f8dd2ea3e210051793e13e4",
+    "research/boundary025/control/check.py": "4a19263948266b8a804552f9ed7c4ccca7234e47a90b228ab040b24f76e5816b",
+    "research/boundary025/overlap/PREFIX.md": "e3acd4b68e19152d8ae792e79c3c950939ee055145bfd1b5fbb4cba4bffdc8d2",
+    "research/boundary025/overlap/README.md": "883bd5b26370c10af806ae849e05a522f15cfd4612a3343b61b57390c0b21382",
+    "research/boundary025/overlap/check.py": "9a04c6c4e36d79826d62d32e01ea4d8cbf341413b00e4d5619cd7a45bc460d38",
+    "research/boundary025/overlap/prefix.py": "089d40c7d0b7cac55c700baf17699acd479cd267672596f94cab42912088f329",
+    "research/boundary025/projection/README.md": "4b23929e69407136ca38cb6a44ac726395e163a687f23e6fcaf51bcfb5e63045",
+    "research/boundary025/surgery/README.md": "901da8de8c9ec67cc8a15b6b41cff2930cacac6dc5ba7661daa44f151b270b5f",
+    "research/boundary025/surgery/check.py": "c41f544bc189694ed8917528743ebb166353e0d84b7d6913515fbcd4583bc078"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "research/boundary025/census/run.py"
+      ],
+      "exit_code": 0,
+      "log": "prefix counts [1, 3, 7, 18, 25, 70, 165, 233, 467, 596, 963, 788, 831, 418, 624, 401, 328, 150, 244, 237, 214]\nround 0 cores 214 mask counts [(4227, 1), (4242, 4), (4626, 30), (8265, 8), (8457, 10), (9225, 7), (16914, 3), (16962, 11), (18450, 54), (33825, 86)]\nround 1 cores 158 mask counts [(4242, 4), (4626, 30), (16914, 3), (16962, 11), (18450, 46), (33825, 64)]\nround 2 cores 66 mask counts [(4626, 28), (18450, 38)]\nround 3 cores 30 mask counts [(18450, 30)]\nround 4 cores 3 mask counts [(18450, 3)]\nround 5 cores 3 mask counts [(18450, 3)]\nindex 185 order 58 missing ((3, -1), (4, 1), (8, -1), (9, 1))\nindex 191 order 58 missing ((3, -1), (4, 1), (8, -1), (9, 1))\nindex 205 order 60 missing ((3, -1), (4, 1), (8, -1), (9, 1))\npossible extra contact positions by shared length [(1, 411), (3, 10)]\ntwo missing turns at a single center in all 66 radius-two candidates\nevery face has a face with at least five misses within distance two\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary025/charge/verify.py",
+        "research/boundary025/census/cores.txt",
+        "research/boundary025/census/extensions.txt"
+      ],
+      "exit_code": 0,
+      "log": "states 396 transitions 6485\nfeasible starts 60 minimum score 0\ntight profiles 22 minimum score 0\nverified 46 U >= 15 n\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary025/surgery/check.py"
+      ],
+      "exit_code": 0,
+      "log": "distinct tests 145 residual masks 0 of 4096 and 28 of 2048\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary025/control/check.py"
+      ],
+      "exit_code": 0,
+      "log": "edge 0 1 missed 0 shifts 01 01 012 012 012 012\nedge 0 9 missed 1 shifts 01 01 012 012 012 012\nedge 0 10 missed 0 shifts 01 01 012 012 012 012\nedge 1 2 missed 0 shifts 01 01 012 012 012 012\nedge 2 3 missed 0 shifts 01 01 012 012 012 012\nedge 3 4 missed 1 shifts 01 01 012 012 012 012\nedge 3 25 missed 0 shifts 01 01 12 012 012 012\nedge 4 5 missed 0 shifts 1 1 1 1 02 02\nedge 5 6 missed 1 shifts 01 01 01 012 012 012\nedge 6 7 missed 0 shifts 01 01 01 012 012 012\nedge 7 8 missed 1 shifts 01 01 012 012 012 012\nedge 7 41 missed 0 shifts 01 01 01 012 012 012\nedge 8 9 missed 0 shifts 1 1 1 1 02 02\nedge 14 18 missed 2 shifts 01 01 012 012 012 012\nedge 25 26 missed 1 shifts 01 01 012 012 012 012\nedge 33 34 missed 0 shifts 1 1 1 1 02 02\n384 repairs, 363 with single use, 12 requiring both, 9 failures\nlink 28 44 length 49 excluded return 15 witness lengths 16 17\nlink 20 50 length 116 excluded return 12 witness lengths 13 14\nrestored 4 5 1 0 0 length 64 path (28, 29, 30, 3, 25, 24, 23, 22, 18, 14, 13, 12, 11, 10, 45, 44)\nrestored 4 5 1 0 2 length 64 path (28, 29, 30, 3, 25, 24, 23, 22, 18, 14, 13, 12, 11, 10, 45, 44)\nrestored 4 5 1 2 0 length 64 path (28, 27, 26, 39, 40, 41, 7, 6, 52, 3, 2, 1, 0, 10, 45, 44)\nrestored 8 9 1 0 0 length 64 path (28, 29, 30, 6, 5, 4, 3, 25, 26, 39, 40, 41, 7, 10, 45, 44)\nrestored 8 9 1 0 2 length 64 path (28, 29, 30, 6, 5, 4, 3, 25, 26, 39, 40, 41, 7, 10, 45, 44)\nrestored 8 9 1 2 0 length 64 path (28, 29, 30, 6, 5, 4, 3, 2, 1, 0, 52, 7, 41, 42, 43, 44)\nrestored 33 34 1 0 0 length 64 path (28, 29, 30, 6, 7, 8, 46, 48, 49, 50, 51, 9, 0, 10, 45, 44)\nrestored 33 34 1 0 2 length 128 path (20, 21, 2, 1, 0, 9, 8, 46, 47, 52, 48, 49, 50)\nrestored 33 34 1 2 0 length 64 path (28, 29, 30, 6, 7, 8, 46, 48, 49, 50, 51, 9, 0, 10, 45, 44)\norder 215 turns 259 missing 182 repairs passed 384\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary025/overlap/check.py"
+      ],
+      "exit_code": 0,
+      "log": "independent tests [(10, 17), (11, 70), (12, 85)]\nafter joins [(0, 1, 0), (1, 1, 0), (2, 1, 0), (3, 1, 0), (4, 1, 0), (5, 1, 0), (6, 1, 0), (7, 1, 0), (8, 1, 0), (9, 1, 0)]\nroot 0 possible common stems [6, 7, 8]\nroot 1 possible common stems [6, 7, 8]\nroot 2 possible common stems [6, 7, 8]\nroot 3 possible common stems [6, 7, 8]\nroot 4 possible common stems [6, 7, 8]\nroot 5 possible common stems [6, 7, 8]\nroot 6 possible common stems [6, 7, 8]\nroot 7 possible common stems [6, 7, 8]\nroot 8 possible common stems [6, 7, 8]\nroot 9 possible common stems [6, 7, 8]\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "research/boundary025/overlap/prefix.py"
+      ],
+      "exit_code": 0,
+      "log": "width 1 candidates 542 after shifts 542\nwidth 2 candidates 15251 after shifts 14713\nwidth 3 candidates 146688 after shifts 95637\nwidth 4 candidates 416367 after shifts 147605\nwidth 5 candidates 190377 after shifts 15520\nwidth 6 candidates 7828 after shifts 72\nwidth 7 candidates 4 after shifts 0\n"
+    }
+  ]
+}
