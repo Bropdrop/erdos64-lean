@@ -1,0 +1,4 @@
+bA 4 5 6
+bD 4 5 6
+AD 5 6
+simple cycle lengths 3 5 6 7 9 10 11 12 13 14 15
