@@ -98,6 +98,8 @@ jobs:
         run: python3 scripts/verify_comparator.py --target exterior
       - name: Compare simple cycles obtained by recombining shifted witnesses
         run: python3 scripts/verify_comparator.py --target shifted
+      - name: Compare simple cycles and exact lengths on bipartite minor routes
+        run: python3 scripts/verify_comparator.py --target minor
       - name: Preserve verification records
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

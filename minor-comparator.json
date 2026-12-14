@@ -1,0 +1,20 @@
+{
+  "challenge_module": "MinorLengthsChallenge",
+  "solution_module": "MinorLengthsSolution",
+  "theorem_names": [
+    "Erdos64.minor_two",
+    "Erdos64.minor_three",
+    "Erdos64.minor_two_dyadic",
+    "Erdos64.minor_three_dyadic",
+    "Erdos64.minor_routes"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle",
+    "Erdos64.minorRoutes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
