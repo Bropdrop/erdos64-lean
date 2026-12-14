@@ -9,6 +9,39 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Five-edge routing and the four-edge obstruction
+
+Let $Q$ be a 3-connected cubic graph whose three-edge cuts
+all isolate a vertex. If $Q$ is **cyclically 5-edge-connected**,
+then every region of $m$ sites with $b$ outgoing edges and
+$m>C(1+b)$ [contains a simple power-of-two cycle](research/boundary049/packing/README.md).
+The same conclusion holds in the actual graph under any of
+the [seven substitutions](research/boundary046/obstruction/README.md#seven-exact-regions).
+The absolute constant $C$ is non-effective.
+
+Without cyclic 5-edge-connectivity, a surviving sequence with
+$m\to\infty$ and $b=o(m)$ must have disjoint four-edge shores
+of bounded order covering arbitrarily close to all sites.
+Moreover [a bounded shore failing a prescribed routing test](research/boundary049/packing/FAILURE.md)
+must occur in linearly many disjoint copies. Each failure needs
+at least **four children**. The [five-edge routing theorem](research/boundary049/hyper/FIVE.md)
+works with any number of terminals and arbitrary intermediate
+vertices of degree at most three.
+
+The [local limit](research/boundary049/packing/LIMIT.md)
+has exactly four as the maximum number of disjoint rays.
+[Ordered tripods](research/boundary049/packing/JUMPS.md)
+must occur there. Uniformly bounded arm and gap lengths
+would give every sufficiently large even cycle length.
+[Lean](Erdos64/MinorLengths.lean) verifies the exact length
+and support of simple cycles lifted from two and three rows
+and columns of a complete bipartite minor.
+
+[Packet 049](research/boundary049/README.md) separates the written
+proofs, [40 checked trails](research/boundary049/ports/FOUR.md)
+and [formal verification](verification/research049/README.md).
+See [the next structural target](docs/CONTINUATION.md#after-the-minor-and-routing-tests).
+
 ## Large minors in primitive cubic cores
 
 Let $Q$ be a 3-connected cubic graph whose only three-edge cuts
@@ -917,8 +950,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research048/README.md)
-covers 3,242 declarations in 130 proof modules and 37 independent
+The [current verification record](verification/research049/README.md)
+covers 3,267 declarations in 131 proof modules and 38 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1260,6 +1293,7 @@ python3 scripts/verify_comparator.py --target passage
 python3 scripts/verify_comparator.py --target circuit
 python3 scripts/verify_comparator.py --target exterior
 python3 scripts/verify_comparator.py --target shifted
+python3 scripts/verify_comparator.py --target minor
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1269,7 +1303,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 37 commands run Lean's sandboxed comparator with the release's bundled
+The last 38 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1368,7 +1402,11 @@ The thirty-seventh pair, `ShiftedCyclesChallenge.lean` and
 simple cycles, the forced intersection, the balanced-length
 conclusion and the common-path cases, including the definition
 of a dyadic cycle.
-The proof audit excludes all 37 independent challenges.
+The thirty-eighth pair, `MinorLengthsChallenge.lean` and
+`MinorLengthsSolution.lean`, checks five theorems on lifting
+minor routes with exact lengths, including the route predicate
+and the definition of a dyadic cycle.
+The proof audit excludes all 38 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1377,6 +1415,7 @@ no definition holes.
 
 ```sh
 python3 evidence/verify_preservation.py
+python3 -I research/boundary049/ports/verify_four.py
 python3 evidence/replay_boundary004.py
 python3 evidence/replay_boundary005.py
 python3 evidence/replay_boundary005.py --full

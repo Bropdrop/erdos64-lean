@@ -6,6 +6,59 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the minor and routing tests
+
+[Packet 049](../research/boundary049/README.md) starts at
+`aff352e2348efa037596e024da8ad069f218bf22`. Its
+[five compared Lean theorems](../verification/research049/README.md)
+construct simple cycles in the original graph and account for
+the contact edges exactly. The terminal, packing and limiting
+arguments are written proofs.
+
+**Local proposition still open.** Let $Q$ be finite, simple,
+cubic and 3-connected with only trivial three-edge cuts. Take
+any $U$ of $m$ sites and boundary $b$. Prove that dyadic
+exclusion in its seven-region expansion implies $m\le C(1+b)$
+for an absolute $C$. Even the all-singleton case remains open
+at cyclic edge connectivity four. [The bound is proved](../research/boundary049/packing/README.md)
+at cyclic edge connectivity at least five. The bound leaves
+smaller orders and the noncubic branch of the [general
+reduction](../research/boundary046/obstruction/README.md)
+to be settled separately.
+
+**The most direct remaining routing target.** In a 4-regular
+hypergraph with pairs and triples, realize each triple by a
+fresh degree-three center. Assume every cut separating two
+or more original vertices on either side costs at least five
+hyperedges and every nontrivial cut costs at least four.
+Choose any original vertex $t$, two or four incident edges
+and a pairing of the chosen edges. Find a closed trail through
+all original vertices using exactly these incidences at $t$
+with the specified turns. A proof for all orders would give
+the local proposition by the [minimal obstruction reduction](../research/boundary049/packing/FAILURE.md).
+The [degree-five proof](../research/boundary049/hyper/FIVE.md)
+uses surplus in the sum of cut sizes which can vanish at
+degree four. With at most four marks the [40 explicit trails](../research/boundary049/ports/FOUR.md)
+finish the reduced cases. A failing abstract test alone gives
+no counterexample. Any actual surviving sequence must repeat
+a bounded failing shore with at least four children in linearly
+many disjoint copies, even when we impose any fixed minimum
+child size.
+
+**A second route.** A typical limiting carrier has a unique
+end of degree four and [ordered tripods on three rays](../research/boundary049/packing/JUMPS.md).
+It would suffice to find a rail pair with infinitely many
+bounded three-column intervals and jumps in its two gap and
+closing arm lengths sublinear in the cumulative number of
+those intervals. The [width-two ordering of layers](../research/boundary049/packing/LAYERS.md)
+limits their topology but gives no such metric upper bound.
+Uniform subdivision by three defeats a length inference from
+the minor alone. The [fan argument](../research/boundary049/length/ALL.md)
+breaks the residual modulus using actual contacts, but its
+finite replacements can be arbitrarily long. The [six-exit
+control](../research/boundary049/routing/CONTROL.md) also
+prevents assuming universal routability of every larger piece.
+
 ## After local splitting
 
 [Packet 048](../research/boundary048/README.md) starts at

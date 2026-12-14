@@ -3,6 +3,11 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 049](boundary049/README.md) proves the local size bound
+  for primitive cubic cores at cyclic edge connectivity five.
+  It forces repeated bounded four-edge routing failures and
+  ordered tripods with unbounded costs in the remaining limits.
+  Lean checks actual cycle lifts from complete bipartite minors.
 * [Packet 048](boundary048/README.md) forces arbitrarily large
   complete bipartite minors in surviving primitive cubic cores
   and bounds treewidth logarithmically under a fixed excluded
