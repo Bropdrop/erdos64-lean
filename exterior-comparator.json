@@ -1,0 +1,26 @@
+{
+  "challenge_module": "ExteriorTestChallenge",
+  "solution_module": "ExteriorTestSolution",
+  "theorem_names": [
+    "Erdos64.exterior_test",
+    "Erdos64.exterior_crossing",
+    "Erdos64.exterior_domination",
+    "Erdos64.exterior_single_pair",
+    "Erdos64.exterior_B",
+    "Erdos64.exterior_B_spectrum",
+    "Erdos64.exterior_B_safe"
+  ],
+  "definition_names": [
+    "Erdos64.regionCount",
+    "Erdos64.exteriorBlocked",
+    "Erdos64.exteriorMeets",
+    "Erdos64.exteriorTwo",
+    "Erdos64.exteriorForbidden",
+    "Erdos64.exteriorGraphB"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

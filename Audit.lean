@@ -128,6 +128,7 @@ import all Erdos64.CapPlacement
 import all Erdos64.BlockCosts
 import all Erdos64.PassageScale
 import all Erdos64.CircuitCosts
+import all Erdos64.ExteriorTest
 public import Lean.Util.CollectAxioms
 
 @[expose] public section
@@ -502,6 +503,20 @@ is introduced by this audit or by the mathematical modules.
 #print axioms Erdos64.circuit_cost_ge_three
 #check Erdos64.circuit_joins
 #print axioms Erdos64.circuit_joins
+#check Erdos64.exterior_test
+#print axioms Erdos64.exterior_test
+#check Erdos64.exterior_crossing
+#print axioms Erdos64.exterior_crossing
+#check Erdos64.exterior_domination
+#print axioms Erdos64.exterior_domination
+#check Erdos64.exterior_single_pair
+#print axioms Erdos64.exterior_single_pair
+#check Erdos64.exterior_B
+#print axioms Erdos64.exterior_B
+#check Erdos64.exterior_B_spectrum
+#print axioms Erdos64.exterior_B_spectrum
+#check Erdos64.exterior_B_safe
+#print axioms Erdos64.exterior_B_safe
 #check Erdos64.exterior_barrier
 #print axioms Erdos64.exterior_barrier
 #check Erdos64.exterior_packing
@@ -751,7 +766,8 @@ run_cmd do
     `Erdos64.CapPlacement,
     `Erdos64.BlockCosts,
     `Erdos64.PassageScale,
-    `Erdos64.CircuitCosts]
+    `Erdos64.CircuitCosts,
+    `Erdos64.ExteriorTest]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   for modName in owned do
     unless env.header.moduleNames.contains modName do
