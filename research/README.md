@@ -3,8 +3,8 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
-* [Packet 050](boundary050/README.md) lifts simultaneous turns
-  through a five-edge-connected quotient, proves a local bound
+* [Packet 050](boundary050/README.md) chooses simultaneous turns
+  in trees of cycles even with arbitrary cyclic orders. It proves a local bound
   with seven links per cycle under a sparsity condition and
   checks rooted routing through six marks. Lean verifies exact
   cycles and a packing inequality for even subcubic selections.

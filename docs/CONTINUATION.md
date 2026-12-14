@@ -6,6 +6,35 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After simultaneous choices on a tree
+
+The [new routing theorem](../research/boundary050/joins/BUNDLES.md)
+allows arbitrary branching with a product bound on link
+multiplicities. In primitive cubic carriers the [tree case
+through degree three](../research/boundary050/joins/CHORDS.md)
+also works with just four links and arbitrary internal chords.
+These give new sufficient conditions for the local bound below.
+
+**Precise open step.** Along any hypothetical dyadic-free sequence
+of such carriers with $m\to\infty$ and $b=o(m)$, every spanning
+2-factor requires linearly many components in every forest
+satisfying the product bound. Prove that one can instead choose
+a factor and join a positive fraction of $m$ disjoint cycles by
+$o(m)$ compatible trees or other disjoint simple paths. A proof
+would contradict the path bound. Five links leaving a set do not
+give five links to a single neighbor. A quotient with many single
+links remains possible.
+
+**Try next** to extend the feasible-pair induction from two to
+three children at a node, or replace a full bundle with disjoint
+paths through other cycles. The paths must be compatible with
+every chosen excursion. The [sharp control](../research/boundary050/joins/FOUR.md)
+shows why merely lowering five to four with no cut hypothesis is
+false. The [Hamiltonian family](../research/boundary050/joins/CONTROL.md)
+shows that a linear obstruction in both numerical tests below
+at one fixed factor can coexist with compatible cyclic orders.
+
+
 ## After the four-edge factor
 
 [Packet 050](../research/boundary050/README.md) starts at

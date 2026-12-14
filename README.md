@@ -9,6 +9,25 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Simultaneous exits on a tree of cycles
+
+For disjoint simple cycles indexed by a tree $T$, put
+$a_v=\max(1,d_T(v)-1)$. If each tree edge $uv$ has at least
+$a_u a_v+1$ links and all the links form a matching,
+[one simple cycle meets them all](research/boundary050/joins/BUNDLES.md),
+whatever the cyclic order of the contacts. The uniform five-link
+bound at maximum degree three is [sharp](research/boundary050/joins/FOUR.md).
+
+In a primitive cubic graph, if contracting a spanning 2-factor
+and dropping loops and parallel copies gives a tree of maximum
+degree three, [four links also work](research/boundary050/joins/CHORDS.md),
+even with arbitrary chords. Every region of $m$ sites with $b$
+outgoing edges and $m>C(1+b)$ then has a simple dyadic cycle under
+any of the seven assignments. The absolute constant is non-effective.
+[What remains](docs/CONTINUATION.md#after-simultaneous-choices-on-a-tree)
+includes many separate single links and larger branching with
+few links per neighbor.
+
 ## Routing through the cycles of one spanning factor
 
 Let $Q$ be a finite simple 3-connected cubic graph whose only
