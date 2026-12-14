@@ -17,7 +17,7 @@ These give new sufficient conditions for the local bound below.
 
 **Precise open step.** Along any hypothetical dyadic-free sequence
 of such carriers with $m\to\infty$ and $b=o(m)$, every spanning
-2-factor requires linearly many components in every forest
+2-factor requires linearly many components in every spanning forest
 satisfying the product bound. Prove that one can instead choose
 a factor and join a positive fraction of $m$ disjoint cycles by
 $o(m)$ compatible trees or other disjoint simple paths. A proof
