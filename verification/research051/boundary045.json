@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "lean_checked": false,
+  "full_conjecture": false,
+  "scope": "Short arm skeletons, planar wheel words and marked wheel certificate",
+  "cwd": "research/boundary045",
+  "source_sha256": {
+    "evidence/replay_boundary045.py": "9c18eb486918424ebd32be3c3ad877337978dc922b111455476c51a373ddf102",
+    "research/boundary045/average/check_strict.py": "c4e0b85662686cd97132b1c01c4c6bfcfbda4e9ae893ed2182b02d1acea5a4fc",
+    "research/boundary045/average/strict.txt": "ee9d836cb719de348350522b858fa6c7838fd47de132c3beb1b6f4089df741ad",
+    "research/boundary045/independent/check.py": "a5d0a7a191c6476e58fd667a8e62cb6b84435916b5dce5ed95ddf92609a4e64e",
+    "research/boundary045/inflate/check.cpp": "46a9144864d2a52c99c8460a53d2530523cdbe0dd343be2aa376ea45acdd38db",
+    "research/boundary045/inflate/rules.h": "8e1f7dc198444a1dc7174df4c8e36b0cfe078415282e30c154f550deeda938d1",
+    "research/boundary045/inflate/README.md": "db415466f707863ed29296751cb9aff0ff86f3a8eb40c813ddc21221d345874d"
+  },
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "average/check_strict.py"
+      ],
+      "exit_code": 0,
+      "log": "d a b retained visits\n1 2 2 4 2\n1 2 3 5 2\n1 3 2 5 2\n1 3 3 6 3\n1 3 4 7 2\n1 4 3 7 2\n1 4 4 9 2\n1 4 5 10 2\n1 5 4 10 2\n1 5 5 12 2\n1 5 6 13 2\n1 6 5 13 2\n2 2 2 4 3\n2 2 3 6 3\n2 3 2 5 4\n2 3 3 9 5\n2 3 4 9 3\n2 4 3 7 1\n2 4 4 12 3\n2 4 5 13 3\n2 5 4 11 3\n2 5 5 17 5\n2 5 6 17 3\n2 6 5 15 3\n3 3 3 7 2\n3 4 4 11 1\n3 5 5 17 3\n4 4 4 22 5\n5 5 5 52 6\n29 skeletons. No survivor.\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "python3",
+        "-I",
+        "independent/check.py"
+      ],
+      "exit_code": 0,
+      "log": "d=5 reduced=False words=59049 legal=5355 min_balance=0 tight=5355 boundary_patterns=31\nd=6 reduced=False words=531441 legal=60217 min_balance=0 tight=72 boundary_patterns=665\nd=6 reduced=True words=531441 legal=92734 min_balance=0 tight=102 boundary_patterns=665\n",
+      "passed": true
+    },
+    {
+      "argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "inflate/check.cpp",
+        "-o",
+        "{tmp}/inflate"
+      ],
+      "exit_code": 0,
+      "log": "",
+      "passed": true
+    },
+    {
+      "argv": [
+        "{tmp}/inflate"
+      ],
+      "exit_code": 0,
+      "log": "401 masks 1 prefixes 20983 funded 18806\n500 masks 1 prefixes 46922 funded 41194\n501 masks 1 prefixes 24401 funded 20647\n504 masks 1 prefixes 140 funded 100\n505 masks 1 prefixes 135 funded 92\n600 masks 1 prefixes 186573 funded 161787\n603 masks 4 prefixes 1325 funded 1074\n604 masks 3 prefixes 3 funded 3\n",
+      "passed": true
+    }
+  ]
+}
