@@ -1,0 +1,16 @@
+{
+  "challenge_module": "BlockChallenge",
+  "solution_module": "BlockSolution",
+  "theorem_names": [
+    "Erdos64.block_costs",
+    "Erdos64.block_dyadic"
+  ],
+  "definition_names": [
+    "Erdos64.HasDyadicCycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
