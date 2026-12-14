@@ -153,6 +153,12 @@ jobs:
         run: python3 -I research/boundary051/tree/check_orders.py >verification/orders051.log
       - name: Verify all reduced rooted instances through eight marks
         run: python3 -I research/boundary051/cert/verify.py >verification/rooted051.log
+      - name: Check C5/C7 direct cycle lifting and explicit paths
+        run: python3 -I research/independent060/verify_lifting_57.py >verification/lifting060.log
+      - name: Check dyadic-free C5/C7 matching bundles
+        run: python3 -I research/independent060/verify_heptagon_bundles.py >verification/heptagon060.log
+      - name: Check all mixed triple-link heptagon stars
+        run: python3 -I research/independent060/verify_mixed_star.py >verification/mixedstar060.log
       - name: Preserve replay record
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -175,4 +181,7 @@ jobs:
             verification/rings050.log
             verification/orders051.log
             verification/rooted051.log
+            verification/lifting060.log
+            verification/heptagon060.log
+            verification/mixedstar060.log
           if-no-files-found: error
