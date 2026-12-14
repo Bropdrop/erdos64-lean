@@ -18,7 +18,7 @@ OUT = Path("astra-out")
 REQUEST = Path("research/astra/REQUEST.md")
 MODEL = "gpt-6.3-astra"
 CUTOFF = dt.datetime(2026, 12, 19, 4, 0, tzinfo=dt.timezone.utc)
-MAX_INPUT_BYTES = 220_000
+MAX_INPUT_BYTES = 320_000
 MAX_FILE_BYTES = 23_000
 MAX_OUTPUT_TOKENS = 128_000
 BRANCHES = {
@@ -39,6 +39,7 @@ BRANCHES = {
     "research/multidetour-064": ("research/independent064/PACKET064.md",),
     "research/four-arm-065": ("research/independent065/PACKET065.md",),
     "research/four-arm-066": ("research/independent066/PACKET066.md",),
+    "research/short-arms-067": ("research/independent067/PACKET067.md",),
 }
 TRACKS = {
     "unrestricted": "Attack the unrestricted minimum-degree-three theorem. Prioritize exact length-preserving reductions at vertices of degree >3, minimal counterexample structure, and an argument forcing a dyadic cycle without a prescribed factor.",
@@ -69,7 +70,7 @@ def collect():
     manifest = {"track": track, "trigger_commit": os.environ.get("GITHUB_SHA"),
                 "request_sha256": hashlib.sha256(request).hexdigest(),
                 "branches": {}, "sources": [], "omitted": []}
-    primary, secondary = [], []
+    required, primary, secondary = [], [], []
     for branch, selected in BRANCHES.items():
         git("fetch", "--depth=1", "--no-tags", "origin", "refs/heads/" + branch)
         sha = git("rev-parse", "FETCH_HEAD").decode().strip()
@@ -80,7 +81,7 @@ def collect():
         for p in selected:
             if p not in paths:
                 raise SystemExit("required source missing: " + branch + ":" + p)
-            primary.append((branch, sha, p))
+            required.append((branch, sha, p))
         # In addition to known entrypoints, discover packet texts by directory.
         extras = [p for p in sorted(paths) if p.endswith(".md") and
                   (re.match(r"research/(?:independent|boundary)0(?:4[8-9]|5[0-9]|6[0-9])/", p))
@@ -103,7 +104,7 @@ def collect():
               request, b"\n\nPUBLIC REPOSITORY SOURCES:\n"]
     used = sum(map(len, chunks))
     seen = set()
-    for branch, sha, p in primary + secondary:
+    for branch, sha, p in required + primary + secondary:
         if (sha,p) in seen:
             continue
         seen.add((sha,p))
@@ -148,6 +149,10 @@ def run():
     if not (OUT/"context.txt").is_file():
         raise SystemExit("source collection missing")
     opener = urllib.request.build_opener(NoRedirect())
+    def safe_code(obj):
+        value = obj.get("code") if isinstance(obj, dict) else None
+        return value if isinstance(value, str) and re.fullmatch(r"[a-zA-Z_][a-zA-Z0-9_]{0,63}", value) else "unknown"
+
     def api(method, suffix="", payload=None):
         url = "https://api.openai.com/v1/responses"+suffix
         body = json.dumps(payload).encode() if payload is not None else None
@@ -158,6 +163,11 @@ def run():
                 return json.load(response)
         except urllib.error.HTTPError as exc:
             # Never print response bodies or authorization headers.
+            try:
+                code = safe_code(json.loads(exc.read(16384)).get("error"))
+            except (ValueError, AttributeError, OSError):
+                code = "unknown"
+            print("OpenAI HTTP status:", exc.code, "; error code:", code)
             raise RuntimeError(f"OpenAI HTTP {exc.code}") from None
 
     state = {"model_requested":MODEL,"reasoning_effort":"max","max_output_tokens":MAX_OUTPUT_TOKENS,
@@ -196,13 +206,14 @@ def run():
                 time.sleep(30)
                 continue
         state.update(status=res.get("status"),model_returned=res.get("model"),
+                     error_code=safe_code(res.get("error")),
                      usage=res.get("usage"),incomplete_details=res.get("incomplete_details"))
         parts = [c["text"] for item in res.get("output",[]) if item.get("type")=="message"
                  for c in item.get("content",[]) if c.get("type")=="output_text" and isinstance(c.get("text"),str)]
         # Only visible output text and usage are published, not raw responses or reasoning items.
         (OUT/"result.md").write_text("\n\n".join(parts).replace(key,"[REDACTED]"),encoding="utf-8")
         save("status.json",state)
-        print("Terminal status:",state["status"],"; visible output parts:",len(parts))
+        print("Terminal status:",state["status"],"; error code:",state["error_code"],"; visible output parts:",len(parts))
         if state["status"]!="completed" or not parts:
             raise SystemExit("response incomplete or missing visible output; inspect artifact")
     except (RuntimeError,OSError,ValueError) as exc:
