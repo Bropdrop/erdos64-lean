@@ -6,6 +6,70 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the width-four result
+
+[Packet 047](../research/boundary047/README.md) continues from
+`99ba600653b16c19eb277d085039e8b78fb948c8`. See the [new
+verification record](../verification/research047/README.md).
+The full target and the minimum with total deficit at most
+two remain open. The latter is a sufficient strengthening.
+The [local theorem](../research/boundary047/primitive/PATCHES.md)
+now treats primitive cubic graphs directly, without requiring
+a nontrivial three-edge cut.
+
+**First test the all-singleton case.** Take a primitive cubic
+$Q$ with $Q-v$ dyadic-free. For large order the Euler genus of
+$Q$ must be linear. For any fixed $\epsilon>0$ and integers
+$h,r,d$ with $h,r\ge1$ and $d\ge2$, all but $\epsilon |Q|$
+vertices can be covered by disjoint bounded roots of full
+$d$-ary trees of height $r$ in $Q-v$. Every node $U$ induces a
+connected nonplanar graph of treewidth at least six with more
+than $h$ vertices and fewer than $|U|/h$ outgoing edges. The
+bounds on order depend on all four parameters. The very same
+sequence cannot have a positive fraction covered by $o(n)$
+disjoint paths, by the splitting and path arguments. There is
+no bound of three on the absolute number of outgoing edges.
+
+**Next sufficient local statement for large singleton cores.**
+Prove $|U|\le C(1+b(U))$ whenever $U$ induces a dyadic-free
+region in a primitive cubic graph, with $b(U)$ outgoing edges,
+also in the nonplanar high-width case. Applying this to $Q-v$
+would bound $|Q|$. To attack it, take the separated child regions
+above and retain the sets of *simultaneously attainable* disjoint
+passages on their boundaries. Try to force a cycle with variable
+passage lengths in many children or a positive density of long
+disjoint paths. The [width certificates](../research/boundary047/tree/README.md)
+show exactly which internal terminal uses must be recorded.
+The [sparse-path control](../research/boundary044/tests/SPARSE.md)
+uses nontrivial three-edge cuts and internal dyadic cycles, so
+does not settle this implication. An asymptotic bound still
+leaves the orders below it.
+
+**Independent test using full minimality.** At the global
+two-deficit minimum $H$, [all vertices lie on shifted cycles](../research/boundary047/primitive/GENERAL.md).
+For triangle-free $H$, lengths $P+2,R+4$ with powers $P,R\ge4$
+cover at least $(6|H|-4)/5$ edges. In the cubic primitive case
+the uncovered edges are a matching and many turns occur also
+on odd shifted cycles. Analyze the intersections at these turns.
+For instance two $(P+2)$-cycles meeting exactly in a two-edge
+path give a simple $2P$-cycle by deleting that path. Additional
+common vertices or different powers invalidate this shortcut.
+These density conclusions require the global minimum, so they
+cannot simply be imposed on an arbitrary selected subregion.
+
+**Still required for general graphs.** The target of the
+[seven-region reduction](../research/boundary046/obstruction/README.md)
+must also handle nonsingletons and unrestricted degrees, or
+give a smaller nonempty graph of deficit at most two with a
+valid dyadic-cycle transfer. The [marked normalization](../research/boundary047/plane/README.md)
+gives another approach, with losses at hubs and a remaining
+global charge problem even in the plane. The [rigidity proof](../research/boundary047/shore/README.md)
+rules out a strictly smaller local substitute preserving all
+three minimum passage counts at the exceptional eight-vertex
+shore. Long exterior returns still need to be handled. Neither
+unbounded size of a minimum nor a passage from arbitrary graphs
+to the cubic case is assumed.
+
 ## After the seven-region reduction
 
 [Packet 046](../research/boundary046/README.md) continues from

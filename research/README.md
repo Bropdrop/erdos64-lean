@@ -3,6 +3,12 @@
 The general conjecture is open in this repository. A dyadic cycle
 is simple and has length a power of two at least four.
 
+* [Packet 047](boundary047/README.md) proves a local bound in
+  primitive cubic graphs, forcing nested nonplanar subgraphs
+  of treewidth at least six in any large all-singleton survivor.
+  It gives two unrestricted-order treewidth theorems, a surface
+  theorem for all seven regions and new minimum-order conditions.
+  Lean checks the exterior tests and the eight-vertex spectrum.
 * [Packet 046](boundary046/README.md) proves 4, 8, 16,
   32 or 64 for all cubic planar graphs and for planar
   graphs of minimum degree three or more excluding two

@@ -9,6 +9,40 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Primitive cubic graphs and two treewidth bounds
+
+Let $Q$ be 3-connected and cubic, with only trivial three-edge
+cuts. For **any** set $U$ inducing a planar graph or one of
+treewidth at most five, let $b$ count the edges leaving it.
+If $|U|>Cb$, [the region itself contains a simple power-of-two
+cycle of length at most $W$](research/boundary047/primitive/PATCHES.md)
+for absolute, non-effective $C,W$. The surrounding graph can
+have arbitrary genus. In a large dyadic-free $Q$ or $Q-v$,
+disjoint bounded regions that are **both nonplanar and of
+treewidth at least six** must cover nearly all vertices.
+They can even be required to nest to any fixed depth.
+
+At sufficiently small linear Euler genus, the [surface theorem](research/boundary047/surface/README.md)
+forces linearly many disjoint bounded-length witnesses at large
+order, [including all seven substitutions](research/boundary047/surface/SEVEN.md)
+and allowing one omitted site. A [separate minimum-order
+argument](research/boundary047/primitive/GENERAL.md) forces
+cycles of lengths $2^k+2$ through every vertex and bounds
+coverage by two even length classes. These lengths alone do
+not resolve the conjecture.
+
+For all nonempty finite simple graphs of minimum degree at least
+three, [a checked induction](research/boundary047/tree/README.md)
+proves **4, 8, 16 or 32 at treewidth at most four** and **4, 8
+or 16 at treewidth at most five without triangles**. Degrees
+above three are unrestricted.
+
+[Packet 047](research/boundary047/README.md) distinguishes the
+written arguments and external certificates from the [Lean proofs](Erdos64/ExteriorTest.lean)
+of the simultaneous exterior tests and exceptional passage
+spectrum. See [verification](verification/research047/README.md)
+and [what remains](docs/CONTINUATION.md#after-the-width-four-result).
+
 ## Cubic planar graphs and the surviving cores
 
 **Every nonempty finite simple cubic planar graph has a simple
@@ -850,8 +884,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research046/README.md)
-covers 3,163 declarations in 128 proof modules and 35 independent
+The [current verification record](verification/research047/README.md)
+covers 3,225 declarations in 129 proof modules and 36 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1191,6 +1225,7 @@ python3 scripts/verify_comparator.py --target cap
 python3 scripts/verify_comparator.py --target block
 python3 scripts/verify_comparator.py --target passage
 python3 scripts/verify_comparator.py --target circuit
+python3 scripts/verify_comparator.py --target exterior
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1200,7 +1235,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 35 commands run Lean's sandboxed comparator with the release's bundled
+The last 36 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1290,7 +1325,11 @@ The thirty-fifth pair, `CircuitCostsChallenge.lean` and
 `CircuitCostsSolution.lean`, covers four-piece interval attainment,
 signed charge, conditional cycle implications and the classification
 of triples, including the definitions of the intervals and charge.
-The proof audit excludes all 35 independent challenges.
+The thirty-sixth pair, `ExteriorTestChallenge.lean` and
+`ExteriorTestSolution.lean`, covers simultaneous exterior tests,
+crossing simple cycles given a passage spectrum and the concrete
+eight-vertex region, including six definitions.
+The proof audit excludes all 36 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1329,6 +1368,7 @@ python3 evidence/replay_boundary034.py
 python3 evidence/replay_boundary042.py
 python3 evidence/replay_boundary045.py
 python3 evidence/replay_boundary046.py
+python3 evidence/replay_boundary047.py
 ```
 
 Packet 004 runs ten checks in a disposable copy. Packet 005 checks the
@@ -1372,7 +1412,9 @@ Packet 034 checks binary incidence labels and reverse peeling histories.
 Packet 045 checks the short arm and marked planar cases. Packet 046
 checks both plane transfer tables, the rooted graph enumerations
 and the exceptional terminal paths. For the latter use Python 3.10
-or later and a C++17 compiler.
+or later and a C++17 compiler. Packet 047 requires C++20 for
+its two width inductions and also checks the surface charges,
+marked faces and concrete shore control.
 
 ## Research and provenance
 
