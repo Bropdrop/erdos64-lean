@@ -1,0 +1,50 @@
+name: Astra MAX mathematical research
+on:
+  push:
+    branches:
+      - research/astra-api-runner
+    paths:
+      - research/astra/REQUEST.md
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: astra-erdos64-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: github.repository == 'Bropdrop/erdos64-lean' && github.ref == 'refs/heads/research/astra-api-runner'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        track: [unrestricted, routing, adversarial]
+    env:
+      ASTRA_TRACK: ${{ matrix.track }}
+    steps:
+      - name: Checkout reviewed runner revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Syntax check
+        run: python3 -m py_compile research/astra/astra_worker.py
+      - name: Collect public mathematical sources and exact HEADs
+        run: python3 -I research/astra/astra_worker.py collect
+      - name: Submit one Astra MAX research request
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python3 -I research/astra/astra_worker.py run
+      - name: Preserve untrusted research output and provenance
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: astra-${{ matrix.track }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: astra-out/
+          if-no-files-found: warn
+          retention-days: 30
