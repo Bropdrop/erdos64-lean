@@ -6,6 +6,63 @@ to $v$ satisfying `IsCycle` and having length $2^k$ for some natural
 $k\ge2$? In this project the conclusion is `Erdos64.HasDyadicCycle G`.
 There is no verified counterexample in this work.
 
+## After the four-edge factor
+
+[Packet 050](../research/boundary050/README.md) starts at
+`fec217f1fdba6d698dd9ed4b5d6b8a44862b2717`. The
+[Lean comparison](../verification/research050/README.md) checks
+the exact cycle and disjoint-path consequences of an even
+subcubic selection. The [new local family](../research/boundary050/joins/SEVEN.md)
+uses a published factor theorem and a written lifting proof.
+
+**Exact open proposition.** A constant $C$ bounds $m$ by $C(1+b)$
+whenever $U$ has $m$ sites and $b$ outgoing edges in a primitive
+cubic carrier and the expansion on $U$ under any of the seven
+assignments is dyadic-free. This includes all singletons.
+
+**A sufficient next step.** Suppose $m\to\infty$, $b=o(m)$ in such
+a sequence. Fix a spanning 2-factor crossing every four-edge cut.
+Contract each cycle wholly inside $U$, and group the rest together
+as one exceptional vertex if present. The quotient has all cuts
+of size at least five and the exceptional degree is $o(m)$. Find
+a choice of factor and connected spanning even subgraph $J$ for
+which, uniformly over subsets $Y$ of nonexceptional vertices of
+$J$-degree at least six,
+$$
+               c(J-Y)+e_J(Y)-|Y|=o(m)
+               \quad\text{as an upper bound}.
+$$
+Here $c$ counts components, and $e_J(Y)$ counts links internal to
+$Y$. [One forest of compatible turns](../research/boundary050/joins/TURNS.md)
+would then produce $o(m)$ disjoint paths meeting linearly many
+factor cycles, contradicting the path bound. Even a positive
+fraction of retained vertices in sublinearly many components after
+deleting all high-degree vertices of $J$ suffices.
+
+The [two-tree obstruction](../research/boundary050/joins/EXCESS.md)
+forces many cycles with at least seven links. The rank test charges
+a heavy vertex for only one selected turn. Try using the **rest**
+of the forced consecutive matching at the same vertex, or exchanging
+the underlying factor subject to [the cut test](../research/boundary050/partial/MERGING.md#a-five-edge-connected-version-with-a-cut-test).
+Three visits can genuinely fail for a fixed outside matching on
+a [six-cycle](../research/boundary049/ports/ASSEMBLY.md#a-genuine-obstruction-to-the-local-claim).
+Also, [saturating every mark](../research/boundary050/joins/ROOT.md)
+can leave separate circuits. These facts preclude the immediate
+connectivity inferences.
+
+The alternative rooted terminal proof now needs at least seven
+marks including the root by [the independent finite check](../research/boundary050/ports/FINITE.md).
+With exactly six triples, focus on [two omitted direct incidences](../research/boundary050/hyper/SIX.md#two-omitted-direct-edges).
+For the metric route it would suffice to contradict the
+[forced diameter jumps](../research/boundary050/length/DIAMETER.md)
+for just one connected exhaustion. Arbitrarily wide passage
+intervals alone give no bound on their starting costs.
+
+A uniform asymptotic bound still leaves small primitive cores,
+the transfer through the other reductions, and graphs with degrees
+above three. No general solution or counterexample has been verified.
+
+
 ## After the minor and routing tests
 
 [Packet 049](../research/boundary049/README.md) starts at
@@ -41,7 +98,7 @@ uses surplus in the sum of cut sizes which can vanish at
 degree four. With at most four marks the [40 explicit trails](../research/boundary049/ports/FOUR.md)
 finish the reduced cases. A failing abstract test alone gives
 no counterexample. Any actual surviving sequence must repeat
-a bounded failing shore with at least four children in linearly
+a bounded failing shore with at least [six children](../research/boundary050/ports/FINITE.md) in linearly
 many disjoint copies, even when we impose any fixed minimum
 child size.
 

@@ -9,6 +9,35 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Routing through the cycles of one spanning factor
+
+Let $Q$ be a finite simple 3-connected cubic graph whose only
+three-edge cuts isolate a vertex. The [Kaiser–Škrekovski
+theorem](research/boundary050/joins/ALL.md) gives a spanning
+collection of disjoint cycles meeting every four-edge cut.
+
+Suppose there is such a collection in which each cycle has at most
+**seven** links to other cycles, and among the cycles with six or
+seven links each connected component of the link multigraph has at
+most one cycle. Then for an absolute non-effective $C$, every region
+of $m>C(1+b)$ sites with $b$ outgoing edges [contains a simple
+dyadic cycle](research/boundary050/joins/SEVEN.md) under any of the
+seven assignments. A quantitative version allows exceptions.
+
+[Simultaneous turns](research/boundary050/joins/TURNS.md) also
+permit arbitrary degrees under a component inequality. [A separate
+finite check](research/boundary050/ports/FINITE.md) proves the
+rooted four-edge routing test through six marks. [Long passage
+intervals](research/boundary050/length/README.md) now hold at
+all six outlet pairs of sufficiently large surviving shores.
+
+[Packet 050](research/boundary050/README.md) separates the written
+proofs from the [Lean statements and checks](verification/research050/README.md)
+about cycles and path packings. [The remaining step](docs/CONTINUATION.md#after-the-four-edge-factor)
+is to force compatible turns or a different contradiction without
+these restrictions.
+
+
 ## Five-edge routing and the four-edge obstruction
 
 Let $Q$ be a 3-connected cubic graph whose three-edge cuts
@@ -24,7 +53,7 @@ $m\to\infty$ and $b=o(m)$ must have disjoint four-edge shores
 of bounded order covering arbitrarily close to all sites.
 Moreover [a bounded shore failing a prescribed routing test](research/boundary049/packing/FAILURE.md)
 must occur in linearly many disjoint copies. Each failure needs
-at least **four children**. The [five-edge routing theorem](research/boundary049/hyper/FIVE.md)
+at least [**six children**](research/boundary050/ports/FINITE.md). The [five-edge routing theorem](research/boundary049/hyper/FIVE.md)
 works with any number of terminals and arbitrary intermediate
 vertices of degree at most three.
 
@@ -950,8 +979,8 @@ two](research/boundary012/parity/MINIMUM.md), deleting any one
 vertex or any two edges still leaves an odd cycle. This last
 minimum is for a stronger problem.
 
-The [current verification record](verification/research049/README.md)
-covers 3,267 declarations in 131 proof modules and 38 independent
+The [current verification record](verification/research050/README.md)
+covers 3,279 declarations in 132 proof modules and 39 independent
 comparisons. It also records the separate graph computations.
 The [remaining problem](docs/CONTINUATION.md#continuation-after-weighted-descent)
 is to force compatible choices or another contradiction even
@@ -1294,6 +1323,7 @@ python3 scripts/verify_comparator.py --target circuit
 python3 scripts/verify_comparator.py --target exterior
 python3 scripts/verify_comparator.py --target shifted
 python3 scripts/verify_comparator.py --target minor
+python3 scripts/verify_comparator.py --target terminal
 ```
 
 For Linux x86-64, `scripts/bootstrap_lean.py` can install the pinned release.
@@ -1303,7 +1333,7 @@ The verification script downloads the required pinned Mathlib cache, builds
 the active project, and audits its declarations for nonstandard axioms.
 Its report and logs are written to `verification/current/`.
 
-The last 38 commands run Lean's sandboxed comparator with the release's bundled
+The last 39 commands run Lean's sandboxed comparator with the release's bundled
 NanoDa and con-ron kernels. On Linux it requires `bubblewrap` and a host that
 supports its namespace isolation. A sandbox setup failure is reported as a
 failed check, never converted to a proof-checking success.
@@ -1406,7 +1436,11 @@ The thirty-eighth pair, `MinorLengthsChallenge.lean` and
 `MinorLengthsSolution.lean`, checks five theorems on lifting
 minor routes with exact lengths, including the route predicate
 and the definition of a dyadic cycle.
-The proof audit excludes all 38 independent challenges.
+The thirty-ninth pair, `TerminalPackingChallenge.lean` and
+`TerminalPackingSolution.lean`, checks the exact simple cycles,
+disjoint path packing and component bound for even subcubic
+selections, including three definitions.
+The proof audit excludes all 39 independent challenges.
 No proof module imports them. The
 comparator checks the selected statement and concrete definitions, with
 no definition holes.
@@ -1416,6 +1450,7 @@ no definition holes.
 ```sh
 python3 evidence/verify_preservation.py
 python3 -I research/boundary049/ports/verify_four.py
+python3 -I research/boundary050/ports/verify.py
 python3 evidence/replay_boundary004.py
 python3 evidence/replay_boundary005.py
 python3 evidence/replay_boundary005.py --full
