@@ -105,7 +105,10 @@ and `B` to `8,...,15`. Every core vertex has degree five, and the roots
 have degree eight. Replace each quotient vertex by a cycle of order equal
 to its incident link count, assigning the link incidences injectively.
 The resulting graph `Q` has **96 vertices**, is cubic and has verified
-vertex connectivity three.
+vertex connectivity three and **no nontrivial three-edge cut**.
+The bridge-after-two-deletions audit exhaustively finds exactly 96
+three-edge cuts, all isolating a single vertex. This is therefore an
+explicit **primitive** cubic example.
 
 `multi_root_lemma.py` constructs the two spanning trees, makes the parity
 correction, checks connectedness and all degrees, explores the possible
