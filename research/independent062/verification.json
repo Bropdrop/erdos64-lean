@@ -1,0 +1,118 @@
+{
+  "local_stars_checked": 1008,
+  "counts": {
+    "(5, 5, 5)": {
+      "checked": 168,
+      "C4_C8_C16_forced": 168,
+      "survivors": 0
+    },
+    "(5, 5, 7)": {
+      "checked": 168,
+      "C4_C8_C16_forced": 161,
+      "survivors": 7
+    },
+    "(5, 7, 5)": {
+      "checked": 168,
+      "C4_C8_C16_forced": 161,
+      "survivors": 7
+    },
+    "(5, 7, 7)": {
+      "checked": 168,
+      "C4_C8_C16_forced": 168,
+      "survivors": 0
+    },
+    "(7, 5, 5)": {
+      "checked": 84,
+      "C4_C8_C16_forced": 84,
+      "survivors": 0
+    },
+    "(7, 5, 7)": {
+      "checked": 84,
+      "C4_C8_C16_forced": 84,
+      "survivors": 0
+    },
+    "(7, 7, 5)": {
+      "checked": 84,
+      "C4_C8_C16_forced": 84,
+      "survivors": 0
+    },
+    "(7, 7, 7)": {
+      "checked": 84,
+      "C4_C8_C16_forced": 84,
+      "survivors": 0
+    }
+  },
+  "dyadic_free_3_2_2_stars": 14,
+  "exceptional_center_dihedral_orbits": 1,
+  "exceptional_central_patterns": 7,
+  "single_leaf_to_leaf_link_tests": 434,
+  "single_leaf_to_leaf_dyadic_lengths": {
+    "8": 260,
+    "16": 174
+  },
+  "canonical_negative_control": {
+    "types": [
+      5,
+      5,
+      7
+    ],
+    "central_contacts": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "links": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    ],
+    "ring_offsets": [
+      7,
+      12,
+      17
+    ],
+    "total_sites": 24
+  },
+  "scope": "Chordless central C7, exactly three distinct factor neighbors, C5/C7 leaf rings. Local graph only; not a counterexample to Erdos #64."
+}
