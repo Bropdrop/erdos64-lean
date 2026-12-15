@@ -1,0 +1,3132 @@
+{
+  "status": "PASS",
+  "scope": "Exact checks on 10 certified B12 representatives and 25 explicit control graphs, not an enumeration of all graphs.",
+  "representatives_sha256": "fc620de73c289ec5558c5546a2273e9f8f5323771a4db27e6b9ac4fd46511865",
+  "script_sha256": "9dca219ff548965ba4eba88a3d706c20b68753c8929aa28099ef87b8d706bf4e",
+  "graph_count": 35,
+  "summary": {
+    "gap3_e0": 3495,
+    "gap3_strict": 9672,
+    "gap5_e0": 3197,
+    "gap5_strict": 8780,
+    "general_e0": 4256,
+    "general_e1": 458,
+    "general_e_ge2": 10841
+  },
+  "strictness_negative_controls": [
+    {
+      "graph": "path_2",
+      "terminals": [
+        0,
+        2,
+        1
+      ],
+      "excess": 0,
+      "incorrect_strict_general_slack": -3,
+      "incorrect_strict_gap3_slack": -2,
+      "incorrect_strict_gap5_slack": -5
+    },
+    {
+      "graph": "path_3",
+      "terminals": [
+        0,
+        3,
+        1
+      ],
+      "excess": 0,
+      "incorrect_strict_general_slack": -3,
+      "incorrect_strict_gap3_slack": -2,
+      "incorrect_strict_gap5_slack": -5
+    },
+    {
+      "graph": "path_5",
+      "terminals": [
+        0,
+        5,
+        1
+      ],
+      "excess": 0,
+      "incorrect_strict_general_slack": -3,
+      "incorrect_strict_gap3_slack": -2,
+      "incorrect_strict_gap5_slack": -5
+    },
+    {
+      "graph": "path_8",
+      "terminals": [
+        0,
+        8,
+        1
+      ],
+      "excess": 0,
+      "incorrect_strict_general_slack": -3,
+      "incorrect_strict_gap3_slack": -2,
+      "incorrect_strict_gap5_slack": -5
+    },
+    {
+      "graph": "path_12",
+      "terminals": [
+        0,
+        12,
+        1
+      ],
+      "excess": 0,
+      "incorrect_strict_general_slack": -3,
+      "incorrect_strict_gap3_slack": -2,
+      "incorrect_strict_gap5_slack": -5
+    },
+    {
+      "graph": "path_20",
+      "terminals": [
+        0,
+        20,
+        1
+      ],
+      "excess": 0,
+      "incorrect_strict_general_slack": -3,
+      "incorrect_strict_gap3_slack": -2,
+      "incorrect_strict_gap5_slack": -5
+    }
+  ],
+  "records": [
+    {
+      "id": "B12-01",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 8,
+        "general_e0": 6,
+        "general_e1": 12,
+        "general_e_ge2": 42
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 17,
+          "terminals": [
+            0,
+            2,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            1,
+            3
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 4
+        }
+      }
+    },
+    {
+      "id": "B12-02",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 12,
+        "general_e0": 8,
+        "general_e1": 6,
+        "general_e_ge2": 46
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            0,
+            4,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            3
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            0,
+            4,
+            2
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 17,
+          "terminals": [
+            0,
+            4,
+            3
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 9,
+          "terminals": [
+            4,
+            5,
+            0
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            4,
+            3
+          ],
+          "excess": 5
+        }
+      }
+    },
+    {
+      "id": "B12-03",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 8,
+        "general_e0": 5,
+        "general_e1": 9,
+        "general_e_ge2": 46
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            0,
+            3,
+            2
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            2
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 17,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            2,
+            5,
+            0
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 4
+        }
+      }
+    },
+    {
+      "id": "B12-04",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 8,
+        "general_e0": 4,
+        "general_e1": 12,
+        "general_e_ge2": 44
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 17,
+          "terminals": [
+            0,
+            5,
+            4
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            3,
+            5,
+            0
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            4,
+            4
+          ],
+          "excess": 7
+        }
+      }
+    },
+    {
+      "id": "B12-05",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "general_e0": 8,
+        "general_e1": 6,
+        "general_e_ge2": 46
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            2,
+            4,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            3
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            2,
+            4,
+            0
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 10,
+          "terminals": [
+            2,
+            3,
+            0
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "B12-06",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 4,
+        "general_e0": 4,
+        "general_e1": 6,
+        "general_e_ge2": 50
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            2,
+            4,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            3
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            2,
+            4,
+            0
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            2
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 17,
+          "terminals": [
+            2,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            4,
+            5,
+            0
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 4
+        }
+      }
+    },
+    {
+      "id": "B12-07",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 12,
+        "general_e0": 8,
+        "general_e1": 10,
+        "general_e_ge2": 42
+      },
+      "minimum_slack_witnesses": {
+        "general_e1": {
+          "slack": 7,
+          "terminals": [
+            3,
+            5,
+            0
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 1
+        },
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            0,
+            1,
+            3
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 10,
+          "terminals": [
+            3,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            1,
+            5,
+            0
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            4,
+            4
+          ],
+          "excess": 7
+        }
+      }
+    },
+    {
+      "id": "B12-08",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_strict": 8,
+        "general_e0": 5,
+        "general_e1": 10,
+        "general_e_ge2": 45
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            2,
+            3,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            3
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 17,
+          "terminals": [
+            2,
+            3,
+            0
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 14,
+          "terminals": [
+            2,
+            3,
+            4
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 1
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            2,
+            5,
+            0
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 4
+        }
+      }
+    },
+    {
+      "id": "B12-09",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "general_e0": 5,
+        "general_e1": 11,
+        "general_e_ge2": 44
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 13,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 7,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 1
+        },
+        "general_e0": {
+          "slack": 10,
+          "terminals": [
+            0,
+            5,
+            3
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "B12-10",
+      "kind": "certified_B12",
+      "n": 12,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "general_e1": 6,
+        "general_e_ge2": 54
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 20,
+          "terminals": [
+            0,
+            3,
+            2
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            2,
+            3
+          ],
+          "excess": 2
+        },
+        "general_e1": {
+          "slack": 21,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "path_2",
+      "kind": "path",
+      "n": 3,
+      "deficit": 5,
+      "terminal_count": 3,
+      "counts": {
+        "gap3_e0": 1,
+        "gap3_strict": 2,
+        "gap5_e0": 1,
+        "gap5_strict": 2,
+        "general_e0": 1,
+        "general_e_ge2": 2
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            1,
+            1
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            1,
+            1
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            1,
+            1
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "path_3",
+      "kind": "path",
+      "n": 4,
+      "deficit": 6,
+      "terminal_count": 4,
+      "counts": {
+        "gap3_e0": 4,
+        "gap3_strict": 8,
+        "gap5_e0": 4,
+        "gap5_strict": 8,
+        "general_e0": 4,
+        "general_e_ge2": 8
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "path_5",
+      "kind": "path",
+      "n": 6,
+      "deficit": 8,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_e0": 20,
+        "gap3_strict": 40,
+        "gap5_e0": 20,
+        "gap5_strict": 40,
+        "general_e0": 20,
+        "general_e_ge2": 40
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "path_8",
+      "kind": "path",
+      "n": 9,
+      "deficit": 11,
+      "terminal_count": 9,
+      "counts": {
+        "gap3_e0": 84,
+        "gap3_strict": 168,
+        "gap5_e0": 84,
+        "gap5_strict": 168,
+        "general_e0": 84,
+        "general_e_ge2": 168
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            0,
+            7,
+            8
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            8,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            0,
+            7,
+            8
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            8,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            0,
+            7,
+            8
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            8,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "path_12",
+      "kind": "path",
+      "n": 13,
+      "deficit": 15,
+      "terminal_count": 13,
+      "counts": {
+        "gap3_e0": 286,
+        "gap3_strict": 572,
+        "gap5_e0": 286,
+        "gap5_strict": 572,
+        "general_e0": 286,
+        "general_e_ge2": 572
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            0,
+            11,
+            12
+          ],
+          "pair_distance": 11,
+          "other_distances": [
+            12,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            0,
+            11,
+            12
+          ],
+          "pair_distance": 11,
+          "other_distances": [
+            12,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            0,
+            11,
+            12
+          ],
+          "pair_distance": 11,
+          "other_distances": [
+            12,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            12,
+            1
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            1,
+            11
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            12,
+            1
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            1,
+            11
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            12,
+            1
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            1,
+            11
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "path_20",
+      "kind": "path",
+      "n": 21,
+      "deficit": 23,
+      "terminal_count": 21,
+      "counts": {
+        "gap3_e0": 1330,
+        "gap3_strict": 2660,
+        "gap5_e0": 1330,
+        "gap5_strict": 2660,
+        "general_e0": 1330,
+        "general_e_ge2": 2660
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            0,
+            19,
+            20
+          ],
+          "pair_distance": 19,
+          "other_distances": [
+            20,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            0,
+            19,
+            20
+          ],
+          "pair_distance": 19,
+          "other_distances": [
+            20,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            0,
+            19,
+            20
+          ],
+          "pair_distance": 19,
+          "other_distances": [
+            20,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            20,
+            1
+          ],
+          "pair_distance": 20,
+          "other_distances": [
+            1,
+            19
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            20,
+            1
+          ],
+          "pair_distance": 20,
+          "other_distances": [
+            1,
+            19
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 0,
+          "terminals": [
+            0,
+            20,
+            1
+          ],
+          "pair_distance": 20,
+          "other_distances": [
+            1,
+            19
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "tripod_1_1_1",
+      "kind": "tripod",
+      "n": 4,
+      "deficit": 6,
+      "terminal_count": 3,
+      "counts": {
+        "gap3_strict": 3,
+        "gap5_strict": 3,
+        "general_e_ge2": 3
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            1,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            1,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            1,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 2
+        }
+      }
+    },
+    {
+      "id": "tripod_1_2_3",
+      "kind": "tripod",
+      "n": 7,
+      "deficit": 9,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_e0": 14,
+        "gap3_strict": 46,
+        "gap5_e0": 14,
+        "gap5_strict": 46,
+        "general_e0": 14,
+        "general_e_ge2": 46
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            3,
+            6,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            3,
+            4
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            3,
+            6,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            3,
+            4
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            3,
+            6,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            3,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 7,
+          "terminals": [
+            3,
+            6,
+            2
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 3,
+          "terminals": [
+            3,
+            6,
+            2
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 7,
+          "terminals": [
+            3,
+            6,
+            2
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "tripod_1_6_6",
+      "kind": "tripod",
+      "n": 14,
+      "deficit": 16,
+      "terminal_count": 13,
+      "counts": {
+        "gap3_e0": 250,
+        "gap3_strict": 608,
+        "gap5_e0": 250,
+        "gap5_strict": 608,
+        "general_e0": 250,
+        "general_e_ge2": 608
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            7,
+            13,
+            1
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            7,
+            7
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            7,
+            13,
+            1
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            7,
+            7
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            7,
+            13,
+            1
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            7,
+            7
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 7,
+          "terminals": [
+            7,
+            13,
+            2
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            5,
+            7
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 3,
+          "terminals": [
+            7,
+            13,
+            2
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            5,
+            7
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 7,
+          "terminals": [
+            7,
+            13,
+            2
+          ],
+          "pair_distance": 12,
+          "other_distances": [
+            5,
+            7
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "tripod_2_3_4",
+      "kind": "tripod",
+      "n": 10,
+      "deficit": 12,
+      "terminal_count": 9,
+      "counts": {
+        "gap3_e0": 60,
+        "gap3_strict": 192,
+        "gap5_e0": 60,
+        "gap5_strict": 192,
+        "general_e0": 60,
+        "general_e_ge2": 192
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 10,
+          "terminals": [
+            5,
+            9,
+            1
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            4,
+            5
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 4,
+          "terminals": [
+            5,
+            9,
+            1
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            4,
+            5
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 9,
+          "terminals": [
+            5,
+            9,
+            1
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            4,
+            5
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 14,
+          "terminals": [
+            5,
+            9,
+            3
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            2,
+            5
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 6,
+          "terminals": [
+            5,
+            9,
+            3
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            2,
+            5
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 14,
+          "terminals": [
+            5,
+            9,
+            3
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            2,
+            5
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "tripod_3_3_4",
+      "kind": "tripod",
+      "n": 11,
+      "deficit": 13,
+      "terminal_count": 10,
+      "counts": {
+        "gap3_e0": 84,
+        "gap3_strict": 276,
+        "gap5_e0": 84,
+        "gap5_strict": 276,
+        "general_e0": 84,
+        "general_e_ge2": 276
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 17,
+          "terminals": [
+            3,
+            10,
+            4
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            4,
+            5
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 7,
+          "terminals": [
+            3,
+            10,
+            4
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            4,
+            5
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 16,
+          "terminals": [
+            3,
+            10,
+            4
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            4,
+            5
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 21,
+          "terminals": [
+            3,
+            10,
+            1
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            2,
+            5
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 9,
+          "terminals": [
+            3,
+            10,
+            1
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            2,
+            5
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 21,
+          "terminals": [
+            3,
+            10,
+            1
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            2,
+            5
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "tripod_1_7_7",
+      "kind": "tripod",
+      "n": 16,
+      "deficit": 18,
+      "terminal_count": 15,
+      "counts": {
+        "gap3_e0": 406,
+        "gap3_strict": 959,
+        "gap5_e0": 406,
+        "gap5_strict": 959,
+        "general_e0": 406,
+        "general_e_ge2": 959
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 3,
+          "terminals": [
+            8,
+            15,
+            1
+          ],
+          "pair_distance": 14,
+          "other_distances": [
+            8,
+            8
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 1,
+          "terminals": [
+            8,
+            15,
+            1
+          ],
+          "pair_distance": 14,
+          "other_distances": [
+            8,
+            8
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 2,
+          "terminals": [
+            8,
+            15,
+            1
+          ],
+          "pair_distance": 14,
+          "other_distances": [
+            8,
+            8
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 7,
+          "terminals": [
+            8,
+            15,
+            2
+          ],
+          "pair_distance": 14,
+          "other_distances": [
+            6,
+            8
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 3,
+          "terminals": [
+            8,
+            15,
+            2
+          ],
+          "pair_distance": 14,
+          "other_distances": [
+            6,
+            8
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 7,
+          "terminals": [
+            8,
+            15,
+            2
+          ],
+          "pair_distance": 14,
+          "other_distances": [
+            6,
+            8
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "cycle_5",
+      "kind": "cycle",
+      "n": 5,
+      "deficit": 5,
+      "terminal_count": 5,
+      "counts": {
+        "general_e0": 5,
+        "general_e1": 10,
+        "general_e_ge2": 15
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 9,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 6,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            1,
+            1
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 3,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "cycle_6",
+      "kind": "cycle",
+      "n": 6,
+      "deficit": 6,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_e0": 12,
+        "gap3_strict": 24,
+        "gap5_e0": 12,
+        "general_e0": 18,
+        "general_e_ge2": 42
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 9,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 6,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 6,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 2,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 4,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "cycle_7",
+      "kind": "cycle",
+      "n": 7,
+      "deficit": 7,
+      "terminal_count": 7,
+      "counts": {
+        "gap3_strict": 35,
+        "general_e0": 21,
+        "general_e1": 21,
+        "general_e_ge2": 63
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 16,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 9,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 13,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 10,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "cycle_9",
+      "kind": "cycle",
+      "n": 9,
+      "deficit": 9,
+      "terminal_count": 9,
+      "counts": {
+        "gap3_e0": 9,
+        "gap3_strict": 117,
+        "gap5_strict": 63,
+        "general_e0": 54,
+        "general_e1": 36,
+        "general_e_ge2": 162
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 23,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 34,
+          "terminals": [
+            0,
+            1,
+            2
+          ],
+          "pair_distance": 1,
+          "other_distances": [
+            2,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 20,
+          "terminals": [
+            0,
+            4,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            1,
+            3
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 14,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            1,
+            1
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 17,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "cycle_10",
+      "kind": "cycle",
+      "n": 10,
+      "deficit": 10,
+      "terminal_count": 10,
+      "counts": {
+        "gap3_e0": 70,
+        "gap3_strict": 210,
+        "gap5_e0": 50,
+        "gap5_strict": 150,
+        "general_e0": 100,
+        "general_e_ge2": 260
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 23,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 34,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 20,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 8,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 18,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "cycle_11",
+      "kind": "cycle",
+      "n": 11,
+      "deficit": 11,
+      "terminal_count": 11,
+      "counts": {
+        "gap3_e0": 33,
+        "gap3_strict": 264,
+        "gap5_e0": 11,
+        "gap5_strict": 187,
+        "general_e0": 110,
+        "general_e1": 55,
+        "general_e_ge2": 330
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 30,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 15,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 41,
+          "terminals": [
+            0,
+            2,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            3,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 27,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 17,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 46,
+          "terminals": [
+            0,
+            2,
+            1
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            1,
+            1
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 24,
+          "terminals": [
+            0,
+            5,
+            6
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "cycle_12",
+      "kind": "cycle",
+      "n": 12,
+      "deficit": 12,
+      "terminal_count": 12,
+      "counts": {
+        "gap3_e0": 132,
+        "gap3_strict": 408,
+        "gap5_e0": 96,
+        "gap5_strict": 324,
+        "general_e0": 180,
+        "general_e_ge2": 480
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 30,
+          "terminals": [
+            0,
+            5,
+            6
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            6,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 15,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 41,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 27,
+          "terminals": [
+            0,
+            6,
+            1
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            1,
+            5
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 11,
+          "terminals": [
+            0,
+            6,
+            1
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            1,
+            5
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 25,
+          "terminals": [
+            0,
+            6,
+            1
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            1,
+            5
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "cycle_13",
+      "kind": "cycle",
+      "n": 13,
+      "deficit": 13,
+      "terminal_count": 13,
+      "counts": {
+        "gap3_e0": 78,
+        "gap3_strict": 494,
+        "gap5_e0": 39,
+        "gap5_strict": 390,
+        "general_e0": 195,
+        "general_e1": 78,
+        "general_e_ge2": 585
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 37,
+          "terminals": [
+            0,
+            5,
+            6
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            6,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 18,
+          "terminals": [
+            0,
+            4,
+            5
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            5,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 48,
+          "terminals": [
+            0,
+            3,
+            4
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            4,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 34,
+          "terminals": [
+            0,
+            6,
+            1
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            1,
+            5
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 20,
+          "terminals": [
+            0,
+            4,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            1,
+            3
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 53,
+          "terminals": [
+            0,
+            3,
+            1
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            1,
+            2
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 31,
+          "terminals": [
+            0,
+            6,
+            7
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            6,
+            1
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "cycle_16",
+      "kind": "cycle",
+      "n": 16,
+      "deficit": 16,
+      "terminal_count": 16,
+      "counts": {
+        "gap3_e0": 352,
+        "gap3_strict": 1104,
+        "gap5_e0": 272,
+        "gap5_strict": 960,
+        "general_e0": 448,
+        "general_e_ge2": 1232
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 44,
+          "terminals": [
+            0,
+            7,
+            8
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            8,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 21,
+          "terminals": [
+            0,
+            6,
+            7
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            7,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 55,
+          "terminals": [
+            0,
+            5,
+            6
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            6,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 41,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 17,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 39,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "cycle_17",
+      "kind": "cycle",
+      "n": 17,
+      "deficit": 17,
+      "terminal_count": 17,
+      "counts": {
+        "gap3_e0": 255,
+        "gap3_strict": 1275,
+        "gap5_e0": 170,
+        "gap5_strict": 1105,
+        "general_e0": 476,
+        "general_e1": 136,
+        "general_e_ge2": 1428
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 51,
+          "terminals": [
+            0,
+            7,
+            8
+          ],
+          "pair_distance": 7,
+          "other_distances": [
+            8,
+            1
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 24,
+          "terminals": [
+            0,
+            6,
+            7
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            7,
+            1
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 62,
+          "terminals": [
+            0,
+            5,
+            6
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            6,
+            1
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 48,
+          "terminals": [
+            0,
+            8,
+            1
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            1,
+            7
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 26,
+          "terminals": [
+            0,
+            6,
+            1
+          ],
+          "pair_distance": 6,
+          "other_distances": [
+            1,
+            5
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 67,
+          "terminals": [
+            0,
+            5,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            4
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 45,
+          "terminals": [
+            0,
+            8,
+            9
+          ],
+          "pair_distance": 8,
+          "other_distances": [
+            8,
+            1
+          ],
+          "excess": 1
+        }
+      }
+    },
+    {
+      "id": "pendant_cycle_5",
+      "kind": "pendant_cycle",
+      "n": 7,
+      "deficit": 7,
+      "terminal_count": 5,
+      "counts": {
+        "general_e0": 3,
+        "general_e1": 6,
+        "general_e_ge2": 21
+      },
+      "minimum_slack_witnesses": {
+        "general_e1": {
+          "slack": 3,
+          "terminals": [
+            5,
+            6,
+            3
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            3,
+            2
+          ],
+          "excess": 1
+        },
+        "general_e_ge2": {
+          "slack": 9,
+          "terminals": [
+            3,
+            5,
+            6
+          ],
+          "pair_distance": 3,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 3
+        },
+        "general_e0": {
+          "slack": 6,
+          "terminals": [
+            5,
+            6,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 0
+        }
+      }
+    },
+    {
+      "id": "pendant_cycle_6",
+      "kind": "pendant_cycle",
+      "n": 8,
+      "deficit": 8,
+      "terminal_count": 6,
+      "counts": {
+        "gap3_e0": 8,
+        "gap3_strict": 28,
+        "gap5_e0": 8,
+        "gap5_strict": 4,
+        "general_e0": 12,
+        "general_e_ge2": 48
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 9,
+          "terminals": [
+            3,
+            6,
+            7
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 13,
+          "terminals": [
+            3,
+            6,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 0
+        },
+        "gap3_e0": {
+          "slack": 5,
+          "terminals": [
+            3,
+            6,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 0
+        },
+        "gap5_e0": {
+          "slack": 11,
+          "terminals": [
+            3,
+            6,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 0
+        },
+        "gap3_strict": {
+          "slack": 3,
+          "terminals": [
+            3,
+            6,
+            7
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        },
+        "gap5_strict": {
+          "slack": 6,
+          "terminals": [
+            3,
+            6,
+            7
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 2
+        }
+      }
+    },
+    {
+      "id": "pendant_cycle_9",
+      "kind": "pendant_cycle",
+      "n": 11,
+      "deficit": 11,
+      "terminal_count": 9,
+      "counts": {
+        "gap3_e0": 7,
+        "gap3_strict": 119,
+        "gap5_strict": 63,
+        "general_e0": 42,
+        "general_e1": 28,
+        "general_e_ge2": 182
+      },
+      "minimum_slack_witnesses": {
+        "general_e_ge2": {
+          "slack": 23,
+          "terminals": [
+            4,
+            9,
+            10
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            3,
+            4
+          ],
+          "excess": 2
+        },
+        "gap3_strict": {
+          "slack": 12,
+          "terminals": [
+            9,
+            10,
+            3
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            4,
+            2
+          ],
+          "excess": 2
+        },
+        "general_e0": {
+          "slack": 27,
+          "terminals": [
+            4,
+            9,
+            1
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            3,
+            2
+          ],
+          "excess": 0
+        },
+        "general_e1": {
+          "slack": 24,
+          "terminals": [
+            4,
+            9,
+            5
+          ],
+          "pair_distance": 5,
+          "other_distances": [
+            1,
+            5
+          ],
+          "excess": 1
+        },
+        "gap5_strict": {
+          "slack": 41,
+          "terminals": [
+            1,
+            9,
+            3
+          ],
+          "pair_distance": 2,
+          "other_distances": [
+            2,
+            4
+          ],
+          "excess": 4
+        },
+        "gap3_e0": {
+          "slack": 14,
+          "terminals": [
+            9,
+            10,
+            1
+          ],
+          "pair_distance": 4,
+          "other_distances": [
+            2,
+            2
+          ],
+          "excess": 0
+        }
+      }
+    }
+  ]
+}

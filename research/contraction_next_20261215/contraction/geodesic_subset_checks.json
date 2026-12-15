@@ -1,0 +1,1485 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite controls and theorem-mechanism checks; no minimum-degree-three counterexample and no unrestricted proof.",
+  "source_sha256": "0022c642a9300aa257d12b418f8c579a21b0ada83bd99ca8ee8496406e7ee385",
+  "sharp_c5_chain_controls": [
+    {
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "path_edges": 2,
+      "cycle_count": 3,
+      "cycle_lengths": [
+        5,
+        9,
+        10
+      ],
+      "nonempty_subsets": 3,
+      "exact_covered_subsets": 3,
+      "raw_covered_subsets": 3,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 2,
+      "cycle_subset_comparisons": 9,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 9,
+      "order": 11,
+      "size": 12,
+      "power": 8,
+      "deficit": 9,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ]
+    },
+    {
+      "path": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "path_edges": 3,
+      "cycle_count": 6,
+      "cycle_lengths": [
+        5,
+        17,
+        18,
+        19
+      ],
+      "nonempty_subsets": 7,
+      "exact_covered_subsets": 7,
+      "raw_covered_subsets": 7,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 3,
+      "cycle_subset_comparisons": 42,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 18,
+      "order": 21,
+      "size": 23,
+      "power": 16,
+      "deficit": 17,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          20
+        ]
+      ]
+    },
+    {
+      "path": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "path_edges": 4,
+      "cycle_count": 11,
+      "cycle_lengths": [
+        5,
+        17,
+        18,
+        19,
+        20
+      ],
+      "nonempty_subsets": 15,
+      "exact_covered_subsets": 15,
+      "raw_covered_subsets": 15,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 4,
+      "cycle_subset_comparisons": 165,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 33,
+      "order": 23,
+      "size": 26,
+      "power": 16,
+      "deficit": 17,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          21,
+          22
+        ]
+      ]
+    },
+    {
+      "path": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "path_edges": 5,
+      "cycle_count": 20,
+      "cycle_lengths": [
+        5,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "nonempty_subsets": 31,
+      "exact_covered_subsets": 31,
+      "raw_covered_subsets": 31,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 5,
+      "cycle_subset_comparisons": 620,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 60,
+      "order": 41,
+      "size": 45,
+      "power": 32,
+      "deficit": 33,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          26
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          40
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          40
+        ]
+      ]
+    },
+    {
+      "path": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "path_edges": 6,
+      "cycle_count": 37,
+      "cycle_lengths": [
+        5,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "nonempty_subsets": 63,
+      "exact_covered_subsets": 63,
+      "raw_covered_subsets": 63,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 6,
+      "cycle_subset_comparisons": 2331,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 111,
+      "order": 43,
+      "size": 48,
+      "power": 32,
+      "deficit": 33,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          28
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          42
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          18,
+          22
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          23,
+          27
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          27,
+          30
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          33,
+          34
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          41,
+          42
+        ]
+      ]
+    },
+    {
+      "path": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "path_edges": 7,
+      "cycle_count": 70,
+      "cycle_lengths": [
+        5,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "nonempty_subsets": 127,
+      "exact_covered_subsets": 127,
+      "raw_covered_subsets": 127,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 7,
+      "cycle_subset_comparisons": 8890,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 210,
+      "order": 45,
+      "size": 51,
+      "power": 32,
+      "deficit": 33,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          38
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          34
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          44
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          24,
+          28
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          33,
+          36
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          34,
+          37
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          43,
+          44
+        ]
+      ]
+    },
+    {
+      "path": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "path_edges": 8,
+      "cycle_count": 135,
+      "cycle_lengths": [
+        5,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "nonempty_subsets": 255,
+      "exact_covered_subsets": 255,
+      "raw_covered_subsets": 255,
+      "exact_missing_subsets": [],
+      "valid_signature_count": 8,
+      "cycle_subset_comparisons": 34425,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 405,
+      "order": 47,
+      "size": 54,
+      "power": 32,
+      "deficit": 33,
+      "two_connected": true,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          44
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          40
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          46
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          25,
+          29
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          29,
+          32
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          34,
+          36
+        ],
+        [
+          34,
+          37
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          35,
+          38
+        ],
+        [
+          35,
+          39
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          39,
+          42
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          45,
+          46
+        ]
+      ]
+    }
+  ],
+  "nontrivial_path_gap_controls": [
+    {
+      "path": [
+        3,
+        5,
+        4
+      ],
+      "path_edges": 2,
+      "cycle_count": 3,
+      "cycle_lengths": [
+        5,
+        17,
+        18
+      ],
+      "nonempty_subsets": 3,
+      "exact_covered_subsets": 2,
+      "raw_covered_subsets": 2,
+      "exact_missing_subsets": [
+        3
+      ],
+      "valid_signature_count": 1,
+      "cycle_subset_comparisons": 9,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 9,
+      "source_chain_d": 2,
+      "power": 16
+    },
+    {
+      "path": [
+        4,
+        6,
+        5,
+        9,
+        11,
+        10
+      ],
+      "path_edges": 5,
+      "cycle_count": 6,
+      "cycle_lengths": [
+        5,
+        33,
+        34,
+        35
+      ],
+      "nonempty_subsets": 31,
+      "exact_covered_subsets": 27,
+      "raw_covered_subsets": 28,
+      "exact_missing_subsets": [
+        7,
+        27,
+        28,
+        31
+      ],
+      "valid_signature_count": 5,
+      "cycle_subset_comparisons": 186,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 18,
+      "source_chain_d": 3,
+      "power": 32
+    },
+    {
+      "path": [
+        5,
+        7,
+        6,
+        10,
+        12,
+        11,
+        15,
+        17,
+        16
+      ],
+      "path_edges": 8,
+      "cycle_count": 11,
+      "cycle_lengths": [
+        5,
+        33,
+        34,
+        35,
+        36
+      ],
+      "nonempty_subsets": 255,
+      "exact_covered_subsets": 236,
+      "raw_covered_subsets": 250,
+      "exact_missing_subsets": [
+        27,
+        31,
+        39,
+        59,
+        60,
+        63,
+        195,
+        199,
+        216,
+        219,
+        220,
+        223,
+        227,
+        228,
+        231,
+        248,
+        251,
+        252,
+        255
+      ],
+      "valid_signature_count": 10,
+      "cycle_subset_comparisons": 2805,
+      "quotient_cycle_enumeration": true,
+      "weighted_signature_checks": 33,
+      "source_chain_d": 4,
+      "power": 32
+    }
+  ],
+  "theta_compatibility_control": {
+    "path": [
+      2,
+      0,
+      1
+    ],
+    "path_edges": 2,
+    "cycle_count": 3,
+    "cycle_lengths": [
+      5,
+      6,
+      9
+    ],
+    "nonempty_subsets": 3,
+    "exact_covered_subsets": 2,
+    "raw_covered_subsets": 3,
+    "exact_missing_subsets": [
+      3
+    ],
+    "valid_signature_count": 2,
+    "cycle_subset_comparisons": 9,
+    "quotient_cycle_enumeration": true,
+    "weighted_signature_checks": 9,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "degree_counts": {
+      "3": 2,
+      "2": 7
+    },
+    "full_contraction_cycle_lengths": [
+      3,
+      5
+    ],
+    "branched_isometric_star_subsets_checked": 7
+  },
+  "summary": {
+    "sharp_chain_examples": 7,
+    "sharp_chain_nonempty_subsets": 501,
+    "additional_gap_subsets": 289,
+    "theta_subsets": 3,
+    "branched_star_subsets": 7,
+    "cycle_subset_comparisons": 49491,
+    "weighted_signature_checks": 915
+  }
+}

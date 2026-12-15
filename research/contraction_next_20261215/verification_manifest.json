@@ -1,0 +1,332 @@
+{
+  "packet": "contraction_next_20261215",
+  "date_local": "2026-12-15",
+  "timezone": "America/Halifax",
+  "repository": "Bropdrop/erdos64-lean",
+  "branch": "research/geodesic-subsets-terminal-excess",
+  "parent_commit": "165ef1f1e3543958fa788124c3afb914328c7195",
+  "base_tree": "0851ec9989aee0add15e8f2b0bb1bf934da31e12",
+  "status": "written proofs, independent agent review, exact supporting checks; unrestricted conjecture unresolved",
+  "lean_formalized": false,
+  "externally_peer_reviewed": false,
+  "main_modified": false,
+  "review": "research/contraction_next_20261215/review/REVIEW.md",
+  "files": [
+    {
+      "path": "research/contraction_next_20261215/README.md",
+      "bytes": 16873,
+      "sha256": "b073b25358dd00fc31a5d99044e32ddf64b43193627240b4e0346bdf2ab0b7ff",
+      "git_blob_sha1": "66b69744b59e92e0809255f7e3dbd089129e72a9"
+    },
+    {
+      "path": "research/contraction_next_20261215/contraction/GEODESIC_SUBSETS.md",
+      "bytes": 16743,
+      "sha256": "35a195ab3fe1b988aa4b761489364224e7ae496e23151b9a217247a482071432",
+      "git_blob_sha1": "50a17d50f4f3773f72a2e8b0dcdd7e680c870e49"
+    },
+    {
+      "path": "research/contraction_next_20261215/contraction/geodesic_subset_checks.json",
+      "bytes": 20603,
+      "sha256": "95ed6517761a8f189431008f81130cec6145f24b1a67c23f0a684ce8a67974dc",
+      "git_blob_sha1": "405e1848942149b0c24ab65797cc415024f47431"
+    },
+    {
+      "path": "research/contraction_next_20261215/contraction/verify_geodesic_subsets.py",
+      "bytes": 13439,
+      "sha256": "0022c642a9300aa257d12b418f8c579a21b0ada83bd99ca8ee8496406e7ee385",
+      "git_blob_sha1": "8a071adbf4ebf1ffee2b7351ee1c2ca04d6e3b35"
+    },
+    {
+      "path": "research/contraction_next_20261215/neighbors/HOMOGENEOUS_GAP.md",
+      "bytes": 12091,
+      "sha256": "77201980ce31266b349fb973d9a5e12ac7f1cd00b1f91453d7e1cb1b5a68fe47",
+      "git_blob_sha1": "705faf0b1ae7a8277335c61dff30d9f616afb314"
+    },
+    {
+      "path": "research/contraction_next_20261215/neighbors/check_homogeneous_gap.json",
+      "bytes": 247086,
+      "sha256": "e74b493eaee2191d91377813f4d107ae9c71fed83bdf77e10d5cc585554f6402",
+      "git_blob_sha1": "a4c409d16ecde4134d8abec2bd43cd9079d6d169"
+    },
+    {
+      "path": "research/contraction_next_20261215/neighbors/check_homogeneous_gap.py",
+      "bytes": 9245,
+      "sha256": "668435219f05d7096bef2e34c79bffce96eaf93a00a83992000a436b2cc6c02a",
+      "git_blob_sha1": "3d1824f233fff662e00dc540c518f52217c0aef6"
+    },
+    {
+      "path": "research/contraction_next_20261215/profiles/combine_profile_bounds.py",
+      "bytes": 2639,
+      "sha256": "11cf4502f404ef3459b2b61360bb85a43130f4b62db1d8c82b5cc5055d8dc835",
+      "git_blob_sha1": "5fd15ab30e8d27e3f28e49eebda25e10e7d79fc4"
+    },
+    {
+      "path": "research/contraction_next_20261215/profiles/combined_profile_bounds.json",
+      "bytes": 207680,
+      "sha256": "92791eec591ca008bc1b3cd98c8f16e8bc1a6f1883904347c122cf8d1c72fc1e",
+      "git_blob_sha1": "b2b86bc1ce4c6ab97d80d0c0fbaed8689f6087b0"
+    },
+    {
+      "path": "research/contraction_next_20261215/profiles/profile_excess.json",
+      "bytes": 316807,
+      "sha256": "5f8b5cb37f6ec58af72f8ba61774d25edde211cf600b49c7335950b26c118092",
+      "git_blob_sha1": "902e603273f136ceba8325e0d2a1c731be74b72d"
+    },
+    {
+      "path": "research/contraction_next_20261215/profiles/profile_excess.py",
+      "bytes": 5119,
+      "sha256": "63d8405c307d7e1f0e44aa609a26f05c542a147c038812c7a2f27b41066d5161",
+      "git_blob_sha1": "99a8a2ad8c4f8ca2c8b56f4744ff87af78ab67a7"
+    },
+    {
+      "path": "research/contraction_next_20261215/review/REVIEW.md",
+      "bytes": 13330,
+      "sha256": "7a596db361f41619b5171d0b2f98e0ba8974ddc7bc350f9ba0d4e385e506f973",
+      "git_blob_sha1": "ab3e1132ec3873f56d4595473fbc844bf233eba4"
+    },
+    {
+      "path": "research/contraction_next_20261215/review/THREE_TERMINAL_EXCESS.md",
+      "bytes": 7878,
+      "sha256": "399332de85708e201bb1681535ee99661142a855b7b6e25eb9b804ae0f2d0b75",
+      "git_blob_sha1": "8970d86be5c06d305de09bf8a153e161c88d6d06"
+    },
+    {
+      "path": "research/contraction_next_20261215/review/excess_checks.json",
+      "bytes": 60455,
+      "sha256": "418fe33b1f0b1ff1ed267f321ab08cd91b0ac47ec85224a741aefb9b4c0aa2b7",
+      "git_blob_sha1": "f5e57016677d51ed7a2ce62e82d018571888f31c"
+    },
+    {
+      "path": "research/contraction_next_20261215/review/excess_checks.py",
+      "bytes": 6889,
+      "sha256": "9dca219ff548965ba4eba88a3d706c20b68753c8929aa28099ef87b8d706bf4e",
+      "git_blob_sha1": "b2deaf76430afd323822f35c3d21c56d68928b9e"
+    },
+    {
+      "path": "research/contraction_next_20261215/review/profile_excess_audit.json",
+      "bytes": 64284,
+      "sha256": "4a1e8c2bf89e3fdac2579e5fa5ea6dcd67c8093d7261e401dec68af65f6cae36",
+      "git_blob_sha1": "073727930241736f56613cc7a6a2bb47f33c0f39"
+    },
+    {
+      "path": "research/contraction_next_20261215/review/profile_excess_audit.py",
+      "bytes": 5576,
+      "sha256": "faba96edfe8674f191345ac246ab719fd7760c17d0d87a83bb16b5a0dac65c8b",
+      "git_blob_sha1": "a16fd47a1e3c3df3b15b309abe07258ecb4d14cc"
+    },
+    {
+      "path": "research/contraction_next_20261215/scaling/VARIABLE_K4.md",
+      "bytes": 3799,
+      "sha256": "bd09644693969078789b2a16ad710487ebf81ebb84730baecf5437272a51ea66",
+      "git_blob_sha1": "bb4c593adf4e56c81945cd449b112440d1b42e3b"
+    },
+    {
+      "path": "research/contraction_next_20261215/scaling/variable_k4.json",
+      "bytes": 7934,
+      "sha256": "ea0d5131d0899a45bb29d0106101a3cb0bd00f5d19a50aa3702eb059ad1342c8",
+      "git_blob_sha1": "6075e04a67e0df73d0267b1277043e15d132823c"
+    },
+    {
+      "path": "research/contraction_next_20261215/scaling/variable_k4.py",
+      "bytes": 4389,
+      "sha256": "6afa6dacf896ec5012162030455cc32c8306f7af60d6688d67938321d4c189f6",
+      "git_blob_sha1": "c7dbcd8b2d64f2ed8472dc7d1e61e88fe38e1af5"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "docs/CONTRACTION.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "d0d6835599a619dd8bde9c6664158515558bd655",
+      "bytes": 8563,
+      "sha256": "3f7867102c5ef0b2a3a508d915f782425400a4750efaf86b39333c04b774b286",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "docs/TERMINAL_SELECTION.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "26d444e1a0aaedfa3c77c46cdf550f9e3b7669ac",
+      "bytes": 10390,
+      "sha256": "007de90431ed059f6cab4d9a76e9df80f387918182f153b8a8597694d2f3b080",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/global_gap_20261215/GLOBAL_REDUCTION.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "ebea2676bd45220c51df4adc181dea8fd1bae03a",
+      "bytes": 21510,
+      "sha256": "f43a3fe305675214be6f5565af28552dd931ca948a8d4f3333fac3fa250e91b3",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/global_gap_20261215/LARGE_CORES.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "15fa5d0031cb650a16c8cb58aa19f8706fdd425c",
+      "bytes": 13932,
+      "sha256": "6dd81f7a9ffd735477bbe53c0b8779a45251562f40e9f6c5ea4640a3030f1e52",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/global_gap_20261215/ADVERSARIAL.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "7ab71c515fc429d04c5fe7bc02afad307278e8f8",
+      "bytes": 21990,
+      "sha256": "24c937ce0629a0bc2b3c8936c12049e2f20680c088ac80b988bce46eedce017a",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/twelve_blocks/FAMILY_EXCLUSIONS.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "f407c2225fafb268a8af3a1c4a0ba10a47d1a8e2",
+      "bytes": 22163,
+      "sha256": "05ed6f39fb38f0a4bb0f870ea8b12c2e023c0f4897559f8526bc4832403ea030",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/twelve_blocks/CLASSIFICATION.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "d05b472a6157f3820063d9915875f2d02c99ce97",
+      "bytes": 8955,
+      "sha256": "8d26e39d82402580b769bc8a031b5f78c06adb3ffaa03d92f4f19ac2f2ef2f80",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/twelve_blocks/FAMILY_APPLICATIONS.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "5e5a29cc15bf5b2d359a20cedd7697aa8cf3e0d6",
+      "bytes": 9333,
+      "sha256": "f45b0f6af7644e365251ee3f8f7f69053760847f9a52a2df6fe5164cb0bf8b0e",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/twelve_blocks/representatives.json",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "32b01ad184abca70cdc052deb68c6b4e777ea6c5",
+      "bytes": 12284,
+      "sha256": "fc620de73c289ec5558c5546a2273e9f8f5323771a4db27e6b9ac4fd46511865",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/steiner_metric/STEINER_METRIC.md",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "f6d7d1eb730c1215d28b20508729b697bd350361",
+      "bytes": 17286,
+      "sha256": "650ac8722b1ae6b7f03b87f2928a81cc78584c9e429252f809fee529b9e8930b",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/independent093/verify.py",
+      "ref": "823da2f2193835fdf6e207f054bb390f5fec6d0f",
+      "git_blob_sha1": "8f1e92e353241342076db09f48da19cddacef010",
+      "bytes": 4117,
+      "sha256": "9cf87b3ce5add1922c24fb13151a4cf7cad2b3831d19c571b3808b1ea2e141b7",
+      "role": "consulted separate branch, not a new proof dependency"
+    },
+    {
+      "path": "research/independent094/verify.py",
+      "ref": "47f7836dd39d43b32930b29c8e504561e4eb59b4",
+      "git_blob_sha1": "7deff3af2e24a3a5f3d5065026f7d76f89302365",
+      "bytes": 10426,
+      "sha256": "0ba5181ca5bcd5edb25309cf0b4490c3180cd927dca37f15b018d6ec45e99cc4",
+      "role": "consulted separate branch, not a new proof dependency"
+    },
+    {
+      "path": "research/independent093/PACKET093.md",
+      "ref": "823da2f2193835fdf6e207f054bb390f5fec6d0f",
+      "git_blob_sha1": "ed1975e5f5d70e6f295d3460df30aa5b449ecadf",
+      "bytes": 8850,
+      "sha256": "75b53809f81ea76b7e842006a456072220fe2160eb4273b0fc6d0e553297e9c2",
+      "role": "consulted separate branch, not a new proof dependency"
+    },
+    {
+      "path": "research/independent094/PACKET094.md",
+      "ref": "47f7836dd39d43b32930b29c8e504561e4eb59b4",
+      "git_blob_sha1": "103e7198baa5a9860eb32b59bc92d42b0692a63f",
+      "bytes": 17701,
+      "sha256": "0d354164b3685a80c07fd1062d9bfb97fce0b403647c2eae39ba9ec96d2ba34e",
+      "role": "consulted separate branch, not a new proof dependency"
+    },
+    {
+      "path": "research/twelve_blocks/family_analysis.json",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "7b01601336526f539032b9c3fd44b2667bf68694",
+      "bytes": 623953,
+      "sha256": "32857ca3ea21d8fb0c62fefee0d0223f7ce31a0b6c250832d92b618bd5e75ee6",
+      "role": "parent proof or checker input"
+    },
+    {
+      "path": "research/global_gap_20261215/profile_bounds.py",
+      "ref": "165ef1f1e3543958fa788124c3afb914328c7195",
+      "git_blob_sha1": "0af90528d470d5d524e824ebb4afe66cb80c2bce",
+      "bytes": 6378,
+      "sha256": "47d5f7b1b94510ebcb6ec3c269d17986ae3238e7fa07be90dc42d38fdd03c5ff",
+      "role": "parent proof or checker input"
+    }
+  ],
+  "replays": [
+    {
+      "command": "python research/contraction_next_20261215/contraction/verify_geodesic_subsets.py",
+      "receipt": "research/contraction_next_20261215/contraction/geodesic_subset_checks.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    },
+    {
+      "command": "python research/contraction_next_20261215/neighbors/check_homogeneous_gap.py",
+      "receipt": "research/contraction_next_20261215/neighbors/check_homogeneous_gap.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    },
+    {
+      "command": "python research/contraction_next_20261215/profiles/profile_excess.py",
+      "receipt": "research/contraction_next_20261215/profiles/profile_excess.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    },
+    {
+      "command": "python research/contraction_next_20261215/review/excess_checks.py",
+      "receipt": "research/contraction_next_20261215/review/excess_checks.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    },
+    {
+      "command": "python research/contraction_next_20261215/review/profile_excess_audit.py",
+      "receipt": "research/contraction_next_20261215/review/profile_excess_audit.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    },
+    {
+      "command": "python research/contraction_next_20261215/profiles/combine_profile_bounds.py",
+      "receipt": "research/contraction_next_20261215/profiles/combined_profile_bounds.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    },
+    {
+      "command": "python research/contraction_next_20261215/scaling/variable_k4.py",
+      "receipt": "research/contraction_next_20261215/scaling/variable_k4.json",
+      "exit_code": 0,
+      "status": "PASS",
+      "replayed_by": "root"
+    }
+  ],
+  "integrity_checks": {
+    "receipt_statuses": 7,
+    "receipt_hash_links": 14,
+    "restored_input_git_blobs": 16,
+    "markdown_relative_links": "PASS"
+  },
+  "scope_notes": [
+    "The local configuration checkers support the written arbitrary-order proofs; they do not enumerate all larger blocks.",
+    "The independently implemented profile audit reproduces 363 parent and 363 excess-only thresholds; the homogeneous composition was separately reviewed.",
+    "The new boundary N+D=36 has minimum Steiner arms (3,4,9); that case remains unresolved.",
+    "The full-subset contraction theorem applies to isometric trees whose edges do not belong to triangles in a globally minimum actual counterexample.",
+    "The sharp single-geodesic control has growing deficit and is not a minimum-degree-three counterexample.",
+    "Packets 093 and 094 were consulted on separate branches and are not copied into this commit.",
+    "The manifest does not hash itself. Git blob integrity verifies it after upload."
+  ]
+}

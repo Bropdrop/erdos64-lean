@@ -1,0 +1,4031 @@
+{
+  "status": "PASS",
+  "scope": "Independent verification of the excess-only arithmetic integration; no graph realization claim.",
+  "source_sha256": "32857ca3ea21d8fb0c62fefee0d0223f7ce31a0b6c250832d92b618bd5e75ee6",
+  "target_sha256": "5f8b5cb37f6ec58af72f8ba61774d25edde211cf600b49c7335950b26c118092",
+  "script_sha256": "faba96edfe8674f191345ac246ab719fd7760c17d0d87a83bb16b5a0dac65c8b",
+  "baseline_thresholds_verified": 363,
+  "new_thresholds_verified": 363,
+  "summary": {
+    "general": {
+      "profiles": 121,
+      "improved_profiles": 4,
+      "increment_counts": {
+        "0": 117,
+        "2": 4
+      }
+    },
+    "bipartite": {
+      "profiles": 121,
+      "improved_profiles": 21,
+      "increment_counts": {
+        "0": 100,
+        "2": 20,
+        "4": 1
+      }
+    },
+    "same_part": {
+      "profiles": 121,
+      "improved_profiles": 50,
+      "increment_counts": {
+        "0": 71,
+        "2": 50
+      }
+    }
+  },
+  "records": [
+    {
+      "mode": "general",
+      "profile": "T001",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T002",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T003",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T004",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T005",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T006",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T007",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T008",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T009",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T010",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T011",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T012",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T013",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T014",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        5,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T015",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T016",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T017",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T018",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T019",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T020",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        1,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T021",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        3,
+        8,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T022",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T023",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T024",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T025",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T026",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T027",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        3,
+        9,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T028",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        1,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T029",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        3,
+        12,
+        9
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T030",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T031",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        2,
+        6,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T032",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T033",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T034",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T035",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T036",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T037",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T038",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        3,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T039",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T040",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T041",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T042",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T043",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T044",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T045",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T046",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T047",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T048",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T049",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T050",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        3,
+        12,
+        9
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T051",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        7,
+        6,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T052",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T053",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T054",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T055",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T056",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T057",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T058",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        2,
+        10
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T059",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T060",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        7,
+        7,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T061",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        7,
+        9,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T062",
+      "before": 16,
+      "after": 18,
+      "arithmetic_witness": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T063",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        3,
+        10,
+        7
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T064",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T065",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T066",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T067",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        1,
+        12,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T068",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T069",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T070",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T071",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T072",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T073",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T074",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T075",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        5,
+        9,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T076",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T077",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        5,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T078",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        6,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T079",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        4,
+        11,
+        10
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T080",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        4,
+        11,
+        10
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T081",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T082",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        10,
+        7,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T083",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T084",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T085",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T086",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        5,
+        4
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T087",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T088",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T089",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T090",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T091",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T092",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T093",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T094",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T095",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T096",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T097",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        3,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T098",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        11,
+        12,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T099",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T100",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T101",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        2,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T102",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T103",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T104",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T105",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        6,
+        3,
+        9
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T106",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        6,
+        9,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T107",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        2,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T108",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T109",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T110",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T111",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T112",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        3,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T113",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        7,
+        12,
+        5
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T114",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        4,
+        9,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T115",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        8,
+        1,
+        9
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T116",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        12
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T117",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T118",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        4,
+        7,
+        7
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T119",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        4,
+        9
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T120",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "general",
+      "profile": "T121",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T001",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T002",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T003",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T004",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        7,
+        4,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T005",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T006",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T007",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T008",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T009",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T010",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T011",
+      "before": 22,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        3,
+        9
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T012",
+      "before": 22,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        9,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T013",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T014",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T015",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T016",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T017",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T018",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T019",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T020",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T021",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        3,
+        8,
+        5
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T022",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T023",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T024",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T025",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T026",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        6,
+        9,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T027",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        6,
+        5,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T028",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        1,
+        12,
+        13
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T029",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        3,
+        12,
+        9
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T030",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T031",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        6,
+        6,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T032",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T033",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T034",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T035",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T036",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T037",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T038",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        3,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T039",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T040",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T041",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T042",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T043",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T044",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T045",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T046",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T047",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T048",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T049",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T050",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        3,
+        12,
+        9
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T051",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        3,
+        11,
+        10
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T052",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        3,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T053",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T054",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        3,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T055",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T056",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T057",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T058",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        2,
+        10
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T059",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        7,
+        7,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T060",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        7,
+        7,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T061",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T062",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T063",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        3,
+        10,
+        7
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T064",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T065",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T066",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T067",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        1,
+        12,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T068",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T069",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T070",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T071",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T072",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T073",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T074",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T075",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T076",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T077",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        5,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T078",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        6,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T079",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        11,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T080",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        9,
+        11,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T081",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T082",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        7,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T083",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        11,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T084",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T085",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T086",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        3,
+        5,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T087",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T088",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T089",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        2,
+        7,
+        5
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T090",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        3,
+        10,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T091",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T092",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T093",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T094",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T095",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T096",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        7,
+        10,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T097",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        3,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T098",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        11,
+        12,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T099",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T100",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T101",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T102",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T103",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        5,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T104",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T105",
+      "before": 18,
+      "after": 18,
+      "arithmetic_witness": [
+        6,
+        3,
+        9
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T106",
+      "before": 22,
+      "after": 22,
+      "arithmetic_witness": [
+        6,
+        9,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T107",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T108",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T109",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T110",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T111",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T112",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        3,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T113",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        7,
+        12,
+        5
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T114",
+      "before": 24,
+      "after": 24,
+      "arithmetic_witness": [
+        4,
+        9,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T115",
+      "before": 22,
+      "after": 24,
+      "arithmetic_witness": [
+        8,
+        1,
+        9
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T116",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T117",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T118",
+      "before": 18,
+      "after": 22,
+      "arithmetic_witness": [
+        4,
+        7,
+        7
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T119",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        4,
+        12
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T120",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "mode": "bipartite",
+      "profile": "T121",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        7,
+        5,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T001",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T002",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T003",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T004",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T005",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T006",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T007",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T008",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T009",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T010",
+      "before": 22,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        10,
+        8
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T011",
+      "before": 32,
+      "after": 32,
+      "arithmetic_witness": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T012",
+      "before": 32,
+      "after": 32,
+      "arithmetic_witness": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T013",
+      "before": 30,
+      "after": 30,
+      "arithmetic_witness": [
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T014",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        4,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T015",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T016",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T017",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        8,
+        4,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T018",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T019",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T020",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T021",
+      "before": 22,
+      "after": 24,
+      "arithmetic_witness": [
+        2,
+        8,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T022",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T023",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T024",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T025",
+      "before": 16,
+      "after": 16,
+      "arithmetic_witness": [
+        2,
+        6,
+        4
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T026",
+      "before": 30,
+      "after": 30,
+      "arithmetic_witness": [
+        6,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T027",
+      "before": 30,
+      "after": 30,
+      "arithmetic_witness": [
+        6,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T028",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        6,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T029",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T030",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        6,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T031",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        6,
+        6,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T032",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T033",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T034",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T035",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T036",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T037",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T038",
+      "before": 32,
+      "after": 32,
+      "arithmetic_witness": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T039",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T040",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T041",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T042",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T043",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T044",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T045",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T046",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T047",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T048",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T049",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T050",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T051",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        6,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T052",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T053",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T054",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T055",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T056",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T057",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T058",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        12,
+        2,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T059",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T060",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T061",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T062",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T063",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T064",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T065",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T066",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T067",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T068",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T069",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T070",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T071",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T072",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T073",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T074",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T075",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T076",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T077",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T078",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        6,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T079",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T080",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T081",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T082",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T083",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T084",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T085",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T086",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T087",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T088",
+      "before": 14,
+      "after": 14,
+      "arithmetic_witness": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T089",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T090",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T091",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T092",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T093",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T094",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T095",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T096",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T097",
+      "before": 32,
+      "after": 32,
+      "arithmetic_witness": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T098",
+      "before": 32,
+      "after": 32,
+      "arithmetic_witness": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T099",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T100",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T101",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T102",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T103",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T104",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T105",
+      "before": 30,
+      "after": 30,
+      "arithmetic_witness": [
+        6,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T106",
+      "before": 30,
+      "after": 30,
+      "arithmetic_witness": [
+        6,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T107",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T108",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T109",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        2,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T110",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T111",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T112",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T113",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T114",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T115",
+      "before": 32,
+      "after": 32,
+      "arithmetic_witness": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T116",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        12,
+        2
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T117",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        2,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T118",
+      "before": 26,
+      "after": 28,
+      "arithmetic_witness": [
+        4,
+        12,
+        10
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T119",
+      "before": 28,
+      "after": 28,
+      "arithmetic_witness": [
+        12,
+        4,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T120",
+      "before": 36,
+      "after": 36,
+      "arithmetic_witness": [
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "mode": "same_part",
+      "profile": "T121",
+      "before": 26,
+      "after": 26,
+      "arithmetic_witness": [
+        10,
+        2,
+        12
+      ]
+    }
+  ]
+}
