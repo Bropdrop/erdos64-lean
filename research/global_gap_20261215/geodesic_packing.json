@@ -1,0 +1,3130 @@
+{
+  "status": "PASS",
+  "scope": "Supporting finite checks, not an arbitrary-order census or a formal proof.",
+  "proof": "LARGE_CORES.md",
+  "local_contact_checks": {
+    "normalized_four_contact_candidates": 32,
+    "survivors_of_single_connector_checks": [
+      {
+        "contacts": [
+          0,
+          2,
+          -1,
+          1
+        ],
+        "C8_witness": [
+          [
+            "P",
+            -1
+          ],
+          [
+            "P",
+            0
+          ],
+          [
+            "X",
+            0
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "P",
+            2
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "X",
+            3
+          ],
+          [
+            "X",
+            2
+          ]
+        ]
+      },
+      {
+        "contacts": [
+          0,
+          3,
+          1,
+          4
+        ],
+        "C8_witness": [
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            3
+          ],
+          [
+            "P",
+            4
+          ],
+          [
+            "P",
+            3
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            0
+          ]
+        ]
+      }
+    ],
+    "endpoint_star_cases": [
+      {
+        "endpoint_contact": 0,
+        "other_star_contacts": [
+          -3,
+          -2
+        ],
+        "shortcuts": [
+          {
+            "contacts": [
+              -3,
+              3
+            ],
+            "outside_distance": 5,
+            "path_distance": 6
+          }
+        ],
+        "C8_witness": null
+      },
+      {
+        "endpoint_contact": 0,
+        "other_star_contacts": [
+          -3,
+          -1
+        ],
+        "shortcuts": [
+          {
+            "contacts": [
+              -3,
+              3
+            ],
+            "outside_distance": 5,
+            "path_distance": 6
+          }
+        ],
+        "C8_witness": [
+          [
+            "P",
+            -1
+          ],
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            0
+          ],
+          [
+            "Y",
+            0
+          ],
+          [
+            "X",
+            4
+          ]
+        ]
+      },
+      {
+        "endpoint_contact": 0,
+        "other_star_contacts": [
+          -2,
+          -1
+        ],
+        "shortcuts": [],
+        "C8_witness": [
+          [
+            "P",
+            -1
+          ],
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            0
+          ],
+          [
+            "Y",
+            0
+          ],
+          [
+            "X",
+            4
+          ]
+        ]
+      },
+      {
+        "endpoint_contact": 0,
+        "other_star_contacts": [
+          -1,
+          2
+        ],
+        "shortcuts": [],
+        "C8_witness": [
+          [
+            "P",
+            -1
+          ],
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            0
+          ],
+          [
+            "Y",
+            0
+          ],
+          [
+            "X",
+            3
+          ]
+        ]
+      },
+      {
+        "endpoint_contact": 1,
+        "other_star_contacts": [
+          -2,
+          -1
+        ],
+        "shortcuts": [],
+        "C8_witness": [
+          [
+            "P",
+            -2
+          ],
+          [
+            "P",
+            -1
+          ],
+          [
+            "P",
+            0
+          ],
+          [
+            "X",
+            0
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "Y",
+            0
+          ],
+          [
+            "X",
+            3
+          ]
+        ]
+      },
+      {
+        "endpoint_contact": 1,
+        "other_star_contacts": [
+          -1,
+          2
+        ],
+        "shortcuts": [],
+        "C8_witness": [
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "P",
+            2
+          ],
+          [
+            "X",
+            4
+          ],
+          [
+            "Y",
+            0
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            0
+          ]
+        ]
+      },
+      {
+        "endpoint_contact": 1,
+        "other_star_contacts": [
+          2,
+          4
+        ],
+        "shortcuts": [],
+        "C8_witness": [
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "P",
+            2
+          ],
+          [
+            "X",
+            3
+          ],
+          [
+            "Y",
+            0
+          ],
+          [
+            "X",
+            2
+          ],
+          [
+            "X",
+            1
+          ],
+          [
+            "X",
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "sharp_path_controls": [
+    {
+      "distance": 1,
+      "N": 2,
+      "D": 4,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 2,
+      "N": 3,
+      "D": 5,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 3,
+      "N": 4,
+      "D": 6,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 4,
+      "N": 5,
+      "D": 7,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 5,
+      "N": 6,
+      "D": 8,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 6,
+      "N": 7,
+      "D": 9,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 7,
+      "N": 8,
+      "D": 10,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 8,
+      "N": 9,
+      "D": 11,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 9,
+      "N": 10,
+      "D": 12,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 10,
+      "N": 11,
+      "D": 13,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 11,
+      "N": 12,
+      "D": 14,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 12,
+      "N": 13,
+      "D": 15,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 13,
+      "N": 14,
+      "D": 16,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 14,
+      "N": 15,
+      "D": 17,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 15,
+      "N": 16,
+      "D": 18,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 16,
+      "N": 17,
+      "D": 19,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 17,
+      "N": 18,
+      "D": 20,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 18,
+      "N": 19,
+      "D": 21,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 19,
+      "N": 20,
+      "D": 22,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 20,
+      "N": 21,
+      "D": 23,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 21,
+      "N": 22,
+      "D": 24,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 22,
+      "N": 23,
+      "D": 25,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 23,
+      "N": 24,
+      "D": 26,
+      "all_three_bounds_attained": true
+    },
+    {
+      "distance": 24,
+      "N": 25,
+      "D": 27,
+      "all_three_bounds_attained": true
+    }
+  ],
+  "representatives": [
+    {
+      "representative": "B12-01",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 30,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 21,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 21,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 11,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 11,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-02",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 17,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 6,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 6,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 12,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 21,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 21,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 30,
+          "gap3_applies": true,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-03",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            10
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            4,
+            6,
+            7,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 8,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 8,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 17,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 12,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-04",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 28,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 4,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 8,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 11,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 21,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            7,
+            8,
+            9
+          ],
+          "general_slack_doubled": 34,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 43,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 43,
+          "gap3_applies": true,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-05",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 22,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 22,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 5,
+          "path_lengths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 4,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            4,
+            6,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            4,
+            6,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-06",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 28,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-07",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 4,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "general_slack_doubled": 34,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 43,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 43,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 5,
+          "path_lengths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 3,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 8,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-08",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 27,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 15,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 8,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 40,
+          "gap3_applies": true,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            8,
+            9
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-09",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "general_slack_doubled": 28,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "general_slack_doubled": 28,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "general_slack_doubled": 5,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 5,
+          "path_lengths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 3,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "general_slack_doubled": 17,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 6,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 11,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 11,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 6,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 4,
+          "path_lengths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "general_slack_doubled": 9,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            3,
+            7,
+            8,
+            10
+          ],
+          "general_slack_doubled": 38,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            4,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 43,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 1,
+          "path_lengths": [
+            1,
+            4,
+            8,
+            9,
+            11
+          ],
+          "general_slack_doubled": 43,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    },
+    {
+      "representative": "B12-10",
+      "pairs": [
+        {
+          "p": 0,
+          "q": 1,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 2,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 0,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 3,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 1,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 3,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            6,
+            7,
+            8,
+            11
+          ],
+          "general_slack_doubled": 18,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 4,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 2,
+          "q": 5,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 4,
+          "distance": 3,
+          "path_lengths": [
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 14,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 3,
+          "q": 5,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        },
+        {
+          "p": 4,
+          "q": 5,
+          "distance": 2,
+          "path_lengths": [
+            2,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "general_slack_doubled": 24,
+          "gap3_applies": false,
+          "gap5_applies": false
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "representative_count": 10,
+    "terminal_pairs": 150,
+    "gap3_pairs": 15,
+    "gap5_pairs": 0,
+    "sharp_path_controls": 24
+  }
+}

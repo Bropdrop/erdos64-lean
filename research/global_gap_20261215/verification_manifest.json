@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-15",
+  "timezone": "America/Halifax",
+  "status": "PASS",
+  "scope": "Written all-order proofs, independent local and arithmetic reviews, and exact finite controls. Unrestricted conjecture unresolved; new results not Lean-formalized or externally peer reviewed.",
+  "parent_commit": "e316d9cb31c99e4d15a44f191dc43b62e9850f7a",
+  "parent_tree": "e4236b371b0f284a72d5d16b106e3b5bcf50aa97",
+  "preservation_branch": "research/global-gap-geodesic",
+  "python_version": "3.12.16",
+  "replay": {
+    "geodesic_packing.py": {
+      "exit_code": 0,
+      "scope": "Local contacts; 150 terminal pairs in 10 certified representatives; 15 gap3 applications; 24 sharp path controls. No representative gap5 instances."
+    },
+    "adversarial_checks.py": {
+      "exit_code": 0,
+      "scope": "Independent 64 signed contacts, seven stars, five-gap layer configurations, 3039 finite-word controls."
+    },
+    "mixed_core_obstruction.py": {
+      "exit_code": 0,
+      "scope": "Explicit 92-vertex graph; exact all cuts <=4; girth and cycle witnesses; all single-vertex and single-edge deletion checks."
+    },
+    "profile_bounds.py": {
+      "exit_code": 0,
+      "scope": "All121 profiles in three modes; improvements44/44/42; arithmetic witnesses are not graph constructions."
+    },
+    "profile_audit.py": {
+      "exit_code": 0,
+      "scope": "Independent all363 baselines and363 strengthened thresholds; exact match to parity-aware root result."
+    }
+  },
+  "input_dependencies": [
+    {
+      "path": "research/twelve_blocks/family_analysis.json",
+      "sha256": "32857ca3ea21d8fb0c62fefee0d0223f7ce31a0b6c250832d92b618bd5e75ee6"
+    },
+    {
+      "path": "research/twelve_blocks/representatives.json",
+      "sha256": "fc620de73c289ec5558c5546a2273e9f8f5323771a4db27e6b9ac4fd46511865"
+    },
+    {
+      "path": "docs/CONTRACTION.md",
+      "sha256": "c64d88e8d9f15fc70da20a743d5709ee5ea8c7aed18294efff46e342598d558c"
+    },
+    {
+      "path": "docs/TERMINAL_SELECTION.md",
+      "sha256": "150e2a46e374c18b2c80a975e7e1979831111ff1158ce08e7a584a2b7a456772"
+    }
+  ],
+  "files": [
+    {
+      "path": "research/global_gap_20261215/ADVERSARIAL.md",
+      "bytes": 21990,
+      "sha256": "24c937ce0629a0bc2b3c8936c12049e2f20680c088ac80b988bce46eedce017a",
+      "git_blob_sha1": "7ab71c515fc429d04c5fe7bc02afad307278e8f8"
+    },
+    {
+      "path": "research/global_gap_20261215/GLOBAL_REDUCTION.md",
+      "bytes": 21510,
+      "sha256": "f43a3fe305675214be6f5565af28552dd931ca948a8d4f3333fac3fa250e91b3",
+      "git_blob_sha1": "ebea2676bd45220c51df4adc181dea8fd1bae03a"
+    },
+    {
+      "path": "research/global_gap_20261215/LARGE_CORES.md",
+      "bytes": 13932,
+      "sha256": "6dd81f7a9ffd735477bbe53c0b8779a45251562f40e9f6c5ea4640a3030f1e52",
+      "git_blob_sha1": "15fa5d0031cb650a16c8cb58aa19f8706fdd425c"
+    },
+    {
+      "path": "research/global_gap_20261215/PROFILE_AUDIT.md",
+      "bytes": 8308,
+      "sha256": "4ec946e4c54d4fa6c6a3df25320d349235f78ed411f9928a8e0a0f7160553d76",
+      "git_blob_sha1": "2f7944a3421eafa02277902edde780adbc0a530d"
+    },
+    {
+      "path": "research/global_gap_20261215/README.md",
+      "bytes": 18698,
+      "sha256": "c405f6cf00e600da41c8e906120e2b057c234d9ca9bb605bcf167bc19db9cdba",
+      "git_blob_sha1": "8f511baf45f028cf87c41cf9ee79d2e42c908a82"
+    },
+    {
+      "path": "research/global_gap_20261215/adversarial_checks.json",
+      "bytes": 8972,
+      "sha256": "98c0522b25310079a20228ba42d54aa002be7c53955ddc8decc62043bd806c5a",
+      "git_blob_sha1": "121a2fb651e7b493d6003cb7efed1ac921606f9a"
+    },
+    {
+      "path": "research/global_gap_20261215/adversarial_checks.py",
+      "bytes": 9199,
+      "sha256": "2b3a62caf9aef48aab95be53f138501ffee60e03570039f8d2f5b204d287e508",
+      "git_blob_sha1": "4907ab3e642903bd718a796e1653214441290911"
+    },
+    {
+      "path": "research/global_gap_20261215/geodesic_packing.json",
+      "bytes": 58954,
+      "sha256": "b22e817b470bb094c3a4b157e615455c231b0f21474fc84e3839776ec598c000",
+      "git_blob_sha1": "df5c2f4d7af6e16e38dafb995c72dedde76b0096"
+    },
+    {
+      "path": "research/global_gap_20261215/geodesic_packing.py",
+      "bytes": 9049,
+      "sha256": "475b4928ef453defd69984a91e82215a280614939117bd1ed638fb1e0f60a25e",
+      "git_blob_sha1": "e594a9e246b13eb126858400acd83ac0b95ca70a"
+    },
+    {
+      "path": "research/global_gap_20261215/mixed_core_obstruction.json",
+      "bytes": 112694,
+      "sha256": "e83cd22f0c173dabdbc2f9b2753debabda5a88120a3c2dec8eebe70000b916c3",
+      "git_blob_sha1": "81239e61b74639efa2f29de6dfddc14e437264ef"
+    },
+    {
+      "path": "research/global_gap_20261215/mixed_core_obstruction.py",
+      "bytes": 12087,
+      "sha256": "055b030d47df9ed2656b7c6f93ee0d71987e7a420b39762eacb2d50f001e55c8",
+      "git_blob_sha1": "8168833fe92887d59cef49afb23c30ddc10d85bf"
+    },
+    {
+      "path": "research/global_gap_20261215/mixed_core_summary.json",
+      "bytes": 1936,
+      "sha256": "54fe179f69d4163cd9300b3ad3e4c9b5334135c3388aed639dc934462cfe6683",
+      "git_blob_sha1": "21c11fd33c60a3072ce46ab63c5d868f2501fbab"
+    },
+    {
+      "path": "research/global_gap_20261215/profile_audit.json",
+      "bytes": 188353,
+      "sha256": "d84bd375f7f30d63c363d229b1f7e758f5e45e271fa0d89be7bd1c8c0aa87a5e",
+      "git_blob_sha1": "492608e3d46f726ffe1f3cac83ae18c2425f0226"
+    },
+    {
+      "path": "research/global_gap_20261215/profile_audit.py",
+      "bytes": 7435,
+      "sha256": "2c338c630026369c0d0d4c03298242e7a62d1fe3584b99196064463b07537980",
+      "git_blob_sha1": "5a072bfac5893ee4b5e9cc1faeb22fd38061a800"
+    },
+    {
+      "path": "research/global_gap_20261215/profile_bounds.json",
+      "bytes": 341980,
+      "sha256": "1b18dce7b5d796b811ef2e83e577916d883e0dfb84f0b71e6f13be04fc997467",
+      "git_blob_sha1": "01373a90e3e679edd7e17af416deae75ac6a927b"
+    },
+    {
+      "path": "research/global_gap_20261215/profile_bounds.py",
+      "bytes": 6378,
+      "sha256": "47d5f7b1b94510ebcb6ec3c269d17986ae3238e7fa07be90dc42d38fdd03c5ff",
+      "git_blob_sha1": "0af90528d470d5d524e824ebb4afe66cb80c2bce"
+    }
+  ],
+  "excluded_from_upload": [
+    "__pycache__ and temporary upload data"
+  ],
+  "historical_lean_archive_rebuilt": false,
+  "external_primary_sources": [
+    "https://arxiv.org/html/2106.12205v3",
+    "https://dml.cz/bitstream/handle/10338.dmlcz/132921/MathSlov_45-1995-5_3.pdf",
+    "https://arxiv.org/html/2609.28594v1"
+  ]
+}

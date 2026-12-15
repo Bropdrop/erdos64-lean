@@ -1,0 +1,599 @@
+{
+  "scope": "Exact small local audits only. Does not materialize the large Cayley graphs or assert the absence of every power-of-two cycle in any finite graph.",
+  "contact_audit": {
+    "signed_gap_sequences_checked": 64,
+    "surviving_contact_sequences": [
+      [
+        0,
+        -3,
+        -1,
+        -4
+      ],
+      [
+        0,
+        -2,
+        1,
+        -1
+      ],
+      [
+        0,
+        2,
+        -1,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        4
+      ]
+    ],
+    "translation_reflection_classes": [
+      [
+        0,
+        -3,
+        -1,
+        -4
+      ],
+      [
+        0,
+        -2,
+        1,
+        -1
+      ]
+    ],
+    "explicit_C8_witnesses": [
+      {
+        "contacts": [
+          0,
+          3,
+          1,
+          4
+        ],
+        "cycle_vertices": [
+          [
+            "p",
+            4
+          ],
+          [
+            "p",
+            3
+          ],
+          [
+            "x",
+            1
+          ],
+          [
+            "x",
+            0
+          ],
+          [
+            "p",
+            0
+          ],
+          [
+            "p",
+            1
+          ],
+          [
+            "x",
+            2
+          ],
+          [
+            "x",
+            3
+          ]
+        ]
+      },
+      {
+        "contacts": [
+          0,
+          2,
+          -1,
+          1
+        ],
+        "cycle_vertices": [
+          [
+            "p",
+            -1
+          ],
+          [
+            "p",
+            0
+          ],
+          [
+            "x",
+            0
+          ],
+          [
+            "x",
+            1
+          ],
+          [
+            "p",
+            2
+          ],
+          [
+            "p",
+            1
+          ],
+          [
+            "x",
+            3
+          ],
+          [
+            "x",
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  "three_vertex_component_endpoint_star_audit": [
+    {
+      "X3_endpoint_contact": 0,
+      "other_Y_star_contacts": [
+        -3,
+        -2
+      ],
+      "geodesy_violations": [
+        [
+          -3,
+          3,
+          5
+        ]
+      ],
+      "C8_witness": null
+    },
+    {
+      "X3_endpoint_contact": 0,
+      "other_Y_star_contacts": [
+        -3,
+        -1
+      ],
+      "geodesy_violations": [
+        [
+          -3,
+          3,
+          5
+        ]
+      ],
+      "C8_witness": [
+        [
+          "p",
+          -1
+        ],
+        [
+          "p",
+          0
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          0
+        ],
+        [
+          "y",
+          0
+        ],
+        [
+          "x",
+          4
+        ]
+      ]
+    },
+    {
+      "X3_endpoint_contact": 0,
+      "other_Y_star_contacts": [
+        -2,
+        -1
+      ],
+      "geodesy_violations": [],
+      "C8_witness": [
+        [
+          "p",
+          -1
+        ],
+        [
+          "p",
+          0
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          0
+        ],
+        [
+          "y",
+          0
+        ],
+        [
+          "x",
+          4
+        ]
+      ]
+    },
+    {
+      "X3_endpoint_contact": 0,
+      "other_Y_star_contacts": [
+        -1,
+        2
+      ],
+      "geodesy_violations": [],
+      "C8_witness": [
+        [
+          "p",
+          -1
+        ],
+        [
+          "p",
+          0
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          0
+        ],
+        [
+          "y",
+          0
+        ],
+        [
+          "x",
+          3
+        ]
+      ]
+    },
+    {
+      "X3_endpoint_contact": 1,
+      "other_Y_star_contacts": [
+        -2,
+        -1
+      ],
+      "geodesy_violations": [],
+      "C8_witness": [
+        [
+          "p",
+          -2
+        ],
+        [
+          "p",
+          -1
+        ],
+        [
+          "p",
+          0
+        ],
+        [
+          "x",
+          0
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "y",
+          0
+        ],
+        [
+          "x",
+          3
+        ]
+      ]
+    },
+    {
+      "X3_endpoint_contact": 1,
+      "other_Y_star_contacts": [
+        -1,
+        2
+      ],
+      "geodesy_violations": [],
+      "C8_witness": [
+        [
+          "p",
+          0
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "p",
+          2
+        ],
+        [
+          "x",
+          4
+        ],
+        [
+          "y",
+          0
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    {
+      "X3_endpoint_contact": 1,
+      "other_Y_star_contacts": [
+        2,
+        4
+      ],
+      "geodesy_violations": [],
+      "C8_witness": [
+        [
+          "p",
+          0
+        ],
+        [
+          "p",
+          1
+        ],
+        [
+          "p",
+          2
+        ],
+        [
+          "x",
+          3
+        ],
+        [
+          "y",
+          0
+        ],
+        [
+          "x",
+          2
+        ],
+        [
+          "x",
+          1
+        ],
+        [
+          "x",
+          0
+        ]
+      ]
+    }
+  ],
+  "five_gap_layer_audit": {
+    "Y_vertex_two_Y_neighbors": [
+      {
+        "neighbor_contacts": [
+          -5,
+          -5
+        ],
+        "C4_witness": [
+          [
+            "x",
+            -5
+          ],
+          [
+            "y",
+            1
+          ],
+          [
+            "y",
+            0
+          ],
+          [
+            "y",
+            2
+          ]
+        ]
+      },
+      {
+        "neighbor_contacts": [
+          -5,
+          5
+        ],
+        "P_segment_length": 10,
+        "shortcut_length": 6,
+        "shortcut": [
+          [
+            "p",
+            -5
+          ],
+          [
+            "x",
+            -5
+          ],
+          [
+            "y",
+            1
+          ],
+          [
+            "y",
+            0
+          ],
+          [
+            "y",
+            2
+          ],
+          [
+            "x",
+            5
+          ],
+          [
+            "p",
+            5
+          ]
+        ]
+      },
+      {
+        "neighbor_contacts": [
+          5,
+          5
+        ],
+        "C4_witness": [
+          [
+            "x",
+            5
+          ],
+          [
+            "y",
+            1
+          ],
+          [
+            "y",
+            0
+          ],
+          [
+            "y",
+            2
+          ]
+        ]
+      }
+    ],
+    "normalized_three_distinct_Z_parent_contacts_at_pairwise_distance_6": []
+  },
+  "finite_word_generator_audit": [
+    {
+      "radius": 1,
+      "word_ball_order": 4,
+      "reduced_words_checked": 3,
+      "generator_transposition_counts": [
+        1,
+        1,
+        1
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 2,
+      "word_ball_order": 10,
+      "reduced_words_checked": 9,
+      "generator_transposition_counts": [
+        3,
+        3,
+        3
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 3,
+      "word_ball_order": 22,
+      "reduced_words_checked": 21,
+      "generator_transposition_counts": [
+        7,
+        7,
+        7
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 4,
+      "word_ball_order": 46,
+      "reduced_words_checked": 45,
+      "generator_transposition_counts": [
+        15,
+        15,
+        15
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 5,
+      "word_ball_order": 94,
+      "reduced_words_checked": 93,
+      "generator_transposition_counts": [
+        31,
+        31,
+        31
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 6,
+      "word_ball_order": 190,
+      "reduced_words_checked": 189,
+      "generator_transposition_counts": [
+        63,
+        63,
+        63
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 7,
+      "word_ball_order": 382,
+      "reduced_words_checked": 381,
+      "generator_transposition_counts": [
+        127,
+        127,
+        127
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 8,
+      "word_ball_order": 766,
+      "reduced_words_checked": 765,
+      "generator_transposition_counts": [
+        255,
+        255,
+        255
+      ],
+      "all_generators_odd": true
+    },
+    {
+      "radius": 9,
+      "word_ball_order": 1534,
+      "reduced_words_checked": 1533,
+      "generator_transposition_counts": [
+        511,
+        511,
+        511
+      ],
+      "all_generators_odd": true
+    }
+  ]
+}

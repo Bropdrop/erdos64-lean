@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "scope": "Structural control, NOT a dyadic-free counterexample; contains the recorded C16.",
+  "base": {
+    "order": 90,
+    "size": 135,
+    "girth": 10,
+    "lcf_shifts": [
+      17,
+      -9,
+      37,
+      -37,
+      9,
+      -17
+    ],
+    "lcf_repetitions": 15
+  },
+  "surgery": {
+    "removed_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        34,
+        35
+      ]
+    ],
+    "edge_separations": [
+      [
+        0,
+        7,
+        3,
+        3
+      ],
+      [
+        7,
+        0,
+        4,
+        3
+      ],
+      [
+        3,
+        4,
+        0,
+        7
+      ],
+      [
+        3,
+        3,
+        7,
+        0
+      ]
+    ],
+    "hub90_neighborhood": [
+      0,
+      1,
+      30,
+      31
+    ],
+    "hub91_neighborhood": [
+      4,
+      5,
+      34,
+      35
+    ]
+  },
+  "control": {
+    "order": 92,
+    "size": 139,
+    "degree_counts": {
+      "3": 90,
+      "4": 2
+    },
+    "girth": 9,
+    "shortest_cycle": [
+      0,
+      90,
+      31,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      0
+    ],
+    "dyadic_cycle_16": [
+      0,
+      17,
+      16,
+      15,
+      14,
+      13,
+      4,
+      3,
+      2,
+      39,
+      38,
+      37,
+      28,
+      29,
+      30,
+      90,
+      0
+    ],
+    "cubic_vertex_induced_graph_connected": true,
+    "high_vertices_independent": true,
+    "no_cubic_subgraph": "Follows from the connected cubic-vertex closure lemma.",
+    "proper_subgraph_min_degree_three_critical": true,
+    "single_vertex_deletions_with_empty_three_core": 92,
+    "single_edge_deletions_with_empty_three_core": 139
+  },
+  "small_cut_counts": {
+    "3": 90,
+    "4": 133
+  },
+  "nontrivial_small_cut_count": 0,
+  "source_sha256": "055b030d47df9ed2656b7c6f93ee0d71987e7a420b39762eacb2d50f001e55c8",
+  "full_receipt": "mixed_core_obstruction.json"
+}
