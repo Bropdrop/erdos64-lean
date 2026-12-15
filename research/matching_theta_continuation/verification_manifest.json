@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-15",
+  "repository": "Bropdrop/erdos64-lean",
+  "branch": "research/theta-regions-matching",
+  "parent_commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c",
+  "base_tree": "798c5e52497189e68fd1854948eec7d874e6aa33",
+  "proof_status": {
+    "theta_region": "written all-order proof using Yeo1997; independently reviewed",
+    "finite_cap_sharpness": "written arbitrary-cap existence proof; independently reviewed",
+    "matching_chords": "written exact identities and unlimited controls; independently reviewed",
+    "Lean": "not newly formalized or compiled",
+    "external_peer_review": false,
+    "unrestricted_conjecture": "not solved"
+  },
+  "external_dependency": {
+    "author": "Anders Yeo",
+    "year": 1997,
+    "title": "A Note on Alternating Cycles in Edge-Coloured Graphs",
+    "doi": "10.1006/jctb.1997.1728",
+    "use": "color-separating-vertex theorem"
+  },
+  "replayed_scripts": [
+    {
+      "path": "pairs/verify_theta_passage_arithmetic.py",
+      "status": "PASS",
+      "scope": "10 passage spectra;48 bases;12337 corroboration profiles"
+    },
+    {
+      "path": "sharpness/verify_sharp_control.py",
+      "status": "PASS",
+      "scope": "6526-vertex graph;1255 maximum matching;explicit C32"
+    },
+    {
+      "path": "global_descent/verify_matching_controls.py",
+      "status": "PASS",
+      "scope": "theta chord controls;2117 maximum-matching subsets"
+    },
+    {
+      "path": "pairs/verify_shared_cycles.py",
+      "status": "PASS",
+      "scope": "3 small controls;13 matching subsets"
+    }
+  ],
+  "relative_links_checked": 11,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7699,
+      "sha256": "1d9540c36559f1223c4887fe21e8e6abe1551664c33137a92e97f0a1b06bacae",
+      "git_blob_sha1": "cb52c1f588ee1d8416e6ce921f1007618764aabd"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 4074,
+      "sha256": "9e2ee283941492fe8a9e656d15660b6ad1cbe6ca8e9cead37f838f67884fc0de",
+      "git_blob_sha1": "769d8c7fd6fc35db053f9825cf4b231080b9957a"
+    },
+    {
+      "path": "THETA_REGIONS.md",
+      "bytes": 17151,
+      "sha256": "68bd8e7f35ffbabdb59aa2b8a048ed7d27dd3717c8df48440a3288316c999ec2",
+      "git_blob_sha1": "2063723ce1a1ceaca130dd2353463fb03c740cde"
+    },
+    {
+      "path": "global_descent/FINITE_CAP_SHARPNESS_AUDIT.md",
+      "bytes": 6020,
+      "sha256": "ded2004aff09af021d99f333b0828ef18b848f7131a43cd9e35b98118eb090ad",
+      "git_blob_sha1": "a8110ab449d2d7a731a28e23f972b07cd3added9"
+    },
+    {
+      "path": "global_descent/MATCHING_CHORD_COMPATIBILITY.md",
+      "bytes": 11341,
+      "sha256": "751c8f5b329d192a51efa3625723eb53899204488e14d38c4cd18bcf74043274",
+      "git_blob_sha1": "557cd1822d0c460cfe2011f476faf9bebffbed4e"
+    },
+    {
+      "path": "global_descent/MATCHING_CONTROL_REVIEW.md",
+      "bytes": 4639,
+      "sha256": "df7184255d0526f8cbe5d32a79bc7bdbefd234841c799efeedc22099c26b0989",
+      "git_blob_sha1": "f1f4ce1ea1d71a40613715ebf49c286ea9712e04"
+    },
+    {
+      "path": "global_descent/matching_control_verification.json",
+      "bytes": 13395,
+      "sha256": "dcfac040f8226df201ab42b17bc161ccfb7d0c12dcf8d9554c544f38e500cbc8",
+      "git_blob_sha1": "751609524ce9a4ec679fa5a7aff955a858f0d504"
+    },
+    {
+      "path": "global_descent/verify_matching_controls.py",
+      "bytes": 5914,
+      "sha256": "86fab28ed351a450c0297760f0d73076d4c6b46460a9cd2b395fdea945dc9548",
+      "git_blob_sha1": "89edf2c9250cd74d3bbc806905c19e49cb01b949"
+    },
+    {
+      "path": "pairs/SHARED_CYCLE_CONTROLS.md",
+      "bytes": 7868,
+      "sha256": "7396b6559e10801cbf00cc001a489ede3c1a094f9dde7b1d014fa5bb6404cb9b",
+      "git_blob_sha1": "5bed3c6034398fe038f821f47473eb9af43fbde6"
+    },
+    {
+      "path": "pairs/THETA_REGION_REVIEW.md",
+      "bytes": 10676,
+      "sha256": "a3f894a4d27b285ab679816e400c7af0abc03a925855a2b0c38d43dcc5391b69",
+      "git_blob_sha1": "3f9722338710d6809c1fce13cdfeaae382ae0818"
+    },
+    {
+      "path": "pairs/shared_cycle_controls.json",
+      "bytes": 15952,
+      "sha256": "7b1d90255bf5fec58b381d2968cafbaf662fe6b6b7f6d5ee395c34dd04049263",
+      "git_blob_sha1": "5f9fb2e0716815746818832822f094cb9a414c87"
+    },
+    {
+      "path": "pairs/theta_passage_checks.json",
+      "bytes": 2208,
+      "sha256": "95764252035cf5ec379b5c9364a13680b05dde8a02c838669adfbfe1d7d59fb8",
+      "git_blob_sha1": "91c7e172812f2588d6223741203a5f7c5f2a9521"
+    },
+    {
+      "path": "pairs/verify_shared_cycles.py",
+      "bytes": 7019,
+      "sha256": "78a4dca16aab89f7c0b11db4704aa52e5d0eef181b6ab55e25ed32b3f3bfb23a",
+      "git_blob_sha1": "74f0cc43617f63e7d55f221aa8c9b83adefd8849"
+    },
+    {
+      "path": "pairs/verify_theta_passage_arithmetic.py",
+      "bytes": 3998,
+      "sha256": "66c238e80e052ac0b9913922e7634802158a691c35c0c13588b382e2b97b6598",
+      "git_blob_sha1": "02b7a4d36556fe997ae898262b162bd8b8ce78f8"
+    },
+    {
+      "path": "sharpness/FINITE_CAP_SHARPNESS.md",
+      "bytes": 13591,
+      "sha256": "7d38bfb556beee0a5cac75ba6b0b98e054625eb5b3d2e5b6d1bacf836f89ea8f",
+      "git_blob_sha1": "8b09bc3306e98ba2faf73bba52beec96584072cb"
+    },
+    {
+      "path": "sharpness/search_voltage.py",
+      "bytes": 4142,
+      "sha256": "9ea0ab5db7842ddb3ee4ec0084ea90c609e46bed3afa5bcf4b05e70116fdca73",
+      "git_blob_sha1": "df61295259594bf2e7dbc21d484437ba9b2bb640"
+    },
+    {
+      "path": "sharpness/sharp_control_certificate.json",
+      "bytes": 72027,
+      "sha256": "e59950597e2d60ceb3330c72ffe57a1ad684e1426ba7ad4693cc94b2e723be23",
+      "git_blob_sha1": "65f57e15f385cf03e24ffabf422c2e470b62e795"
+    },
+    {
+      "path": "sharpness/sharp_control_graph.json",
+      "bytes": 349435,
+      "sha256": "e61b037f2417b0f1969c454794b66aec9770ba86db83bf4ee77508f2424a639d",
+      "git_blob_sha1": "7eb6ae8cb21b273c4b16c1664396a95364dbb11b"
+    },
+    {
+      "path": "sharpness/verify_sharp_control.py",
+      "bytes": 8785,
+      "sha256": "3877e686d956b6bccc199b654ca44cd3bc8d371faa876150fa1bf991475f2025",
+      "git_blob_sha1": "fcd410be6c0e27954a6d91df4185ac302f017357"
+    },
+    {
+      "path": "sharpness/voltage_3_5_girth12.json",
+      "bytes": 830,
+      "sha256": "b58f8087706f928ab007c54e9bdd3e2ec89206480b189855ae85a932c294086b",
+      "git_blob_sha1": "d23c53fecb20527cd9f1b28a103f86475cf1e8b6"
+    }
+  ]
+}

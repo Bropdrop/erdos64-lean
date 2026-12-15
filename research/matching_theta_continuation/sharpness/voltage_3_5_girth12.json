@@ -1,0 +1,50 @@
+{
+  "rows": 3,
+  "cols": 5,
+  "maximum_forbidden_macro_length": 10,
+  "prime": 251,
+  "matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      167,
+      52,
+      116,
+      230
+    ],
+    [
+      0,
+      195,
+      186,
+      47,
+      36
+    ]
+  ],
+  "seed": 15641,
+  "trial": 1001,
+  "constraint_count": 1875,
+  "closed_walk_counts": {
+    "4": {
+      "closed_cyclic_nonbacktracking_walks": 120,
+      "distinct_primitive_constraints": 30
+    },
+    "6": {
+      "closed_cyclic_nonbacktracking_walks": 360,
+      "distinct_primitive_constraints": 60
+    },
+    "8": {
+      "closed_cyclic_nonbacktracking_walks": 4680,
+      "distinct_primitive_constraints": 555
+    },
+    "10": {
+      "closed_cyclic_nonbacktracking_walks": 30600,
+      "distinct_primitive_constraints": 1680
+    }
+  }
+}
