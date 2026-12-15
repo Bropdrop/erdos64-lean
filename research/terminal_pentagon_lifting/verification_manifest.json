@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-15",
+  "repository": "Bropdrop/erdos64-lean",
+  "branch": "research/terminal-pentagon-lifting",
+  "parent_commit": "4696c97cfa0b290c6fe934330e6041e975c2ad94",
+  "base_tree": "a4d93659d5e3b39fa5b6a96acf2b62d867077362",
+  "additional_pinned_source": "dd79b204e603f8a3fa81b15d5c46cb3663b9bb22/research/independent095/PACKET095.md",
+  "proof_status": {
+    "terminal_bound": "written proof; conditional on parent minimum-tree equality reduction",
+    "pentagon_bounds": "written all-order proofs, with credited literature comparison",
+    "K33_lifting": "unlimited analytic classification",
+    "K44_lifting": "analytic reduction and conclusion with a complete exact 512-case finite lemma valid at every scale",
+    "Lean": "not newly formalized or compiled",
+    "external_peer_review": false,
+    "unrestricted_conjecture": "not solved"
+  },
+  "replayed_scripts": [
+    {
+      "path": "neighbors/check_shape_349.py",
+      "status": "PASS",
+      "scope": "120 two-edge and 120 three-edge ear cases"
+    },
+    {
+      "path": "neighbors/explore_contacts.py",
+      "status": "PASS",
+      "scope": "Exact compatible contact paths; maximum component order 3"
+    },
+    {
+      "path": "neighbors/check_contact_budget.py",
+      "status": "PASS",
+      "scope": "131,072 edge subsets; 892 relaxed survivors; maximum 6 edges"
+    },
+    {
+      "path": "pentagons/verify_pentagon_clusters.py",
+      "status": "PASS",
+      "scope": "1,545 pair and 9,275 third-cycle overlap placements; 224- and 130-vertex sharpness graphs with explicit C16 witnesses"
+    },
+    {
+      "path": "pentagons/verify_deficit_extension.py",
+      "status": "PASS",
+      "scope": "105,234 triangle-free subcubic labeled graphs through order 7; 51,891 in the C3/C4/C8-free subclass"
+    },
+    {
+      "path": "lifting/verify_square_lifting.py",
+      "status": "PASS",
+      "scope": "K3,3 bounded check of 6,364 profiles, 2,440 positive; K4,4 complete 72 cycles, rank 9, 512 signs, 32 gauges"
+    },
+    {
+      "path": "lifting/audit_k44_two_levels.py",
+      "status": "PASS",
+      "scope": "Independent generation from 12,870 edge subsets; 72 Hamiltonian cycles; exact 512-sign enumeration"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11183,
+      "sha256": "96ddd3cc41269aedde934e83823190cf856d8a229afb99d69555d00264967b07",
+      "git_blob_sha1": "57078ac208a5e5fb126d7a53c955642451cbc567"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 5195,
+      "sha256": "5ebd1a529f879577766ccc3e1c6fe8a90fe8fd4c26bf37a19a38ed34f0039c9a",
+      "git_blob_sha1": "641b32eda06cfb1bac9ede29316075aff18880ec"
+    },
+    {
+      "path": "lifting/WEAK_DYADIC_LIFTING.md",
+      "bytes": 16071,
+      "sha256": "a512c1d721e90f25b5f8145fdadcb7031d3b4b97093a8d1a8c147975ea6054db",
+      "git_blob_sha1": "0b5594c3d8e128518737325507dac2e01de60001"
+    },
+    {
+      "path": "lifting/audit_k44_two_levels.py",
+      "bytes": 4815,
+      "sha256": "7d78f4025d86b70090774cc595063c1f9d79d5bf3c87e8028fecb988dc339c46",
+      "git_blob_sha1": "17f15d225624a21ac27f879129a39fe06e01df2e"
+    },
+    {
+      "path": "lifting/k44_independent_audit.json",
+      "bytes": 1675,
+      "sha256": "5cd3cc9d1f9ba43194dcd78db837609413f70ae43db09e00453427ced527e4ec",
+      "git_blob_sha1": "3d512205164ca4dfe716ce86ae6f9fe960020b93"
+    },
+    {
+      "path": "lifting/square_lifting_verification.json",
+      "bytes": 10489,
+      "sha256": "6e34265596fa8bb8bc6ae59774fe3ee1a9a8381f2ae27bf07cce25eb4b675459",
+      "git_blob_sha1": "33f821ebe475ced7f0d4faf5043a9d89ab89e7ad"
+    },
+    {
+      "path": "lifting/verify_square_lifting.py",
+      "bytes": 8718,
+      "sha256": "4e6d8ba0b985e74c4339d1109251d289e43fac98942374bddcf88c1f8514d8b7",
+      "git_blob_sha1": "763a11e372257b5d82e0986749fecf09e54c711f"
+    },
+    {
+      "path": "neighbors/FIXED_349_BOUND.md",
+      "bytes": 7544,
+      "sha256": "9a60362ae4c40c9fff1ecbaf1cdb4640b94a5ca9b1998159e3c221ff02686747",
+      "git_blob_sha1": "2b74718e133e672fe126eb0e9edf1d57eeaeaf8b"
+    },
+    {
+      "path": "neighbors/STEINER_349_EXCLUSION.md",
+      "bytes": 8252,
+      "sha256": "27de50847091804639c02bc4e82879b54b351349da0721cd1cfb98b8e8d49bcb",
+      "git_blob_sha1": "ed52125e31698ada30b40876f74d96b415303d7e"
+    },
+    {
+      "path": "neighbors/check_contact_budget.py",
+      "bytes": 3217,
+      "sha256": "fd1e81ea0d93a03f069eab1da2d58daf2db9b8338fd325bf9ef5569740461ecf",
+      "git_blob_sha1": "17011003691c39c1dcdba822d0131ac3ff44055f"
+    },
+    {
+      "path": "neighbors/check_shape_349.py",
+      "bytes": 4937,
+      "sha256": "b3085b9f483e87ba7942a2efb534b8d70a428fd65e8d7a8dbc5455da6e364ce0",
+      "git_blob_sha1": "a0bcb786efb15e7c84f5709db33ccc457c8e1c0b"
+    },
+    {
+      "path": "neighbors/contact_budget_check.json",
+      "bytes": 2717,
+      "sha256": "91bcd4111d70adffede936fd8172148e5e8cb935e720c3819b79484b1c5dcaab",
+      "git_blob_sha1": "c43c91cc27ab0031f747f81671b2869f2563a53d"
+    },
+    {
+      "path": "neighbors/contact_components_349.json",
+      "bytes": 2098,
+      "sha256": "005449bbb993a89b50b97e777d9adb616f2f27516f85bac1c08f541d2b52c8c7",
+      "git_blob_sha1": "04f68757c5a2519596d4da78a57c068dd6f14cc7"
+    },
+    {
+      "path": "neighbors/explore_contacts.py",
+      "bytes": 1993,
+      "sha256": "a9c6a4e2c20d29fc1f87e8d21f2a69b1b2242f97d5af2b5bb7be4d7d52c49b72",
+      "git_blob_sha1": "3c1a7adf01620f5980b55c57f60ed5543a76b74b"
+    },
+    {
+      "path": "neighbors/shape_349_certificate.json",
+      "bytes": 64351,
+      "sha256": "ab89f369582810daef4c90a9fa4296dc4d0408db6ea29a0b1b9e77fe5225ad6b",
+      "git_blob_sha1": "406fff891a7baba0b8814baa1d50c2534def479f"
+    },
+    {
+      "path": "pentagons/PENTAGON_CLUSTERS.md",
+      "bytes": 20624,
+      "sha256": "fcffc84127e62e13d2d3f3c6e14991e00fbda1dffee70fa1a08d2269167c7032",
+      "git_blob_sha1": "b9ee81e6258ba66e09a108f4f8d6de0fb622b1b9"
+    },
+    {
+      "path": "pentagons/deficit_extension_checks.json",
+      "bytes": 3029,
+      "sha256": "0c60909020373570de3dad7a49bab59d3dc842ecd08a798e0d7ca1dd85fcd88f",
+      "git_blob_sha1": "d5bff1dd3cb44e07da5a937b859a2ebe4e1afc03"
+    },
+    {
+      "path": "pentagons/sharp_examples.json",
+      "bytes": 45023,
+      "sha256": "b031b9ec354effd9a148e60656e804fee84ca06b6212583ec999a97d6081eb40",
+      "git_blob_sha1": "7ed4a4b5eb73b2cd3a817035c66e86cacfa4069b"
+    },
+    {
+      "path": "pentagons/verification.json",
+      "bytes": 2288,
+      "sha256": "ccbfff9dc682dcdc91da6c76fe54fea53deac279533ba55a489b22b573ab473a",
+      "git_blob_sha1": "0069ccff164410ec8d546464dd28188800b269e6"
+    },
+    {
+      "path": "pentagons/verify_deficit_extension.py",
+      "bytes": 6080,
+      "sha256": "4a90b48033542ab1e65a6dcfeed96509d9e00e46687c79a44a24f5c4f884dcde",
+      "git_blob_sha1": "3cad41c398f9503c148ad64a3b2ee5a17d668da4"
+    },
+    {
+      "path": "pentagons/verify_pentagon_clusters.py",
+      "bytes": 11063,
+      "sha256": "d87ff84f43bc7d1828637d1e2023c774c6f488e8c825a63061c21ad5d4d70746",
+      "git_blob_sha1": "307d46ad53bfea9bd7ae704ec67b0e20372d21e3"
+    },
+    {
+      "path": "reviews/INDEPENDENT_349_REVIEW.md",
+      "bytes": 2536,
+      "sha256": "7088a14f8c62421e778fc7d45ef33c5102703f780b27e86f11368dececb5974f",
+      "git_blob_sha1": "7436ca52a528ee85ff3093f08b9753913f300d95"
+    },
+    {
+      "path": "reviews/K44_INDEPENDENT_REVIEW.md",
+      "bytes": 6091,
+      "sha256": "c1640fa481c2c418c6f03dec08d5db89ad80b6bc1d6dd5db39d9d6d20a45b173",
+      "git_blob_sha1": "4a17aafc2c24dad04d8e929bbba9b84e3dd7def1"
+    },
+    {
+      "path": "reviews/SUBCUBIC_MATCHING_AUDIT.md",
+      "bytes": 4374,
+      "sha256": "b4db875c720ad88f9234ccb7cbb0f67cc992c74d7aac895c9dae617fd34ce313",
+      "git_blob_sha1": "821de7b1e094520aac32fcba644917614c9dc6e8"
+    }
+  ]
+}

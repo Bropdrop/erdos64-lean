@@ -1,0 +1,100 @@
+{
+  "proof_status": "written all-order proof; not Lean-formalized",
+  "scope": "finite complete cycle-overlap placements and two explicit sharpness controls",
+  "sharp_examples": {
+    "cube_224": {
+      "cycle_counts_through_8": {
+        "3": 0,
+        "4": 0,
+        "5": 64,
+        "6": 32,
+        "7": 0,
+        "8": 0
+      },
+      "edge_density_equality": true,
+      "edges": 336,
+      "edges_outside_pentagons": 80,
+      "erdos_gyarfas_counterexample": false,
+      "explicit_simple_16_cycle": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        17,
+        14,
+        16,
+        15,
+        18,
+        75,
+        70,
+        73,
+        59,
+        60,
+        5
+      ],
+      "matching_density_equality": false,
+      "matching_number_F": 80,
+      "matching_optimality_certificate": "matching and vertex cover of equal cardinality",
+      "pentagon_clusters": 0,
+      "theta_clusters": 32,
+      "vertices": 224,
+      "vertices_outside_pentagons": 0
+    },
+    "incidence_130": {
+      "cycle_counts_through_8": {
+        "3": 0,
+        "4": 0,
+        "5": 30,
+        "6": 15,
+        "7": 0,
+        "8": 0
+      },
+      "edge_density_equality": false,
+      "edges": 195,
+      "edges_outside_pentagons": 75,
+      "erdos_gyarfas_counterexample": false,
+      "explicit_simple_16_cycle": [
+        0,
+        2,
+        1,
+        4,
+        3,
+        106,
+        51,
+        49,
+        52,
+        53,
+        123,
+        89,
+        84,
+        86,
+        108,
+        5
+      ],
+      "matching_density_equality": true,
+      "matching_number_F": 25,
+      "matching_optimality_certificate": "matching and vertex cover of equal cardinality",
+      "pentagon_clusters": 0,
+      "theta_clusters": 15,
+      "vertices": 130,
+      "vertices_outside_pentagons": 25
+    }
+  },
+  "sharp_examples_sha256": "b031b9ec354effd9a148e60656e804fee84ca06b6212583ec999a97d6081eb40",
+  "status": "PASS",
+  "third_pentagon_overlap": {
+    "allowed_unions": 0,
+    "already_present_cycles": 20,
+    "distinct_unions": 1359,
+    "placements": 9275,
+    "subcubic_unions": 46
+  },
+  "two_pentagon_overlap": {
+    "allowed_unions": 10,
+    "already_present_cycles": 10,
+    "distinct_unions": 331,
+    "placements": 1545,
+    "subcubic_unions": 65
+  }
+}

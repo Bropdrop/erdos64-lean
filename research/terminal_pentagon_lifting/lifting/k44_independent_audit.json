@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "scope": "Exact two-level Hamilton gauge classification; no bounded weight search",
+  "eight_edge_subsets": 12870,
+  "connected_two_factors": 72,
+  "all_complements_connected": true,
+  "exact_gauge_rank": 9,
+  "independent_basis_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    12,
+    24
+  ],
+  "independent_basis": [
+    [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ]
+  ],
+  "basis_determinant": "256",
+  "normalized_basis_signs_checked": 512,
+  "accepted_gauges": 32,
+  "accepted_forms": "plus/minus one unit, one row indicator, one column indicator, or the all-ones matrix",
+  "construction_receipt_agrees": true,
+  "construction_receipt_sha256": "6e34265596fa8bb8bc6ae59774fe3ee1a9a8381f2ae27bf07cce25eb4b675459",
+  "audit_script_sha256": "7d78f4025d86b70090774cc595063c1f9d79d5bf3c87e8028fecb988dc339c46"
+}

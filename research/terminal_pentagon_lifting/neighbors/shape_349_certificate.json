@@ -1,0 +1,3690 @@
+{
+  "scope": "All two- and three-edge ears between distinct noncentral sites of one (3,4,9) tree",
+  "arms": [
+    3,
+    4,
+    9
+  ],
+  "steiner": 16,
+  "contact_pairs_per_length": 120,
+  "surviving_repeated_contacts": [],
+  "surviving_contact_edges": [
+    [
+      "A1",
+      "B2"
+    ],
+    [
+      "A2",
+      "B1"
+    ],
+    [
+      "B1",
+      "B4"
+    ],
+    [
+      "B1",
+      "C3"
+    ],
+    [
+      "C1",
+      "C3"
+    ],
+    [
+      "C1",
+      "C4"
+    ],
+    [
+      "C2",
+      "C4"
+    ],
+    [
+      "C2",
+      "C5"
+    ],
+    [
+      "C3",
+      "C5"
+    ],
+    [
+      "C3",
+      "C6"
+    ],
+    [
+      "C4",
+      "C6"
+    ],
+    [
+      "C4",
+      "C7"
+    ],
+    [
+      "C5",
+      "C7"
+    ],
+    [
+      "C5",
+      "C8"
+    ],
+    [
+      "C6",
+      "C8"
+    ],
+    [
+      "C6",
+      "C9"
+    ],
+    [
+      "C7",
+      "C9"
+    ]
+  ],
+  "contact_graph_two_core": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+  ],
+  "maximum_cycle_supported_sites": 9,
+  "minimum_outside_sites_for_D_at_most_7": 12,
+  "all_checks_passed": true,
+  "records": {
+    "2": [
+      {
+        "contacts": [
+          "A1",
+          "A2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "A3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A1",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A1",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A1",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A1",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "A1",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "A1",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "A1",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            5
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "A1",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "A2",
+          "A3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A2",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            3
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A2",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ],
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "A3-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A2",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "A3-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A2",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "A2",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "A2",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            5
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "A2",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            4
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "A2",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            3
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "A3",
+          "B1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            3
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            2
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A3",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ],
+          "A3-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "A3-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A3",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "A3-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "A3",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "A3",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            4
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "A3",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            3
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "A3",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            2
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "B1",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B1",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B1",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B1",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B1",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B1",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B1",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B1",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ],
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "B2",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B2",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B2",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B2",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B2",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B2",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B2",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "B3",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B3",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B3",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B3",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B3",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B3",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B3",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B3",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B3",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B3",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            3
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "B4",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B4",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B4",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B4",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B4",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B4",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B4",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B4",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            3
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B4",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            2
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 9
+      },
+      {
+        "contacts": [
+          "C1",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C1",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C1",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C1",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C1",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C1",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "C1",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "C1",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "C2",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C2",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C2",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C2",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C2",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C2",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "C2",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "C3",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C3",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C3",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C3",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C3",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C3",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "C4",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C4",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C4",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C4",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C4",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C5",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C5",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C5",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C5",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C6",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C6",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C6",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C7",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C7",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C8",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          3
+        ],
+        "steiner": 16
+      }
+    ],
+    "3": [
+      {
+        "contacts": [
+          "A1",
+          "A2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "A3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B2"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            5
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A1",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A1",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A1",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A1",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "A1",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "A1",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "A1",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            5
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "A2",
+          "A3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B1"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            5
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A2",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A2",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A2",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A2",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "A2",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "A2",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            5
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "A2",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            4
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "A3",
+          "B1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A3",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            5
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A3",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A3",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            3
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ],
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A3",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A3",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "A3-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "A3",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "A3-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "A3",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "A3",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "A3",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "A3",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            4
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "A3",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            3
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B1",
+          "B2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "B4"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "C3"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B1",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B1",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B1",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B1",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B1",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B1",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B2",
+          "B3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B2",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B2",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B2",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B2",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B2",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B2",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B3",
+          "B4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ]
+        },
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B3",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B3",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B3",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "B3",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B3",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B3",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B3",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B3",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B3",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "B4",
+          "C1"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B4",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            8
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B4",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            9
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B4",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            10
+          ],
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "B4",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-B4": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "B4",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            6
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "B4",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            5
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "B4",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ],
+          "B4-C9": [
+            4
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "B4",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            3
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 10
+      },
+      {
+        "contacts": [
+          "C1",
+          "C2"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C1",
+          "C3"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C1",
+          "C4"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C1",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C1",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C1",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C1",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "C1",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "B4-C9": [
+            8
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 11
+      },
+      {
+        "contacts": [
+          "C2",
+          "C3"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C2",
+          "C4"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C2",
+          "C5"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C2",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C2",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C2",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C2",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            8
+          ],
+          "B4-C9": [
+            9
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 12
+      },
+      {
+        "contacts": [
+          "C3",
+          "C4"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C3",
+          "C5"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C3",
+          "C6"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C3",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C3",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C3",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            9
+          ],
+          "B4-C9": [
+            10
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 13
+      },
+      {
+        "contacts": [
+          "C4",
+          "C5"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C4",
+          "C6"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C4",
+          "C7"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C4",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C4",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            10
+          ],
+          "B4-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [
+          8
+        ],
+        "steiner": 14
+      },
+      {
+        "contacts": [
+          "C5",
+          "C6"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C5",
+          "C7"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C5",
+          "C8"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C5",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {
+          "A3-C9": [
+            11
+          ]
+        },
+        "forbidden_cycles": [],
+        "steiner": 15
+      },
+      {
+        "contacts": [
+          "C6",
+          "C7"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C6",
+          "C8"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C6",
+          "C9"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C7",
+          "C8"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C7",
+          "C9"
+        ],
+        "accepted": true,
+        "forbidden_paths": {},
+        "forbidden_cycles": [],
+        "steiner": 16
+      },
+      {
+        "contacts": [
+          "C8",
+          "C9"
+        ],
+        "accepted": false,
+        "forbidden_paths": {},
+        "forbidden_cycles": [
+          4
+        ],
+        "steiner": 16
+      }
+    ]
+  }
+}

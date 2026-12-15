@@ -1,0 +1,98 @@
+{
+  "by_order": [
+    {
+      "C3_C4_C8_free_graphs": 1,
+      "generalized_edge_equality": 1,
+      "generalized_matching_equality": 1,
+      "triangle_free_subcubic_labeled_graphs": 1,
+      "vertices": 0,
+      "weighted_matching_equality": 1,
+      "with_isolates": 0,
+      "with_pentagons": 0,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 1,
+      "generalized_edge_equality": 0,
+      "generalized_matching_equality": 0,
+      "triangle_free_subcubic_labeled_graphs": 1,
+      "vertices": 1,
+      "weighted_matching_equality": 1,
+      "with_isolates": 1,
+      "with_pentagons": 0,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 2,
+      "generalized_edge_equality": 0,
+      "generalized_matching_equality": 0,
+      "triangle_free_subcubic_labeled_graphs": 2,
+      "vertices": 2,
+      "weighted_matching_equality": 1,
+      "with_isolates": 1,
+      "with_pentagons": 0,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 7,
+      "generalized_edge_equality": 0,
+      "generalized_matching_equality": 0,
+      "triangle_free_subcubic_labeled_graphs": 7,
+      "vertices": 3,
+      "weighted_matching_equality": 1,
+      "with_isolates": 4,
+      "with_pentagons": 0,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 38,
+      "generalized_edge_equality": 0,
+      "generalized_matching_equality": 0,
+      "triangle_free_subcubic_labeled_graphs": 41,
+      "vertices": 4,
+      "weighted_matching_equality": 5,
+      "with_isolates": 19,
+      "with_pentagons": 0,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 298,
+      "generalized_edge_equality": 0,
+      "generalized_matching_equality": 12,
+      "triangle_free_subcubic_labeled_graphs": 383,
+      "vertices": 5,
+      "weighted_matching_equality": 21,
+      "with_isolates": 136,
+      "with_pentagons": 12,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 3268,
+      "generalized_edge_equality": 0,
+      "generalized_matching_equality": 0,
+      "triangle_free_subcubic_labeled_graphs": 5318,
+      "vertices": 6,
+      "weighted_matching_equality": 61,
+      "with_isolates": 1333,
+      "with_pentagons": 432,
+      "with_theta_cluster": 0
+    },
+    {
+      "C3_C4_C8_free_graphs": 48276,
+      "generalized_edge_equality": 1260,
+      "generalized_matching_equality": 1260,
+      "triangle_free_subcubic_labeled_graphs": 99481,
+      "vertices": 7,
+      "weighted_matching_equality": 141,
+      "with_isolates": 17739,
+      "with_pentagons": 11844,
+      "with_theta_cluster": 1260
+    }
+  ],
+  "cycle_scope": "All C4-free cases also tested for exact pentagon/deficit identities; C8 absent by order",
+  "matching_method": "Exact vertex-subset recurrence, independently implemented",
+  "scope": "All labeled triangle-free simple subcubic graphs through seven vertices, including isolates",
+  "status": "PASS",
+  "total_deficit_extension_checks": 51891,
+  "total_weighted_matching_checks": 105234
+}
