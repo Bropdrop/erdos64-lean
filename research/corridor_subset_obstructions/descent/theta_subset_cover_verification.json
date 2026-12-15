@@ -1,0 +1,605 @@
+{
+  "controls": [
+    {
+      "cubic_deficit": 8,
+      "cycle_length_counts": {
+        "5": 4,
+        "6": 3,
+        "9": 2,
+        "10": 2,
+        "12": 1,
+        "13": 2,
+        "14": 1
+      },
+      "edges": 20,
+      "lym_equality_rows": [
+        {
+          "effective_subsets": [
+            [
+              "T0"
+            ],
+            [
+              "T1"
+            ],
+            [
+              "T0",
+              "T1"
+            ]
+          ],
+          "original_length": 12,
+          "scales": [
+            4,
+            8
+          ],
+          "weights": {
+            "T0": 4,
+            "T1": 4
+          }
+        }
+      ],
+      "name": "two_theta_BB_ring",
+      "order": 16,
+      "quotients": [
+        {
+          "cycle_length_counts": {
+            "5": 4,
+            "6": 3,
+            "9": 2,
+            "10": 2,
+            "12": 1,
+            "13": 2,
+            "14": 1
+          },
+          "dyadic_lengths": [],
+          "order": 16,
+          "selected": [],
+          "simple_cycles": 15
+        },
+        {
+          "cycle_length_counts": {
+            "5": 3,
+            "6": 1,
+            "8": 1,
+            "9": 1
+          },
+          "dyadic_lengths": [
+            8
+          ],
+          "order": 10,
+          "selected": [
+            "T0"
+          ],
+          "simple_cycles": 6
+        },
+        {
+          "cycle_length_counts": {
+            "5": 3,
+            "6": 1,
+            "8": 1,
+            "9": 1
+          },
+          "dyadic_lengths": [
+            8
+          ],
+          "order": 10,
+          "selected": [
+            "T1"
+          ],
+          "simple_cycles": 6
+        },
+        {
+          "cycle_length_counts": {
+            "4": 1
+          },
+          "dyadic_lengths": [
+            4
+          ],
+          "order": 4,
+          "selected": [
+            "T0",
+            "T1"
+          ],
+          "simple_cycles": 1
+        }
+      ],
+      "row_subset_checks": 60,
+      "simple_cycles": 15,
+      "theta_clusters": 2,
+      "two_connected": true
+    },
+    {
+      "cubic_deficit": 31,
+      "cycle_length_counts": {
+        "5": 4,
+        "6": 2,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 3,
+        "21": 3,
+        "22": 1,
+        "23": 1,
+        "24": 3,
+        "25": 2,
+        "33": 1,
+        "36": 3,
+        "37": 1,
+        "39": 2,
+        "40": 2
+      },
+      "edges": 46,
+      "lym_equality_rows": [],
+      "name": "incompatible_singleton_witnesses",
+      "order": 41,
+      "quotients": [
+        {
+          "cycle_length_counts": {
+            "5": 4,
+            "6": 2,
+            "17": 1,
+            "18": 1,
+            "19": 1,
+            "20": 3,
+            "21": 3,
+            "22": 1,
+            "23": 1,
+            "24": 3,
+            "25": 2,
+            "33": 1,
+            "36": 3,
+            "37": 1,
+            "39": 2,
+            "40": 2
+          },
+          "dyadic_lengths": [],
+          "order": 41,
+          "selected": [],
+          "simple_cycles": 31
+        },
+        {
+          "cycle_length_counts": {
+            "5": 2,
+            "6": 1,
+            "15": 1,
+            "16": 1,
+            "19": 1,
+            "20": 1
+          },
+          "dyadic_lengths": [
+            16
+          ],
+          "order": 35,
+          "selected": [
+            "T"
+          ],
+          "simple_cycles": 7
+        },
+        {
+          "cycle_length_counts": {
+            "5": 2,
+            "6": 1,
+            "17": 2,
+            "19": 2,
+            "20": 4,
+            "32": 1,
+            "35": 2
+          },
+          "dyadic_lengths": [
+            32
+          ],
+          "order": 35,
+          "selected": [
+            "U"
+          ],
+          "simple_cycles": 14
+        },
+        {
+          "cycle_length_counts": {
+            "15": 2
+          },
+          "dyadic_lengths": [],
+          "order": 29,
+          "selected": [
+            "T",
+            "U"
+          ],
+          "simple_cycles": 2
+        }
+      ],
+      "row_subset_checks": 124,
+      "simple_cycles": 31,
+      "theta_clusters": 2,
+      "two_connected": true
+    },
+    {
+      "cubic_deficit": 14,
+      "cycle_length_counts": {
+        "5": 6,
+        "6": 3,
+        "17": 8,
+        "18": 12,
+        "19": 6,
+        "20": 13,
+        "21": 12,
+        "22": 3,
+        "23": 6,
+        "24": 3,
+        "26": 1
+      },
+      "edges": 32,
+      "lym_equality_rows": [
+        {
+          "effective_subsets": [
+            [
+              "T0"
+            ],
+            [
+              "T1"
+            ],
+            [
+              "T2"
+            ],
+            [
+              "T0",
+              "T1",
+              "T2"
+            ]
+          ],
+          "original_length": 20,
+          "scales": [
+            8,
+            16
+          ],
+          "weights": {
+            "T0": 4,
+            "T1": 4,
+            "T2": 4
+          }
+        }
+      ],
+      "name": "three_theta_D_ring",
+      "order": 26,
+      "quotients": [
+        {
+          "cycle_length_counts": {
+            "5": 6,
+            "6": 3,
+            "17": 8,
+            "18": 12,
+            "19": 6,
+            "20": 13,
+            "21": 12,
+            "22": 3,
+            "23": 6,
+            "24": 3,
+            "26": 1
+          },
+          "dyadic_lengths": [],
+          "order": 26,
+          "selected": [],
+          "simple_cycles": 73
+        },
+        {
+          "cycle_length_counts": {
+            "5": 4,
+            "6": 2,
+            "14": 4,
+            "15": 4,
+            "16": 1,
+            "17": 4,
+            "18": 2,
+            "20": 1
+          },
+          "dyadic_lengths": [
+            16
+          ],
+          "order": 20,
+          "selected": [
+            "T0"
+          ],
+          "simple_cycles": 22
+        },
+        {
+          "cycle_length_counts": {
+            "5": 4,
+            "6": 2,
+            "14": 4,
+            "15": 4,
+            "16": 1,
+            "17": 4,
+            "18": 2,
+            "20": 1
+          },
+          "dyadic_lengths": [
+            16
+          ],
+          "order": 20,
+          "selected": [
+            "T1"
+          ],
+          "simple_cycles": 22
+        },
+        {
+          "cycle_length_counts": {
+            "5": 2,
+            "6": 1,
+            "11": 2,
+            "12": 1,
+            "14": 1
+          },
+          "dyadic_lengths": [],
+          "order": 14,
+          "selected": [
+            "T0",
+            "T1"
+          ],
+          "simple_cycles": 7
+        },
+        {
+          "cycle_length_counts": {
+            "5": 4,
+            "6": 2,
+            "14": 4,
+            "15": 4,
+            "16": 1,
+            "17": 4,
+            "18": 2,
+            "20": 1
+          },
+          "dyadic_lengths": [
+            16
+          ],
+          "order": 20,
+          "selected": [
+            "T2"
+          ],
+          "simple_cycles": 22
+        },
+        {
+          "cycle_length_counts": {
+            "5": 2,
+            "6": 1,
+            "11": 2,
+            "12": 1,
+            "14": 1
+          },
+          "dyadic_lengths": [],
+          "order": 14,
+          "selected": [
+            "T0",
+            "T2"
+          ],
+          "simple_cycles": 7
+        },
+        {
+          "cycle_length_counts": {
+            "5": 2,
+            "6": 1,
+            "11": 2,
+            "12": 1,
+            "14": 1
+          },
+          "dyadic_lengths": [],
+          "order": 14,
+          "selected": [
+            "T1",
+            "T2"
+          ],
+          "simple_cycles": 7
+        },
+        {
+          "cycle_length_counts": {
+            "8": 1
+          },
+          "dyadic_lengths": [
+            8
+          ],
+          "order": 8,
+          "selected": [
+            "T0",
+            "T1",
+            "T2"
+          ],
+          "simple_cycles": 1
+        }
+      ],
+      "row_subset_checks": 584,
+      "simple_cycles": 73,
+      "theta_clusters": 3,
+      "two_connected": true
+    }
+  ],
+  "local": {
+    "details": [
+      {
+        "contacts": "abcd",
+        "pairs": [
+          "ab",
+          "cd"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          7
+        ],
+        "type": "AD"
+      },
+      {
+        "contacts": "abcd",
+        "pairs": [
+          "ac",
+          "bd"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          6
+        ],
+        "type": "AC"
+      },
+      {
+        "contacts": "abcd",
+        "pairs": [
+          "ad",
+          "bc"
+        ],
+        "path_pairs": 2,
+        "spectrum": [
+          5,
+          6
+        ],
+        "type": "AB"
+      },
+      {
+        "contacts": "abce",
+        "pairs": [
+          "ab",
+          "ce"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          6
+        ],
+        "type": "AC"
+      },
+      {
+        "contacts": "abce",
+        "pairs": [
+          "ac",
+          "be"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          7
+        ],
+        "type": "AD"
+      },
+      {
+        "contacts": "abce",
+        "pairs": [
+          "ae",
+          "bc"
+        ],
+        "path_pairs": 2,
+        "spectrum": [
+          5,
+          6
+        ],
+        "type": "AB"
+      },
+      {
+        "contacts": "abde",
+        "pairs": [
+          "ab",
+          "de"
+        ],
+        "path_pairs": 2,
+        "spectrum": [
+          5,
+          6
+        ],
+        "type": "AB"
+      },
+      {
+        "contacts": "abde",
+        "pairs": [
+          "ad",
+          "be"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          7
+        ],
+        "type": "AD"
+      },
+      {
+        "contacts": "abde",
+        "pairs": [
+          "ae",
+          "bd"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          6
+        ],
+        "type": "AC"
+      },
+      {
+        "contacts": "acde",
+        "pairs": [
+          "ac",
+          "de"
+        ],
+        "path_pairs": 2,
+        "spectrum": [
+          5,
+          6
+        ],
+        "type": "AB"
+      },
+      {
+        "contacts": "acde",
+        "pairs": [
+          "ad",
+          "ce"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          6
+        ],
+        "type": "AC"
+      },
+      {
+        "contacts": "acde",
+        "pairs": [
+          "ae",
+          "cd"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          7
+        ],
+        "type": "AD"
+      },
+      {
+        "contacts": "bcde",
+        "pairs": [
+          "bc",
+          "de"
+        ],
+        "path_pairs": 3,
+        "spectrum": [
+          4,
+          7
+        ],
+        "type": "BB"
+      },
+      {
+        "contacts": "bcde",
+        "pairs": [
+          "bd",
+          "ce"
+        ],
+        "path_pairs": 1,
+        "spectrum": [
+          6
+        ],
+        "type": "CC"
+      },
+      {
+        "contacts": "bcde",
+        "pairs": [
+          "be",
+          "cd"
+        ],
+        "path_pairs": 0,
+        "spectrum": [],
+        "type": "DD"
+      }
+    ],
+    "disjoint_path_pairs": 20,
+    "feasible_pairings": 14,
+    "four_port_pairings": 15,
+    "port_pairs": 10
+  },
+  "scope": "Local enumeration and three exact actual-graph controls; no unbounded graph search.",
+  "status": "PASS"
+}

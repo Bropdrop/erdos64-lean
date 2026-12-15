@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "packet": "Compatible corridors and theta-subset obstructions",
+  "date": "2026-12-15",
+  "repository": "Bropdrop/erdos64-lean",
+  "repository_path": "research/corridor_subset_obstructions",
+  "parent_commit": "708d818c6a693c7ad7ed2598b72134890b193f1d",
+  "parent_tree": "5ad2d49770ae171d079d7e08baad36ce3c7c80ea",
+  "file_count_including_manifest": 21,
+  "hashed_file_count": 20,
+  "manifest_hash_policy": "Manifest excludes itself; Git commit fixes the manifest and all file contents.",
+  "full_erdos64_solution": false,
+  "written_proofs": true,
+  "internal_independent_review": true,
+  "external_peer_review": false,
+  "new_lean_formalization": false,
+  "lean_compilation_performed": false,
+  "all_six_programs_passed": true,
+  "verification_scope": "Exact finite local and actual-graph checks plus replayed parent induction certificates. Universal claims depend on the written proofs and explicitly pinned inputs.",
+  "parent_pr45_sweep_replayed": false,
+  "parent_pr45_review": "Mathematical contraction input reviewed; 878695-profile sweep not replayed in this continuation.",
+  "source_lines": [
+    {
+      "pr": 42,
+      "commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+      "role": "Inherited exact mixed lifting and density inputs"
+    },
+    {
+      "pr": 43,
+      "commit": "3bc143d8a6949a85d3e84adeab33cd21517aea89",
+      "role": "Mixed-turn spectra, sufficient criterion, pentagon degeneracy; source verifier replayed"
+    },
+    {
+      "pr": 44,
+      "commit": "141c228e8e88a4e2d41860633adc46faa9d54417",
+      "role": "Disjoint exceptional circuits and compatible corridors; independently audited, source verifier replayed"
+    },
+    {
+      "pr": 45,
+      "commit": "708d818c6a693c7ad7ed2598b72134890b193f1d",
+      "role": "Immediate parent; partial-theta contraction input reviewed"
+    },
+    {
+      "commit": "ab43ecf3a9151c041ba03f66c9d13f6bee846841",
+      "role": "Separate reviewed five-port refinement; source tree not incorporated"
+    }
+  ],
+  "external_dependency": {
+    "theorem": "Yeo properly colored cycle separator theorem",
+    "year": 1997,
+    "doi": "10.1006/jctb.1997.1728",
+    "use": "Inherited theta density and compatible-corridor proof"
+  },
+  "programs": [
+    {
+      "path": "descent/verify_theta_subset_cover.py",
+      "status": "passed",
+      "executed_by": "root",
+      "receipt": "descent/theta_subset_cover_verification.json",
+      "counts": {
+        "local_spectra": 10,
+        "four_port_pairings": 15,
+        "disjoint_path_pairs": 20,
+        "original_cycles": 119,
+        "quotients": 16,
+        "cycle_subset_comparisons": 768
+      }
+    },
+    {
+      "path": "balance/verify_bad_three_and_balance_control.py",
+      "status": "passed",
+      "executed_by": "root and independent mathematical investigation",
+      "receipt": "balance/bad_three_and_balance_check.json",
+      "counts": {
+        "local_assignments": 240,
+        "obstructed_assignments": 30,
+        "endpoint_choices": 36,
+        "matching_checks": 22,
+        "K6_simple_quotient_cycles": 197
+      }
+    },
+    {
+      "path": "root/verify_small_quotients.py",
+      "status": "passed",
+      "executed_by": "root",
+      "receipt": "root/small_quotients_check.json",
+      "counts": {
+        "graphs_orders_4_to_6": 1885,
+        "prescribed_pairs": 28136,
+        "labeled_cubic_graphs_order_8": 19355
+      }
+    },
+    {
+      "path": "audit/verify_pr44_splices.py",
+      "status": "passed",
+      "executed_by": "independent audit investigation",
+      "receipt": "audit/pr44_splice_checks.json",
+      "counts": {
+        "actual_host_configurations": 2904,
+        "single_intersection": 120,
+        "BB_multiple_intersection": 1392,
+        "BD_multiple_intersection": 1392
+      }
+    },
+    {
+      "path": "audit/pr44_verify.py",
+      "status": "passed",
+      "executed_by": "independent audit investigation",
+      "receipt": "audit/pr44_source_replay.json",
+      "pinned_source_commit": "141c228e8e88a4e2d41860633adc46faa9d54417",
+      "pinned_source_path": "research/disjoint_c_exceptions/verify.py",
+      "pinned_git_blob_sha1": "6c65d606c089087c0e3adc588001bb276dd57da4",
+      "counts": {
+        "local_spectra": 10,
+        "arithmetic_profiles": 201,
+        "switch_cases": 19776,
+        "pentagon_contact_cases": 3240
+      }
+    },
+    {
+      "path": "parents/mixed_turn_verify.py",
+      "status": "passed",
+      "executed_by": "root",
+      "pinned_source_commit": "3bc143d8a6949a85d3e84adeab33cd21517aea89",
+      "pinned_source_path": "research/mixed_turn_spectrum/verify.py",
+      "pinned_git_blob_sha1": "1b37c1bad655a64dc9b29a2faff6899314c920f4",
+      "counts": {
+        "induction_bases": 50,
+        "transition_checks": 240,
+        "local_pairs": 20,
+        "profiles": 376607,
+        "upper_at_least_twice_lower": 241019,
+        "exceptional_profiles": 3
+      },
+      "observed_summary": "bases50 transitionchecks240 localpairs20; profiles376607 U>=2L241019 exceptions3"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11088,
+      "sha256": "deb8e58e26be3940d4acde1b62e08645ea6ad3c39e5739db69979f612b7966f0",
+      "git_blob_sha1": "8d5994737ed98bbd70a8106dccb14d788b7fcf9e"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 5221,
+      "sha256": "0b88b90e77e321eaf5af2c52df4247db903ef57578d3127d0508118a805d02d2",
+      "git_blob_sha1": "3b8c7a1cb0df64e50c0433d76ad2996006a9dbbe"
+    },
+    {
+      "path": "audit/PR44_REVIEW.md",
+      "bytes": 13715,
+      "sha256": "305e33c78c480c33c737afda6c36fd91b5c2070bd74c6e7c976c5b319aaaa680",
+      "git_blob_sha1": "17c49543f8866ab022f6abf98f312ad11f82861e"
+    },
+    {
+      "path": "audit/THETA_CORRIDOR_DEFICIT_EXTENSION.md",
+      "bytes": 4424,
+      "sha256": "6f5e7c647d79d95f04b3f332d16e32def94e26d40ed704b38852788fa5c718a9",
+      "git_blob_sha1": "fd567ea36c72accd719a160842dce85e80c564b2"
+    },
+    {
+      "path": "audit/TWO_SCALE_REVIEW.md",
+      "bytes": 10335,
+      "sha256": "302d71a61e91288a40f68c82dd3886f19fb97791b0a3bae29eeb4a3eb6d5b790",
+      "git_blob_sha1": "bb0efc72b2e95296ca8c946de0962c5cdd151e58"
+    },
+    {
+      "path": "audit/pr44_source_replay.json",
+      "bytes": 738,
+      "sha256": "75b39711c8515d7e1c3c2c93d537cd6160e1cf417ee3fc1574d6a81f621e94b6",
+      "git_blob_sha1": "e21f750ed43c1c537477fc8b4fbd81ff6b000aaa"
+    },
+    {
+      "path": "audit/pr44_splice_checks.json",
+      "bytes": 4919,
+      "sha256": "f2c8733487209ca070e81f1bfc54f41f012942911634b0f5f1856e3ed2add0f7",
+      "git_blob_sha1": "3ef19e3393e6502ff268242adcc5687d09143acb"
+    },
+    {
+      "path": "audit/pr44_verify.py",
+      "bytes": 3361,
+      "sha256": "c0d37b011b7ef6c3e4ce539a6c12fb75402db5aae6ae95c9877ecfac960b943a",
+      "git_blob_sha1": "6c65d606c089087c0e3adc588001bb276dd57da4"
+    },
+    {
+      "path": "audit/verify_pr44_splices.py",
+      "bytes": 8695,
+      "sha256": "e5cf3d9f34fc20d59eb2ec6bc5e4a8bc526a0d3f878ef6568a937eb1807ffa22",
+      "git_blob_sha1": "0ede8ef4e8249561bd3d25e7245b151b579e7bc1"
+    },
+    {
+      "path": "balance/BAD_THREE_CORRIDOR_PACKING.md",
+      "bytes": 7501,
+      "sha256": "7d32b6fba5073fdefcbf7e14aa9d0731373e04db0f636c0ffaafedfddbba5e26",
+      "git_blob_sha1": "35417801b00d444ddc2063ca74ade1db50be3984"
+    },
+    {
+      "path": "balance/SATURATED_BALANCE_CONTROL.md",
+      "bytes": 4928,
+      "sha256": "522f06bb9684104e36aba787948951d66a63ef503c203d1b3d54577655322109",
+      "git_blob_sha1": "921f89a439416ed9ac7842248670d81ef4cc5d96"
+    },
+    {
+      "path": "balance/bad_three_and_balance_check.json",
+      "bytes": 6605,
+      "sha256": "94c90bbde833550636ce609b6736e602ce4e1c313ed353c37f8cf471bc87e81a",
+      "git_blob_sha1": "72c7f1a640237fcf6f105daae47d7005249c904d"
+    },
+    {
+      "path": "balance/verify_bad_three_and_balance_control.py",
+      "bytes": 9367,
+      "sha256": "2d2bb9609b8a6b8cb3adea28a97bbaa908ee4600f77346d63ee063eeb2915c64",
+      "git_blob_sha1": "14c5921132ac7a61f1cdf9d788c23961d22f0e71"
+    },
+    {
+      "path": "descent/THETA_SUBSET_COVER.md",
+      "bytes": 18938,
+      "sha256": "43122559acd7b790fc3d6ba6b04c92064978bf0710ea91323abb5eff78198abe",
+      "git_blob_sha1": "390aa5fae4ce11be97575faf1f6296ea0496fe99"
+    },
+    {
+      "path": "descent/theta_subset_cover_verification.json",
+      "bytes": 11342,
+      "sha256": "385a2e9f29a53855e8c418f04a07ae1cf3664e049a67d4da4b434a8efcb3644d",
+      "git_blob_sha1": "3992d7b93797f7a3b23e4aad7c10a13189234140"
+    },
+    {
+      "path": "descent/verify_theta_subset_cover.py",
+      "bytes": 13101,
+      "sha256": "66bd14fd65b6bccd5c047ec4081d85895c8048386244460d9ccef0a505d98857",
+      "git_blob_sha1": "197a63e5dfdc84989edf74377fb32cb20c5c746a"
+    },
+    {
+      "path": "parents/mixed_turn_verify.py",
+      "bytes": 3009,
+      "sha256": "ecd5f636b3c4197660eb1308758188834d1b879e52c7bff4c0a46df101f4f766",
+      "git_blob_sha1": "1b37c1bad655a64dc9b29a2faff6899314c920f4"
+    },
+    {
+      "path": "root/SMALL_CLUSTER_QUOTIENTS.md",
+      "bytes": 8017,
+      "sha256": "a26a383da04fd351cca0a758031caf89cc013bad216a6bd96603b3fcc2d653a3",
+      "git_blob_sha1": "cdc1a0159d801870a8ea7c1b3161740a4f3c1c3f"
+    },
+    {
+      "path": "root/small_quotients_check.json",
+      "bytes": 625,
+      "sha256": "80a584f31266d0deb96f5169cefc902806f9de6e5aa30ee358d4ae65de4795b2",
+      "git_blob_sha1": "868b07f895c60172252c775534d97370bfee14df"
+    },
+    {
+      "path": "root/verify_small_quotients.py",
+      "bytes": 3619,
+      "sha256": "a1d029893c7dd95f073e27aecf7ef5fa0cb85c8c939007cfa6cc14ec84160057",
+      "git_blob_sha1": "254e18bef9923b89e5b15891baf8d72747c8935b"
+    }
+  ]
+}
