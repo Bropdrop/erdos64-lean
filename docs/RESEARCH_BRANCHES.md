@@ -1,39 +1,41 @@
 # Research branch map
 
-Snapshot: **15 December 2026**, 2026-12-15T18:40:18Z. Repository identity:
+Snapshot: **15 December 2026**, 2026-12-15T21:55:09Z. Repository identity:
 Bropdrop/erdos64-lean, GitHub repository ID **1478202885**.
 The default branch is `main`.
 
-The snapshot contains **57 research branches** and **42 open pull requests**,
-all of them drafts. Branch links are live; commit links identify the exact
-observed revision. "No open PR" does not mean that a branch is absent or its
-contents have been integrated. Research branches are often stacked on earlier
-research branches rather than main.
+The snapshot contains **61 research branches** and **46 open pull requests**,
+all 46 of them drafts. Branch links are live; commit links identify
+the exact observed revision. "No open PR" does not mean a branch is absent or
+integrated. Research branches are often stacked on earlier research branches.
 
 Start with [the current research status](RESEARCH_STATUS.md). The
-[complete JSON inventory](../RESEARCH_INDEX.json) includes PR titles and exact
-head SHAs. This inventory records source availability, not proof acceptance.
+[JSON inventory](../RESEARCH_INDEX.json) includes PR titles and exact head SHAs.
+This inventory records source availability, not proof acceptance.
 
 ## Current source lines
 
-- Primary continuation:
-  [`ab43ecf`](https://github.com/Bropdrop/erdos64-lean/tree/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation),
-  theta regions, arbitrary-cap sharpness, matching compatibility, and a
-  reviewed mixed residual-port follow-up.
-- Concurrent mixed-lifting continuation:
-  [`c5c210f`](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md),
-  preserved separately in [draft PR #42](https://github.com/Bropdrop/erdos64-lean/pull/42).
-- Previous terminal/pentagon/lifting continuation:
-  [`f05e8bc`](https://github.com/Bropdrop/erdos64-lean/tree/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting).
-- Separate numbered continuation:
-  [packet 095 at `dd79b20`](https://github.com/Bropdrop/erdos64-lean/blob/dd79b204e603f8a3fa81b15d5c46cb3663b9bb22/research/independent095/PACKET095.md),
-  with packets 092–094 separately linked from the current status.
-- Formal source baseline on main before the documentation refreshes:
-  [`1a0cebe`, November 30](https://github.com/Bropdrop/erdos64-lean/commit/1a0cebe30b611b2855070184fef9d24f4d49957c).
+- Primary continuation: [d35eefd](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/README.md),
+  compatible corridors, two-scale theta-subset restrictions, restricted small
+  quotient exclusions, controls, and the PR #44 audit; [draft PR #46](https://github.com/Bropdrop/erdos64-lean/pull/46).
+- Immediate parent: [PR #45 at 708d818](https://github.com/Bropdrop/erdos64-lean/blob/708d818c6a693c7ad7ed2598b72134890b193f1d/research/partial_theta_contraction/README.md),
+  exact partial-theta contraction windows.
+- Ancestor sources: [PR #44 at 141c228](https://github.com/Bropdrop/erdos64-lean/blob/141c228e8e88a4e2d41860633adc46faa9d54417/research/disjoint_c_exceptions/README.md),
+  [PR #43 at 3bc143d](https://github.com/Bropdrop/erdos64-lean/blob/3bc143d8a6949a85d3e84adeab33cd21517aea89/research/mixed_turn_spectrum/README.md),
+  and [PR #42 at c5c210f](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md).
+  Their source files are present in the primary tree.
+- Separate earlier matching/theta continuation:
+  [ab43ecf](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md).
+  Its files remain separate; its residual five-port proof is a pinned input.
+- Earlier terminal/pentagon/lifting continuation:
+  [f05e8bc](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md).
+- Separate numbered packets 092–095 are linked from the status and index;
+  their directories are absent from the primary tree.
+- Formal source baseline on main: [1a0cebe, November 30](https://github.com/Bropdrop/erdos64-lean/commit/1a0cebe30b611b2855070184fef9d24f4d49957c).
 
-The current sources overlap on the theta-density theorem. The primary
-packet explicitly depends on the concurrent Section 4 for its new local
-port refinement; that dependency does not merge the concurrent source tree.
+The current packet contains written proofs and exact replay evidence; it has
+no new Lean formalization or external peer review. No research proof branch
+has been merged into main by this documentation refresh.
 
 ## Complete research branch inventory
 
@@ -44,9 +46,11 @@ port refinement; that dependency does not merge the concurrent source tree.
 | [`research/astra-api-runner`](https://github.com/Bropdrop/erdos64-lean/tree/research/astra-api-runner) | [`b899710`](https://github.com/Bropdrop/erdos64-lean/commit/b899710d341cd9bff1a745dc8fd6244bc119785e) | No open PR at snapshot |
 | [`research/attackmap-059`](https://github.com/Bropdrop/erdos64-lean/tree/research/attackmap-059) | [`685482f`](https://github.com/Bropdrop/erdos64-lean/commit/685482f1837e1780ac8886d63e36003657d4fe9f) | [Draft #10](https://github.com/Bropdrop/erdos64-lean/pull/10) → `research/pentagon-058` |
 | [`research/boundary-expansion-069`](https://github.com/Bropdrop/erdos64-lean/tree/research/boundary-expansion-069) | [`b852197`](https://github.com/Bropdrop/erdos64-lean/commit/b8521979be29a966366a7d7f7aac2ab142cfb36f) | [Draft #19](https://github.com/Bropdrop/erdos64-lean/pull/19) → `research/unequal-boundary-068` |
+| [`research/compatible-corridors-theta-subsets`](https://github.com/Bropdrop/erdos64-lean/tree/research/compatible-corridors-theta-subsets) | [`d35eefd`](https://github.com/Bropdrop/erdos64-lean/commit/d35eefd1cf37673088d00debc54e62b8c2d9af19) | [Draft #46](https://github.com/Bropdrop/erdos64-lean/pull/46) → `research/partial-theta-contraction-windows` |
 | [`research/contraction-obstruction`](https://github.com/Bropdrop/erdos64-lean/tree/research/contraction-obstruction) | [`990a179`](https://github.com/Bropdrop/erdos64-lean/commit/990a179cec0950ed605397e30ba26405d921ecf4) | [Draft #2](https://github.com/Bropdrop/erdos64-lean/pull/2) → `research/affine-fields` |
 | [`research/cycle-factor-061`](https://github.com/Bropdrop/erdos64-lean/tree/research/cycle-factor-061) | [`0b5b63d`](https://github.com/Bropdrop/erdos64-lean/commit/0b5b63d86bc7df568f1b9e93ec646c266eedbe46) | [Draft #12](https://github.com/Bropdrop/erdos64-lean/pull/12) → `research/heptagon-060` |
 | [`research/degree-three-lift-070`](https://github.com/Bropdrop/erdos64-lean/tree/research/degree-three-lift-070) | [`c16a666`](https://github.com/Bropdrop/erdos64-lean/commit/c16a6668f064a6d58e5f3db7472e07a98a4955c2) | [Draft #20](https://github.com/Bropdrop/erdos64-lean/pull/20) → `research/boundary-expansion-069` |
+| [`research/disjoint-c-exceptions-corridors`](https://github.com/Bropdrop/erdos64-lean/tree/research/disjoint-c-exceptions-corridors) | [`141c228`](https://github.com/Bropdrop/erdos64-lean/commit/141c228e8e88a4e2d41860633adc46faa9d54417) | [Draft #44](https://github.com/Bropdrop/erdos64-lean/pull/44) → `research/mixed-turn-spectrum` |
 | [`research/eight-block-metric-090`](https://github.com/Bropdrop/erdos64-lean/tree/research/eight-block-metric-090) | [`b7519d8`](https://github.com/Bropdrop/erdos64-lean/commit/b7519d83b10f8733490226356bf28e1bf7705b52) | [Draft #39](https://github.com/Bropdrop/erdos64-lean/pull/39) → `research/three-frontier-transfer-089` |
 | [`research/exterior-geodesics-077`](https://github.com/Bropdrop/erdos64-lean/tree/research/exterior-geodesics-077) | [`d0bbd45`](https://github.com/Bropdrop/erdos64-lean/commit/d0bbd457413de9264c75378bc5f434750d389775) | [Draft #26](https://github.com/Bropdrop/erdos64-lean/pull/26) → `research/joint-boundary-076` |
 | [`research/external-path-063`](https://github.com/Bropdrop/erdos64-lean/tree/research/external-path-063) | [`eb49251`](https://github.com/Bropdrop/erdos64-lean/commit/eb49251969c3fc94a42889a1f838364392a24b7d) | No open PR at snapshot |
@@ -67,9 +71,11 @@ port refinement; that dependency does not merge the concurrent source tree.
 | [`research/minimal-shore-chain-086`](https://github.com/Bropdrop/erdos64-lean/tree/research/minimal-shore-chain-086) | [`2281290`](https://github.com/Bropdrop/erdos64-lean/commit/22812900c1c706e1b951d2ac49415b628e0da9f4) | [Draft #35](https://github.com/Bropdrop/erdos64-lean/pull/35) → `research/four-cut-budget-085` |
 | [`research/mixed-block-lift-073`](https://github.com/Bropdrop/erdos64-lean/tree/research/mixed-block-lift-073) | [`6cdd7d1`](https://github.com/Bropdrop/erdos64-lean/commit/6cdd7d1615f002746124d987424ab55357481b1f) | [Draft #23](https://github.com/Bropdrop/erdos64-lean/pull/23) → `research/k4-block-descent-072` |
 | [`research/mixed-small-blocks-088`](https://github.com/Bropdrop/erdos64-lean/tree/research/mixed-small-blocks-088) | [`856d40b`](https://github.com/Bropdrop/erdos64-lean/commit/856d40bb774e9f5d286e8fdb28ce8d27f788c992) | [Draft #37](https://github.com/Bropdrop/erdos64-lean/pull/37) → `research/two-vertex-strip-087` |
+| [`research/mixed-turn-spectrum`](https://github.com/Bropdrop/erdos64-lean/tree/research/mixed-turn-spectrum) | [`3bc143d`](https://github.com/Bropdrop/erdos64-lean/commit/3bc143d8a6949a85d3e84adeab33cd21517aea89) | [Draft #43](https://github.com/Bropdrop/erdos64-lean/pull/43) → `research/theta-cluster-density` |
 | [`research/multidetour-064`](https://github.com/Bropdrop/erdos64-lean/tree/research/multidetour-064) | [`ec6d23d`](https://github.com/Bropdrop/erdos64-lean/commit/ec6d23d877f8a1c446664f5ffc241cd0378c83a5) | No open PR at snapshot |
 | [`research/odd-descent`](https://github.com/Bropdrop/erdos64-lean/tree/research/odd-descent) | [`6667708`](https://github.com/Bropdrop/erdos64-lean/commit/666770811c5f20e715207462d431ccf3a34af565) | [Draft #8](https://github.com/Bropdrop/erdos64-lean/pull/8) → `research/anchor-choices` |
 | [`research/one-block-exact-074`](https://github.com/Bropdrop/erdos64-lean/tree/research/one-block-exact-074) | [`82fe3df`](https://github.com/Bropdrop/erdos64-lean/commit/82fe3df6df6e306cfc54485baa4f5337a2c828af) | [Draft #24](https://github.com/Bropdrop/erdos64-lean/pull/24) → `research/mixed-block-lift-073` |
+| [`research/partial-theta-contraction-windows`](https://github.com/Bropdrop/erdos64-lean/tree/research/partial-theta-contraction-windows) | [`708d818`](https://github.com/Bropdrop/erdos64-lean/commit/708d818c6a693c7ad7ed2598b72134890b193f1d) | [Draft #45](https://github.com/Bropdrop/erdos64-lean/pull/45) → `research/disjoint-c-exceptions-corridors` |
 | [`research/path-intersections`](https://github.com/Bropdrop/erdos64-lean/tree/research/path-intersections) | [`1a73b02`](https://github.com/Bropdrop/erdos64-lean/commit/1a73b028732da0409b1cf7c3541fbcebd7db024a) | [Draft #3](https://github.com/Bropdrop/erdos64-lean/pull/3) → `research/contraction-obstruction` |
 | [`research/pentagon-058`](https://github.com/Bropdrop/erdos64-lean/tree/research/pentagon-058) | [`a925fb1`](https://github.com/Bropdrop/erdos64-lean/commit/a925fb13420f3fa5d4e904f6d2599497f6c7a207) | [Draft #9](https://github.com/Bropdrop/erdos64-lean/pull/9) → `research/odd-descent` |
 | [`research/primitive-width-three-083`](https://github.com/Bropdrop/erdos64-lean/tree/research/primitive-width-three-083) | [`d0b897e`](https://github.com/Bropdrop/erdos64-lean/commit/d0b897efe1952ab4a7e35a8e70cdb0cf4ce83039) | [Draft #32](https://github.com/Bropdrop/erdos64-lean/pull/32) → `research/thin-layer-gap-082` |
@@ -97,13 +103,9 @@ port refinement; that dependency does not merge the concurrent source tree.
 | [`research/unequal-boundary-068`](https://github.com/Bropdrop/erdos64-lean/tree/research/unequal-boundary-068) | [`07b9c6d`](https://github.com/Bropdrop/erdos64-lean/commit/07b9c6d155b161e4079aee3a614175f74f1451d4) | [Draft #18](https://github.com/Bropdrop/erdos64-lean/pull/18) → `research/short-arms-067` |
 | [`research/variable-dyadic-scales-095`](https://github.com/Bropdrop/erdos64-lean/tree/research/variable-dyadic-scales-095) | [`dd79b20`](https://github.com/Bropdrop/erdos64-lean/commit/dd79b204e603f8a3fa81b15d5c46cb3663b9bb22) | No open PR at snapshot |
 
-## Refreshing the map
+## Snapshot maintenance
 
-Use the repository's branch and open-PR listings, including pagination when
-needed. Record the observation time and every branch's full commit SHA in
-RESEARCH_INDEX.json. Check source-file existence before updating the current
-summary. Keep separate source lines even when one packet reads or cites the
-other; a citation does not make its files part of the citing branch.
-
-Historical branch READMEs are snapshots. They may show older results even
-while this default-branch index points to a newer continuation.
+The branch and PR lists were read from GitHub at the timestamp above.
+Commit links remain immutable even when a live branch advances. Updating
+this map does not rerun historical proofs, change their evidence scope,
+merge a research branch, or establish the unrestricted conjecture.

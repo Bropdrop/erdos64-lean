@@ -16,44 +16,46 @@ least three contains a simple cycle whose length is a power of two.
 [machine-readable index](RESEARCH_INDEX.json).
 
 The current continuation is
-[theta regions, finite-cap sharpness, and matching compatibility](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md),
-preserved at commit [`ab43ecf`](https://github.com/Bropdrop/erdos64-lean/commit/ab43ecf3a9151c041ba03f66c9d13f6bee846841).
-A concurrent packet,
-[theta-cluster density and exact mixed pentagon lifting](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md),
-is separately preserved at [`c5c210f`](https://github.com/Bropdrop/erdos64-lean/commit/c5c210f7c86ba3adb361657514d30c31d016a30c).
-Both extend the earlier [terminal/pentagon/lifting packet](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md).
-They overlap on the theta-density theorem and add different further results.
+[compatible corridors and theta-subset obstructions](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/README.md),
+preserved at [commit d35eefd1cf37673088d00debc54e62b8c2d9af19](https://github.com/Bropdrop/erdos64-lean/commit/d35eefd1cf37673088d00debc54e62b8c2d9af19) and
+[draft PR #46](https://github.com/Bropdrop/erdos64-lean/pull/46).
+It proves a two-consecutive-scale restriction on each original cycle's theta
+contractions, adds compatible two-pentagon corridors, and excludes small
+spanning cluster quotients under global minimality.
 
-The current packet includes written proofs, five replayed Python verification
-programs, and separate internal reviews. The mixed-lifting packet has written
-arguments and a finite induction certificate. These results have **not** been
-newly formalized in Lean or externally peer reviewed. The theta-density proof
-explicitly depends on Yeo's properly colored cycle theorem.
+The packet contains written proofs, six successfully executed verification
+programs, exact actual-graph controls, and independent internal reviews.
+It adds **no Lean formalization** and claims no external peer review.
+The density arguments retain the dependency on Yeo's properly colored cycle
+separator theorem; the mixed-turn results retain their finite induction
+certificates.
 
 | Current result | Scope and source |
 | --- | --- |
-| All-theta cubic graphs have a dyadic simple cycle | Any nonempty finite simple cubic graph partitioned into induced seven-vertex theta(2,3,3) blocks. More generally, inter-block links satisfy `q <= 2(t-c) + floor(2t/5)` in a dyadic-free subcubic region. [Proof](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md). |
-| At least `ceil(13n/36)` edges lie on no pentagon | Finite simple triangle-free cubic graphs avoiding **all** power-of-two cycle lengths. This strengthens `5n/14` under that stronger hypothesis; it does not improve the matching coefficient. [Proof and deficit form](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md). |
-| Fixed-cap sharpness at every cutoff | For each fixed finite cycle cap, arbitrarily large cubic examples attain edge coefficient `5/14` or matching coefficient `5/26` while avoiding every dyadic length up to the cap. Separate families; not counterexamples to the conjecture. [Proof and explicit 6,526-vertex control](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/sharpness/FINITE_CAP_SHARPNESS.md). |
-| Exact mixed pentagon/theta lift exceptions | On a dyadic quotient cycle of length at least four, only two profiles fail: exactly one theta with the specified passage spectrum, and adjacent turns on all pentagons. The follow-up classifies the residual theta degrees four/five. [Port refinement](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/pairs/MIXED_RESIDUAL_PORTS.md); [concurrent packet](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md). |
-| Contraction compatibility controls | Maximum eligible matchings and matching density alone do not defeat all subset witnesses in subcubic graphs. Exact chord descendants and explicit overlapping witnesses are preserved. [Proof and controls](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/global_descent/MATCHING_CHORD_COMPATIBILITY.md). |
-| Homogeneous terminal bounds `32 / 33 / 78` | Conditional B12-10 neighbor, tail, and shore bounds; every terminal-pair path must meet the specified spectrum hypothesis. [Earlier proof](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/STEINER_349_EXCLUSION.md). |
-| Matching size at least `ceil(5n/26)`; weak lifting classifications | The matching theorem assumes cubic C3/C4/C8-free graphs. Weak K3,3 and K4,4 lifting results concern positive integer weights and only dyadic quotient cycles. [Earlier packet](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md). |
+| One original cycle supports at most two consecutive dyadic image scales | A fixed simple cycle in a dyadic-free finite simple subcubic graph with selected disjoint induced theta blocks. Its effective contraction subsets form a two-Sperner family. Exact probability and integrated covering inequalities follow. [Proof](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/descent/THETA_SUBSET_COVER.md). |
+| At least `ceil(3n/8)` edges lie on no pentagon | Finite simple triangle-free cubic graphs avoiding every dyadic cycle. Audited PR #44 supersedes 13/36 under these all-scale hypotheses. The new remainder form is `24\|F\| >= 9n+12r+20h+2(t mod 5)`; a subcubic deficit form is also proved. [Audit](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/audit/PR44_REVIEW.md), [refinement](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/audit/THETA_CORRIDOR_DEFICIT_EXTENSION.md). |
+| Compatible corridors through two obstructed three-contact pentagons | A matching among such pentagons supplies disjoint two-turn corridors and a stronger contact-sensitive inequality. The coefficient `11/29` applies only to the spanning case where every single-pentagon cluster has this form. [Proof](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/balance/BAD_THREE_CORRIDOR_PACKING.md). |
+| At least 10 blocks, including at least 3 thetas, in the restricted minimum counterexample | Global minimum order among all minimum-degree-three graphs, with the additional cubic and spanning pentagon/theta hypotheses. This implies `n >= 56`; it is not a universal reduction or a historical priority claim. [Proof](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/root/SMALL_CLUSTER_QUOTIENTS.md). |
+| Exact partial-theta contraction windows | For quotient length `m >= 8` and `s` contracted theta visits, universally safe profiles are exactly `s=0`, `m<=5s and 3s<=m`, or `3m<=5s`. The `m=4` case is separate. [PR #45](https://github.com/Bropdrop/erdos64-lean/blob/708d818c6a693c7ad7ed2598b72134890b193f1d/research/partial_theta_contraction/README.md). |
+| Exact mixed-turn spectra and residual exceptions | All-order charged spectra, a sufficient balance criterion, and mixed pentagon/theta lift exceptions. A 30-vertex cubic control shows that saturation plus C3/C4/C8 exclusions cannot force the sufficient balance criterion. [PR #43](https://github.com/Bropdrop/erdos64-lean/blob/3bc143d8a6949a85d3e84adeab33cd21517aea89/research/mixed_turn_spectrum/README.md), [control](https://github.com/Bropdrop/erdos64-lean/blob/d35eefd1cf37673088d00debc54e62b8c2d9af19/research/corridor_subset_obstructions/balance/SATURATED_BALANCE_CONTROL.md). |
+| All-theta cubic graphs have a dyadic cycle | The exceptional-circuit audit sharpens the link bound to `q <= 2(t-h)+floor(t/5)`; compatible corridors can also be counted. [PR #44](https://github.com/Bropdrop/erdos64-lean/blob/141c228e8e88a4e2d41860633adc46faa9d54417/research/disjoint_c_exceptions/README.md). |
+| Fixed-cap sharpness and matching compatibility | For every fixed finite cap, separate arbitrarily large cubic families attain edge coefficient 5/14 or matching coefficient 5/26 while avoiding dyadic lengths up to the cap. The matching coefficient remains 5/26. [Earlier preserved packet](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md). |
+| Homogeneous terminal bounds 32 / 33 / 78 | Conditional B12-10 neighbor, tail, and shore bounds with full terminal-pair spectrum hypotheses. [Earlier packet](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md). |
 
+The primary branch includes the source line of PRs #42–45. The earlier
+matching/theta packet at `ab43ecf` remains a separately pinned source.
 [Packets 092–095](docs/RESEARCH_STATUS.md#separate-numbered-continuations)
-remain separately indexed. Packet 095 uses a stronger all-cycle hypothesis
-than the weak-lifting results; their statements must not be conflated.
+also remain separately indexed.
 
-**The general conjecture is not proved.** Remaining obligations include the
-exceptional mixed pentagon/theta routing, vertices outside those clusters,
-compatible contraction witnesses, unbounded primitive cubic cores, and the
-unrestricted mixed-degree case. The detailed status preserves each result's
-hypotheses and distinguishes written proofs, finite certificates, and Lean
-verification.
+**The general conjecture is not proved.** Global minimality forces witnesses
+for every nonempty contraction subset, but the new bounds on individual
+cycles have not been combined into a graph-wide contradiction. A universal
+spanning pentagon/theta reduction, vertices outside the clusters, unbounded
+primitive cores, and unrestricted mixed degrees remain open obligations.
 
 ### How this repository is organized
 
-The default branch provides the current navigation and the formal source
+The default branch provides current navigation and the formal source
 baseline from **30 November 2026**. Later proof developments remain on their
 research branches with immutable commit links. The branch map is a dated
 inventory, not a claim that every branch has been reviewed or integrated.
@@ -61,8 +63,7 @@ inventory, not a claim that every branch has been reviewed or integrated.
 The Lean audit and submission materials below apply to that baseline.
 [RESULTS.json](RESULTS.json) retains its original date and points to the
 current index. Each later packet has its own evidence record. Historical
-packet READMEs retain the results known when they were written; use the current
-status for superseding bounds.
+packet READMEs retain the results known when they were written.
 
 ## Verified Lean baseline — 30 November 2026: abelian covers of K₄
 
