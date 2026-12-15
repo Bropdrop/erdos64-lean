@@ -56,6 +56,32 @@ to be dyadic when one is dyadic. The two-dyadic case is exactly the balanced
 split. The maximum-matching controls retain positive degree deficit P+1;
 they do not satisfy the minimum-degree-three hypothesis.
 
+## Follow-up: concurrent mixed lifting and five-port saturation
+
+After the core packet was preserved at
+`577ea127e170286d5536cc108c4cff518350b8f1`, the concurrent packet at
+`c5c210f7c86ba3adb361657514d30c31d016a30c` was read and independently
+reviewed. Its Section 4 supplies the mixed pentagon/theta theorem used in
+[MIXED_RESIDUAL_PORTS.md](pairs/MIXED_RESIDUAL_PORTS.md). The finite-base
+part of that theorem is computer-assisted; the separate
+[mixed-lifting review](pairs/MIXED_LIFTING_REVIEW.md) records its replay.
+The concurrent source files remain separately preserved.
+
+The coordinating reviewer and a second investigator independently checked
+the new five-port argument. A residual {3,5,6} theta turn forces quotient
+degree five. At degree four, a theta on a dyadic quotient cycle has exactly
+one {4,5,7} doubled pair and uses the complementary {4,5,7} singleton pair.
+The unused singleton is the length-two branch's middle port. The conclusion
+is conditional on occurrence on that cycle; other doubled blocks can occur
+elsewhere. The local checker was replayed by the coordinating reviewer.
+
+The concurrent packet's uniform positive additive edge and outside-vertex
+bounds require a nonempty graph, as its proof uses n>=4. Our component-
+sensitive regional/global statement already covers the empty graph. The
+two packets also use different passage-type letters; the follow-up states
+its labels explicitly. Neither a universal spanning partition nor a
+reduction of arbitrary counterexamples to cubic graphs is established.
+
 ## Replayed checks
 
 | Program | Root replay result | Scope |
@@ -64,6 +90,7 @@ they do not satisfy the minimum-degree-three hypothesis.
 | sharpness/verify_sharp_control.py | PASS | Actual 2,008-vertex macrograph, girth 12, cubic 6,526-vertex host, maximum matching 1,255, explicit C32. |
 | global_descent/verify_matching_controls.py | PASS | Chord controls P=8,16,32; maximum-matching controls with 2,117 nonempty subsets. |
 | pairs/verify_shared_cycles.py | PASS | Three complete small graphs and all 13 pair/triple subset obligations. |
+| pairs/verify_mixed_residual_ports.py | PASS | Ten theta spectra, 21 digon profiles, all 26 local bundle partitions and seven permitted partitions. |
 
 All programs use only the Python standard library. Their receipts and graph
 data are included. The finite searches support the written claims within

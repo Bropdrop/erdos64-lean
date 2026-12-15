@@ -2,15 +2,16 @@
   "date": "2026-12-15",
   "repository": "Bropdrop/erdos64-lean",
   "branch": "research/theta-regions-matching",
-  "parent_commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c",
-  "base_tree": "798c5e52497189e68fd1854948eec7d874e6aa33",
+  "parent_commit": "577ea127e170286d5536cc108c4cff518350b8f1",
+  "base_tree": "1e4f092858511196170aa56a3233bdb0b00c3a3e",
   "proof_status": {
     "theta_region": "written all-order proof using Yeo1997; independently reviewed",
     "finite_cap_sharpness": "written arbitrary-cap existence proof; independently reviewed",
     "matching_chords": "written exact identities and unlimited controls; independently reviewed",
     "Lean": "not newly formalized or compiled",
     "external_peer_review": false,
-    "unrestricted_conjecture": "not solved"
+    "unrestricted_conjecture": "not solved",
+    "mixed_residual_ports": "written local consequence of pinned mixed theorem; independently reviewed; local checker replayed"
   },
   "external_dependency": {
     "author": "Anders Yeo",
@@ -39,21 +40,26 @@
       "path": "pairs/verify_shared_cycles.py",
       "status": "PASS",
       "scope": "3 small controls;13 matching subsets"
+    },
+    {
+      "path": "pairs/verify_mixed_residual_ports.py",
+      "status": "PASS",
+      "scope": "10 theta spectra;21 digon profiles;26 raw bundle partitions;7 allowed partitions"
     }
   ],
-  "relative_links_checked": 11,
+  "relative_links_checked": 15,
   "files": [
     {
       "path": "README.md",
-      "bytes": 7699,
-      "sha256": "1d9540c36559f1223c4887fe21e8e6abe1551664c33137a92e97f0a1b06bacae",
-      "git_blob_sha1": "cb52c1f588ee1d8416e6ce921f1007618764aabd"
+      "bytes": 9677,
+      "sha256": "4bac8a067a11371a69edfa380342ec8e35279b3173df2319c96aa08fd804e4f0",
+      "git_blob_sha1": "c19445fe15e6c0bd371ceb4c4c5ee26f696ba5ab"
     },
     {
       "path": "REVIEW.md",
-      "bytes": 4074,
-      "sha256": "9e2ee283941492fe8a9e656d15660b6ad1cbe6ca8e9cead37f838f67884fc0de",
-      "git_blob_sha1": "769d8c7fd6fc35db053f9825cf4b231080b9957a"
+      "bytes": 5760,
+      "sha256": "a06726dd57021daf01b259608cc15f91d255c2a0cff08f599ef352079a4a133e",
+      "git_blob_sha1": "26ed9712e115166208efd4ee6b8117d89d0ad0b9"
     },
     {
       "path": "THETA_REGIONS.md",
@@ -92,6 +98,18 @@
       "git_blob_sha1": "89edf2c9250cd74d3bbc806905c19e49cb01b949"
     },
     {
+      "path": "pairs/MIXED_LIFTING_REVIEW.md",
+      "bytes": 11792,
+      "sha256": "8a6ccb968e32ab8ee50deecacad5cd6de0243e50078b06401e40376ae239edc7",
+      "git_blob_sha1": "4813632d9bb3cbc7586a993f1b95a613e8c3268e"
+    },
+    {
+      "path": "pairs/MIXED_RESIDUAL_PORTS.md",
+      "bytes": 7092,
+      "sha256": "bda48e6c5b913ea4e1158b4d050af26a81ff7849252bdb3f575c891ce9d97758",
+      "git_blob_sha1": "d733c357bbeae5a6a4426a3990216443b8d733c8"
+    },
+    {
       "path": "pairs/SHARED_CYCLE_CONTROLS.md",
       "bytes": 7868,
       "sha256": "7396b6559e10801cbf00cc001a489ede3c1a094f9dde7b1d014fa5bb6404cb9b",
@@ -104,6 +122,12 @@
       "git_blob_sha1": "3f9722338710d6809c1fce13cdfeaae382ae0818"
     },
     {
+      "path": "pairs/mixed_residual_ports_check.json",
+      "bytes": 4674,
+      "sha256": "203f78c36b315a12c996c92897596e7470cff844575898ae1b5939c5d8cc95ef",
+      "git_blob_sha1": "f290b8165c48d3f4310bec9555a9b4f4a793f019"
+    },
+    {
       "path": "pairs/shared_cycle_controls.json",
       "bytes": 15952,
       "sha256": "7b1d90255bf5fec58b381d2968cafbaf662fe6b6b7f6d5ee395c34dd04049263",
@@ -114,6 +138,12 @@
       "bytes": 2208,
       "sha256": "95764252035cf5ec379b5c9364a13680b05dde8a02c838669adfbfe1d7d59fb8",
       "git_blob_sha1": "91c7e172812f2588d6223741203a5f7c5f2a9521"
+    },
+    {
+      "path": "pairs/verify_mixed_residual_ports.py",
+      "bytes": 4584,
+      "sha256": "44b5746ec29565f3797a6754b83a04cc829898170e7a95e8837c34860c8301ae",
+      "git_blob_sha1": "dafb6570b20b58c4468e8242d218c25857516cba"
     },
     {
       "path": "pairs/verify_shared_cycles.py",
@@ -163,5 +193,22 @@
       "sha256": "b58f8087706f928ab007c54e9bdd3e2ec89206480b189855ae85a932c294086b",
       "git_blob_sha1": "d23c53fecb20527cd9f1b28a103f86475cf1e8b6"
     }
-  ]
+  ],
+  "core_packet_parent_commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c",
+  "core_packet_commit": "577ea127e170286d5536cc108c4cff518350b8f1",
+  "core_packet_base_tree": "798c5e52497189e68fd1854948eec7d874e6aa33",
+  "concurrent_dependency": {
+    "commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+    "path": "research/theta_cluster_density/README.md",
+    "section": 4,
+    "proof_status": "written mixed theorem with 231 pure and 738 mixed finite computer-assisted induction bases",
+    "review": "pairs/MIXED_LIFTING_REVIEW.md",
+    "source_files_merged": false
+  },
+  "independent_mixed_review": {
+    "path": "pairs/MIXED_LIFTING_REVIEW.md",
+    "status": "PASS",
+    "scope": "independent graph-path spectra;all 969 induction bases;21 digons;21762 bounded corroboration profiles",
+    "executed_checker_source_and_output": "embedded in review; not a separate sixth standalone program"
+  }
 }

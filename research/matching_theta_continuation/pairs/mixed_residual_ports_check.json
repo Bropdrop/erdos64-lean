@@ -1,0 +1,320 @@
+{
+  "status": "PASS",
+  "dependency_commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+  "scope": "Local path spectra, digon sumsets, and five-port bundle partitions only",
+  "theta_path_pairs": {
+    "ab": {
+      "type": "A",
+      "charged_lengths": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "ac": {
+      "type": "A",
+      "charged_lengths": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "ad": {
+      "type": "A",
+      "charged_lengths": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "ae": {
+      "type": "A",
+      "charged_lengths": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "bc": {
+      "type": "B",
+      "charged_lengths": [
+        2,
+        5,
+        6
+      ]
+    },
+    "bd": {
+      "type": "C",
+      "charged_lengths": [
+        3,
+        5,
+        6
+      ]
+    },
+    "be": {
+      "type": "D",
+      "charged_lengths": [
+        4,
+        5,
+        7
+      ]
+    },
+    "cd": {
+      "type": "D",
+      "charged_lengths": [
+        4,
+        5,
+        7
+      ]
+    },
+    "ce": {
+      "type": "C",
+      "charged_lengths": [
+        3,
+        5,
+        6
+      ]
+    },
+    "de": {
+      "type": "B",
+      "charged_lengths": [
+        2,
+        5,
+        6
+      ]
+    }
+  },
+  "digon_profiles": 21,
+  "digon_failures": [
+    [
+      "B",
+      "D"
+    ],
+    [
+      "D",
+      "E"
+    ]
+  ],
+  "raw_port_partitions": 26,
+  "allowed_port_partitions": 7,
+  "degree_counts": {
+    "5": 1,
+    "4": 4,
+    "3": 2
+  },
+  "residual_pair_counts": {
+    "degree5_C": 2,
+    "degree5_D": 2,
+    "degree4_D": 2
+  },
+  "partitions": [
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d"
+        ],
+        [
+          "e"
+        ]
+      ],
+      "degree": 5,
+      "double_types": [],
+      "residual_turns": [
+        {
+          "ports": [
+            "b",
+            "d"
+          ],
+          "type": "C",
+          "quotient_lengths": "4^j, j>=1"
+        },
+        {
+          "ports": [
+            "b",
+            "e"
+          ],
+          "type": "D",
+          "quotient_lengths": "2*4^j, j>=1"
+        },
+        {
+          "ports": [
+            "c",
+            "d"
+          ],
+          "type": "D",
+          "quotient_lengths": "2*4^j, j>=1"
+        },
+        {
+          "ports": [
+            "c",
+            "e"
+          ],
+          "type": "C",
+          "quotient_lengths": "4^j, j>=1"
+        }
+      ]
+    },
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d",
+          "e"
+        ]
+      ],
+      "degree": 4,
+      "double_types": [
+        "B"
+      ],
+      "residual_turns": []
+    },
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "e"
+        ]
+      ],
+      "degree": 4,
+      "double_types": [
+        "D"
+      ],
+      "residual_turns": [
+        {
+          "ports": [
+            "b",
+            "e"
+          ],
+          "type": "D",
+          "quotient_lengths": "2*4^j, j>=1"
+        }
+      ]
+    },
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "d"
+        ],
+        [
+          "e"
+        ]
+      ],
+      "degree": 4,
+      "double_types": [
+        "B"
+      ],
+      "residual_turns": []
+    },
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "d",
+          "e"
+        ]
+      ],
+      "degree": 3,
+      "double_types": [
+        "B",
+        "B"
+      ],
+      "residual_turns": []
+    },
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b",
+          "e"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d"
+        ]
+      ],
+      "degree": 4,
+      "double_types": [
+        "D"
+      ],
+      "residual_turns": [
+        {
+          "ports": [
+            "c",
+            "d"
+          ],
+          "type": "D",
+          "quotient_lengths": "2*4^j, j>=1"
+        }
+      ]
+    },
+    {
+      "bundles": [
+        [
+          "a"
+        ],
+        [
+          "b",
+          "e"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "degree": 3,
+      "double_types": [
+        "D",
+        "D"
+      ],
+      "residual_turns": []
+    }
+  ],
+  "verifier_sha256": "44b5746ec29565f3797a6754b83a04cc829898170e7a95e8837c34860c8301ae"
+}

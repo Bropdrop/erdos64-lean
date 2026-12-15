@@ -122,7 +122,38 @@ the chord descent and maximum-matching construction. Additional
 [small pair and triple controls](pairs/SHARED_CYCLE_CONTROLS.md) show that
 witnesses can share long paths or have disconnected intersections.
 
-## 4. Reproduction and proof status
+## 4. Sharpened residual routes in mixed pentagon/theta partitions
+
+A concurrent continuation at
+[`c5c210f7c86ba3adb361657514d30c31d016a30c`](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md)
+proves an exact mixed lifting theorem, with a finite computer-assisted
+induction base. It independently overlaps our theta-density result and
+identifies two exceptional profiles for dyadic quotient cycles. Its files
+remain on their own branch; the present follow-up explicitly depends on its
+Section 4. The two packets use different passage-type letters, so the new
+note fixes its labels and charged spectra explicitly.
+
+In a cubic dyadic-free host partitioned into induced pentagon/theta blocks,
+every dyadic simple cycle of the underlying simple link quotient contains
+exactly one theta, all other turns are adjacent pentagon passages, and its
+two cycle bundles at the theta are singletons. The residual theta must be:
+
+- degree five in the simple quotient if its charged spectrum is {3,5,6};
+- degree four or five if its spectrum is {4,5,7}. At degree four, the sole
+  doubled bundle uses the complementary {4,5,7} port pair and the unused
+  singleton is the middle port of the length-two branch. The quotient cycle
+  length is twice a power of four.
+
+A degree-three theta, or a degree-four theta whose doubled bundle uses a
+{2,5,6} pair, lies on no dyadic simple quotient cycle. Such a block is not
+claimed to be impossible elsewhere. Global minimality is needed only to
+guarantee that some dyadic quotient cycle exists, not for the conditional
+local classification. The spanning partition itself remains an assumption.
+
+See [MIXED_RESIDUAL_PORTS.md](pairs/MIXED_RESIDUAL_PORTS.md). This refinement
+was independently reviewed and its finite local port cases replayed.
+
+## 5. Reproduction and proof status
 
 From this packet directory:
 
@@ -131,9 +162,10 @@ python3 -I pairs/verify_theta_passage_arithmetic.py
 python3 -I sharpness/verify_sharp_control.py
 python3 -I global_descent/verify_matching_controls.py
 python3 -I pairs/verify_shared_cycles.py
+python3 -I pairs/verify_mixed_residual_ports.py
 ```
 
-All four use only the Python standard library. The theta checker recovers
+All five use only the Python standard library. The theta checker recovers
 all ten passage spectra, checks the 48 bases in the independent alternative
 induction, and corroborates all 12,337 count profiles for cycle lengths 2–40.
 The main proof uses the analytic unlimited sumset argument. The finite-cap
@@ -146,7 +178,7 @@ The [consolidated review](REVIEW.md) records what was checked. The hash
 manifest fixes source files and verification receipts. Historical
 Lean archives were not rebuilt or relabeled by this continuation.
 
-## 5. Remaining target
+## 6. Remaining target
 
 The all-theta cubic class is now excluded, and theta-dominated regions must
 pay a quantified boundary or deficit cost. The remaining configurations can
@@ -154,7 +186,9 @@ contain isolated pentagon clusters and vertices outside the pentagon union.
 The universal reduction, the unbounded primitive cubic case, shared-witness
 compatibility, triangles, and mixed degrees are not closed.
 
-The next structural target is to combine the new region boundary requirement
-with contraction witnesses across the remaining pieces, retaining actual
-cycle simplicity and degree saturation. A claim that many witness rows or a
-maximum matching alone forces a contradiction is ruled out by the controls.
+The next structural target is to eliminate the refined degree-four/five
+mixed routes using the unused ports and global degree saturation, while also
+handling vertices outside the pentagon union. Contraction witnesses must
+retain actual cycle simplicity and degree saturation. A claim that many
+witness rows or a maximum matching alone forces a contradiction is ruled
+out by the controls.
