@@ -62,5 +62,9 @@
       "NanoDa",
       "con-ron"
     ]
-  }
+  },
+  "record_scope": "Formal source and verification baseline on main from 2026-11-30; this is not the repository-wide current research status.",
+  "current_research_status": "docs/RESEARCH_STATUS.md",
+  "current_research_index": "RESEARCH_INDEX.json"
 }
+
