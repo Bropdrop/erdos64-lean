@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "base_commit": "b7519d83b10f8733490226356bf28e1bf7705b52",
+  "status": "PASS",
+  "lean_formalized": false,
+  "external_human_peer_review": false,
+  "sha256": {
+    "CHAIN_COROLLARY.md": "735b8c14008f0a8236e69c60e360aa919aa66233dd070019b08775947a11cfb6",
+    "FRONTIER_RESULT.json": "9e3d580e09c0647ebada27da2afe4853b2b3e72cd50d9e36babc6923df4c6c19",
+    "README.md": "7be4308ed5fed2988828cbdd91e319a387e3374199ce955a905ed090871eadc1",
+    "REVIEW.md": "b29e93d3b6a0548e51df334dbb20b61e3019d2e153934809f4165d8e56c400de",
+    "STEINER_METRIC.md": "650ac8722b1ae6b7f03b87f2928a81cc78584c9e429252f809fee529b9e8930b",
+    "check_steiner_collisions.py": "03cc025cd92a4a923954f131442d46229b4b6ef067137ae089da34df94090269",
+    "independent_sanity.py": "f009c34191241611280fc5795612e1626e7c6104080e12c72f05c02b7be56019",
+    "test_metric.py": "a8af1beba202e784710e19faab8544df143090a891cb58d3280a46e72b21b3c6",
+    "validation.json": "b2f0743d399afc7ade19d87762cf496cfceb9baa1c55e54056ff1d75032f7cbe",
+    "verify_frontier_metric.py": "c5c7e3c98c901dae7af7db89c7d565c248d55d124b9ca5238a2902a2f28c3a72"
+  },
+  "analytic_theorem": "N+D >= 2*tau+4",
+  "normalized_exhaustive_triples": 47106,
+  "sampled_triples": 59048,
+  "independent_labelled_exhaustive_triples": 484675,
+  "cross_run_triples_are_not_deduplicated": true,
+  "local_contact_assignments": 37,
+  "inherited_expanded_graph_comparisons": 115181,
+  "new_transfer_comparisons": 115181,
+  "conditional_neighbor_block_order": 24,
+  "conditional_tail_order": 25,
+  "conditional_shore_order": 66,
+  "conditional_chain_inequality": "7*sum|W_i| >= 22*m-64"
+}

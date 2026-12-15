@@ -1,0 +1,190 @@
+{
+  "raw_templates": 597,
+  "transfer_signatures": 324,
+  "total_tested": 115181,
+  "total_accepted": 1376,
+  "total_nonempty_states": 355,
+  "rows": [
+    {
+      "small_block_count": 0,
+      "minimum_completed_order": 10,
+      "small_run_order": 0,
+      "following_block_bound": 10
+    },
+    {
+      "small_block_count": 1,
+      "tested": 324,
+      "accepted": 324,
+      "states": 34,
+      "minimum_completed_order": 12,
+      "small_run_order": 2,
+      "following_block_bound": 10,
+      "minimum_steiner_pair_sum": 4,
+      "minimizing_tree_metric": [
+        1,
+        1,
+        2
+      ],
+      "minimizing_state": [
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "small_block_count": 2,
+      "tested": 11015,
+      "accepted": 399,
+      "states": 106,
+      "minimum_completed_order": 14,
+      "small_run_order": 4,
+      "following_block_bound": 10,
+      "minimum_steiner_pair_sum": 4,
+      "minimizing_tree_metric": [
+        1,
+        1,
+        2
+      ],
+      "minimizing_state": [
+        0,
+        16,
+        32,
+        8
+      ]
+    },
+    {
+      "small_block_count": 3,
+      "tested": 34310,
+      "accepted": 348,
+      "states": 105,
+      "minimum_completed_order": 16,
+      "small_run_order": 6,
+      "following_block_bound": 10,
+      "minimum_steiner_pair_sum": 4,
+      "minimizing_tree_metric": [
+        1,
+        1,
+        2
+      ],
+      "minimizing_state": [
+        0,
+        32,
+        80,
+        136
+      ]
+    },
+    {
+      "small_block_count": 4,
+      "tested": 33965,
+      "accepted": 191,
+      "states": 65,
+      "minimum_completed_order": 18,
+      "small_run_order": 8,
+      "following_block_bound": 10,
+      "minimum_steiner_pair_sum": 6,
+      "minimizing_tree_metric": [
+        1,
+        2,
+        3
+      ],
+      "minimizing_state": [
+        0,
+        336,
+        672,
+        136
+      ]
+    },
+    {
+      "small_block_count": 5,
+      "tested": 21019,
+      "accepted": 79,
+      "states": 28,
+      "minimum_completed_order": 20,
+      "small_run_order": 10,
+      "following_block_bound": 10,
+      "minimum_steiner_pair_sum": 6,
+      "minimizing_tree_metric": [
+        1,
+        2,
+        3
+      ],
+      "minimizing_state": [
+        0,
+        1888,
+        2960,
+        1352
+      ]
+    },
+    {
+      "small_block_count": 6,
+      "tested": 9052,
+      "accepted": 27,
+      "states": 11,
+      "minimum_completed_order": 22,
+      "small_run_order": 12,
+      "following_block_bound": 10,
+      "minimum_steiner_pair_sum": 6,
+      "minimizing_tree_metric": [
+        1,
+        2,
+        3
+      ],
+      "minimizing_state": [
+        0,
+        6992,
+        12192,
+        7304
+      ]
+    },
+    {
+      "small_block_count": 7,
+      "tested": 3557,
+      "accepted": 7,
+      "states": 5,
+      "minimum_completed_order": 30,
+      "small_run_order": 14,
+      "following_block_bound": 16,
+      "minimum_steiner_pair_sum": 18,
+      "minimizing_tree_metric": [
+        9,
+        2,
+        7
+      ],
+      "minimizing_state": [
+        0,
+        32608,
+        49040,
+        27976
+      ]
+    },
+    {
+      "small_block_count": 8,
+      "tested": 1616,
+      "accepted": 1,
+      "states": 1,
+      "minimum_completed_order": 40,
+      "small_run_order": 16,
+      "following_block_bound": 24,
+      "minimum_steiner_pair_sum": 24,
+      "minimizing_tree_metric": [
+        8,
+        9,
+        7
+      ],
+      "minimizing_state": [
+        0,
+        65232,
+        130848,
+        130440
+      ]
+    },
+    {
+      "small_block_count": 9,
+      "tested": 323,
+      "accepted": 0,
+      "states": 0
+    }
+  ],
+  "scope": "conditional packet-086 chain; analytic Steiner lemma plus exact finite prefix transfer"
+}

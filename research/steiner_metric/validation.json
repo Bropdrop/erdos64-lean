@@ -1,0 +1,48 @@
+{
+  "statement": "N + D >= 2 * tau + 4",
+  "hypotheses": "finite connected simple subcubic C3/C4/C8-free graph; three distinct terminals of degree at most two",
+  "exhaustive": [
+    {
+      "order": 3,
+      "normalized_graphs_with_eligible_triples": 2,
+      "terminal_triples": 2,
+      "equality_cases": 2
+    },
+    {
+      "order": 4,
+      "normalized_graphs_with_eligible_triples": 6,
+      "terminal_triples": 18,
+      "equality_cases": 10
+    },
+    {
+      "order": 5,
+      "normalized_graphs_with_eligible_triples": 28,
+      "terminal_triples": 196,
+      "equality_cases": 60
+    },
+    {
+      "order": 6,
+      "normalized_graphs_with_eligible_triples": 219,
+      "terminal_triples": 2640,
+      "equality_cases": 438
+    },
+    {
+      "order": 7,
+      "normalized_graphs_with_eligible_triples": 2469,
+      "terminal_triples": 44250,
+      "equality_cases": 3732
+    }
+  ],
+  "sampling": {
+    "seed": 9112215,
+    "sampled_graphs": 2000,
+    "order_range": [
+      8,
+      40
+    ],
+    "terminal_triples": 59048,
+    "equality_cases": 93
+  },
+  "failures": 0,
+  "status": "finite checks passed; written theorem independently reviewed; not Lean-formalized"
+}
