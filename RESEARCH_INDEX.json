@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "Bropdrop/erdos64-lean",
   "repository_id": 1478202885,
-  "updated_at": "2026-12-15T18:03:39Z",
+  "updated_at": "2026-12-15T18:40:18Z",
   "user_date": "2026-12-15",
   "user_timezone": "America/Halifax",
   "full_erdos64_solution": false,
@@ -19,50 +19,74 @@
     "note": "The source and evidence baseline is unchanged by this documentation refresh. Historical verification applies to its exact recorded commits."
   },
   "current_continuation": {
-    "branch": "research/terminal-pentagon-lifting",
-    "commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c",
-    "parent_commit": "4696c97cfa0b290c6fe934330e6041e975c2ad94",
-    "path": "research/terminal_pentagon_lifting/README.md",
-    "url": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md",
-    "manifest": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/verification_manifest.json",
+    "branch": "research/theta-regions-matching",
+    "commit": "ab43ecf3a9151c041ba03f66c9d13f6bee846841",
+    "parent_commit": "577ea127e170286d5536cc108c4cff518350b8f1",
+    "path": "research/matching_theta_continuation/README.md",
+    "url": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md",
+    "manifest": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/verification_manifest.json",
+    "file_count": 25,
     "proof_status": {
       "written_proofs": true,
       "exact_checks": true,
+      "verification_programs_replayed": 5,
       "internal_independent_review": true,
       "new_lean_formalization": false,
       "external_peer_review": false
     },
+    "external_dependencies": [
+      {
+        "theorem": "Yeo's properly colored cycle separator theorem",
+        "year": 1997,
+        "doi": "10.1006/jctb.1997.1728"
+      }
+    ],
     "results": [
       {
-        "topic": "homogeneous terminals",
-        "statement": "D <= 7 implies N+D >= 38",
-        "scope": "Finite connected simple subcubic C3/C4/C8-free graph; three distinct terminals of degree at most two; every simple terminal-pair path length belongs to {7} union {12,13,...}.",
-        "conditional_B12_10_bounds": {
-          "neighbor": 32,
-          "tail": 33,
-          "shore": 78
-        },
-        "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/STEINER_349_EXCLUSION.md"
+        "topic": "theta regions",
+        "statement": "q <= 2(t-c)+floor(2t/5); t <= 5(beta+D_T)-20c. Every nonempty finite simple cubic graph partitioned into induced theta(2,3,3) blocks has a dyadic simple cycle.",
+        "scope": "Vertex-disjoint induced theta(2,3,3) blocks in a finite simple subcubic graph; q direct inter-block edges, c link components including isolated blocks; union contains no dyadic cycle. beta is region boundary and D_T its cubic deficit.",
+        "source": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md"
       },
       {
-        "topic": "fixed minimum Steiner shape (3,4,9)",
-        "statement": "3N+5D >= 134",
-        "scope": "Finite connected simple subcubic C3/C4/C8-free graph; three distinct terminals of degree at most two; every simple terminal-pair path length belongs to {7} union {12,13,...}; a minimum terminal-connecting tree has arms (3,4,9). The resulting 36/37 bounds apply only to this shape, not to all homogeneous neighbors.",
-        "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/FIXED_349_BOUND.md"
+        "topic": "eligible edge bound under all dyadic scales",
+        "statement": "36|F| >= 13n+26n_0+20c; hence |F| >= ceil(13n/36).",
+        "scope": "Finite simple triangle-free cubic graph with no power-of-two cycle of any length. F contains edges on no pentagon; n_0 counts vertices on no pentagon, c the theta-link components. Matching coefficient remains 5/26; no sharpness claim for 13/36.",
+        "source": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md"
       },
       {
-        "topic": "pentagon edges and matchings",
-        "statement": "At least ceil(5n/14) edges lie on no pentagon and their matching number is at least ceil(5n/26).",
-        "scope": "Finite simple cubic C3/C4/C8-free graph; general degree-deficit extension in source.",
-        "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/pentagons/PENTAGON_CLUSTERS.md"
+        "topic": "finite-cap sharpness",
+        "statement": "For every fixed B>=6, arbitrarily large connected simple cubic graphs attain edge coefficient 5/14 or matching coefficient 5/26 while having no dyadic cycle of length <=B.",
+        "scope": "Two separate high-girth-cover families. Quantifiers are for every B there exists a finite graph; no finite all-scale counterexample is asserted. Explicit 6526-vertex matching control avoids C3/C4/C8/C16 and has a certified C32.",
+        "source": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/sharpness/FINITE_CAP_SHARPNESS.md"
       },
       {
-        "topic": "weak dyadic lifting",
-        "statement": "Complete K3,3 classification and K4,4 uniform dyadic-weight rigidity.",
-        "scope": "Positive integer weights; every power-of-two-length quotient cycle has power-of-two total weight. K4,4 finite lemma is complete after normalization.",
-        "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/lifting/WEAK_DYADIC_LIFTING.md"
+        "topic": "matching and chord compatibility",
+        "statement": "Exact chord descendants satisfy q_1+q_2=P; dense maximum-matching controls meet all subset obligations while retaining degree deficits.",
+        "scope": "Conditional contraction algebra and explicit subcubic controls; does not satisfy the unrestricted minimum-degree-three hypotheses. Controls at P=8,16,32 check all 2117 nonempty matching subsets.",
+        "source": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/global_descent/MATCHING_CHORD_COMPATIBILITY.md"
+      },
+      {
+        "topic": "shared-cycle controls",
+        "statement": "Witnesses can share long paths, omit some jointly contracted matching edges, and intersect in disconnected paths.",
+        "scope": "Explicit subcubic graphs and actual simple-cycle enumeration; no general compatibility theorem claimed.",
+        "source": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/pairs/SHARED_CYCLE_CONTROLS.md"
+      },
+      {
+        "topic": "mixed residual five-port classification",
+        "statement": "A {3,5,6} residual theta turn has quotient degree five. A degree-four theta on a dyadic quotient cycle must have a {4,5,7} double and use its complementary singleton pair; its quotient cycle has length twice a power of four.",
+        "scope": "Finite simple cubic dyadic-free host with a spanning partition into induced pentagons and theta(2,3,3) blocks. Conditional on each dyadic simple cycle of the underlying quotient; global minimality only supplies existence. Does not exclude other doubled blocks elsewhere or prove a universal partition.",
+        "source": "https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/pairs/MIXED_RESIDUAL_PORTS.md"
       }
-    ]
+    ],
+    "followup_dependency": {
+      "commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+      "path": "research/theta_cluster_density/README.md",
+      "section": 4,
+      "note": "Exact mixed lifting uses a finite computer-assisted induction base; independently reviewed and rechecked in the follow-up."
+    },
+    "core_packet_commit": "577ea127e170286d5536cc108c4cff518350b8f1",
+    "core_packet_parent_commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c"
   },
   "separate_numbered_continuations": [
     {
@@ -103,9 +127,9 @@
     }
   ],
   "snapshot_counts": {
-    "research_branches": 55,
-    "open_pull_requests": 41,
-    "open_draft_pull_requests": 41
+    "research_branches": 57,
+    "open_pull_requests": 42,
+    "open_draft_pull_requests": 42
   },
   "research_branches": [
     {
@@ -746,6 +770,29 @@
       ]
     },
     {
+      "name": "research/theta-cluster-density",
+      "commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+      "url": "https://github.com/Bropdrop/erdos64-lean/tree/c5c210f7c86ba3adb361657514d30c31d016a30c",
+      "live_url": "https://github.com/Bropdrop/erdos64-lean/tree/research/theta-cluster-density",
+      "open_pull_requests": [
+        {
+          "number": 42,
+          "title": "Theta-cluster density and exact mixed pentagon lifting",
+          "draft": true,
+          "base": "research/terminal-pentagon-lifting",
+          "head_commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+          "url": "https://github.com/Bropdrop/erdos64-lean/pull/42"
+        }
+      ]
+    },
+    {
+      "name": "research/theta-regions-matching",
+      "commit": "ab43ecf3a9151c041ba03f66c9d13f6bee846841",
+      "url": "https://github.com/Bropdrop/erdos64-lean/tree/ab43ecf3a9151c041ba03f66c9d13f6bee846841",
+      "live_url": "https://github.com/Bropdrop/erdos64-lean/tree/research/theta-regions-matching",
+      "open_pull_requests": []
+    },
+    {
       "name": "research/thin-layer-gap-082",
       "commit": "296ef4f77aa650a9b614906c3f079cca4fdef3fc",
       "url": "https://github.com/Bropdrop/erdos64-lean/tree/296ef4f77aa650a9b614906c3f079cca4fdef3fc",
@@ -862,6 +909,78 @@
       "live_url": "https://github.com/Bropdrop/erdos64-lean/tree/research/variable-dyadic-scales-095",
       "open_pull_requests": []
     }
+  ],
+  "previous_continuations": [
+    {
+      "branch": "research/terminal-pentagon-lifting",
+      "commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c",
+      "parent_commit": "4696c97cfa0b290c6fe934330e6041e975c2ad94",
+      "path": "research/terminal_pentagon_lifting/README.md",
+      "url": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md",
+      "manifest": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/verification_manifest.json",
+      "proof_status": {
+        "written_proofs": true,
+        "exact_checks": true,
+        "internal_independent_review": true,
+        "new_lean_formalization": false,
+        "external_peer_review": false
+      },
+      "results": [
+        {
+          "topic": "homogeneous terminals",
+          "statement": "D <= 7 implies N+D >= 38",
+          "scope": "Finite connected simple subcubic C3/C4/C8-free graph; three distinct terminals of degree at most two; every simple terminal-pair path length belongs to {7} union {12,13,...}.",
+          "conditional_B12_10_bounds": {
+            "neighbor": 32,
+            "tail": 33,
+            "shore": 78
+          },
+          "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/STEINER_349_EXCLUSION.md"
+        },
+        {
+          "topic": "fixed minimum Steiner shape (3,4,9)",
+          "statement": "3N+5D >= 134",
+          "scope": "Finite connected simple subcubic C3/C4/C8-free graph; three distinct terminals of degree at most two; every simple terminal-pair path length belongs to {7} union {12,13,...}; a minimum terminal-connecting tree has arms (3,4,9). The resulting 36/37 bounds apply only to this shape, not to all homogeneous neighbors.",
+          "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/FIXED_349_BOUND.md"
+        },
+        {
+          "topic": "pentagon edges and matchings",
+          "statement": "At least ceil(5n/14) edges lie on no pentagon and their matching number is at least ceil(5n/26).",
+          "scope": "Finite simple cubic C3/C4/C8-free graph; general degree-deficit extension in source.",
+          "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/pentagons/PENTAGON_CLUSTERS.md"
+        },
+        {
+          "topic": "weak dyadic lifting",
+          "statement": "Complete K3,3 classification and K4,4 uniform dyadic-weight rigidity.",
+          "scope": "Positive integer weights; every power-of-two-length quotient cycle has power-of-two total weight. K4,4 finite lemma is complete after normalization.",
+          "source": "https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/lifting/WEAK_DYADIC_LIFTING.md"
+        }
+      ]
+    }
+  ],
+  "parallel_continuations": [
+    {
+      "branch": "research/theta-cluster-density",
+      "commit": "c5c210f7c86ba3adb361657514d30c31d016a30c",
+      "parent_commit": "f05e8bc2efb4aac80919dfce88c3563d8c4fb74c",
+      "path": "research/theta_cluster_density/README.md",
+      "url": "https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md",
+      "pull_request": 42,
+      "relationship": "Concurrent continuation with overlapping theta-density theorem and additional exact mixed pentagon/theta lift classification. Files are not present in the primary continuation tree.",
+      "proof_status": {
+        "written_proofs": true,
+        "finite_induction_certificate": true,
+        "new_lean_formalization": false,
+        "external_peer_review": false
+      },
+      "results": [
+        {
+          "topic": "mixed pentagon/theta dyadic lifting",
+          "statement": "For a dyadic quotient cycle of length m>=4, the only nonlifting profiles are one theta with charged spectrum {3,5,6} when m is a power of four, or one theta with {4,5,7} when m is twice a power of four; all remaining turns are adjacent pentagon passages.",
+          "scope": "Vertex-disjoint induced pentagon/theta blocks with matching port links. In a globally minimum counterexample with a spanning partition, the exceptional theta uses singleton cycle bundles and has quotient degree at least four. No spanning partition or general cubic reduction is proved.",
+          "source": "https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md"
+        }
+      ]
+    }
   ]
 }
-

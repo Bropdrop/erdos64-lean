@@ -16,23 +16,36 @@ least three contains a simple cycle whose length is a power of two.
 [machine-readable index](RESEARCH_INDEX.json).
 
 The current continuation is
-[terminal exclusion, pentagon matchings, and weak dyadic lifting](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md),
-preserved at commit [`f05e8bc`](https://github.com/Bropdrop/erdos64-lean/commit/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c).
-It includes written proofs, exact Python checks, and separate internal reviews.
-It has **not** been newly formalized in Lean or externally peer reviewed.
+[theta regions, finite-cap sharpness, and matching compatibility](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md),
+preserved at commit [`ab43ecf`](https://github.com/Bropdrop/erdos64-lean/commit/ab43ecf3a9151c041ba03f66c9d13f6bee846841).
+A concurrent packet,
+[theta-cluster density and exact mixed pentagon lifting](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md),
+is separately preserved at [`c5c210f`](https://github.com/Bropdrop/erdos64-lean/commit/c5c210f7c86ba3adb361657514d30c31d016a30c).
+Both extend the earlier [terminal/pentagon/lifting packet](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md).
+They overlap on the theta-density theorem and add different further results.
+
+The current packet includes written proofs, five replayed Python verification
+programs, and separate internal reviews. The mixed-lifting packet has written
+arguments and a finite induction certificate. These results have **not** been
+newly formalized in Lean or externally peer reviewed. The theta-density proof
+explicitly depends on Yeo's properly colored cycle theorem.
 
 | Current result | Scope and source |
 | --- | --- |
-| Homogeneous terminal bounds `32 / 33 / 78` | Conditional B12-10 neighbor, tail, and shore bounds; every terminal-pair path must meet the specified spectrum hypothesis. [Full statement](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/STEINER_349_EXCLUSION.md). |
-| At least `ceil(5n/14)` edges on no pentagon and a matching of at least `ceil(5n/26)` such edges | Finite simple cubic graphs with no C3, C4, or C8; both coefficients have explicit sharpness controls containing C16. [Proof and controls](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/pentagons/PENTAGON_CLUSTERS.md). |
-| Complete weak K3,3 lifting classification; uniform dyadic weights forced on K4,4 | Positive integer weights; only quotient cycles of power-of-two length must have power-of-two weight. [Proof and exact certificate](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/lifting/WEAK_DYADIC_LIFTING.md). |
+| All-theta cubic graphs have a dyadic simple cycle | Any nonempty finite simple cubic graph partitioned into induced seven-vertex theta(2,3,3) blocks. More generally, inter-block links satisfy `q <= 2(t-c) + floor(2t/5)` in a dyadic-free subcubic region. [Proof](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md). |
+| At least `ceil(13n/36)` edges lie on no pentagon | Finite simple triangle-free cubic graphs avoiding **all** power-of-two cycle lengths. This strengthens `5n/14` under that stronger hypothesis; it does not improve the matching coefficient. [Proof and deficit form](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md). |
+| Fixed-cap sharpness at every cutoff | For each fixed finite cycle cap, arbitrarily large cubic examples attain edge coefficient `5/14` or matching coefficient `5/26` while avoiding every dyadic length up to the cap. Separate families; not counterexamples to the conjecture. [Proof and explicit 6,526-vertex control](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/sharpness/FINITE_CAP_SHARPNESS.md). |
+| Exact mixed pentagon/theta lift exceptions | On a dyadic quotient cycle of length at least four, only two profiles fail: exactly one theta with the specified passage spectrum, and adjacent turns on all pentagons. The follow-up classifies the residual theta degrees four/five. [Port refinement](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/pairs/MIXED_RESIDUAL_PORTS.md); [concurrent packet](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md). |
+| Contraction compatibility controls | Maximum eligible matchings and matching density alone do not defeat all subset witnesses in subcubic graphs. Exact chord descendants and explicit overlapping witnesses are preserved. [Proof and controls](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/global_descent/MATCHING_CHORD_COMPATIBILITY.md). |
+| Homogeneous terminal bounds `32 / 33 / 78` | Conditional B12-10 neighbor, tail, and shore bounds; every terminal-pair path must meet the specified spectrum hypothesis. [Earlier proof](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/neighbors/STEINER_349_EXCLUSION.md). |
+| Matching size at least `ceil(5n/26)`; weak lifting classifications | The matching theorem assumes cubic C3/C4/C8-free graphs. Weak K3,3 and K4,4 lifting results concern positive integer weights and only dyadic quotient cycles. [Earlier packet](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md). |
 
 [Packets 092–095](docs/RESEARCH_STATUS.md#separate-numbered-continuations)
-are preserved on a separate branch line and remain part of the current source
-map. Packet 095 uses a stronger all-cycle hypothesis than the new weak-lifting
-results; the two statements must not be conflated.
+remain separately indexed. Packet 095 uses a stronger all-cycle hypothesis
+than the weak-lifting results; their statements must not be conflated.
 
-**The general conjecture is not proved.** The remaining obligations include
+**The general conjecture is not proved.** Remaining obligations include the
+exceptional mixed pentagon/theta routing, vertices outside those clusters,
 compatible contraction witnesses, unbounded primitive cubic cores, and the
 unrestricted mixed-degree case. The detailed status preserves each result's
 hypotheses and distinguishes written proofs, finite certificates, and Lean
@@ -46,7 +59,7 @@ research branches with immutable commit links. The branch map is a dated
 inventory, not a claim that every branch has been reviewed or integrated.
 
 The Lean audit and submission materials below apply to that baseline.
-[RESULTS.json](RESULTS.json) retains its original date and now points to the
+[RESULTS.json](RESULTS.json) retains its original date and points to the
 current index. Each later packet has its own evidence record. Historical
 packet READMEs retain the results known when they were written; use the current
 status for superseding bounds.

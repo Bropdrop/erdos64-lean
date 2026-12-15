@@ -6,11 +6,154 @@ at least three contains a simple cycle of power-of-two length.
 
 This page is the current navigation and evidence summary. It does not replace
 the full hypotheses and proofs in the linked packets. The source snapshot was
-checked at 2026-12-15T18:03:39Z. The [complete branch map](RESEARCH_BRANCHES.md)
+checked at 2026-12-15T18:40:18Z. The [complete branch map](RESEARCH_BRANCHES.md)
 and [machine-readable index](../RESEARCH_INDEX.json) include the separate
 numbered continuations.
 
-## Current continuation
+## Current continuation: theta regions and matching compatibility
+
+- Branch: [research/theta-regions-matching](https://github.com/Bropdrop/erdos64-lean/tree/research/theta-regions-matching).
+- Preserved commit: [`ab43ecf3a9151c041ba03f66c9d13f6bee846841`](https://github.com/Bropdrop/erdos64-lean/commit/ab43ecf3a9151c041ba03f66c9d13f6bee846841).
+- [Packet overview](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md), [independent internal reviews](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/REVIEW.md), and [verification manifest](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/verification_manifest.json).
+- Immediate parent: [core theta-region packet at `577ea127`](https://github.com/Bropdrop/erdos64-lean/commit/577ea127e170286d5536cc108c4cff518350b8f1).
+- Earlier dependency: [terminal exclusion, pentagon matchings, and weak dyadic lifting](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md).
+- Concurrent source: [theta-cluster density and mixed pentagon lifting](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md), at `c5c210f7c86ba3adb361657514d30c31d016a30c`, separately preserved in draft PR #42.
+
+The current packet has written proofs, five replayed Python verification
+programs, and separate internal reviews. It has **no new Lean formalization
+or compilation**, and no external peer review is claimed. Its theta-region
+proof explicitly uses Yeo's properly colored cycle separator theorem
+(JCTB 69, 1997, 222–225; DOI 10.1006/jctb.1997.1728).
+The concurrent packet proves the same theta-density bound and additional
+mixed-block statements; it remains a separate source line.
+
+### Theta-region boundary theorem
+
+A theta(2,3,3) block has seven vertices and three internally disjoint paths
+of lengths 2, 3, and 3 between two branch vertices. Its five degree-two
+vertices are ports. For a collection of t vertex-disjoint induced blocks
+in a finite simple subcubic graph, let:
+
+- q count direct links between these blocks.
+- c count components of their loopless link multigraph, including isolated blocks.
+- beta count edges leaving their union.
+- D_T be the total cubic degree deficit on their vertices.
+
+If the union contains no power-of-two simple cycle, then
+
+```text
+2q + beta + D_T = 5t
+q <= 2(t-c) + floor(2t/5)
+t <= 5(beta + D_T) - 20c.
+```
+
+The result applies to any chosen theta region. A fixed global cycle cap is
+not enough at unbounded t; excluding dyadic lengths up to 7t suffices for
+a particular region. In a cubic graph partitioned entirely into these
+blocks, beta=D_T=0, contradicting the inequality for t>0. Thus **every
+nonempty finite simple cubic all-theta graph has a dyadic simple cycle**.
+
+The proof computes exact local path spectra, classifies compatible
+macrocycle sums at all orders, and applies Yeo's separator theorem after
+deleting one edge from each exceptional deterministic circuit.
+Parallel quotient links and shared block vertices between distinct
+exceptional circuits are explicitly handled.
+See [THETA_REGIONS.md](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/THETA_REGIONS.md).
+
+### Improved eligible-edge bound
+
+Let G be finite, simple, triangle-free, cubic, and avoid **every** dyadic
+cycle length. Let F consist of its edges lying on no pentagon; n_0 counts
+vertices on no pentagon. With c as above for all theta clusters,
+
+```text
+36|F| >= 13n + 26n_0 + 20c
+|F| >= ceil(13n/36).
+```
+
+This improves the earlier coefficient 5/14 by 1/252 under the stronger
+all-scale hypothesis. It does not assert a reduction of arbitrary
+counterexamples to cubic triangle-free graphs, an improvement of the
+matching coefficient 5/26, or sharpness of 13/36.
+The source gives an explicit subcubic degree-deficit extension.
+
+### Why a fixed short-cycle cap cannot settle the coefficient
+
+For **every fixed B>=6**, there are arbitrarily large connected simple
+cubic graphs with no dyadic cycle of length at most B attaining:
+
+- |F|=5n/14, in one family;
+- maximum matching size nu(F)=5n/26, in a different family.
+
+The construction uses finite high-girth covers with a complete existence
+argument. The quantifiers are "for every cap there exists a graph," not
+"one finite graph avoids every dyadic length."
+An explicit 6,526-vertex graph has 9,789 edges, no C3/C4/C8/C16, exactly
+1,255 edges in a maximum eligible matching, and a verified C32.
+The graph, matching, vertex cover, cycle witness, macro-girth certificate,
+and independent replay are preserved together.
+See [FINITE_CAP_SHARPNESS.md](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/sharpness/FINITE_CAP_SHARPNESS.md).
+
+### Contraction compatibility and controls
+
+The new [chord analysis](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/global_descent/MATCHING_CHORD_COMPATIBILITY.md)
+tracks a witness cycle C whose contraction has dyadic length P.
+If an unselected matching chord splits its arcs into quotient lengths
+q_1 and q_2, then q_1+q_2=P. Either dyadic q_i produces a smaller-scale
+witness; both are dyadic exactly when q_1=q_2=P/2.
+
+Explicit subcubic graphs show that maximum eligible matchings, positive
+matching density, and all-subset witness obligations on one matching
+can coexist without a dyadic cycle before contraction.
+Controls at P=8,16,32 check all 2,117 nonempty subsets.
+Their positive degree deficits are essential: these are not
+minimum-degree-three counterexamples. Additional
+[shared-cycle controls](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/pairs/SHARED_CYCLE_CONTROLS.md)
+show why witnesses cannot be assumed disjoint or forced to use every
+jointly contracted edge.
+
+## Concurrent continuation: mixed pentagon/theta lifting
+
+The [concurrent packet](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md) at `c5c210f` has written arguments,
+an exact finite induction base, and actual-graph control checks.
+Its source files are not part of the primary continuation tree.
+Its theta-density theorem overlaps the theorem above.
+
+For vertex-disjoint induced pentagon and theta blocks with matching
+port links, a simple dyadic quotient cycle of length m>=4 has a
+dyadic simple lift except in exactly two passage profiles:
+
+| Quotient cycle length | Theta passage costs (internal path plus outgoing link) | Other passages |
+| --- | --- | --- |
+| m is a power of four | Exactly one theta, costs {3,5,6} | Every other block is a pentagon entered and exited at adjacent ports, costs {2,5}. |
+| m is twice a power of four | Exactly one theta, costs {4,5,7} | The same adjacent pentagon passages. |
+
+The proof reduces general profiles to 231 pure and 738 mixed finite
+induction bases. The source also checks all 21 two-turn profiles.
+In a cubic host with a spanning partition and no dyadic host cycle,
+every dyadic simple cycle in the underlying simple quotient must have
+one of these exceptional profiles. Its two edges at the theta belong
+to singleton link bundles; that theta has quotient degree at least four.
+
+The current packet's [five-port follow-up](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/pairs/MIXED_RESIDUAL_PORTS.md)
+sharpens this conditional route classification. The {3,5,6} residual requires
+theta quotient degree five. A degree-four theta on such a cycle must have
+one doubled {4,5,7} port pair; the cycle uses its complementary {4,5,7}
+singleton pair and leaves the middle port of the length-two branch unused.
+Degree-three thetas and degree-four thetas with a {2,5,6} double lie on no
+dyadic simple quotient cycle. This does not exclude those blocks elsewhere.
+The local check enumerates all 26 bundle partitions and the seven allowed
+ones; a separate review rechecks the concurrent mixed induction bases.
+
+Global minimum order, compared against **all** minimum-degree-three graphs,
+guarantees some dyadic quotient cycle because the smaller simple quotient
+has minimum degree at least three. The packet does not prove that arbitrary
+counterexamples have such a spanning partition, or eliminate the residual
+exceptional routes. Explicit deficient rings on 22 and 42 vertices prevent
+an unjustified claim that local passage sums alone remove the exceptions.
+
+## Previous continuation: terminal exclusion and weak lifting
+
 
 - Branch: [research/terminal-pentagon-lifting](https://github.com/Bropdrop/erdos64-lean/tree/research/terminal-pentagon-lifting).
 - Preserved commit: [`f05e8bc2efb4aac80919dfce88c3563d8c4fb74c`](https://github.com/Bropdrop/erdos64-lean/commit/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c).
@@ -19,7 +162,7 @@ numbered continuations.
 - [Verification manifest and exact source hashes](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/verification_manifest.json).
 - Parent: [full-tree contractions and terminal excess](https://github.com/Bropdrop/erdos64-lean/blob/4696c97cfa0b290c6fe934330e6041e975c2ad94/research/contraction_next_20261215/README.md).
 
-The new packet has written mathematical proofs, seven replayed Python
+The earlier terminal packet has written mathematical proofs, seven replayed Python
 verification programs, and separate internal reviews. It has **no new Lean
 formalization or compilation**, and no external peer review is claimed.
 Its earlier dependencies retain their own evidence status.
@@ -100,7 +243,7 @@ See [WEAK_DYADIC_LIFTING.md](https://github.com/Bropdrop/erdos64-lean/blob/f05e8
 ## Separate numbered continuations
 
 The following four directories are **not present** in the preserved
-`f05e8bc` source tree. They must remain separately indexed.
+`f05e8bc` or `ab43ecf` source trees. They must remain separately indexed.
 Their claims retain the hypotheses in their own source files.
 
 | Packet | Immutable source | Contribution and evidence status |
@@ -113,7 +256,7 @@ Their claims retain the hypotheses in their own source files.
 Packet 093 has distance/ball hypotheses that differ from the homogeneous
 full-path-spectrum hypothesis above; its results are not automatically
 superseded by 32/33. Packet 095's all-cycle rigidity also differs from the
-weaker dyadic-cycle-only condition in the current continuation.
+weaker dyadic-cycle-only condition in the terminal/pentagon/lifting continuation.
 
 ## Other current and historical entry points
 
@@ -125,7 +268,7 @@ weaker dyadic-cycle-only condition in the current continuation.
   Its “current” heading is historical; use this page for the December 15 frontier.
 - [Historical formal and structural continuation log](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/docs/CONTINUATION.md).
   It is a preserved source, not the current repository-wide status.
-- [All 55 research branches and 41 draft pull requests at this snapshot](RESEARCH_BRANCHES.md).
+- [All 57 research branches and 42 draft pull requests at this snapshot](RESEARCH_BRANCHES.md).
 
 The older default-branch formal source baseline is
 [`1a0cebe`](https://github.com/Bropdrop/erdos64-lean/commit/1a0cebe30b611b2855070184fef9d24f4d49957c), dated November 30.
@@ -136,23 +279,33 @@ points to this current index; later packets provide their own receipts.
 
 ## Remaining mathematical obligations
 
-The unrestricted conjecture has not been proved or refuted here. The current
-local exclusions and lifting classifications do not establish the needed
-universal reduction.
+The unrestricted conjecture has not been proved or refuted here.
+The theta-region theorem eliminates the pure theta case; it does not
+establish the universal reduction.
 
-1. Constrain the simultaneous contraction witnesses across eligible edges and
-   different trees, including witnesses that share edges and vertices.
-2. Close the unbounded primitive cubic case using all relevant dyadic scales
-   or a justified size bound.
-3. Retain the mixed-degree comparison class: contraction can create degree-four
-   vertices, and inclusion-minimality alone does not reduce the problem to
-   cubic graphs.
-4. Establish the existence and compatibility of any topological model before
-   applying a lifting theorem to it.
+1. Use degree saturation to eliminate the exceptional mixed pentagon/theta
+   routes, or prove the additional global conditions they must satisfy.
+2. Handle vertices outside pentagon clusters and unbounded primitive cubic
+   cores; a spanning pentagon/theta partition is not known in general.
+3. Constrain simultaneous contraction witnesses across eligible edges and
+   different trees, including overlapping witnesses and chord descendants.
+   One maximum matching and a fixed finite exclusion cap are insufficient
+   by the preserved controls.
+4. Retain the mixed-degree comparison class: contraction can create
+   degree-four vertices, and inclusion-minimality alone does not reduce
+   arbitrary counterexamples to cubic graphs.
+5. Establish the existence and compatibility of any topological model
+   before applying a lifting theorem to it.
 
 ## Reproduction and maintenance
 
-The current packet's [README](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md) gives all seven replay
+The current [packet README](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/README.md) lists five replay programs;
+its [manifest](https://github.com/Bropdrop/erdos64-lean/blob/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation/verification_manifest.json) fixes the source hashes,
+dependencies, and verification scopes. These programs were replayed for
+this continuation. The concurrent mixed packet has its own two commands
+and explicit finite-base evidence.
+
+The previous terminal packet's [README](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/README.md) gives all seven replay
 commands; its [manifest](https://github.com/Bropdrop/erdos64-lean/blob/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting/verification_manifest.json) fixes the
 source hashes and scopes. This documentation refresh did not rerun or promote
 the historical proof archives. It verified navigation, source identity, JSON

@@ -1,12 +1,12 @@
 # Research branch map
 
-Snapshot: **15 December 2026**, 2026-12-15T18:03:39Z. Repository identity:
+Snapshot: **15 December 2026**, 2026-12-15T18:40:18Z. Repository identity:
 Bropdrop/erdos64-lean, GitHub repository ID **1478202885**.
 The default branch is `main`.
 
-The snapshot contains **55 research branches** and **41 open pull requests**,
+The snapshot contains **57 research branches** and **42 open pull requests**,
 all of them drafts. Branch links are live; commit links identify the exact
-observed revision. “No open PR” does not mean that a branch is absent or its
+observed revision. "No open PR" does not mean that a branch is absent or its
 contents have been integrated. Research branches are often stacked on earlier
 research branches rather than main.
 
@@ -17,12 +17,23 @@ head SHAs. This inventory records source availability, not proof acceptance.
 ## Current source lines
 
 - Primary continuation:
+  [`ab43ecf`](https://github.com/Bropdrop/erdos64-lean/tree/ab43ecf3a9151c041ba03f66c9d13f6bee846841/research/matching_theta_continuation),
+  theta regions, arbitrary-cap sharpness, matching compatibility, and a
+  reviewed mixed residual-port follow-up.
+- Concurrent mixed-lifting continuation:
+  [`c5c210f`](https://github.com/Bropdrop/erdos64-lean/blob/c5c210f7c86ba3adb361657514d30c31d016a30c/research/theta_cluster_density/README.md),
+  preserved separately in [draft PR #42](https://github.com/Bropdrop/erdos64-lean/pull/42).
+- Previous terminal/pentagon/lifting continuation:
   [`f05e8bc`](https://github.com/Bropdrop/erdos64-lean/tree/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c/research/terminal_pentagon_lifting).
 - Separate numbered continuation:
   [packet 095 at `dd79b20`](https://github.com/Bropdrop/erdos64-lean/blob/dd79b204e603f8a3fa81b15d5c46cb3663b9bb22/research/independent095/PACKET095.md),
   with packets 092–094 separately linked from the current status.
-- Formal source baseline on main before this documentation refresh:
+- Formal source baseline on main before the documentation refreshes:
   [`1a0cebe`, November 30](https://github.com/Bropdrop/erdos64-lean/commit/1a0cebe30b611b2855070184fef9d24f4d49957c).
+
+The current sources overlap on the theta-density theorem. The primary
+packet explicitly depends on the concurrent Section 4 for its new local
+port refinement; that dependency does not merge the concurrent source tree.
 
 ## Complete research branch inventory
 
@@ -74,6 +85,8 @@ head SHAs. This inventory records source availability, not proof acceptance.
 | [`research/terminal-necklace-decision`](https://github.com/Bropdrop/erdos64-lean/tree/research/terminal-necklace-decision) | [`cf682df`](https://github.com/Bropdrop/erdos64-lean/commit/cf682df08f9beac508f074bf16a9e2f344eae9a4) | No open PR at snapshot |
 | [`research/terminal-pentagon-lifting`](https://github.com/Bropdrop/erdos64-lean/tree/research/terminal-pentagon-lifting) | [`f05e8bc`](https://github.com/Bropdrop/erdos64-lean/commit/f05e8bc2efb4aac80919dfce88c3563d8c4fb74c) | No open PR at snapshot |
 | [`research/terminal-transfer`](https://github.com/Bropdrop/erdos64-lean/tree/research/terminal-transfer) | [`537b60e`](https://github.com/Bropdrop/erdos64-lean/commit/537b60eee1d4c09b3af030b81ee5104fbb321193) | [Draft #5](https://github.com/Bropdrop/erdos64-lean/pull/5) → `research/residual-selection` |
+| [`research/theta-cluster-density`](https://github.com/Bropdrop/erdos64-lean/tree/research/theta-cluster-density) | [`c5c210f`](https://github.com/Bropdrop/erdos64-lean/commit/c5c210f7c86ba3adb361657514d30c31d016a30c) | [Draft #42](https://github.com/Bropdrop/erdos64-lean/pull/42) → `research/terminal-pentagon-lifting` |
+| [`research/theta-regions-matching`](https://github.com/Bropdrop/erdos64-lean/tree/research/theta-regions-matching) | [`ab43ecf`](https://github.com/Bropdrop/erdos64-lean/commit/ab43ecf3a9151c041ba03f66c9d13f6bee846841) | No open PR at snapshot |
 | [`research/thin-layer-gap-082`](https://github.com/Bropdrop/erdos64-lean/tree/research/thin-layer-gap-082) | [`296ef4f`](https://github.com/Bropdrop/erdos64-lean/commit/296ef4f77aa650a9b614906c3f079cca4fdef3fc) | [Draft #31](https://github.com/Bropdrop/erdos64-lean/pull/31) → `research/metric-packing-081` |
 | [`research/three-frontier-transfer-089`](https://github.com/Bropdrop/erdos64-lean/tree/research/three-frontier-transfer-089) | [`0b5556b`](https://github.com/Bropdrop/erdos64-lean/commit/0b5556be04a37c181516bb015e0bd47003bfc466) | [Draft #38](https://github.com/Bropdrop/erdos64-lean/pull/38) → `research/mixed-small-blocks-088` |
 | [`research/three-terminal-steiner-bound`](https://github.com/Bropdrop/erdos64-lean/tree/research/three-terminal-steiner-bound) | [`70d579b`](https://github.com/Bropdrop/erdos64-lean/commit/70d579b5ee2ae0c5fc3b46e63eced40737b8a997) | No open PR at snapshot |
@@ -94,4 +107,3 @@ other; a citation does not make its files part of the citing branch.
 
 Historical branch READMEs are snapshots. They may show older results even
 while this default-branch index points to a newer continuation.
-
