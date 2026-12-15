@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "small_graphs": [
+    {
+      "order": 4,
+      "graphs": 1,
+      "prescribed_pairs": 6
+    },
+    {
+      "order": 5,
+      "graphs": 26,
+      "prescribed_pairs": 260
+    },
+    {
+      "order": 6,
+      "graphs": 1858,
+      "prescribed_pairs": 27870
+    }
+  ],
+  "total_small_graphs": 1885,
+  "total_prescribed_pairs": 28136,
+  "cubic_eight": {
+    "order": 8,
+    "labeled_cubic_graphs": 19355,
+    "C4_free_graphs": 0
+  },
+  "scope": "Finite corroboration; all-order conclusions use the written proofs",
+  "verifier_sha256": "a1d029893c7dd95f073e27aecf7ef5fa0cb85c8c939007cfa6cc14ec84160057"
+}

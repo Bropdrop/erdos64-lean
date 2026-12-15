@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "reviewed_commit": "141c228e8e88a4e2d41860633adc46faa9d54417",
+  "source_path": "research/disjoint_c_exceptions/verify.py",
+  "source_git_blob_sha1": "6c65d606c089087c0e3adc588001bb276dd57da4",
+  "source_sha256": "c0d37b011b7ef6c3e4ce539a6c12fb75402db5aae6ae95c9877ecfac960b943a",
+  "local_command": "python3 -I pr44_verify.py",
+  "local_path_spectra": 10,
+  "arithmetic_profiles": 201,
+  "switch_cases": 19776,
+  "pentagon_contact_cases": 3240,
+  "observed_stdout": "10 local spectra; 201 arithmetic profiles; 19776 switch cases; 3240 pentagon contact cases; all passed",
+  "scope": "Fresh replay of the pinned source verifier; the separate actual-host splice checker is recorded in pr44_splice_checks.json."
+}
