@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-15",
+  "status": "written proof; finite checks passed; no Lean formalization or external review",
+  "base": "165ef1f1e3543958fa788124c3afb914328c7195",
+  "verifier_git_blob": "7deff3af2e24a3a5f3d5065026f7d76f89302365",
+  "verifier_sha256": "0ba5181ca5bcd5edb25309cf0b4490c3180cd927dca37f15b018d6ec45e99cc4",
+  "command": "python3 -I research/independent094/verify.py",
+  "enumeration": [
+    {
+      "n": 1,
+      "graphs": 1,
+      "cycles": 0,
+      "nonbridge_series_classes": 0,
+      "nonsingleton_series_classes": 0,
+      "bridges": 0
+    },
+    {
+      "n": 2,
+      "graphs": 2,
+      "cycles": 0,
+      "nonbridge_series_classes": 0,
+      "nonsingleton_series_classes": 0,
+      "bridges": 1
+    },
+    {
+      "n": 3,
+      "graphs": 8,
+      "cycles": 1,
+      "nonbridge_series_classes": 1,
+      "nonsingleton_series_classes": 1,
+      "bridges": 9
+    },
+    {
+      "n": 4,
+      "graphs": 64,
+      "cycles": 44,
+      "nonbridge_series_classes": 43,
+      "nonsingleton_series_classes": 31,
+      "bridges": 96
+    },
+    {
+      "n": 5,
+      "graphs": 1024,
+      "cycles": 2624,
+      "nonbridge_series_classes": 2107,
+      "nonsingleton_series_classes": 1007,
+      "bridges": 1500
+    },
+    {
+      "n": 6,
+      "graphs": 32768,
+      "cycles": 278528,
+      "nonbridge_series_classes": 148702,
+      "nonsingleton_series_classes": 44422,
+      "bridges": 37560
+    }
+  ],
+  "total": {
+    "graphs": 33867,
+    "cycles": 281197,
+    "nonbridge_series_classes": 150853
+  },
+  "checks": [
+    "full cycle vs two-edge-deletion vs fundamental signatures",
+    "fundamental versus full cycle-components",
+    "full rank modulo 101",
+    "intersection witnesses"
+  ],
+  "controls": {
+    "cubic_nonuniform": {
+      "quotient_vertices": 8,
+      "host_vertices": 20,
+      "quotient_cycles": 22,
+      "host_cycles": 22,
+      "quotient_cycle_lengths": [
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "host_cycle_lengths": [
+        6,
+        8,
+        12,
+        14,
+        16
+      ]
+    },
+    "blockwise_mixed_degree": {
+      "quotient_vertices": 8,
+      "host_vertices": 34,
+      "cycles": 14,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "host_cycle_lengths": [
+        6,
+        8,
+        12,
+        16
+      ]
+    },
+    "variable_ratio_theta": {
+      "quotient_cycle_lengths": [
+        4,
+        4,
+        4
+      ],
+      "host_cycle_lengths": [
+        4,
+        8,
+        8
+      ],
+      "ratios": [
+        1,
+        2,
+        2
+      ]
+    },
+    "negative_perturbation_failed_cycles": 16
+  },
+  "packet067": {
+    "host_vertices": 46,
+    "host_cycles": 376,
+    "quotient_vertices": 20,
+    "quotient_edges": 30,
+    "quotient_cycles": 376,
+    "nonbridge_series_classes": 24,
+    "bridges": 0,
+    "parallel_pair_weights": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      7
+    ]
+  },
+  "elapsed_seconds": 6.595,
+  "astra": {
+    "run_id": 49378627091,
+    "failed_jobs": 3,
+    "credit_balance_exhausted": true,
+    "zero_visible_output": true,
+    "unexpired_artifacts": 3,
+    "new_paid_calls": 0
+  }
+}
