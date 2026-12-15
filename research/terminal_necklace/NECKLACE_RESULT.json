@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "arithmetic_counts": {
+    "integer_spectra_tested": 2047,
+    "mixed_join_residue_witnesses": 126,
+    "constructive_singleton": 11,
+    "constructive_narrow_spectrum": 97,
+    "boundary_spectra": 58,
+    "boundary_eventual_hits_checked": 7533,
+    "constructive_odd_period": 38,
+    "constructive_two_adic_residue": 29,
+    "broad_aperiodic_spectra": 1814,
+    "nonempty_bulk_intervals_checked": 86135,
+    "eventual_dyadic_hits_checked": 78420,
+    "boundary_active_gap_witnesses": 18
+  },
+  "largest_certified_threshold": 55,
+  "broad_spectrum_example": [
+    {
+      "spectrum": [
+        4,
+        7,
+        9
+      ],
+      "B": 12,
+      "C": 8,
+      "T": 32,
+      "exact_failing_t_before_T": [
+        3,
+        7
+      ]
+    }
+  ],
+  "boundary_examples": [
+    {
+      "A": [
+        3,
+        4,
+        6
+      ],
+      "B": 2,
+      "C": 4,
+      "T0": 7,
+      "lower_gaps": [],
+      "upper_gaps": [
+        1
+      ],
+      "active_lower_gaps": [],
+      "active_upper_gaps": [],
+      "infinite_family_witness_t": null,
+      "finite_failing_t_before_T0": []
+    },
+    {
+      "A": [
+        3,
+        5,
+        6
+      ],
+      "B": 4,
+      "C": 2,
+      "T0": 7,
+      "lower_gaps": [
+        1
+      ],
+      "upper_gaps": [],
+      "active_lower_gaps": [
+        1
+      ],
+      "active_upper_gaps": [],
+      "infinite_family_witness_t": 21,
+      "finite_failing_t_before_T0": [
+        5
+      ]
+    }
+  ],
+  "degree_guard_graph_controls": [
+    {
+      "ring_size": 3,
+      "copies": 5,
+      "vertices": 15,
+      "degree_counts": {
+        "3": 10,
+        "2": 5
+      },
+      "total_degree_deficit": 5,
+      "complete_cycle_spectrum": [
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "ring_size": 5,
+      "copies": 3,
+      "vertices": 15,
+      "degree_counts": {
+        "3": 6,
+        "2": 9
+      },
+      "total_degree_deficit": 9,
+      "complete_cycle_spectrum": [
+        5,
+        6,
+        9,
+        12,
+        15
+      ]
+    }
+  ]
+}

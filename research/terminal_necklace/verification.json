@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "base_commit": "b7519d83b10f8733490226356bf28e1bf7705b52",
+  "status": "PASS",
+  "lean_formalized": false,
+  "external_human_peer_review": false,
+  "sha256": {
+    "BASE_DELETION_RESULT.json": "eda61c2e1621ac66d1a8a19a34192a09452dd39d54c979732d2682bae5554ab3",
+    "DECISION_EXAMPLES.json": "f868cd786d6043d22f6274325e29711ed62586d3212531dccc04585116f38df4",
+    "NECKLACE_RESULT.json": "ede2543a004adad41fa8da7014a39022b28c719154663f99b362729f59808edb",
+    "NECKLACE_TRANSFER.md": "02b8b220c52ae64768d9d7ec8564bb3779255db57e4c7e0b7f0edc35b2aaf576",
+    "README.md": "c5935f75c575682d0e6b7496c3b16927857dd2ee61d42fd2c03b6e175200da1c",
+    "check_base_deletions.py": "db66c06ca5aa3fd1ca9e461d9ffa10d58dee1296c277cbb9982eef6fd8f658a3",
+    "decide_necklace.py": "6798dc50d06d2cd851a629a3aedda5d7ca25fe7bd55cdb36dd2dfc490047df48",
+    "necklace.py": "c6b7e6c072d910dcef8b2de4d3418e1eaa0395a2b77afb72a88e7e94da598445",
+    "verify_necklace.py": "9ac0fcb9c6303d07e6d1b3a71617518e7225115a2ca44dde248212c38316156d"
+  },
+  "arithmetic_counts": {
+    "integer_spectra_tested": 2047,
+    "mixed_join_residue_witnesses": 126,
+    "constructive_singleton": 11,
+    "constructive_narrow_spectrum": 97,
+    "boundary_spectra": 58,
+    "boundary_eventual_hits_checked": 7533,
+    "constructive_odd_period": 38,
+    "constructive_two_adic_residue": 29,
+    "broad_aperiodic_spectra": 1814,
+    "nonempty_bulk_intervals_checked": 86135,
+    "eventual_dyadic_hits_checked": 78420,
+    "boundary_active_gap_witnesses": 18
+  },
+  "decision_examples_passed": 4,
+  "base_edge_deletions": 144,
+  "base_data_git_blob": "3435231a5387502f57b62067141325e38ef98411",
+  "eligible_counterexample_fragment_found": false
+}

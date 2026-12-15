@@ -1,0 +1,99 @@
+[
+  {
+    "spectrum": [
+      3,
+      5,
+      6
+    ],
+    "join_type": "one added edge per join",
+    "minimum_copy_count": 3,
+    "graph_existence_asserted": false,
+    "avoiding_copy_count_exists": true,
+    "witness_copy_count": 5,
+    "certificate": "boundary_semigroup_and_power_residues",
+    "normalization_scale": 1,
+    "boundary": {
+      "A": [
+        3,
+        5,
+        6
+      ],
+      "B": 4,
+      "C": 2,
+      "T0": 7,
+      "lower_gaps": [
+        1
+      ],
+      "upper_gaps": [],
+      "active_lower_gaps": [
+        1
+      ],
+      "active_upper_gaps": [],
+      "infinite_family_witness_t": 21,
+      "finite_failing_t_before_T0": [
+        5
+      ]
+    }
+  },
+  {
+    "spectrum": [
+      3,
+      4,
+      6
+    ],
+    "join_type": "one added edge per join",
+    "minimum_copy_count": 3,
+    "graph_existence_asserted": false,
+    "avoiding_copy_count_exists": false,
+    "witness_copy_count": null,
+    "certificate": "boundary_semigroup_and_power_residues",
+    "normalization_scale": 1,
+    "boundary": {
+      "A": [
+        3,
+        4,
+        6
+      ],
+      "B": 2,
+      "C": 4,
+      "T0": 7,
+      "lower_gaps": [],
+      "upper_gaps": [
+        1
+      ],
+      "active_lower_gaps": [],
+      "active_upper_gaps": [],
+      "infinite_family_witness_t": null,
+      "finite_failing_t_before_T0": []
+    }
+  },
+  {
+    "spectrum": [
+      4,
+      7,
+      9
+    ],
+    "join_type": "one added edge per join",
+    "minimum_copy_count": 3,
+    "graph_existence_asserted": false,
+    "avoiding_copy_count_exists": true,
+    "witness_copy_count": 3,
+    "certificate": "exact_finite_sumset",
+    "normalization_scale": 1,
+    "bulk_B": 12,
+    "bulk_C": 8,
+    "all_counts_at_least_threshold_hit": 32
+  },
+  {
+    "spectrum": [
+      2,
+      3
+    ],
+    "join_type": "one added edge per join",
+    "minimum_copy_count": 3,
+    "graph_existence_asserted": false,
+    "avoiding_copy_count_exists": true,
+    "witness_copy_count": 5,
+    "certificate": "narrow_spectrum"
+  }
+]
