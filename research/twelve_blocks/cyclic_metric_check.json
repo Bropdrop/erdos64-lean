@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "theorem": "N+D >= 2 floor(s/2)+6 for connected cyclic inputs",
+  "exhaustive": [
+    {
+      "n": 3,
+      "connected_normalized_graphs_with_triples": 0,
+      "triples": 0,
+      "equality_cases": 0,
+      "cyclic_connected_graphs": 0
+    },
+    {
+      "n": 4,
+      "connected_normalized_graphs_with_triples": 0,
+      "triples": 0,
+      "equality_cases": 0,
+      "cyclic_connected_graphs": 0
+    },
+    {
+      "n": 5,
+      "connected_normalized_graphs_with_triples": 2,
+      "triples": 20,
+      "equality_cases": 20,
+      "cyclic_connected_graphs": 2
+    },
+    {
+      "n": 6,
+      "connected_normalized_graphs_with_triples": 48,
+      "triples": 540,
+      "equality_cases": 336,
+      "cyclic_connected_graphs": 48
+    },
+    {
+      "n": 7,
+      "connected_normalized_graphs_with_triples": 954,
+      "triples": 14100,
+      "equality_cases": 4962,
+      "cyclic_connected_graphs": 954
+    }
+  ],
+  "seeded_samples": {
+    "seed": 9112215,
+    "triples": 59048,
+    "equality_cases": 594,
+    "sampled_attempts": 2000,
+    "connected_cyclic_graphs": 2000,
+    "graphs_with_eligible_triples": 1989
+  },
+  "note": "Finite supporting evidence; the written proof establishes all orders."
+}

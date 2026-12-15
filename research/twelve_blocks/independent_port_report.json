@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "unique_port_pairs": 150,
+  "interfaces": 200,
+  "port_subset_classes": 127,
+  "path_profiles": 121,
+  "shapes": [
+    {
+      "shape": "B12-01",
+      "automorphism_order": 2,
+      "port_subset_orbits": 10
+    },
+    {
+      "shape": "B12-02",
+      "automorphism_order": 2,
+      "port_subset_orbits": 10
+    },
+    {
+      "shape": "B12-03",
+      "automorphism_order": 1,
+      "port_subset_orbits": 20
+    },
+    {
+      "shape": "B12-04",
+      "automorphism_order": 1,
+      "port_subset_orbits": 20
+    },
+    {
+      "shape": "B12-05",
+      "automorphism_order": 2,
+      "port_subset_orbits": 10
+    },
+    {
+      "shape": "B12-06",
+      "automorphism_order": 2,
+      "port_subset_orbits": 10
+    },
+    {
+      "shape": "B12-07",
+      "automorphism_order": 1,
+      "port_subset_orbits": 20
+    },
+    {
+      "shape": "B12-08",
+      "automorphism_order": 2,
+      "port_subset_orbits": 12
+    },
+    {
+      "shape": "B12-09",
+      "automorphism_order": 2,
+      "port_subset_orbits": 12
+    },
+    {
+      "shape": "B12-10",
+      "automorphism_order": 12,
+      "port_subset_orbits": 3
+    }
+  ],
+  "methods": {
+    "paths": "connected degree-1/2 edge subsets",
+    "automorphisms": "weighted branch permutations times parallel-path factorials",
+    "marked_orbits": "weighted chains with exact marked internal positions",
+    "metrics": "two coordinates plus smallest allowed third coordinate"
+  }
+}

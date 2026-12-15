@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "maximum_block_order": 12,
+  "cap": 16,
+  "sampled": false,
+  "raw_templates_checked": 2265,
+  "distinct_signatures_checked": 1683,
+  "compressed_transitions_checked": 1388166,
+  "surviving_transitions": 3539,
+  "terminal_pair_spectra_checked": 10617,
+  "first_found_cycle_lengths": {
+    "4": 545,
+    "8": 91398,
+    "16": 1292684
+  },
+  "maximum_expanded_graph_order": 30,
+  "maximum_survivor_graph_order": 18,
+  "rows": [
+    {
+      "depth": 1,
+      "tested": 1683,
+      "accepted": 1683,
+      "states": 211
+    },
+    {
+      "depth": 2,
+      "tested": 355112,
+      "accepted": 1015,
+      "states": 320
+    },
+    {
+      "depth": 3,
+      "tested": 538429,
+      "accepted": 518,
+      "states": 174
+    },
+    {
+      "depth": 4,
+      "tested": 292742,
+      "accepted": 209,
+      "states": 74
+    },
+    {
+      "depth": 5,
+      "tested": 124497,
+      "accepted": 79,
+      "states": 28
+    },
+    {
+      "depth": 6,
+      "tested": 47104,
+      "accepted": 27,
+      "states": 11
+    },
+    {
+      "depth": 7,
+      "tested": 18506,
+      "accepted": 7,
+      "states": 5
+    },
+    {
+      "depth": 8,
+      "tested": 8411,
+      "accepted": 1,
+      "states": 1
+    },
+    {
+      "depth": 9,
+      "tested": 1682,
+      "accepted": 0,
+      "states": 0
+    }
+  ],
+  "elapsed_seconds": 11.589355,
+  "scope": "Every compressed transition on one actual graph representative per canonical state; all raw local signatures also independently checked. Shares template generation and state enumeration; not independent full raw graph enumeration.",
+  "sha256": {
+    "research/twelve_blocks/graph_check.py": "efcbff74761067dcb45046b1e8e3c2d55d67c920cb088fdbffa6758303a97898",
+    "research/twelve_blocks/transfer.py": "a3016164fe281e6c3fb4f7aff96417bcb5c2a02c55f90c0bc8a53e73d56bfec1",
+    "research/twelve_blocks/representatives.json": "fc620de73c289ec5558c5546a2273e9f8f5323771a4db27e6b9ac4fd46511865",
+    "research/twelve_blocks/transfer12.json": "7f98787f1cd20433e9762c0b53ab5d731c54cb7880ea879ff25725fd8ce310c7",
+    "research/independent091/verify.py": "cfbfe18ec8d792d9d634f4a0fe261ef98b28ca6bfd9ef7ea2d4f9e5ad6f568b0"
+  }
+}

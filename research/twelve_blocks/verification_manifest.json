@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-15",
+  "status": "PASS",
+  "repository": "Bropdrop/erdos64-lean",
+  "parent_commit": "70d579b5ee2ae0c5fc3b46e63eced40737b8a997",
+  "packet091_source_commit": "da2af64ea54daad92bb977e3d1f838bc62ea17cd",
+  "preservation_branch": "research/twelve-block-families",
+  "counts": {
+    "unmarked_order12_shapes": 10,
+    "marked_port_subset_classes": 127,
+    "distinct_path_profiles": 121,
+    "raw_order12_templates": 1200,
+    "total_raw_templates": 2265,
+    "transfer_signatures": 1683,
+    "checked_transitions": 1388166,
+    "surviving_transitions": 3539,
+    "checked_survivor_pair_spectra": 10617
+  },
+  "analytic_results": [
+    "N+D >= s+5 for cyclic C3/C4/C8-free subcubic graphs with three terminals of degree at most two",
+    "Homogeneous B12-10 neighbor/tail orders >=26/27",
+    "Actually bipartite same-part neighbor/tail orders >=36/37",
+    "Induced support matching; kernel connector size >=7 or >=12 in same-part bipartite case",
+    "Infinite dyadic forbidden windows and arbitrary-scale interval obstructions",
+    "Conditional chain: 7*sum(w_i) >=26*m-96"
+  ],
+  "scope": "Written proofs reviewed by separate agents and independent finite implementations; not Lean-formalized or externally peer reviewed; unrestricted conjecture not solved",
+  "files": [
+    {
+      "path": "research/twelve_blocks/AUDIT.md",
+      "bytes": 17079,
+      "sha256": "b345b6a223eacbab3e2f63eb4c60812982cb28a0842386a55d887fbf9156d80b",
+      "git_blob_sha": "22e5e0d9dd8151bbc9c5e57c0b206442ac8e02a6"
+    },
+    {
+      "path": "research/twelve_blocks/B12-10.svg",
+      "bytes": 32583,
+      "sha256": "b13fd3ed3b6d04b5fb17fb297190e595055fd9d052f56b37e870d5b00833aa1c",
+      "git_blob_sha": "c259a4b575f9019064ce06a3d0d5d541a90e0566"
+    },
+    {
+      "path": "research/twelve_blocks/CLASSIFICATION.md",
+      "bytes": 8955,
+      "sha256": "8d26e39d82402580b769bc8a031b5f78c06adb3ffaa03d92f4f19ac2f2ef2f80",
+      "git_blob_sha": "d05b472a6157f3820063d9915875f2d02c99ce97"
+    },
+    {
+      "path": "research/twelve_blocks/FAMILY_APPLICATIONS.md",
+      "bytes": 9333,
+      "sha256": "f45b0f6af7644e365251ee3f8f7f69053760847f9a52a2df6fe5164cb0bf8b0e",
+      "git_blob_sha": "5e5a29cc15bf5b2d359a20cedd7697aa8cf3e0d6"
+    },
+    {
+      "path": "research/twelve_blocks/FAMILY_EXCLUSIONS.md",
+      "bytes": 22163,
+      "sha256": "05ed6f39fb38f0a4bb0f870ea8b12c2e023c0f4897559f8526bc4832403ea030",
+      "git_blob_sha": "f407c2225fafb268a8af3a1c4a0ba10a47d1a8e2"
+    },
+    {
+      "path": "research/twelve_blocks/README.md",
+      "bytes": 5284,
+      "sha256": "9908e8e7f04dcf679c5348c1d824d446708b2cdb798959ebecd755d492b1b5e8",
+      "git_blob_sha": "10d6ae541f42c5c10831f4f0bdeb5554e6448f0a"
+    },
+    {
+      "path": "research/twelve_blocks/TRANSFER_RESULTS.md",
+      "bytes": 6191,
+      "sha256": "42453d9a2bddfbfb3ded006a153e7c11a2a0cf921133ae2d6ab42abe2d6b80eb",
+      "git_blob_sha": "fdb3dccdddab248f52c1fae787ab91671a5d03ff"
+    },
+    {
+      "path": "research/twelve_blocks/block_atlas_12.svg",
+      "bytes": 299880,
+      "sha256": "40569154ddb903d69eb973cc6f36182268e292418b0649c6260c5a15b89e7727",
+      "git_blob_sha": "9f55b101d0eff51dd39bd848af43a16160fb7be2"
+    },
+    {
+      "path": "research/twelve_blocks/check_cyclic_metric.py",
+      "bytes": 3178,
+      "sha256": "75e731b8bba52de549c96151beccaf27988046dd107b4b8bb5ca5aca7e7cc971",
+      "git_blob_sha": "9652e55aad377ded7f3ab317805083aaa725c7cc"
+    },
+    {
+      "path": "research/twelve_blocks/classification.json",
+      "bytes": 183971,
+      "sha256": "fa802f2ae835c845bd6561c35cd3530baf8535fbe50e88197f909252ace03449",
+      "git_blob_sha": "1dc41d3c9e4370d21017e71d672b6dca5a94144d"
+    },
+    {
+      "path": "research/twelve_blocks/classify.py",
+      "bytes": 12929,
+      "sha256": "22f8d789351b44e0e8adf86a49d7a33b312ce3dbb9f762b7ea5c0f2d45a9d5e4",
+      "git_blob_sha": "173827af132c371fd789c783bf9b4903d89c1602"
+    },
+    {
+      "path": "research/twelve_blocks/cyclic_metric_check.json",
+      "bytes": 1228,
+      "sha256": "589c2ac03b4ca8c8231a127e350c985d887bd89834b321c197d14ade193539d2",
+      "git_blob_sha": "a50f749b7f53477db03febecdb34c7a1ff9f4fb4"
+    },
+    {
+      "path": "research/twelve_blocks/draw_blocks.py",
+      "bytes": 8932,
+      "sha256": "636a5ac4dcb95314ea20dfc3cd9252acde6040e7eb3eaee720668a4cca78bbeb",
+      "git_blob_sha": "a2151f6b9659b1f92c2beeecf3537e5314d5c5d0"
+    },
+    {
+      "path": "research/twelve_blocks/family_analysis.json",
+      "bytes": 623953,
+      "sha256": "32857ca3ea21d8fb0c62fefee0d0223f7ce31a0b6c250832d92b618bd5e75ee6",
+      "git_blob_sha": "7b01601336526f539032b9c3fd44b2667bf68694"
+    },
+    {
+      "path": "research/twelve_blocks/family_analysis.py",
+      "bytes": 6611,
+      "sha256": "f3f5fa55ecffabc64437db36a68fea387ed7e44bf3bd73b49d4059d34477705e",
+      "git_blob_sha": "c6b63e6f1b7a01f1b4d2e215a1da07142dd1af1e"
+    },
+    {
+      "path": "research/twelve_blocks/graph_check.py",
+      "bytes": 12044,
+      "sha256": "efcbff74761067dcb45046b1e8e3c2d55d67c920cb088fdbffa6758303a97898",
+      "git_blob_sha": "2c0b30b076e6a9b5b0e22ce756167a9d4d6dc54f"
+    },
+    {
+      "path": "research/twelve_blocks/graph_check_result.json",
+      "bytes": 2174,
+      "sha256": "ed96d5d1d1de6bef13d6b367bd221759924380b4fae40e9960a115ac10f70d17",
+      "git_blob_sha": "860b8b58f4c3826b28ea2b685f703c19de343702"
+    },
+    {
+      "path": "research/twelve_blocks/independent_check.py",
+      "bytes": 15920,
+      "sha256": "86ab40a629de4c36cce24922948d2dab158afe9a22cc387d5a067bde02547342",
+      "git_blob_sha": "928b8129106ff34161b82caae09b0a53704c6ea0"
+    },
+    {
+      "path": "research/twelve_blocks/independent_port_paths.json",
+      "bytes": 18378,
+      "sha256": "6f0bdf95f2af8877f58e1c05914f120fb19a82ad8c67be0a0a25cc4284b2c8f7",
+      "git_blob_sha": "f9dc0f507be20a7147566b7f57414f856ff0c8d6"
+    },
+    {
+      "path": "research/twelve_blocks/independent_port_report.json",
+      "bytes": 1447,
+      "sha256": "027fcda2f5ee69be0c61d9dc97f58f697cf583f8f4a3dfe3929c9f1f8ab3462a",
+      "git_blob_sha": "5332750dd4edacb51b6ddc909afc9e6f9b3134fc"
+    },
+    {
+      "path": "research/twelve_blocks/independent_ports.py",
+      "bytes": 8429,
+      "sha256": "264320ed4aced2db25ac0e8095beb367e022747f701f82d331e46e695491a54a",
+      "git_blob_sha": "19139e37dc1bc628b49c71458047ed46256402bc"
+    },
+    {
+      "path": "research/twelve_blocks/independent_report.json",
+      "bytes": 5133,
+      "sha256": "379e07d1e817788ecc5e3e0cecd8c89983ad41a2e56910f457566907510d256e",
+      "git_blob_sha": "3e7512158c6c4a0c7198338091ef8e55cbdbf1f5"
+    },
+    {
+      "path": "research/twelve_blocks/representatives.json",
+      "bytes": 12284,
+      "sha256": "fc620de73c289ec5558c5546a2273e9f8f5323771a4db27e6b9ac4fd46511865",
+      "git_blob_sha": "32b01ad184abca70cdc052deb68c6b4e777ea6c5"
+    },
+    {
+      "path": "research/twelve_blocks/transfer.py",
+      "bytes": 11453,
+      "sha256": "a3016164fe281e6c3fb4f7aff96417bcb5c2a02c55f90c0bc8a53e73d56bfec1",
+      "git_blob_sha": "692270fd3e4b5383c54c7f426a9c241a6c89c762"
+    },
+    {
+      "path": "research/twelve_blocks/transfer12.json",
+      "bytes": 1454961,
+      "sha256": "7f98787f1cd20433e9762c0b53ab5d731c54cb7880ea879ff25725fd8ce310c7",
+      "git_blob_sha": "cae72dbb169bcefb8f86e04fe0d022012f6aea01"
+    },
+    {
+      "path": "research/independent091/PACKET091.md",
+      "bytes": 9185,
+      "sha256": "7e7ec2e92666c81f5e9b2748cc060abecca73599926c26bf3cee217f84abaeb9",
+      "git_blob_sha": "f59e5249854e0f569aa9a00414f1d5886f0a1df5"
+    },
+    {
+      "path": "research/independent091/verify.py",
+      "bytes": 7045,
+      "sha256": "cfbfe18ec8d792d9d634f4a0fe261ef98b28ca6bfd9ef7ea2d4f9e5ad6f568b0",
+      "git_blob_sha": "1c04d798229fcade2629baa69c9c9d89a636272a"
+    }
+  ],
+  "derived_visuals": [
+    "B12-10.png",
+    "block_atlas_12.png"
+  ],
+  "derived_visuals_note": "PNG previews reproduce from committed draw_blocks.py; SVG figures are included in this manifest."
+}
