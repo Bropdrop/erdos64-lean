@@ -1,0 +1,134 @@
+# Packet 094 — exact nonuniform dyadic subdivision compression
+
+15 December 2026. Written mathematical proof with independent finite computational checks. Not Lean-formalized, not externally peer reviewed, and not a solution of Erdős #64. No historical-priority claim: the proof uses classical cycle-space and two-edge-cut facts; the application is an exact generalization of the uniform-subdivision reduction.
+
+## Provenance
+
+Freshly retrieved branch heads:
+
+- odd-descent: 666770811c5f20e715207462d431ccf3a34af565.
+- cycle-factor-061: 0b5b63d86bc7df568f1b9e93ec646c266eedbe46.
+- short-arms-067: 3ff9d11db2ad718d61d22459b0fcbde7b86aae83.
+- unequal-boundary-068: 07b9c6d155b161e4079aee3a614175f74f1451d4.
+- global-gap-geodesic: 165ef1f1e3543958fa788124c3afb914328c7195 (base).
+- radius-three-completion-093: 823da2f2193835fdf6e207f054bb390f5fec6d0f.
+
+Read 067, 068, 069, 077, 093, the global reduction note and relevant parts of the earlier repository (CONTRACTION, TERMINAL_SELECTION, PARITY, weighted lifting, TriangleReduction). The 093 verifier is retrievable at blob 8f1e92e353241342076db09f48da19cddacef010; its enumeration was not replayed here. Earlier 048–061 results and Lean comparator archives are inherited context, not rebuilt or independently reaudited in full. In particular, a minor or a nonuniform subdivision cannot simply be treated as preserving dyadic lengths. The theorem below has its own proof independent of the local block bounds, cycle-factor conjectures, and historical Lean files.
+
+The literature comparison is Ducoffe–Dumitru, *Towards a more structured search for Erdős–Gyárfás counter-examples*, arXiv:2609.28594v1, 23 September 2026, Theorem 3.8, forbidding uniform power-of-two subdivisions of minimum-degree-three multigraphs in a minimum counterexample. <https://arxiv.org/html/2609.28594v1>. We generalize the uniformity requirement in a way which exactly characterizes a specified kind of all-cycle multiplicative lifting.
+
+## 1. Series classes and a real cycle-sum theorem
+
+Let Q be a finite undirected multigraph. Treat a loop as a one-edge cycle and two parallel edges as a two-edge cycle; for larger lengths cycles must have distinct vertices. Edges are distinguished even when parallel. An edge that lies on no cycle is a bridge. Among nonbridges define e ~ f if exactly the same simple cycles contain e and f. These equivalence classes are called series classes here. Equivalently, distinct nonbridges e,f in the same class form a two-edge cut in their original connected component.
+
+**Theorem A.** For any real edge function z, the following are equivalent:
+
+(i) the sum of z(e) over every simple cycle is zero;
+
+(ii) the sum of z(e) over each nonbridge series class is zero.
+
+Bridge values are unrestricted.
+
+Proof of (ii) => (i): every simple cycle contains either all or none of each series class, and no bridge. Partition the cycle into its classes and sum.
+
+Proof of (i) => (ii): fix a nonbridge e=uv. If e is a loop its class is a singleton and the result follows from its one-edge cycle. Otherwise consider H=Q-e and the connected component of H containing u and v. Let F be the set of bridges in H that separate u and v. These are exactly the edges that occur on every u-v path in H. Every f in F lies on some e-cycle in Q, and no cycle of H contains f, so every f-cycle of Q contains e. Conversely any distinct member of the class of e occurs on every u-v path in H. Thus the class S of e is {e} union F.
+
+Delete the bridges of H and consider the tree of its bridgeless components. Along the unique component-tree route from u to v, select two edge-disjoint paths inside each component between its entry and exit vertices (two empty paths if entry=exit). Existence follows from the edge form of Menger's theorem in a connected bridgeless component. Joining through the separating bridges gives two simple u-v paths in H whose common edge set is exactly F. Add e to each path to obtain simple cycles C1,C2 with intersection exactly S. They may coincide when the class is itself a cycle.
+
+The symmetric difference C1 xor C2 has even degree everywhere and decomposes into edge-disjoint simple cycles, allowing parallel two-cycles and loops. Its z-sum is zero by (i). Therefore
+
+    2 sum_{f in S} z(f)
+      = sum_{f in C1} z(f) + sum_{f in C2} z(f)
+        - sum_{f in (C1 xor C2)} z(f)
+      = 0.
+
+Over the reals this proves (ii). QED.
+
+The same argument works over any field of characteristic not two. In particular, the real rank of the matrix of unsigned cycle-edge incidence vectors is exactly the number of nonbridge series classes: the kernel consists of one independent zero-sum equation per class and unrestricted bridge coordinates. This is not the dimension of the binary cycle space.
+
+## 2. Exact all-cycle multiplicative scaling
+
+Let each edge e of Q carry a positive integer length w(e). Let a cycle-component mean an equivalence class of nonbridge edges for the equivalence relation generated by being on a common simple cycle. Each simple cycle belongs to one cycle-component. The components correspond to the cyclic blocks in the usual graph decomposition; the definition also accommodates multigraphs without special terminology. A series class is contained in one cycle-component.
+
+Fix a positive real scale c_B for each cycle-component B. Then every simple cycle C in B has weighted length c_B |C| **if and only if**, for every series class S in B,
+
+    sum_{e in S} w(e) = c_B |S|.                      (1)
+
+Apply Theorem A to z(e)=w(e)-c_B within B. Sufficiency also follows directly by partitioning C. This is a complete characterization for scales fixed per component, not merely a sufficient heuristic.
+
+This admits unequal edge lengths. A class of two edges with lengths 1 and 3 has average 2; all cycles use both or neither, so its exact contribution is twice its unweighted contribution. Different cyclic components can have different factors, and bridge lengths are irrelevant.
+
+If every nonbridge series class is a singleton, (1) forces each cyclic edge weight to equal the component scale. In particular, on a 3-edge-connected and 2-vertex-connected quotient the exact all-cycle fixed-factor strategy cannot use unequal lengths. This is an explicit limitation of the proposed reduction, including the primitive cubic case. A 3-edge-connected graph with cut vertices may still have separate cyclic component factors.
+
+## 3. New exact descent for the minimum-degree and one-deficit problems
+
+Suppose a finite simple graph G contains a topological model of a nonempty finite multigraph Q: vertices of Q correspond to distinct branch vertices of G, each nonloop edge to a simple path of positive length w(e) between its branch vertices, and each loop to a simple cycle based at its branch vertex. Edge models have pairwise disjoint interiors, avoid every other branch vertex, and use distinct edges. A simple cycle in Q lifts by concatenating these selected paths to a simple cycle of G of exactly its weighted length. This includes the loop and parallel cases. These compatibility requirements are essential.
+
+Suppose condition (1) holds with c_B=2^j_B, j_B a nonnegative integer, for each cycle-component B, and G has no simple cycle of power-of-two length at least four.
+
+Then Q has no loops and no parallel edges. A loop would lift to a simple cycle of length 2^j_B; a cycle in the simple host has length at least three, so this is at least four and forbidden. Two parallel edges would lift to a simple cycle of length 2^(j_B+1), again at least three and therefore at least four. Thus Q is simple. Every simple dyadic cycle of length P>=4 in Q would lift to length 2^j_B P, which is also forbidden. Consequently Q is dyadic-free.
+
+**Descent theorem.** A minimum-order counterexample to Erdős #64 cannot contain such a topological model with minimum degree of Q at least three and |V(Q)|<|V(G)|. This requires no cubicity, regularity, connectivity, girth or cut hypotheses on G. If G is a minimum-order dyadic-free nonempty graph with total positive degree deficit at most one, the same conclusion holds with that deficit condition on Q instead of minimum degree three. Here deficit means sum of max(0,3-deg(v)). The latter comparison is the repository's exact one-deficit reformulation.
+
+Even for the ordinary minimum counterexample comparison, the one-deficit case for Q is excluded whenever 2|V(Q)|-1<|V(G)|: with deficit one Q has exactly one vertex of degree two, and two copies identified at that vertex give a dyadic-free graph of minimum degree at least three of order 2|V(Q)|-1. If Q has zero deficit the smaller Q itself suffices.
+
+The usual uniform subdivision theorem is the special case when all weights equal one dyadic power. At least one genuine subdivision vertex in the model guarantees the strict order decrease; otherwise it must be checked independently.
+
+This gives a sufficient strategy for an unrestricted proof: force such a smaller compatible model in every hypothetical minimum, or combine it with other exact descents. We do not establish that existence assertion.
+
+## 4. Detection without enumerating simple cycles
+
+Construct a spanning forest of Q and the fundamental cycle of every nonforest edge. Give each edge a binary column recording membership in those fundamental cycles. Loops have their own one-edge fundamental cycles. The fundamental cycles form a basis of the binary cycle space. Thus two edges have identical columns if and only if their membership in every simple cycle is identical. Zero columns are exactly bridges. Group equal nonzero columns to obtain the series classes.
+
+To recover the cycle-components, join all edges occurring in each fundamental cycle, taking transitive closure. Every fundamental cycle lies in an actual cycle-component. Conversely a simple cycle is the symmetric difference of fundamental cycles. If its edges were in two of the resulting groups, its restriction to each group would separately have even degree (a symmetric difference of cycles within that group). A simple cycle has no proper nonempty even-degree subset, a contradiction. Hence the groups are exactly the cycle-components.
+
+We can therefore test (1) by summing weights within each series class and checking whether their rational averages agree within each component and equal an integer power of two. No exhaustive cycle enumeration is required to apply the theorem.
+
+There is also an exact finite selection test when each quotient edge has a finite nonempty set L_e of possible lengths, with actual path options that are mutually compatible across distinct quotient edges for every independent choice. For a series class S compute its attainable sumset
+
+    T_S = { sum_{e in S} l_e : l_e in L_e }.
+
+Define J_S={j>=0 : 2^j |S| belongs to T_S}. A selection satisfying the fixed-component dyadic scale condition exists if and only if, for each cycle-component B, the intersection of J_S over its classes S is nonempty. Necessity follows from (1); sufficiency selects an exponent from each intersection, chooses a realizing length tuple independently in each class, and makes arbitrary bridge choices. This is a finite subset-sum calculation, e.g. by integer bitsets. Record one actual path per chosen length and verify the model's simplicity and strict order comparison. The test is not valid for arbitrary turn-dependent ring passages with possible vertex reuse: those choices must first be certified as a simultaneous topological model.
+
+## 5. Explicit controls and application to the packet 067 unequal-arm fragment
+
+Positive nonuniform control: take two disjoint K4 graphs, delete edge 01 in the first and edge 45 in the second, then join 0 to 4 and 1 to 5. The quotient is simple cubic of order 8. Its matching two-edge cut consists of the single nonsingleton series class. Give those two cut edges lengths 1 and 3, respectively, and every other edge length 2. Subdivision gives a simple host of order 20. The verifier enumerates all 22 simple cycles in each graph and confirms the host cycle length multiset is exactly twice the quotient cycle length multiset. The distinct lengths change from {3,4,6,7,8} to {6,8,12,14,16}. Increasing the cut weight 3 to 4 breaks the fixed doubling identity on 16 cycles. The host contains dyadic cycles and degree-two sites; this is a positive transfer control, not a counterexample.
+
+Mixed-degree control: connect two K4 graphs by one bridge. Give the first component all lengths 2, the second all lengths 4, and the bridge length 3. The quotient has 8 vertices and two degree-four vertices; the host has 34 vertices. All 14 cycles lift with the prescribed component factors. A single global factor would wrongly reject this model.
+
+Boundary of the characterization: take K_{2,3}, viewed as three paths of two edges between the two degree-three vertices. Give the path length pairs (1,1),(1,1),(3,3). The three quotient cycles all have length 4, and their lifts have lengths 4,8,8. Thus each cycle individually scales by a dyadic factor, although there is just one cycle-component and no common factor. The quotient has degree-two sites. This falsifies any unrestricted converse claiming that variable per-cycle dyadic scaling must reduce to a fixed-component factor. Theorem A and (1) characterize only the fixed-factor condition; failure of that condition does not exclude all possible exact lifting schemes.
+
+For a concrete old obstruction, independently rebuild the 46-vertex unequal-arm fragment F of packet 067, with packet 068 labels. Enumerate its simple cycles and suppress every degree-two vertex into a weighted edge of a cubic multigraph Q. The actual results are:
+
+- F: 46 vertices, 26 of degree two, 20 of degree three; 376 simple cycles.
+- Q: 20 vertices, 30 edges, 376 simple cycles including parallel two-cycles; 24 nonbridge series classes; zero bridges.
+- The complete weighted cycle-length multiset of Q equals the actual simple-cycle length multiset of F.
+- There are precisely six pairs of parallel edges. Five have path lengths (1,4), one has (2,5). Their cycle weights are 5 and 7, respectively, and their average factors are 5/2 and 7/2. None is a dyadic scale.
+- This rules out the direct full-suppression descent, even with separate fixed-component factors. No simple subgraph of this particular Q has total degree deficit at most one: Q is connected cubic and bridgeless; a proper nonempty vertex set loses at least two boundary incidences and deleting any internal edge loses two more. Keeping all vertices and deleting any edge also loses two. Q itself has parallel edges.
+
+This does not rule out a different compatible model after adding exterior paths, a different branch set, or a reduction that handles only the dyadic cycles of a simple quotient. It does identify the exact obstruction to the most direct nonuniform suppression of F rather than treating its compressed multigraph as a simple counterexample.
+
+## 6. Reproducible verification and status
+
+Run from the repository root:
+
+    python3 -I research/independent094/verify.py
+
+Standard-library only. The independent verifier checks ALL labelled simple graphs with orders 1 through 6 (including disconnected ones). It uses three independent class computations: complete simple-cycle enumeration, pair edge deletion and endpoint connectivity, and spanning-forest fundamental-cycle columns. It checks cycle-components using all cycles versus the fundamental cycles. It additionally verifies the exact intersection of two actual cycles for every nonbridge class and checks full unsigned incidence rank over the odd prime 101. Full rank modulo a prime implies the same lower bound on rational rank; class equality supplies the upper bound. The finite checks are not needed in place of the proof, and do not establish global graph existence.
+
+    order   graphs   cycles   nonbridge classes
+      1          1        0           0
+      2          2        0           0
+      3          8        1           1
+      4         64       44          43
+      5       1024     2624        2107
+      6      32768   278528      148702
+    total    33867   281197      150853
+
+All checks passed, as did the three positive/negative transfer controls and the graph-level exact reconstruction of F. Runtime about 6.6 seconds in the local Python environment. The executed verifier Git blob is 7deff3af2e24a3a5f3d5065026f7d76f89302365 and SHA-256 is 0ba5181ca5bcd5edb25309cf0b4490c3180cd927dca37f15b018d6ec45e99cc4. The uploaded blob was fetched and found to match the locally executed Git blob. The mathematical proof handles loops separately; the finite verifier checks simple graphs and the loopless parallel-edge example, not general multigraphs with loops.
+
+No new Lean theorem or external independent review. No main merge. The decisive blocker remains finding an eligible compatible smaller model, especially within primitive 3-edge-connected cores where this fixed-factor generalization cannot itself relax weights. The exact next attack is to combine the series-class condition with globally minimal contraction obligations to force a balanced topological model, or explicitly analyze variable per-cycle factors (the theta example prevents a blanket converse). Do not extrapolate from a finite catalog.
+
+## Astra
+
+Freshly checked run 49378627091 and all three job logs by filtering the existing sanitized indicators only. All three jobs completed with failure; all showed credit_balance_exhausted, terminal failed and zero visible output. All three artifacts remain listed and unexpired. No paid submissions, Codex delegation, secret or permission changes. The unresolved billing/access condition remains a hard stop for paid requests.
