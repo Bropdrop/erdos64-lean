@@ -76,7 +76,10 @@ The conditional obstruction leaves the conjecture open.
 
 **Relation to earlier arguments and Lean.** Packet 010, shell/STRICT.md,
 used the two-path argument for a cubic graph of girth at least six under a
-turn-count equality hypothesis. Here the crossing-poles exclusion classifies
+turn-count equality hypothesis. Packet 035, girth/README.md, already bounds
+third paths for antipodal pairs on a shortest even cycle: at girth six
+there can be at most one such pair on that cycle. Here a pentagon may
+be shorter than the hexagon. The crossing-poles exclusion classifies
 whole overlap components without cubicity or that equality. In
 Erdos64/ShiftedCycles.lean, shifted_conflict requires two cycles based at the
 same vertex, positive proper prefixes with the same endpoint, a dyadic-free
@@ -94,6 +97,7 @@ classification itself uses neither minimum.
     export PATH="$PWD/../toolchains/lean-4.35.0-linux/bin:$PATH"
     export XDG_CACHE_HOME="$PWD/../cache"
     python3 scripts/verify_lean.py --fetch-cache
+    python3 scripts/verify_comparator.py --target shifted
     lean research/ozzy-unrestricted-001/Turn.lean
     python3 research/ozzy-unrestricted-001/verify.py
 
@@ -139,3 +143,11 @@ packet directories. To reproduce from a clone:
 
 The packet inventory records fetched Git artifacts. Historic hosted CI jobs
 and every archived verifier were outside the replay for this checkpoint.
+
+## Checkpoint replay
+
+The shifted comparator accepted all four existing shifted-cycle statements
+with the default Lean, NanoDa, and con-ron kernels. It requires a Linux
+host permitting bubblewrap user namespaces. Independent axiom inspection
+of Turn.lean reports no axioms for fixtureSpectrum, overlapControls and
+crossingControls; fixedExtension uses propext, Classical.choice and Quot.sound.
