@@ -114,6 +114,9 @@ cycle. Separate controls isolate each forbidden length. It also tests the
 entire spectrum in 256 arm-family-plus-path graphs (3–6 arms, both endpoint
 types, h=1–32). No search of all minimum-degree-three graphs is implied.
 
+The follow-up [triangle-pair theorem](TRIANGLES.md) handles six-cycles
+through a fixed turn even when triangles are present.
+
 ## Packet inventory
 
 Read-only fetch of public branches and PR heads recovered all 14 requested

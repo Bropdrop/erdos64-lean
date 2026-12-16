@@ -34,6 +34,13 @@ def verify():
                     internal[i] = v
                 paths = [(0, 1, 2), (2, 3, 4, 5, 0), (2, *internal, 0)]
                 lengths = spectrum(paths)
+                edges = {frozenset((x, y)) for path in paths
+                         for x, y in zip(path, path[1:])}
+                if not lengths & {4, 8}:
+                    left, _, right = internal
+                    assert (left == 3 or right == 5 or
+                            frozenset((3, left)) in edges or
+                            frozenset((5, right)) in edges), paths
                 counts['types'] += 1
                 if internal[0] == 3 or internal[-1] == 5:
                     continue
