@@ -1,0 +1,141 @@
+# Six-cycle witnesses on an open packing
+
+Local base `961e597cb75ae1d762dbb2788ec79bf07c261990`, branch
+`research/ozzy-unrestricted-001`. This checkpoint concerns the first even
+shift, length 4+2. All graphs below are finite and simple.
+
+**Lemma.** In a triangle-free graph with no 4- or 8-cycle, partition the
+six-cycles into components by joining pairs that share a two-edge path.
+Every nonsingleton component consists precisely of the unions of pairs of
+arms of a single maximal family of internally disjoint three-edge paths
+between two poles. The unordered pole pair is unique. Every component's
+vertex union has diameter at most three measured in the ambient graph.
+Degrees are unrestricted and pentagons are allowed.
+
+**Proof.** Fix a turn shared by two distinct hexagons. Their remaining
+four-edge paths run from the same start to the same finish. Disjoint interiors
+give an eight-cycle. At a shared interior vertex reached after i,j edges,
+the two prefixes have total length i+j and the two suffixes total 8-i-j.
+If the first edges differ and the last edges differ, each pair contains a
+cycle (follow to a first reintersection). One pair has total length at most
+four, impossible. Thus all hexagons using the turn agree pairwise in
+at least one of their two extension edges. A family of ordered pairs with
+this property has a common coordinate: once two first coordinates differ,
+their common second coordinate is forced on every other pair. This gives
+a common three-edge path. Distinct complementary three-edge paths sharing
+an interior in the same position would create a square; sharing an interior
+in opposite positions makes a triangle with a pole. Thus the paths between
+these poles are internally disjoint, including the common path. Take all
+three-edge paths between these poles.
+
+To prove uniqueness on each hexagon, label it cyclically 0 through 5.
+Two different antipodal pole pairs may be labeled (0,3) and (1,4) by
+dihedral symmetry. Each needs an additional three-edge path, internally
+off the hexagon by the preceding disjointness argument. If these two
+additional paths are internally disjoint, close them with 01 and 34
+to get an eight-cycle. If they meet after i,j edges from 0,1, their
+prefixes with 01 contain a cycle of length at most i+j+1. Their suffixes
+with 34 likewise give one of length at most 7-i-j. One bound is at most
+four. Hence each shared turn on this hexagon leads to the same unordered
+poles. Propagate along the component. Conversely all arm pairs belong to
+one component because pairs sharing an arm share a turn, and any two pairs
+are linked this way. Any two vertices on the arms have distance at most
+three via a pole or along an arm. A singleton hexagon has diameter at most
+three as well.
+
+**Consequence for packet 048.** Take the triangle-free case of the
+least-order nonempty dyadic-free graph of total degree deficit at most two,
+with minimum-edge tie. On a set S of centers at pairwise distance at least
+four, let U be the centers whose singleton deletion has a six-cycle witness.
+Then the turn-sharing components of six-cycles meeting U hit exactly one
+center of S each. At least |U| distinct such components are required, even
+if the poles have unbounded degree. For every s in S outside U the singleton
+deletion forces an actual cycle through s of length P+2 at least ten, by
+[the packet's deletion theorem](../boundary048/shift/README.md).
+This localizes its shortest witnesses. It does not bound the number of
+components or force longer witnesses to meet in a prescribed way.
+
+**Additional length restriction.** Write the arms as u-a_i-b_i-v. A simple
+path of length h with interior outside the union, between sites on distinct
+arms of a nonsingleton component, produces cycle lengths h+2,h+4,h+6 for
+a_i to a_j and h+3,h+5,h+7 for a_i to b_j. Take the routes via either pole
+or via both poles using a third arm. These are exactly the lengths of routes
+in the arm subgraph: a simple path can use each pole at most once. Thus in
+a dyadic-free graph every one of the corresponding lengths avoids powers
+of two. Exterior edges that already belong to an arm do not occur for the
+specified endpoint pairs.
+
+**Negative control for the unrestricted extension.** Take the union of
+0-1-2, 2-3-4-5-0, and 2-6-3-7-0. The two hexagons share the displayed turn
+and differ at both ends. The center 1 is outside triangles, yet the graph's
+exact cycle spectrum is {3,5,6,7}. Packet 048 permits centers outside
+triangles in graphs with triangles elsewhere. That condition alone therefore
+cannot force extension to a common three-edge path. The example has
+degree-two vertices and does not meet the global minimality hypotheses.
+The conditional obstruction leaves the conjecture open.
+
+**Relation to earlier arguments and Lean.** Packet 010, shell/STRICT.md,
+used the two-path argument for a cubic graph of girth at least six under a
+turn-count equality hypothesis. Here the crossing-poles exclusion classifies
+whole overlap components without cubicity or that equality. In
+Erdos64/ShiftedCycles.lean, shifted_conflict requires two cycles based at the
+same vertex, positive proper prefixes with the same endpoint, a dyadic-free
+graph, and the stated length balance. For lengths six and prefixes two,
+it forces a shared vertex outside both prefixes. The fixture realizes this
+alternative at 3. The separate shifted_dyadic theorem needs the opposite
+support containment. Minimality.lean's CounterexampleOrderMinimal quantifies
+over nonempty graphs of minimum degree at least three. The deficit-two
+minimum used above is the stronger auxiliary written reduction. The
+classification itself uses neither minimum.
+
+**Verification.** From the base with the patch applied, run:
+
+    python3 scripts/bootstrap_lean.py --directory ../toolchains
+    export PATH="$PWD/../toolchains/lean-4.35.0-linux/bin:$PATH"
+    export XDG_CACHE_HOME="$PWD/../cache"
+    python3 scripts/verify_lean.py --fetch-cache
+    lean research/ozzy-unrestricted-001/Turn.lean
+    python3 research/ozzy-unrestricted-001/verify.py
+
+Turn.lean proves the arbitrary-family coordinate lemma and computes the
+fixture spectrum and the two overlap checks with kernel reduction.
+The graph classification, labeling completeness and application to packet
+048 have written proofs. The new file is compiled separately from the
+repository's default build and audit. The Python DFS enumerates all 34
+partial identifications of the three interiors of two complements, including
+all 22 differing at both ends, and all seven partial identifications of two
+additional three-edge detours. These exhaust shapes up to fresh labels,
+since each individual path is simple. Extra graph edges preserve a found
+cycle. Separate controls isolate each forbidden length. It also tests the
+entire spectrum in 256 arm-family-plus-path graphs (3–6 arms, both endpoint
+types, h=1–32). No search of all minimum-degree-three graphs is implied.
+
+## Packet inventory
+
+Read-only fetch of public branches and PR heads recovered all 14 requested
+packet directories. To reproduce from a clone:
+
+    git fetch origin '+refs/pull/*/head:refs/remotes/pr/*'
+    git ls-tree -r --name-only aff352e -- verification/research048
+    git ls-tree -rd --name-only 961e597 -- research/
+    git ls-tree -rd --name-only 0b5b63d -- research/
+
+| Packet | Directory | Source containing the directory | Subject |
+|---|---|---|---|
+| 048 | research/boundary048 | 961e597; archive aff352e in PR 8 | arbitrary-degree reduction and shifted cycles |
+| 049 | research/boundary049 | 961e597 | four-edge cuts and routing |
+| 050 | research/boundary050 | 961e597 | simultaneous turns and path lengths |
+| 051 | research/boundary051 | 961e597 | sparse high vertices and single links |
+| 052 | research/independent052 | 961e597 | simultaneous prescribed junctions |
+| 053 | research/independent053 | 961e597 | alternating-rim penalties |
+| 054 | research/independent054 | 961e597 | connected-core switching |
+| 055 | research/independent055 | 961e597 | cycle-rank penalties |
+| 056 | research/independent056 | d4b98cb | disconnected cores and two-edge cuts |
+| 057 | research/independent057 | 961e597 | line-graph quotient routing |
+| 058 | research/independent058 | 0b5b63d | pentagon reduction |
+| 059 | research/independent059 | 0b5b63d | attack map and mixed factors |
+| 060 | research/independent060 | 0b5b63d | bundles and mixed-star certificates |
+| 061 | research/independent061 | 0b5b63d on research/cycle-factor-061, PR 12 | four-link theorem and local ring classification |
+
+The packet inventory records fetched Git artifacts. Historic hosted CI jobs
+and every archived verifier were outside the replay for this checkpoint.
