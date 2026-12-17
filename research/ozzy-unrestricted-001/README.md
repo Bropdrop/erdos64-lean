@@ -1,13 +1,19 @@
 # Six-cycle witnesses on an open packing
 
-**Latest checkpoint.** [A long shifted cycle through a prescribed
+**Latest checkpoint.** [Simultaneous two-step projections](PROJECTIONS.md)
+gives bounds on sets of incidences meeting the projected cycles at
+arbitrary degree. In the subcubic case, pairwise differences in a large
+binary family all give projections. The finite tests include a seven-set
+example where keeping only the guaranteed number of sets loses a cycle.
+
+**Previous checkpoint.** [A long shifted cycle through a prescribed
 terminal](TERMINAL.md) uses the degree budget in the one- and
 two-deficit minima to force a cycle of length at least ten, even when
 there are triangles elsewhere. It includes a written proof, separate
 Lean checks and independent finite tests.
 
 Local base `961e597cb75ae1d762dbb2788ec79bf07c261990`, branch
-`research/ozzy-unrestricted-001`. This checkpoint concerns the first even
+`research/ozzy-unrestricted-001`. The initial checkpoint concerns the first even
 shift, length 4+2. All graphs below are finite and simple.
 
 **Lemma.** In a triangle-free graph with no 4- or 8-cycle, partition the
