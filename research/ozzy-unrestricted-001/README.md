@@ -1,5 +1,11 @@
 # Six-cycle witnesses on an open packing
 
+**Latest checkpoint.** [A long shifted cycle through a prescribed
+terminal](TERMINAL.md) uses the degree budget in the one- and
+two-deficit minima to force a cycle of length at least ten, even when
+there are triangles elsewhere. It includes a written proof, separate
+Lean checks and independent finite tests.
+
 Local base `961e597cb75ae1d762dbb2788ec79bf07c261990`, branch
 `research/ozzy-unrestricted-001`. This checkpoint concerns the first even
 shift, length 4+2. All graphs below are finite and simple.
