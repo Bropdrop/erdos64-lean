@@ -1,5 +1,12 @@
 # Six-cycle witnesses on an open packing
 
+**Checkpoint 011.** [Rotation endpoints and path growth](ROTATION.md)
+gives sharp lower bounds of four and seven on trapped endpoint sets,
+the latter with six-cycles excluded. Either terminal edge starts a
+16-edge path avoiding the opposite terminal under disjoint neighborhoods.
+[Longer examples](TRAP.md) show that even changing both ends cannot
+always keep every old vertex when extending a shifted path.
+
 **Checkpoint 010.** [Closing shifted paths](CLOSE.md) gives Lean
 criteria for a dyadic cycle, a 15-edge extension test and a local
 control with two triangles on a long path. [The seven-step proof](SEVEN.md)
