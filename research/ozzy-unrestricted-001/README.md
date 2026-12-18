@@ -1,5 +1,11 @@
 # Six-cycle witnesses on an open packing
 
+**Checkpoint 008.** [Switching at unequal positions](SPLICE.md)
+tests cycles in two paths of any lengths, with separate Lean
+construction lemmas. [The path union](CHAINS.md) classifies three
+exceptional shapes at maximum length eight under two explicit
+short-cycle exclusions, with no bound on degrees.
+
 **Checkpoint 007.** [Cycles from paths at fixed positions](LAYERS.md)
 derives a cycle or a shared high-degree vertex in Lean, and treats
 eight-edge paths separately. The written reduction works at arbitrary
