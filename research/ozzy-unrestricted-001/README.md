@@ -1,6 +1,11 @@
 # Six-cycle witnesses on an open packing
 
-**Latest checkpoint.** [Spanning returns and long terminal paths](CHECKPOINT.md)
+**Checkpoint 007.** [Cycles from paths at fixed positions](LAYERS.md)
+derives a cycle or a shared high-degree vertex in Lean, and treats
+eight-edge paths separately. The written reduction works at arbitrary
+degrees and does not require a three-edge component.
+
+**Checkpoint 006.** [Spanning returns and long terminal paths](CHECKPOINT.md)
 gives three standalone Lean theorems, two further written constraints
 at separators and instructions for the resumable order-64 replay.
 
