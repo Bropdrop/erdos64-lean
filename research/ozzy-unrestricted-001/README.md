@@ -1,5 +1,11 @@
 # Six-cycle witnesses on an open packing
 
+**Checkpoint 010.** [Closing shifted paths](CLOSE.md) gives Lean
+criteria for a dyadic cycle, a 15-edge extension test and a local
+control with two triangles on a long path. [The seven-step proof](SEVEN.md)
+forces a long shifted path in all three exceptional shapes while
+allowing odd cycles outside the power-path union.
+
 **Checkpoint 009.** [A short-distance obstruction](SPOKES.md)
 uses a three-spoke comparison and finite checks on all three shapes.
 In the absence of a local pair of odd cycles of total length at most
