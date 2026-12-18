@@ -21,7 +21,10 @@ def main():
     p.add_argument("directory", type=Path)
     p.add_argument("--jobs", type=int, default=4)
     p.add_argument("--list-only", action="store_true")
+    p.add_argument("--receipts", type=Path, help="record checked rows after a successful replay")
     args = p.parse_args()
+    if args.list_only and args.receipts:
+        p.error("A plan cannot produce checked receipts")
     root = args.directory.resolve()
     if args.jobs < 1:
         p.error("--jobs must be positive")
@@ -50,6 +53,8 @@ def main():
     base = replay.scan(33)
     normal = [t for t in replay.scan(64) if t.root in selected]
     replay.run_readers(base + normal, args.jobs)
+    if args.receipts:
+        args.receipts.write_bytes("".join(lines).encode("ascii"))
     print("Partial replay passed.", len(base), len(normal), digest)
 
 

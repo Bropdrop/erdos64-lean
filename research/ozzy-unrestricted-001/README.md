@@ -1,6 +1,10 @@
 # Six-cycle witnesses on an open packing
 
-**Latest checkpoint.** [Devine's finite bound and returns through a cut](DEVINE.md)
+**Latest checkpoint.** [Spanning returns and long terminal paths](CHECKPOINT.md)
+gives three standalone Lean theorems, two further written constraints
+at separators and instructions for the resumable order-64 replay.
+
+**Checkpoint 005.** [Devine's finite bound and returns through a cut](DEVINE.md)
 records the replayed part of the order-64 proof, the unverified part and
 a conditional return lemma allowing deleted boundary edges.
 
