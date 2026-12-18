@@ -1,5 +1,11 @@
 # Six-cycle witnesses on an open packing
 
+**Checkpoint 009.** [A short-distance obstruction](SPOKES.md)
+uses a three-spoke comparison and finite checks on all three shapes.
+In the absence of a local pair of odd cycles of total length at most
+sixteen, a nearby vertex needs a terminal path of length 2^k−1 at
+least fifteen when the opposite terminal is deleted.
+
 **Checkpoint 008.** [Switching at unequal positions](SPLICE.md)
 tests cycles in two paths of any lengths, with separate Lean
 construction lemmas. [The path union](CHAINS.md) classifies three
