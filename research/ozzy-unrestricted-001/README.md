@@ -1,6 +1,10 @@
 # Six-cycle witnesses on an open packing
 
-**Latest checkpoint.** [Simultaneous two-step projections](PROJECTIONS.md)
+**Latest checkpoint.** [Devine's finite bound and returns through a cut](DEVINE.md)
+records the replayed part of the order-64 proof, the unverified part and
+a conditional return lemma allowing deleted boundary edges.
+
+**Checkpoint 004.** [Simultaneous two-step projections](PROJECTIONS.md)
 gives bounds on sets of incidences meeting the projected cycles at
 arbitrary degree. In the subcubic case, pairwise differences in a large
 binary family all give projections. The finite tests include a seven-set
