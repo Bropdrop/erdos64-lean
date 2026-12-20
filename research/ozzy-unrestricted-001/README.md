@@ -18,9 +18,10 @@ native checker. The unrestricted Erdős–Gyárfás conjecture remains open.
   omissions suffices for a local extension rule. The
   [terminal version](TERMINAL_DROPS.md) retains the twelve-cycle
   power-path union, its ten cubic nonterminals and a shifted path to
-  a vertex five steps from both terminals. These examples have distant
-  degree-two vertices and adjacent high vertices. They refute the local
-  rule, and leave open what global minimality forces.
+  a vertex five steps from both terminals. The [subcubic version](RIGID.md)
+  has no high vertices and no odd cycle of length at most sixteen.
+  For any prescribed radius all nearby nonterminals are cubic. The
+  distant degree-two vertices still prevent global minimality.
 
 The most direct missing step for the shifted-path strategy is to exploit
 the [global deficit restrictions](CHECKPOINT.md) on regions outside
@@ -45,9 +46,11 @@ with assertions enabled and a C++17 compiler supporting GCC builtins.
     python3 -I check_port_rims.py "$build/ports"
     python3 -I check_drops.py
     python3 -I check_terminal_drops.py
+    lean RigidCuts.lean
+    python3 -I check_rigid.py
 
 The standard audit checked 3,295 declarations at this checkpoint. The
-four new standalone Lean theorems used only `propext`, `Classical.choice`
+six new standalone Lean theorems used only `propext`, `Classical.choice`
 and `Quot.sound`. The first Python check verifies a receipt census.
 See [the replay instructions](REPLAY64.md) to check the original trees.
 The cumulative base is `961e597cb75ae1d762dbb2788ec79bf07c261990`.

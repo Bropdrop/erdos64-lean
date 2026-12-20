@@ -24,6 +24,8 @@ It also has adjacent high vertices, for instance w and u below both
 have degree four. In the edge-minimal two-deficit setting high vertices
 are independent.
 
+The [subcubic refinement](RIGID.md) eliminates high vertices entirely.
+
 ## Two rooted starting graphs
 
 Use a separate root r of degree one for each side. On the left take

@@ -16,7 +16,7 @@ least three contains a simple cycle whose length is a power of two.
 [completed native replay through order 64](research/ozzy-unrestricted-001/REPLAY64.md),
 a [packing bound on any longest cycle](research/ozzy-unrestricted-001/CONTACTS.md),
 [three- and four-attachment bounds](research/ozzy-unrestricted-001/PORTS.md)
-and an [obstruction to extending a shifted path](research/ozzy-unrestricted-001/TERMINAL_DROPS.md).
+and a [subcubic obstruction to extending a shifted path](research/ozzy-unrestricted-001/RIGID.md).
 The replay depends on Devine’s reductions and native readers. Neither
 the computational evidence nor the local results prove the unrestricted
 conjecture. The standard Lean audit and the separate checks linked in
