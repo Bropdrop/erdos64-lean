@@ -1,0 +1,18 @@
+sheets 1 triples 1 through16 1 through32 1
+extensions 0 first matchings 0 second matchings 0 bead pairs reaching both matchings 0 after symmetry 0 connected 0 requiring64 0
+sheets 2 triples 8 through16 4 through32 4
+extensions 33 first matchings 3 second matchings 0 bead pairs reaching both matchings 0 after symmetry 0 connected 0 requiring64 0
+sheets 3 triples 49 through16 4 through32 4
+extensions 141 first matchings 9 second matchings 0 bead pairs reaching both matchings 0 after symmetry 0 connected 0 requiring64 0
+sheets 4 triples 681 through16 11 through32 11
+extensions 1858 first matchings 66 second matchings 44 bead pairs reaching both matchings 11 after symmetry 22 connected 22 requiring64 0
+sheets 5 triples 14721 through16 23 through32 13
+extensions 12527 first matchings 152 second matchings 360 bead pairs reaching both matchings 23 after symmetry 92 connected 70 requiring64 0
+sheets 6 triples 524137 through16 97 through32 30
+extensions 701549 first matchings 4198 second matchings 28128 bead pairs reaching both matchings 100 after symmetry 11468 connected 11072 requiring64 0
+sheets 7 triples 25471105 through16 438 through32 37
+final bead pair 6 0 matchings 0 1 2 3 4 5 6 7 8 9 10 11 12 13
+64-cycle 0 7 42 34 27 6 13 48 33 26 5 12 47 32 25 4 11 46 31 24 3 10 45 30 23 37 100 86 72 79 93 58 51 65 16 2 9 44 29 22 36 99 85 71 78 92 57 50 64 15 1 8 43 28 21 35 98 84 70 77 91 56 63 14
+final bead pair 6 0 matchings 0 1 2 3 4 5 6 8 9 10 11 12 13 7
+64-cycle 0 7 14 63 49 56 91 77 70 84 104 41 27 6 13 20 69 55 62 97 83 76 90 103 40 26 5 12 19 68 54 61 96 82 75 89 102 39 25 4 11 18 67 53 74 88 101 38 24 3 10 45 30 23 2 9 44 29 22 1 8 43 28 21
+extensions 21153249 first matchings 24422 second matchings 1286658 bead pairs reaching both matchings 194 after symmetry 632046 connected 601656 requiring64 2

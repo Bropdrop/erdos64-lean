@@ -1,6 +1,54 @@
 # Arbitrary degrees and shifted cycles
 
-**Checkpoint 012.** The [order-64 native replay](REPLAY64.md) is complete.
+## Checkpoint 013 · Counterexample search
+
+The [two explicit connected cubic graphs](LIFTS.md) on 636 and 42,612
+vertices avoid every power of two through 32 and 64 respectively.
+Their first forbidden cycles have lengths [64 and 128](lift_witnesses.txt).
+We give exact simple-cycle spectra and a construction pushing the first
+forbidden length past any fixed cutoff while retaining 28 triangles per
+106 vertices. **Every graph in that construction still has a forbidden
+cycle.** The unrestricted problem remains open.
+
+* [Covers of a ring](RINGS.md) force a power of two when each local
+  component has abelian action or at most seven sheets. The seven-sheet
+  test considers 25,471,105 bead triples up to simultaneous conjugacy.
+* [How many sheets must mix](DENSITY.md) gives three inequalities for
+  any hypothetical counterexample covering the 106-vertex control in
+  packet 042. At degree 402, at least 1,791 of 2,814 piece sheets must
+  mix internally. [CoverDensity.lean](CoverDensity.lean) checks the
+  first inequality from explicit arithmetic hypotheses.
+* [Eight-sheet covers](EIGHT.md) would need group A₈ or S₈. A rank
+  computation on 53 independent 32-cycles fixes the parity of all
+  closed-walk permutations up to one binary choice.
+* The [nine-hub test](HUBS.md) forces a 4-, 8-, 16- or 32-cycle at any
+  order above 64 when deleting at most nine vertices leaves maximum
+  degree two. [A short subdivision of K₄](CHAIN_K4.md) rules out
+  independent path intervals [w,2w−1] on all its edges when w ≥ 4
+  and the subdivision has at most 20 edges.
+* [Sibling-preserving leaf matchings](CHERRIES.md) and
+  [level matchings on parallel paths](RAILS.md) exclude two classes
+  of attempts to repair the degree-two sites in the earlier examples.
+  The latter includes sharp bounds through nine available mates.
+
+### Reproduce checkpoint 013
+
+The base for this update is `e9f8114e611679b69666a808171f58b294ab90eb`.
+Run from the repository root with Lean 4.35.0, Python 3.10+, Bash,
+GNU coreutils and a C++17 compiler supporting GCC builtins. The script
+uses the output directory for generated edge lists, witnesses, compiled
+programs and a replay log for the piece enumeration. The native
+enumerations take several minutes. Each linked note also gives its own
+smaller tests. These checks are separate from the standard Lean audit.
+
+    build=$(mktemp -d)
+    python3 scripts/verify_lean.py --output "$build/audit"
+    lean research/ozzy-unrestricted-001/CoverDensity.lean
+    bash research/ozzy-unrestricted-001/replay_013.sh "$build/graphs"
+
+## Checkpoint 012 and the order-64 replay
+
+The [order-64 native replay](REPLAY64.md) is complete.
 All 194 auxiliary and 1,342 ordinary roots passed across batches, covering
 19,020,293,185 decisions. This relies on the mathematical reductions and
 native checker. The unrestricted Erdős–Gyárfás conjecture remains open.

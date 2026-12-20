@@ -11,7 +11,15 @@ least three contains a simple cycle whose length is a power of two.
 
 ## Review branch for arbitrary degrees
 
-[Checkpoint 012](research/ozzy-unrestricted-001/README.md) builds on
+[Checkpoint 013](research/ozzy-unrestricted-001/README.md) gives
+[explicit cubic graphs and their exact cycle spectra](research/ozzy-unrestricted-001/LIFTS.md).
+The 42,612-vertex graph avoids powers through 64 but has a 128-cycle.
+A [local cover obstruction](research/ozzy-unrestricted-001/RINGS.md) and
+[three necessary bounds on internal sheet changes](research/ozzy-unrestricted-001/DENSITY.md)
+restrict this route to a counterexample. The graph arguments are written
+and checked computationally, with a separate Lean proof for one counting step.
+
+[Checkpoint 012](research/ozzy-unrestricted-001/README.md#checkpoint-012-and-the-order-64-replay) builds on
 `961e597` from `research/gpt6-multi-root-052`. It includes the
 [completed native replay through order 64](research/ozzy-unrestricted-001/REPLAY64.md),
 a [packing bound on any longest cycle](research/ozzy-unrestricted-001/CONTACTS.md),
