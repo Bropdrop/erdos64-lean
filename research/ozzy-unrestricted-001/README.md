@@ -1,4 +1,59 @@
-# Six-cycle witnesses on an open packing
+# Arbitrary degrees and shifted cycles
+
+**Checkpoint 012.** The [order-64 native replay](REPLAY64.md) is complete.
+All 194 auxiliary and 1,342 ordinary roots passed across batches, covering
+19,020,293,185 decisions. This relies on the mathematical reductions and
+native checker. The unrestricted Erdős–Gyárfás conjecture remains open.
+
+* [Ordered pairs on a longest cycle](CONTACTS.md) bounds the number of
+  nearby contacts with exterior components and chords without assuming any
+  three-edge cut. The switching and counting steps have a standalone
+  [Lean check](ContactPairs.lean) with explicit circuit hypotheses.
+* [Small attachment sets](PORTS.md) raise the three-port bound from 37
+  to a sharp 43 for a 2-connected exterior of order above three with
+  three distinct rim contacts. For four ports, the corresponding lower
+  bounds are 28, 42 and 44 at orders 6, 7 and at least 8. The checks
+  exhaust ear additions and small placements, independently of Devine.
+* [Losing old vertices](DROPS.md) proves that no fixed number of
+  omissions suffices for a local extension rule. The
+  [terminal version](TERMINAL_DROPS.md) retains the twelve-cycle
+  power-path union, its ten cubic nonterminals and a shifted path to
+  a vertex five steps from both terminals. These examples have distant
+  degree-two vertices and adjacent high vertices. They refute the local
+  rule, and leave open what global minimality forces.
+
+The most direct missing step for the shifted-path strategy is to exploit
+the [global deficit restrictions](CHECKPOINT.md) on regions outside
+the path. Proximity to both terminals and the shape of the power-path
+union alone cannot force a bounded-loss extension. The packing bound
+works for any number of exterior components but does not bound how
+many components a minimal counterexample may have.
+
+### Reproduce checkpoint 012
+
+From the repository root with the pinned Lean 4.35.0 and Mathlib set up,
+run the standard audit and then the independent checks. Use Python 3.10+
+with assertions enabled and a C++17 compiler supporting GCC builtins.
+
+    build=$(mktemp -d)
+    python3 scripts/verify_lean.py --output "$build/audit"
+    lake env lean research/ozzy-unrestricted-001/ContactPairs.lean
+    cd research/ozzy-unrestricted-001
+    python3 -I check_receipts.py
+    python3 -I check_contacts.py
+    g++ -O3 -std=c++17 -Wall -Wextra -pedantic check_ports.cpp -o "$build/ports"
+    python3 -I check_port_rims.py "$build/ports"
+    python3 -I check_drops.py
+    python3 -I check_terminal_drops.py
+
+The standard audit checked 3,295 declarations at this checkpoint. The
+four new standalone Lean theorems used only `propext`, `Classical.choice`
+and `Quot.sound`. The first Python check verifies a receipt census.
+See [the replay instructions](REPLAY64.md) to check the original trees.
+The cumulative base is `961e597cb75ae1d762dbb2788ec79bf07c261990`.
+The previous checkpoint ends at `e5165a9d91690c41dc777ad3734101edcfecf6fe`.
+
+## Earlier checkpoints
 
 **Checkpoint 011.** [Rotation endpoints and path growth](ROTATION.md)
 gives sharp lower bounds of four and seven on trapped endpoint sets,
@@ -35,8 +90,8 @@ gives three standalone Lean theorems, two further written constraints
 at separators and instructions for the resumable order-64 replay.
 
 **Checkpoint 005.** [Devine's finite bound and returns through a cut](DEVINE.md)
-records the replayed part of the order-64 proof, the unverified part and
-a conditional return lemma allowing deleted boundary edges.
+records the initial audit and a conditional return lemma allowing deleted
+boundary edges. [Checkpoint 012](REPLAY64.md) supersedes its partial counts.
 
 **Checkpoint 004.** [Simultaneous two-step projections](PROJECTIONS.md)
 gives bounds on sets of incidences meeting the projected cycles at
@@ -49,6 +104,8 @@ terminal](TERMINAL.md) uses the degree budget in the one- and
 two-deficit minima to force a cycle of length at least ten, even when
 there are triangles elsewhere. It includes a written proof, separate
 Lean checks and independent finite tests.
+
+## Six-cycle witnesses on an open packing
 
 Local base `961e597cb75ae1d762dbb2788ec79bf07c261990`, branch
 `research/ozzy-unrestricted-001`. The initial checkpoint concerns the first even

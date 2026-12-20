@@ -1,4 +1,4 @@
-# Partial audit of the claim through order 64
+# Audit of the claim through order 64
 
 Michael Devine's [paper, Lean supplement and split certificate](https://github.com/MichaelDevine/mathematics/tree/1365fc57d24f5aab1fe262d785e8c93c63ffefce/erdos-gyarfas)
 are attached to the author's [record](https://doi.org/10.5281/zenodo.25368473).
@@ -7,9 +7,11 @@ The paper asserts that **every nonempty finite simple graph of minimum degree
 at least three on at most 64 vertices** contains a single simple cycle of
 length 4, 8, 16, 32 or 64. This includes mixed degrees and smaller orders.
 
-I found no error in the arguments or computations I checked. The unreplayed
-ordinary trees prevent me from certifying the complete bound. Even the
-author's full statement leaves the unrestricted conjecture open.
+**Update.** The [completed native replay](REPLAY64.md) supersedes the
+partial status in checkpoints 005–011. Across batches, Devine's readers
+accepted all 194 auxiliary and 1,342 ordinary trees. The reductions and
+native implementation remain part of the trust assumptions. The Lean
+transfer theorem is conditional and the unrestricted conjecture remains open.
 
 ## What was checked
 
@@ -38,19 +40,20 @@ without a 64th length bit.
   and decision count. A streaming adapter supplied the ordinary data
   directly from the ZIP to avoid storing a second 18.97 GB copy.
 * The unmodified C++17 readers and the author's Python per-tree checker
-  accepted the following selection. Replaying a tree checks its branches,
+  accepted the following batches. Replaying a tree checks its branches,
   which checking its hash cannot do.
 
 | Class | Replayed trees | Replayed decisions | Available decisions |
 |---|---:|---:|---:|
 | Auxiliary | 194 of 194 | 51,564,905 | 51,564,905 |
-| Ordinary | 405 of 1,342 | 25,758,415 | 18,968,728,280 |
+| Ordinary, initial | 405 of 1,342 | 25,758,415 | 18,968,728,280 |
+| Ordinary, resumed | 937 of 1,342 | 18,942,969,865 | 18,968,728,280 |
 
-All ordinary roots with circumference through 34 were replayed. For each
+The initial selection covered all ordinary roots with circumference
+through 34. For each
 higher circumference I included the first smallest tree by decision count,
 all matching row digests, and every tree of at most 50,000 decisions.
-This time-saving selection is biased towards small trees. **937 trees
-with 18,942,969,865 decisions remain unchecked for closure.** Parallel
+The resumed run covered the entire complement of this selection. Parallel
 printing interleaved a few auxiliary log lines, so all 15 affected
 tree records were replayed separately. For each reader the first valid
 root passed, and three altered versions failed as expected, with a missing
@@ -158,8 +161,9 @@ for the very same `replay.replay` calls.
 
 The selection script's list-only check reproduced the row digest
 `c86eb021531891e661ad37d7158c6f596f355ab0fd4a3e0932040689ed788d47`.
-Use `python3 replay.py 64` for the full native run. This checkpoint
-does not report a pass of that command.
+Use `python3 replay.py 64` for a fresh full native run. Our batched
+run used the same per-tree checks. We did not run that single command
+end to end. For the compact evidence and its verifier see [REPLAY64.md](REPLAY64.md).
 
 For the Lean compatibility check, first build the original repository
 as described in [the README](README.md). Use its Lean 4.35.0 on PATH,

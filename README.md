@@ -9,6 +9,19 @@ status. **The full conjecture remains open.**
 The conjecture asks whether every nonempty finite simple graph of minimum degree at
 least three contains a simple cycle whose length is a power of two.
 
+## Review branch for arbitrary degrees
+
+[Checkpoint 012](research/ozzy-unrestricted-001/README.md) builds on
+`961e597` from `research/gpt6-multi-root-052`. It includes the
+[completed native replay through order 64](research/ozzy-unrestricted-001/REPLAY64.md),
+a [packing bound on any longest cycle](research/ozzy-unrestricted-001/CONTACTS.md),
+[three- and four-attachment bounds](research/ozzy-unrestricted-001/PORTS.md)
+and an [obstruction to extending a shifted path](research/ozzy-unrestricted-001/TERMINAL_DROPS.md).
+The replay depends on Devine’s reductions and native readers. Neither
+the computational evidence nor the local results prove the unrestricted
+conjecture. The standard Lean audit and the separate checks linked in
+the checkpoint cover different statements.
+
 ## Sparse connections and higher branching
 
 In a finite simple 3-connected cubic graph with only trivial
