@@ -50,10 +50,9 @@ private def sideIndex (i : ℕ) : Bool := decide (i = 1)
 private def pos (j : ℕ) := if j ≤ 4 then j else 8-j
 
 /-- Opposite choices in both branches give an actual simple 16-cycle. -/
-theorem cycle16 (D : Branches G S) {v : ℕ} (lo : 31 ≤ v) (hi : v ≤ 34)
-    (outside : v - 15 ≤ S.card + 3*(v-31)) :
+theorem cycle16_many (D : Branches G S) (many : 8 < S.card) :
     ∃ (x : V) (p : G.Walk x x), p.IsCycle ∧ p.length = 16 := by
-  obtain ⟨x,hx,y,hy,hopp⟩ := opposite D (by omega)
+  obtain ⟨x,hx,y,hy,hopp⟩ := opposite D many
   have hne : x ≠ y := fun h => hopp false (congrArg (D.side false) h)
   let tip (i : ℕ) := if i = 0 then x else y
   have mem (i : ℕ) : tip i ∈ S := by unfold tip; split <;> assumption
@@ -130,6 +129,55 @@ theorem cycle16 (D : Branches G S) {v : ℕ} (lo : 31 ≤ v) (hi : v ≤ 34)
       (posBound j hj ht).1 (posBound j hj ht).2 (posBound u hu hv).1 (posBound u hu hv).2 eq).1
     interval_cases i <;> interval_cases k <;> simp_all [sideIndex]
 
+theorem cycle16 (D : Branches G S) {v : ℕ} (lo : 31 ≤ v) (hi : v ≤ 34)
+    (outside : v - 15 ≤ S.card + 3*(v-31)) :
+    ∃ (x : V) (p : G.Walk x x), p.IsCycle ∧ p.length = 16 :=
+  cycle16_many D (by omega)
+
+/-- A and B are the outside lines meeting the respective branches.
+A line need not meet the third branch. -/
+theorem cycle16_inter [DecidableEq V] (A B : Finset V)
+    (D : Branches G (A ∩ B)) {v : ℕ} (hi : v ≤ 38)
+    (first : A.card = 16) (second : B.card = 16)
+    (outside : (A ∪ B).card ≤ v-15) :
+    ∃ (x : V) (p : G.Walk x x), p.IsCycle ∧ p.length = 16 := by
+  have h := Finset.card_union_add_card_inter A B
+  exact cycle16_many D (by omega)
+
+/-- At side 39 the extremal intersection size 8 must occur for every
+point and every branch pair. The number of point/ten-cycle incidences
+would then be 39 * 24, which is impossible modulo 5. As in the other
+lemmas, extracting the finite incidence data is a written argument. -/
+theorem cycle16_39 [DecidableEq V] {P E : Type} [Fintype P] [Fintype E]
+    (atPoint : P → E → Bool) (size : Fintype.card P = 39)
+    (five : ∀ c, (Finset.univ.filter fun p => atPoint p c).card = 5)
+    (A B : P → Fin 3 → Finset V)
+    (D : ∀ p i, Branches G (A p i ∩ B p i))
+    (first : ∀ p i, (A p i).card = 16) (second : ∀ p i, (B p i).card = 16)
+    (outside : ∀ p i, (A p i ∪ B p i).card ≤ 24)
+    (count : ∀ p, (Finset.univ.filter fun c => atPoint p c).card =
+      ∑ i : Fin 3, (A p i ∩ B p i).card) :
+    ∃ (x : V) (q : G.Walk x x), q.IsCycle ∧ q.length = 16 := by
+  by_contra h
+  have eight (p : P) (i : Fin 3) : (A p i ∩ B p i).card = 8 := by
+    have upper := mt (cycle16_many (D p i)) h
+    have := Finset.card_union_add_card_inter (A p i) (B p i)
+    rw [first, second] at this
+    have lower := outside p i
+    omega
+  have point (p : P) : (∑ c : E, if atPoint p c then 1 else 0 : ℕ) = 24 := by
+    rw [← Finset.sum_filter]
+    simp [count, eight]
+  have cycle (c : E) : (∑ p : P, if atPoint p c then 1 else 0 : ℕ) = 5 := by
+    rw [← Finset.sum_filter]
+    simp [five]
+  have eq := Finset.sum_comm (s := (Finset.univ : Finset P))
+    (t := (Finset.univ : Finset E)) (f := fun p c => if atPoint p c then (1 : ℕ) else 0)
+  simp only [point, cycle, Finset.sum_const, Finset.card_univ, size, smul_eq_mul] at eq
+  omega
+
 #print axioms opposite
 #print axioms cycle16
+#print axioms cycle16_inter
+#print axioms cycle16_39
 end Erdos64.Cap34

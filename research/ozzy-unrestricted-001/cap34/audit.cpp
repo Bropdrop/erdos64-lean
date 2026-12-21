@@ -11,7 +11,8 @@
 
 namespace {
 using Mask = std::uint64_t;
-using Table = std::array<Mask,34>;
+constexpr int capacity = 39;
+using Table = std::array<Mask,capacity>;
 using Counts = std::array<Mask,6>; // visits, proposals, paired, C8, C16, completions
 constexpr Mask bit(int i) { return Mask{1} << i; }
 void require(bool ok, const char* message) {
@@ -132,7 +133,7 @@ class Search {
         // Two different lines through p cannot share their second
         // point. Thus q alone determines the order of allowed lines.
         auto allowed=[&](int x) { return !full(x) && !(incident[x] & incident[p]); };
-        std::array<Reach,34> reach{};
+        std::array<Reach,capacity> reach{};
         Mask ready=0;
         auto prepare=[&](int x) {
             if (!(ready & bit(x))) {
@@ -185,10 +186,11 @@ public:
 } // namespace
 
 int main(int argc,char** argv) try {
-    require(argc==2 || argc==4,"usage: audit positive|33|34 [orbit1.bin orbit2.bin]");
+    require(argc==2 || argc==4,"usage: audit positive|33..39 [orbit1.bin orbit2.bin]");
     const std::string option=argv[1];
     bool positive=option=="positive";
-    require(positive || option=="33" || option=="34","invalid option");
+    require(positive || (option.size()==2 && option>="33" &&
+            option<=std::to_string(capacity)),"invalid option");
     require(argc==2 || option=="34","certificates must have cap 34");
     int cap=positive ? 7 : std::stoi(option);
     for (int root=1; root<=(positive ? 1 : 2); ++root) {

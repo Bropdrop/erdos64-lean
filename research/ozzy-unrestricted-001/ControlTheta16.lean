@@ -1,7 +1,7 @@
 import ThetaParallel
 
 /-! Exact Packet 042 theta and its conditional consequences.
-The two finite cubic bounds below remain explicit parameters. -/
+The finite cubic bounds below remain explicit parameters. -/
 namespace Erdos64.ControlTheta16
 
 -- Bit j in row i records adjacency to the earlier vertex j.
@@ -89,8 +89,13 @@ theorem through34 (zhuge : Bound 68 16) {d : Nat} (hd : 1 ≤ d) (hu : d ≤ 34)
     (C : PermutationCover base (Fin d)) : Target C.graph 256 :=
   transfer zhuge (by decide) hd (by omega) C
 
+theorem through39 (finite : Bound 78 16) {d : Nat} (hd : 1 ≤ d) (hu : d ≤ 39)
+    (C : PermutationCover base (Fin d)) : Target C.graph 256 :=
+  transfer finite (by decide) hd (by omega) C
+
 #print axioms certificate
 #print axioms UniformTheta.interior_endpoints
 #print axioms through32
 #print axioms through34
+#print axioms through39
 end Erdos64.ControlTheta16
