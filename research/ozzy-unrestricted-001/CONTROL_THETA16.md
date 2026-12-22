@@ -9,9 +9,10 @@ to the arms below. No connectivity, group or parity condition is needed.
 | Devine order 64, native replay recorded at checkpoint 013 | 1–32 | 1,024 |
 | [Fresh cubic bipartite searches and Zhuge stream replay](cap34/README.md) | 1–34 | 256 |
 | [Two-branch count and fresh searches](frontier/README.md) | 1–39 | 256 |
+| [Packet 005 packing audit and extension](packing/README.md) | 1–68 | 256 |
 
-The last three are separate implications. The [Lean file](ControlTheta16.lean)
-verifies the exact theta and transfers with the finite inputs as
+The last four are separate implications. The [Lean file](ControlTheta16.lean)
+and [packing extension](packing/Bounds.lean) verify the exact theta and transfers with the finite inputs as
 explicit parameters. The elementary counting argument is a written proof.
 
 ## Suppressing and restoring the arms
@@ -53,6 +54,8 @@ is 35 through 69. The [cap-34 audit](cap34/README.md) supplies this
 stronger finite input. The [order-78 extension](frontier/README.md) shifts
 the connectivity requirement to 40 through 79 and additionally rules out
 small partial matchings across compatible pairs, at any cover degree.
+The [order-136 packing audit](packing/README.md) moves the connectivity
+requirement to 69 through 137.
 
 ## Elementary bound without an external census
 

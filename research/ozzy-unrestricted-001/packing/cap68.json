@@ -1,0 +1,14 @@
+{
+  "1": {
+    "result": "VERIFIED cap 68 root 1 states 1583793 cuts 764022 paths 87908075 completions 0 bytes 186630226 maxP 68 maxL 43 atCap 344683 unitCuts 382838 new64 220649 piv64 3128 pt64 2111286 inner64 92372 ln64 0 risky 0 first64 156835 firstRisk 0 firstPacking 864 firstSharing 965",
+    "sha256": "be0ae545e0429d069aed06534242313b077c166f2c092249a6143984cad7b198"
+  },
+  "2": {
+    "result": "VERIFIED cap 68 root 2 states 16416822 cuts 8482858 paths 925571395 completions 0 bytes 1961616766 maxP 68 maxL 49 atCap 3354218 unitCuts 4017465 new64 2360447 piv64 31768 pt64 23294912 inner64 917928 ln64 0 risky 0 first64 1841 firstRisk 0 firstPacking 1486 firstSharing 1623",
+    "sha256": "c8430839ed390d68af6c8221a9ccc3dd0b11640c675fe849c8f4347f0d02d6e7"
+  },
+  "3": {
+    "result": "VERIFIED cap 68 root 3 states 47849 cuts 19221 paths 2787532 completions 0 bytes 5882903 maxP 68 maxL 37 atCap 6889 unitCuts 7278 new64 6834 piv64 263 pt64 64881 inner64 1940 ln64 0 risky 0 first64 4963 firstRisk 0 firstPacking 592 firstSharing 707",
+    "sha256": "85a8f68e15de48aa3279a9da4e13b6bb57edffb16da9070f0f19ca7ba0d2c11e"
+  }
+}
